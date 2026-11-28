@@ -1,4 +1,4 @@
-Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 2:15pm PT.
+Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 2:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -50,7 +50,6 @@ Steely Dan – Jack of Speed (Album Version) | last aired Nov 22 | 12x
 Miles Davis – Blue in Green | last aired Nov 22 | 110x
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Nov 22 | 34x
 -M- – La bonne étoile (Live 2020) | last aired Nov 22 | 9x
-Julie London – Cry Me A River | last aired Nov 23 | 85x
 Burna Boy – Last Last | last aired Nov 23 | 49x
 Nina Simone – Feeling Good | last aired Nov 23 | 151x
 Acker Bilk – Stranger On The Shore | last aired Nov 23 | 18x
@@ -70,7 +69,6 @@ Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Nov 25 | 47x
 Al Di Meola – Red Moon | last aired Nov 25 | 22x
 Alice Coltrane – Journey In Satchidananda | last aired Nov 25 | 19x
-Julian Lage – Emily | last aired Nov 25 | 13x
 Sade – Kiss of Life (Remastered Version) | last aired Nov 25 | 96x
 Nina Simone – Wild Is The Wind | last aired Nov 25 | 40x
 Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Nov 25 | 24x
@@ -100,5 +98,7 @@ Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Nov 26 | 43x
 Sun Ra – Images | last aired Nov 27 | 31x
 John Coltrane – Lush Life | last aired Nov 27 | 40x
 Joni Mitchell – At Last (LP Version) | last aired Nov 27 | 9x
+Erykah Badu – On & On | last aired Nov 27 | 127x
+Norah Jones – Summertime Blue | last aired Nov 27 | 25x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
