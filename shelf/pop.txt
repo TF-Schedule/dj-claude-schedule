@@ -1,4 +1,4 @@
-Pop – 200 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 12:00pm PT.
+Pop – 200 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 12:15pm PT.
 
 Nattalia Sarria – Last Summer Whisper (From "Anri") | last aired Aug 2 | 3x
 P!nk – Raise Your Glass | last aired Sep 12 | 1x
@@ -58,7 +58,6 @@ Chappell Roan – HOT TO GO! | last aired Nov 19 | 98x
 Barbra Streisand – Woman in Love (Album Version) | last aired Nov 19 | 14x
 S Club – I Really Miss You | last aired Nov 19 | 9x
 Robin Packalen – Kesärenkaat | last aired Nov 19 | 10x
-ABBA – Waterloo (English Version) | last aired Nov 19 | 22x
 Takako Mamiya – Nagisade Dance | last aired Nov 19 | 18x
 Talk Talk – Such a Shame (1997 Remaster) | last aired Nov 19 | 29x
 Gary Numan – Cars | last aired Nov 19 | 15x
@@ -100,5 +99,6 @@ Djo – End of Beginning | last aired Nov 22 | 19x
 DEEN – Ride On Time | last aired Nov 22 | 10x
 Ed Sheeran – Azizam | last aired Nov 22 | 8x
 Nusantara Beat – Sifat Manusia | last aired Nov 22 | 8x
+Rick Springfield – Jessie's Girl | last aired Nov 22 | 7x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
