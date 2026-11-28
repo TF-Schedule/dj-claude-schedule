@@ -1,4 +1,4 @@
-Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 2:46pm PT.
+Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 3:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -64,7 +64,6 @@ Melody Gardot – La chanson des vieux amants | last aired Nov 24 | 14x
 Diana Krall – How Deep Is The Ocean | last aired Nov 24 | 16x
 Fiona Apple – Slow Like Honey | last aired Nov 24 | 29x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
-Horace Silver Quintet – Peace | last aired Nov 24 | 32x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Nov 25 | 47x
 Al Di Meola – Red Moon | last aired Nov 25 | 22x
@@ -100,5 +99,6 @@ John Coltrane – Lush Life | last aired Nov 27 | 40x
 Joni Mitchell – At Last (LP Version) | last aired Nov 27 | 9x
 Erykah Badu – On & On | last aired Nov 27 | 127x
 Norah Jones – Summertime Blue | last aired Nov 27 | 25x
+Paolo Conte – Via Con Me | last aired Nov 27 | 29x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
