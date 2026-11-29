@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 1:45pm PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 2:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -82,7 +82,6 @@ Melody Gardot – Moon River | last aired Nov 27 | 14x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
 Nancy Wilson – Guess Who I Saw Today | last aired Nov 27 | 31x
 Natalie Cole – At Last | last aired Nov 27 | 16x
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Nov 27 | 87x
 Masego – Tadow | last aired Nov 27 | 77x
 Mary Halvorson – About Ghosts | last aired Nov 27 | 23x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 27 | 52x
@@ -100,5 +99,6 @@ Elvis Costello – Almost Blue | last aired Nov 28 | 21x
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Nov 28 | 28x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
 George Benson – Dreamin' (Album Version) | last aired Nov 28 | 23x
+Chuck Mangione – Feels So Good | last aired Nov 28 | 32x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
