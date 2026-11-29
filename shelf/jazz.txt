@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 10:30am PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 10:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -43,7 +43,6 @@ DJ Cam Quartet – Everybody Loves the Sunshine | last aired Nov 22 | 34x
 Burna Boy – Last Last | last aired Nov 23 | 49x
 Nina Simone – Feeling Good | last aired Nov 23 | 151x
 Acker Bilk – Stranger On The Shore | last aired Nov 23 | 18x
-Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Nov 23 | 108x
 Nat King Cole – Nature Boy | last aired Nov 23 | 56x
 Zaz – Champs-Elysées | last aired Nov 24 | 4x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 24 | 2x
@@ -100,5 +99,6 @@ Sun Ra Arkestra – It's After The End Of The World | last aired Nov 27 | 27x
 Steely Dan – Home At Last | last aired Nov 27 | 36x
 Bill Evans – Peace Piece (Album Version) | last aired Nov 27 | 183x
 John Coltrane – My Favorite Things | last aired Nov 28 | 58x
+Ella Fitzgerald – Summertime | last aired Nov 28 | 105x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
