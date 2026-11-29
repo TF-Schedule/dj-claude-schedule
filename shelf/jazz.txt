@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 3:00pm PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 3:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -43,7 +43,6 @@ DJ Cam Quartet – Everybody Loves the Sunshine | last aired Nov 22 | 34x
 Burna Boy – Last Last | last aired Nov 23 | 49x
 Nina Simone – Feeling Good | last aired Nov 23 | 151x
 Acker Bilk – Stranger On The Shore | last aired Nov 23 | 18x
-Nat King Cole – Nature Boy | last aired Nov 23 | 56x
 Zaz – Champs-Elysées | last aired Nov 24 | 4x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 24 | 2x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Nov 24 | 103x
@@ -52,7 +51,6 @@ Anita Baker – Caught Up in the Rapture (LP Version) | last aired Nov 24 | 104x
 Diana Krall – How Deep Is The Ocean | last aired Nov 24 | 16x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Nov 25 | 47x
 Sade – Kiss of Life (Remastered Version) | last aired Nov 25 | 96x
 Nina Simone – Wild Is The Wind | last aired Nov 25 | 40x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Nov 25 | 24x
@@ -66,7 +64,6 @@ GoGo Penguin – Raven | last aired Nov 26 | 88x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Nov 26 | 77x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Bobby Darin – Beyond the Sea | last aired Nov 26 | 34x
-Chet Baker – You Don't Know What Love Is | last aired Nov 26 | 32x
 St Germain – Rose rouge | last aired Nov 26 | 49x
 Steely Dan – Babylon Sisters | last aired Nov 26 | 61x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Nov 26 | 38x
@@ -100,5 +97,8 @@ Herbie Hancock – Chameleon | last aired Nov 28 | 33x
 George Benson – Dreamin' (Album Version) | last aired Nov 28 | 23x
 Chuck Mangione – Feels So Good | last aired Nov 28 | 32x
 Chet Baker – Almost Blue | last aired Nov 28 | 62x
+Patricia Kaas – La mer | last aired Nov 28 | 1x
+Getatchèw Mèkurya – Shellela | last aired Nov 28 | 39x
+Charles Lloyd – You Are So Beautiful | last aired Nov 28 | 13x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
