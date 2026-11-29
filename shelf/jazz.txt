@@ -1,4 +1,4 @@
-Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 1:30am PT.
+Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 1:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -57,7 +57,6 @@ Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Nov 25 | 47x
 Al Di Meola – Red Moon | last aired Nov 25 | 22x
-Alice Coltrane – Journey In Satchidananda | last aired Nov 25 | 19x
 Sade – Kiss of Life (Remastered Version) | last aired Nov 25 | 96x
 Nina Simone – Wild Is The Wind | last aired Nov 25 | 40x
 Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Nov 25 | 24x
@@ -100,5 +99,6 @@ Mary Halvorson – About Ghosts | last aired Nov 27 | 23x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 27 | 52x
 Bonobo – Terrapin | last aired Nov 27 | 143x
 The Dave Brubeck Quartet – Take Five | last aired Nov 27 | 59x
+Floating Points – LesAlpx | last aired Nov 27 | 51x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
