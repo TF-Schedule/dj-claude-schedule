@@ -1,4 +1,4 @@
-Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 5:18am PT.
+Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 5:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -72,7 +72,6 @@ John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Nov 26 | 29x
 Bobby Darin – Beyond the Sea | last aired Nov 26 | 34x
 Chet Baker – You Don't Know What Love Is | last aired Nov 26 | 32x
-Hailu Mergia – Tezeta | last aired Nov 26 | 64x
 St Germain – Rose rouge | last aired Nov 26 | 49x
 Steely Dan – Babylon Sisters | last aired Nov 26 | 61x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Nov 26 | 38x
@@ -100,5 +99,6 @@ Floating Points – LesAlpx | last aired Nov 27 | 51x
 Grover Washington Jr. – Mister Magic | last aired Nov 27 | 53x
 Grethe & Jørgen Ingmann – Dansevise | last aired Nov 27 | 19x
 Sun Ra Arkestra – It's After The End Of The World | last aired Nov 27 | 27x
+Steely Dan – Home At Last | last aired Nov 27 | 36x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
