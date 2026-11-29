@@ -565,8 +565,10 @@ dlgSave.onclick = () => {
   const k = key(editing.artist, editing.title);
   const base = pending[k]?._base || { fits_show: old.fits_show || "", lists: old.lists || "", film: old.film || "", note: old.note || "", genre: old.genre || "", style: old.style || "", country: old.country || "" };   // Stand vor deiner Änderung
   pending[k] = { ...EMPTY, ...old, artist: old.artist || editing.artist, title: old.title || editing.title,
-    fits_show: (o => [...o.filter(x => !isLive(x) || fitSel.includes(x)), ...fitSel.filter(x => isLive(x) && !o.includes(x))])(split(old.fits_show)).join(", "),
-    lists: (o => [...o.filter(x => fitSel.includes(x) && !isLive(x)), ...fitSel.filter(x => !isLive(x) && !o.includes(x))])(split(old.lists)).join(", "), film: eFilm.value.trim(), note: eNote.value.trim().replace(/\s*\n\s*/g, " "),
+    // Playlists, die schon in „lists“ stehen, bleiben dort – auch wenn sie zugleich eine lebende Sendung sind (z. B. Art-House).
+    // Nur NEU gewählte lebende Sendungen kommen nach fits_show, neue andere nach lists.
+    fits_show: (o => [...o.filter(x => !isLive(x) || fitSel.includes(x)), ...fitSel.filter(x => isLive(x) && !o.includes(x) && !split(old.lists).includes(x))])(split(old.fits_show)).join(", "),
+    lists: (o => [...o.filter(x => fitSel.includes(x)), ...fitSel.filter(x => !isLive(x) && !o.includes(x))])(split(old.lists)).join(", "), film: eFilm.value.trim(), note: eNote.value.trim().replace(/\s*\n\s*/g, " "),
     genre: eGenre.value, style: eStyle.value.trim(), country: eCountry.value.trim(), _base: base };
   savePending(); dlg.close(); buildRows(); fillSelects(); render();
 };
