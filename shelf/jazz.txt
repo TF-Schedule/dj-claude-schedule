@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 3:15pm PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 3:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -58,7 +58,6 @@ Ben Allison – D.A.V.E. | last aired Nov 25 | 26x
 Bernard Purdie – Cool Down | last aired Nov 25 | 26x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 25 | 14x
 Mahavishnu Orchestra – I Wonder (Album Version) | last aired Nov 25 | 31x
-Chet Baker – My Funny Valentine | last aired Nov 26 | 119x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Nov 26 | 39x
 GoGo Penguin – Raven | last aired Nov 26 | 88x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Nov 26 | 77x
@@ -100,5 +99,6 @@ Chet Baker – Almost Blue | last aired Nov 28 | 62x
 Patricia Kaas – La mer | last aired Nov 28 | 1x
 Getatchèw Mèkurya – Shellela | last aired Nov 28 | 39x
 Charles Lloyd – You Are So Beautiful | last aired Nov 28 | 13x
+Laufey – Madwoman | last aired Nov 28 | 51x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
