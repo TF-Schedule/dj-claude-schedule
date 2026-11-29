@@ -1,4 +1,4 @@
-Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 4:15pm PT.
+Jazz – 139 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 28, 4:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -41,7 +41,6 @@ George Benson – Affirmation (Album Version) | last aired Nov 21 | 18x
 Baby Face Willette – At Last | last aired Nov 21 | 14x
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Nov 21 | 33x
 Melody Gardot – This Foolish Heart Could Love You | last aired Nov 22 | 9x
-Coleman Hawkins & His Orchestra – Body and Soul | last aired Nov 22 | 39x
 THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The Koln Concert - Part IIc) | last aired Nov 22 | 16x
 Blossom Dearie – It Amazes Me | last aired Nov 22 | 27x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Nov 22 | 24x
@@ -100,5 +99,6 @@ Erykah Badu – On & On | last aired Nov 27 | 127x
 Norah Jones – Summertime Blue | last aired Nov 27 | 25x
 Paolo Conte – Via Con Me | last aired Nov 27 | 29x
 Bobby McFerrin – Don't Worry Be Happy | last aired Nov 27 | 9x
+Steely Dan – Peg | last aired Nov 27 | 112x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
