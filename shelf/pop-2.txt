@@ -1,4 +1,4 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 29, 12:30am PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 29, 12:45am PT.
 
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Nov 22 | 10x
 Auringon Lapset – Etäpäivä | last aired Nov 22 | 17x
@@ -32,7 +32,6 @@ Benson Boone – Beautiful Things | last aired Nov 25 | 17x
 Leon Larregui – Brillas | last aired Nov 26 | 12x
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Nov 26 | 8x
 Jan Hammer – Crockett's Theme | last aired Nov 26 | 32x
-Mac DeMarco – My Kind of Woman | last aired Nov 26 | 34x
 Mariya Takeuchi – Plastic Love | last aired Nov 26 | 33x
 Margaret Berger – I Feed You My Love (Extended Version) | last aired Nov 26 | 15x
 Paul Mauriat – Love Is Blue (Album Version) | last aired Nov 26 | 18x
@@ -100,5 +99,6 @@ Hollie Col – The Gambler | last aired Nov 28 | 4x
 Franko Mladen – Jamboree (Remastered) | last aired Nov 28 | 12x
 Gary Numan – Cars | last aired Nov 28 | 16x
 Clannad – Theme From Harry's Game | last aired Nov 28 | 41x
+Mercury Rev – Little Rhymes | last aired Nov 28 | 12x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
