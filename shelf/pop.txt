@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 11:15am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 11:30am PT.
 
 Nattalia Sarria – Last Summer Whisper (From "Anri") | last aired Aug 2 | 3x
 P!nk – Just Give Me a Reason | last aired Sep 12 | 1x
@@ -7,7 +7,6 @@ Duncan Sheik – Barely Breathing | last aired Sep 19 | 1x
 Neuro-sama – Pattern Recognition (feat. ODDEEO) | last aired Sep 25 | 1x
 P!nk – Please Don't Leave Me | last aired Oct 8 | 2x
 The Vampire Lestat – Brutal Love | last aired Oct 9 | 4x
-P!nk – Glitter In the Air | last aired Oct 12 | 2x
 Abor & Tynna – Baller | last aired Oct 15 | 3x
 Weird Al Yankovic – Ode to a Superhero (Parody of "Piano Man" by Billy Joel) | last aired Oct 17 | 5x
 P!nk – Get the Party Started | last aired Oct 18 | 6x
@@ -16,7 +15,6 @@ Ashley Tisdale – Bop to the Top | last aired Oct 19 | 5x
 P!nk – What About Us | last aired Oct 20 | 3x
 Serge Clivio – Your Love Is King | last aired Oct 21 | 11x
 P!nk – Try | last aired Oct 21 | 2x
-David Bowie – Sound and Vision (2017 Remaster) | last aired Oct 23 | 1x
 Анна Герман – Город влюблённых | last aired Oct 24 | 15x
 Various Interprets – Come Tomorrow (Duet With Barry Gibb (Album Version)) | last aired Oct 25 | 6x
 Gloria Gaynor – I Will Survive | last aired Oct 29 | 5x
@@ -100,5 +98,7 @@ P!nk – Family Portrait | last aired Nov 22 | 3x
 Bruno Mars – I Just Might | last aired Nov 22 | 262x
 Weird Al Yankovic – Everything You Know Is Wrong | last aired Nov 22 | 5x
 Dorian Electra – Hella Good | last aired Nov 22 | 8x
+Tina Turner – Private Dancer (Single Edit) | last aired Nov 22 | 2x
+Perrie – Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) | last aired Nov 22 | 6x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
