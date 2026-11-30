@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 3:00pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 3:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -19,7 +19,6 @@ Erykah Badu – Bag Lady (Album Version) | last aired Nov 16 | 121x
 Melody Gardot – If You Love Me | last aired Nov 16 | 8x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
 Diana Krall – A Case Of You (Live) | last aired Nov 19 | 2x
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Nov 20 | 12x
 Glenn Miller & His Orchestra – At Last | last aired Nov 20 | 9x
 Hiatus Kaiyote – By Fire | last aired Nov 20 | 133x
 Steely Dan – Time Out Of Mind | last aired Nov 20 | 35x
@@ -100,5 +99,6 @@ Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Nov
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Nov 29 | 130x
 Betty Carter – Moonlight in Vermont | last aired Nov 29 | 31x
 Al Di Meola – Red Moon | last aired Nov 29 | 23x
+Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Nov 29 | 25x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
