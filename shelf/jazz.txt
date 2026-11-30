@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 9:30am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 9:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -56,7 +56,6 @@ Sun Ra – Images | last aired Nov 27 | 31x
 Erykah Badu – On & On | last aired Nov 27 | 127x
 Melody Gardot – Moon River | last aired Nov 27 | 14x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
-Natalie Cole – At Last | last aired Nov 27 | 16x
 Masego – Tadow | last aired Nov 27 | 77x
 The Dave Brubeck Quartet – Take Five | last aired Nov 27 | 59x
 Grover Washington Jr. – Mister Magic | last aired Nov 27 | 53x
@@ -100,5 +99,6 @@ Alfa Mist – Organic Rust | last aired Nov 29 | 121x
 Miles Davis – Blue in Green | last aired Nov 29 | 111x
 Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
 Hailu Mergia – Tezeta | last aired Nov 29 | 65x
+John Coltrane – Lush Life | last aired Nov 29 | 41x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
