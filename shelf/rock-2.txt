@@ -1,4 +1,4 @@
-Rock – 266 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 29, 5:30pm PT.
+Rock – 266 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 29, 5:45pm PT.
 
 BETWEEN FRIENDS – affection | last aired Nov 22 | 13x
 Daikaiju – Magic Wanda | last aired Nov 22 | 14x
@@ -69,7 +69,6 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Nov 26 | 29x
 Fleetwood Mac – Sara | last aired Nov 26 | 32x
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Nov 26 | 45x
 Halestorm – Do Not Disturb | last aired Nov 26 | 7x
-Toto – Georgy Porgy (album version) | last aired Nov 26 | 55x
 Styx – Mr. Roboto | last aired Nov 27 | 24x
 The Doors – Riders on the Storm | last aired Nov 27 | 7x
 Sui Generis – Rasguña Las Piedras (Album Version) | last aired Nov 27 | 4x
@@ -100,5 +99,6 @@ The Strokes – Last Nite | last aired Nov 27 | 85x
 Steve Miller Band – The Joker | last aired Nov 27 | 14x
 John Mayer – New Light | last aired Nov 28 | 194x
 The Tragically Hip – New Orleans Is Sinking | last aired Nov 28 | 21x
+Journey – Don't Stop Believin' (Album Version) | last aired Nov 28 | 28x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
