@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 12:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 1:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -12,14 +12,12 @@ Michael Jackson – Jam | last aired Nov 6 | 7x
 Michael Bublé – Crazy (with Jon Batiste & Stay Human) (Live) | last aired Nov 10 | 14x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Nov 12 | 16x
 Charles Mingus – Medley: Mode D - Trio And Group Dancers / Mode E - Single Solos And Group Dance / Mode F - Group And Solo Dance (Album Version) | last aired Nov 12 | 23x
-Snarky Puppy – Lingus (Alternate Take) | last aired Nov 14 | 38x
 Steely Dan – Almost Gothic (Album Version) | last aired Nov 14 | 26x
 Steely Dan – Kid Charlemagne | last aired Nov 15 | 26x
 Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Nov 15 | 20x
 Zaz – Sous le ciel de Paris | last aired Nov 15 | 6x
 Erykah Badu – Bag Lady (Album Version) | last aired Nov 16 | 121x
 Melody Gardot – If You Love Me | last aired Nov 16 | 8x
-Milt Jackson – Bag's New Groove | last aired Nov 17 | 21x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
 Diana Krall – A Case Of You (Live) | last aired Nov 19 | 2x
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Nov 20 | 12x
@@ -100,5 +98,7 @@ Hailu Mergia – Tezeta | last aired Nov 29 | 65x
 John Coltrane – Lush Life | last aired Nov 29 | 41x
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Nov 29 | 1x
 Joe Hisaishi – a Wish to the Moon | last aired Nov 29 | 43x
+Melody Gardot – Worrisome Heart (Album Version) | last aired Nov 29 | 30x
+Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Nov 29 | 109x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
