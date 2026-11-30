@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 2:30am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 2:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -63,7 +63,6 @@ Nancy Wilson – Guess Who I Saw Today | last aired Nov 27 | 31x
 Natalie Cole – At Last | last aired Nov 27 | 16x
 Masego – Tadow | last aired Nov 27 | 77x
 The Dave Brubeck Quartet – Take Five | last aired Nov 27 | 59x
-Floating Points – LesAlpx | last aired Nov 27 | 51x
 Grover Washington Jr. – Mister Magic | last aired Nov 27 | 53x
 Grethe & Jørgen Ingmann – Dansevise | last aired Nov 27 | 19x
 Sun Ra Arkestra – It's After The End Of The World | last aired Nov 27 | 27x
@@ -100,5 +99,6 @@ Lianne La Havas – Unstoppable | last aired Nov 28 | 91x
 Bobby McFerrin – Common Threads | last aired Nov 28 | 24x
 Sade – Cherish the Day (Remastered Version) | last aired Nov 28 | 97x
 Melody Gardot – La chanson des vieux amants | last aired Nov 28 | 15x
+Melody Gardot – If I Tell You I Love You | last aired Nov 28 | 12x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
