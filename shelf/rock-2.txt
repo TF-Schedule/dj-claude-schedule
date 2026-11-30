@@ -1,4 +1,4 @@
-Rock – 267 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 30, 7:00am PT.
+Rock – 267 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 30, 7:15am PT.
 
 Daikaiju – Magic Wanda | last aired Nov 22 | 14x
 The Rolling Stones – Sweet Sounds Of Heaven | last aired Nov 22 | 15x
@@ -62,7 +62,6 @@ Marty Friedman – Senbonzakura | last aired Nov 26 | 18x
 Meat Loaf – Dead Ringer For Love (Album Version) | last aired Nov 26 | 9x
 Pink Floyd – Wish You Were Here | last aired Nov 26 | 22x
 Sigur Rós – Sé Lest | last aired Nov 26 | 67x
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Nov 26 | 29x
 Fleetwood Mac – Sara | last aired Nov 26 | 32x
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Nov 26 | 45x
 Halestorm – Do Not Disturb | last aired Nov 26 | 7x
@@ -100,5 +99,6 @@ Almendra – Plegaria para un Niño Dormido | last aired Nov 28 | 33x
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Nov 28 | 183x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Nov 28 | 9x
 Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Nov 28 | 29x
+Rush – Tom Sawyer | last aired Nov 28 | 25x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
