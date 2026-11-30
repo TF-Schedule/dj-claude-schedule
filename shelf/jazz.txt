@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 3:15pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 3:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -47,7 +47,6 @@ Steely Dan – Babylon Sisters | last aired Nov 26 | 61x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Nov 26 | 43x
 Sun Ra – Images | last aired Nov 27 | 31x
 Erykah Badu – On & On | last aired Nov 27 | 127x
-Melody Gardot – Moon River | last aired Nov 27 | 14x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
 Masego – Tadow | last aired Nov 27 | 77x
 The Dave Brubeck Quartet – Take Five | last aired Nov 27 | 59x
@@ -100,5 +99,6 @@ Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Nov 29 | 130x
 Betty Carter – Moonlight in Vermont | last aired Nov 29 | 31x
 Al Di Meola – Red Moon | last aired Nov 29 | 23x
 Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Nov 29 | 25x
+Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Nov 29 | 88x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
