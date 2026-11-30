@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 9:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 10:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -50,7 +50,6 @@ Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 Sade – Kiss of Life (Remastered Version) | last aired Nov 25 | 96x
 Ben Allison – D.A.V.E. | last aired Nov 25 | 26x
-Bernard Purdie – Cool Down | last aired Nov 25 | 26x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 25 | 14x
 Mahavishnu Orchestra – I Wonder (Album Version) | last aired Nov 25 | 31x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Nov 26 | 39x
@@ -100,5 +99,6 @@ Petra Haden – Moon River | last aired Nov 28 | 20x
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Nov 28 | 40x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Nov 28 | 5x
 Duke Ellington – In A Sentimental Mood | last aired Nov 28 | 119x
+GoGo Penguin – Hopopono | last aired Nov 28 | 88x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
