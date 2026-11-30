@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 6:00pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 6:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -61,7 +61,6 @@ Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Nov 26 | 39
 GoGo Penguin – Raven | last aired Nov 26 | 88x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Nov 26 | 77x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
-Bobby Darin – Beyond the Sea | last aired Nov 26 | 34x
 St Germain – Rose rouge | last aired Nov 26 | 49x
 Steely Dan – Babylon Sisters | last aired Nov 26 | 61x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Nov 26 | 38x
@@ -78,7 +77,6 @@ Nancy Wilson – Guess Who I Saw Today | last aired Nov 27 | 31x
 Natalie Cole – At Last | last aired Nov 27 | 16x
 Masego – Tadow | last aired Nov 27 | 77x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 27 | 52x
-Bonobo – Terrapin | last aired Nov 27 | 143x
 The Dave Brubeck Quartet – Take Five | last aired Nov 27 | 59x
 Floating Points – LesAlpx | last aired Nov 27 | 51x
 Grover Washington Jr. – Mister Magic | last aired Nov 27 | 53x
@@ -100,5 +98,7 @@ Charles Lloyd – You Are So Beautiful | last aired Nov 28 | 13x
 Laufey – Madwoman | last aired Nov 28 | 51x
 Shakatak – Night Birds | last aired Nov 28 | 30x
 Anita Baker – Sweet Love | last aired Nov 28 | 126x
+Abdullah Ibrahim – Water From An Ancient Well | last aired Nov 28 | 17x
+Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
