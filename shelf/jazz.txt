@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 6:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 6:56pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -22,7 +22,6 @@ Melody Gardot – Over The Rainbow (Live) | last aired Nov 16 | 16x
 Melody Gardot – If You Love Me | last aired Nov 16 | 8x
 Miles Davis – So What | last aired Nov 16 | 28x
 Milt Jackson – Bag's New Groove | last aired Nov 17 | 21x
-Miles Davis – Flamenco Sketches | last aired Nov 18 | 18x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
 Diana Krall – A Case Of You (Live) | last aired Nov 19 | 2x
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Nov 20 | 12x
@@ -100,5 +99,6 @@ Anita Baker – Sweet Love | last aired Nov 28 | 126x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Nov 28 | 17x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
 Mulatu Astatke – Yègellé Tezeta | last aired Nov 28 | 60x
+Julie London – Cry Me A River | last aired Nov 28 | 86x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
