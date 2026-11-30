@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 7:30pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 7:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -20,7 +20,6 @@ Zaz – Sous le ciel de Paris | last aired Nov 15 | 6x
 Erykah Badu – Bag Lady (Album Version) | last aired Nov 16 | 121x
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 16 | 16x
 Melody Gardot – If You Love Me | last aired Nov 16 | 8x
-Miles Davis – So What | last aired Nov 16 | 28x
 Milt Jackson – Bag's New Groove | last aired Nov 17 | 21x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
 Diana Krall – A Case Of You (Live) | last aired Nov 19 | 2x
@@ -40,7 +39,6 @@ Steely Dan – Jack of Speed (Album Version) | last aired Nov 22 | 12x
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Nov 22 | 34x
 -M- – La bonne étoile (Live 2020) | last aired Nov 22 | 9x
 Burna Boy – Last Last | last aired Nov 23 | 49x
-Nina Simone – Feeling Good | last aired Nov 23 | 151x
 Acker Bilk – Stranger On The Shore | last aired Nov 23 | 18x
 Zaz – Champs-Elysées | last aired Nov 24 | 4x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 24 | 2x
@@ -100,5 +98,7 @@ Mulatu Astatke – Yègellé Tezeta | last aired Nov 28 | 60x
 Julie London – Cry Me A River | last aired Nov 28 | 86x
 Julian Lage – Emily | last aired Nov 28 | 14x
 Horace Silver Quintet – Peace | last aired Nov 28 | 33x
+Petra Haden – Moon River | last aired Nov 28 | 20x
+Coleman Hawkins & His Orchestra – Body and Soul | last aired Nov 28 | 40x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
