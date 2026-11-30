@@ -8384,8 +8384,11 @@
 "genre": "R&B/Soul"
 },
 "Prince|Kiss (LP Version)": {
+"album": "Parade (Music from the Motion Picture Under the Cherry Moon)",
 "apple_url": "https://music.apple.com/de/album/kiss/260336005?i=260336471",
-"film_hint": ""
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a7/04/dc/a704dce9-7671-9f42-4584-57bb7f822530/075992539562.jpg/100x100bb.jpg",
+"film_hint": "Parade (Music from the Motion Picture Under the Cherry Moon)",
+"genre": "Soundtrack"
 },
 "Prince|Moonbeam Levels (2019 Remaster)": {
 "album": "1999 (Super Deluxe Edition) [2019 Remaster]",

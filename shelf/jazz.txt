@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 9:15am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 9:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -42,7 +42,6 @@ Acker Bilk – Stranger On The Shore | last aired Nov 23 | 18x
 Zaz – Champs-Elysées | last aired Nov 24 | 4x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 24 | 2x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Nov 24 | 103x
-Nat King Cole – Autumn Leaves | last aired Nov 24 | 16x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Nov 24 | 104x
 Diana Krall – How Deep Is The Ocean | last aired Nov 24 | 16x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
@@ -57,7 +56,6 @@ Sun Ra – Images | last aired Nov 27 | 31x
 Erykah Badu – On & On | last aired Nov 27 | 127x
 Melody Gardot – Moon River | last aired Nov 27 | 14x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
-Nancy Wilson – Guess Who I Saw Today | last aired Nov 27 | 31x
 Natalie Cole – At Last | last aired Nov 27 | 16x
 Masego – Tadow | last aired Nov 27 | 77x
 The Dave Brubeck Quartet – Take Five | last aired Nov 27 | 59x
@@ -100,5 +98,7 @@ Melody Gardot – If I Tell You I Love You | last aired Nov 28 | 12x
 Alice Coltrane – Journey In Satchidananda | last aired Nov 29 | 20x
 Alfa Mist – Organic Rust | last aired Nov 29 | 121x
 Miles Davis – Blue in Green | last aired Nov 29 | 111x
+Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
+Hailu Mergia – Tezeta | last aired Nov 29 | 65x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
