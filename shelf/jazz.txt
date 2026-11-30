@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 7:00pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 29, 7:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -82,7 +82,6 @@ Grethe & Jørgen Ingmann – Dansevise | last aired Nov 27 | 19x
 Sun Ra Arkestra – It's After The End Of The World | last aired Nov 27 | 27x
 Steely Dan – Home At Last | last aired Nov 27 | 36x
 Bill Evans – Peace Piece (Album Version) | last aired Nov 27 | 183x
-John Coltrane – My Favorite Things | last aired Nov 28 | 58x
 Ella Fitzgerald – Summertime | last aired Nov 28 | 105x
 Elvis Costello – Almost Blue | last aired Nov 28 | 21x
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Nov 28 | 28x
@@ -100,5 +99,6 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Nov 28 | 17x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
 Mulatu Astatke – Yègellé Tezeta | last aired Nov 28 | 60x
 Julie London – Cry Me A River | last aired Nov 28 | 86x
+Julian Lage – Emily | last aired Nov 28 | 14x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
