@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 30, 7:30am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 30, 7:45am PT.
 
 P!nk – So What | last aired Nov 23 | 9x
 Mike Marshall – Big Country (Instrumental) | last aired Nov 23 | 14x
@@ -21,7 +21,6 @@ The Ray Charles Singers – Sweet Little Mountain Bird | last aired Nov 26 | 8x
 Jan Hammer – Crockett's Theme | last aired Nov 26 | 32x
 Mariya Takeuchi – Plastic Love | last aired Nov 26 | 33x
 Margaret Berger – I Feed You My Love (Extended Version) | last aired Nov 26 | 15x
-Paul Mauriat – Love Is Blue (Album Version) | last aired Nov 26 | 18x
 The Ray Conniff Singers – Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) | last aired Nov 26 | 15x
 Harry Styles – As It Was | last aired Nov 26 | 70x
 Donald Fagen – The Nightfly | last aired Nov 26 | 17x
@@ -100,5 +99,6 @@ The Beatles – Octopus's Garden (Remastered) | last aired Nov 29 | 16x
 Air – La femme d'argent | last aired Nov 30 | 78x
 Johnny Mathis – Wonderful! Wonderful! | last aired Nov 30 | 15x
 Bryan Ferry – Reason or Rhyme | last aired Nov 30 | 9x
+Bruno Mars – I Just Might | last aired Nov 30 | 262x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt

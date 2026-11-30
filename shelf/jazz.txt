@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 7:30am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 7:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -73,7 +73,6 @@ Herbie Hancock – Chameleon | last aired Nov 28 | 33x
 George Benson – Dreamin' (Album Version) | last aired Nov 28 | 23x
 Chuck Mangione – Feels So Good | last aired Nov 28 | 32x
 Chet Baker – Almost Blue | last aired Nov 28 | 62x
-Patricia Kaas – La mer | last aired Nov 28 | 1x
 Getatchèw Mèkurya – Shellela | last aired Nov 28 | 39x
 Charles Lloyd – You Are So Beautiful | last aired Nov 28 | 13x
 Laufey – Madwoman | last aired Nov 28 | 51x
@@ -100,5 +99,6 @@ Melody Gardot – La chanson des vieux amants | last aired Nov 28 | 15x
 Melody Gardot – If I Tell You I Love You | last aired Nov 28 | 12x
 Alice Coltrane – Journey In Satchidananda | last aired Nov 29 | 20x
 Alfa Mist – Organic Rust | last aired Nov 29 | 121x
+Miles Davis – Blue in Green | last aired Nov 29 | 111x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
