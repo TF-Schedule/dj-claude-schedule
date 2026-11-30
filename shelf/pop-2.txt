@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 29, 8:00pm PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Nov 29, 8:15pm PT.
 
 Human League – Don't You Want Me | last aired Nov 23 | 26x
 Victor Leksell – Skriker mitt namn | last aired Nov 23 | 12x
@@ -41,7 +41,6 @@ Tears For Fears – Everybody Wants To Rule The World | last aired Nov 27 | 40x
 New Order – True Faith | last aired Nov 27 | 24x
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Nov 27 | 46x
 Depeche Mode – Enjoy the Silence | last aired Nov 27 | 26x
-Nation of Language – Weak In Your Light | last aired Nov 27 | 34x
 JAWNY – true | last aired Nov 27 | 9x
 Leon Larregui – Locos | last aired Nov 27 | 23x
 Neuro-sama – LIFE | last aired Nov 27 | 4x
@@ -100,5 +99,6 @@ P!nk – Glitter In the Air | last aired Nov 29 | 3x
 Jack Johnson – Upside Down | last aired Nov 29 | 15x
 Billy Joel – Vienna (Album Version) | last aired Nov 29 | 42x
 Nat King Cole – L-O-V-E | last aired Nov 29 | 35x
+Billy Joel – Get It Right the First Time (Album Version) | last aired Nov 29 | 21x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
