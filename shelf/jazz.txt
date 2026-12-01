@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 5:45pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 6:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -34,7 +34,6 @@ DJ Cam Quartet – Everybody Loves the Sunshine | last aired Nov 22 | 34x
 Burna Boy – Last Last | last aired Nov 23 | 49x
 Acker Bilk – Stranger On The Shore | last aired Nov 23 | 18x
 Zaz – Champs-Elysées | last aired Nov 24 | 4x
-Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Nov 24 | 103x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Nov 24 | 104x
 Diana Krall – How Deep Is The Ocean | last aired Nov 24 | 16x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
@@ -100,5 +99,6 @@ Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last 
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Nov 29 | 88x
 Steely Dan – Peg | last aired Nov 29 | 113x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Nov 29 | 48x
+Nat King Cole – Nature Boy | last aired Nov 29 | 57x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
