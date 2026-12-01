@@ -1,4 +1,4 @@
-Folk / Singer-Songwriter – 169 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 10:00am PT.
+Folk / Singer-Songwriter – 169 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 10:15am PT.
 
 U2 – One (Remastered 2011) | last aired Sep 19 | 1x
 Scott Carlin – Fragile | last aired Oct 15 | 2x
@@ -13,7 +13,6 @@ Jeff Buckley – Lover, You Should've Come Over | last aired Nov 17 | 1x
 Jeff Buckley – Lilac Wine | last aired Nov 17 | 1x
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Nov 17 | 120x
 The Cure – Lovesong (2010 Remaster) | last aired Nov 17 | 15x
-Side-A – Only You (There Will Never Be Another) | last aired Nov 18 | 12x
 Leonard Cohen – Treaty | last aired Nov 18 | 12x
 Leonard Cohen – Hallelujah | last aired Nov 19 | 37x
 Scorpions – Holiday (Remastered 2015) | last aired Nov 19 | 11x
@@ -44,7 +43,6 @@ Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Nov 25 | 36
 King Crimson – Matte Kudasai | last aired Nov 25 | 26x
 Pink Floyd – Fearless | last aired Nov 25 | 25x
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Nov 25 | 15x
-Eva Cassidy – At Last (Acoustic) | last aired Nov 26 | 12x
 Matt Nathanson – Faster | last aired Nov 26 | 7x
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Nov 26 | 33x
 Sting – Shape Of My Heart (My Songs Version) | last aired Nov 26 | 6x
@@ -100,5 +98,7 @@ Tori Amos – Winter | last aired Nov 29 | 20x
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Nov 29 | 145x
 Gilbert Bécaud – Nathalie | last aired Nov 29 | 18x
 The Beatles – Golden Slumbers (Remastered) | last aired Nov 29 | 10x
+Guns N' Roses – Sweet Child O' Mine | last aired Nov 29 | 29x
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Nov 29 | 6x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/folk-singer-songwriter-2.txt

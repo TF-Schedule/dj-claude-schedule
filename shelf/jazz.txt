@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 10:00am PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 10:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -77,7 +77,6 @@ Joe Hisaishi – a Wish to the Moon | last aired Nov 29 | 43x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Nov 29 | 109x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Nov 29 | 130x
 Al Di Meola – Red Moon | last aired Nov 29 | 23x
-Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Nov 29 | 25x
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Nov 29 | 88x
 Steely Dan – Peg | last aired Nov 29 | 113x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Nov 29 | 48x
@@ -100,5 +99,6 @@ Bernard Purdie – Cool Down | last aired Nov 29 | 27x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 29 | 53x
+Sade – Kiss of Life (Remastered Version) | last aired Nov 29 | 97x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
