@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 6:45pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Nov 30, 7:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -11,7 +11,6 @@ Charles Mingus – Track A - Solo Dancer (Stop! Look! And Listen, Sinner Jim Whi
 Michael Jackson – Jam | last aired Nov 6 | 7x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Nov 12 | 16x
 Charles Mingus – Medley: Mode D - Trio And Group Dancers / Mode E - Single Solos And Group Dance / Mode F - Group And Solo Dance (Album Version) | last aired Nov 12 | 23x
-Steely Dan – Almost Gothic (Album Version) | last aired Nov 14 | 26x
 Steely Dan – Kid Charlemagne | last aired Nov 15 | 26x
 Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Nov 15 | 20x
 Zaz – Sous le ciel de Paris | last aired Nov 15 | 6x
@@ -38,7 +37,6 @@ Anita Baker – Caught Up in the Rapture (LP Version) | last aired Nov 24 | 104x
 Diana Krall – How Deep Is The Ocean | last aired Nov 24 | 16x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
-Mahavishnu Orchestra – I Wonder (Album Version) | last aired Nov 25 | 31x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Nov 26 | 39x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Steely Dan – Babylon Sisters | last aired Nov 26 | 61x
@@ -100,5 +98,7 @@ Nat King Cole – Nature Boy | last aired Nov 29 | 57x
 Chet Baker – You Don't Know What Love Is | last aired Nov 29 | 33x
 Chet Baker – My Funny Valentine | last aired Nov 29 | 120x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
+Nina Simone – Wild Is The Wind | last aired Nov 29 | 41x
+Bobby Darin – Beyond the Sea | last aired Nov 29 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
