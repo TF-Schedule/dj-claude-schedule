@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 6:30am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 6:45am PT.
 
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Nov 26 | 8x
 Jan Hammer – Crockett's Theme | last aired Nov 26 | 32x
@@ -13,7 +13,6 @@ Katy Perry – Roar | last aired Nov 27 | 114x
 Wir Sind Helden – Denkmal | last aired Nov 27 | 26x
 The La's – There She Goes | last aired Nov 27 | 17x
 Boy Throb – Finger | last aired Nov 27 | 8x
-Tears For Fears – Everybody Wants To Rule The World | last aired Nov 27 | 40x
 New Order – True Faith | last aired Nov 27 | 24x
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Nov 27 | 46x
 Depeche Mode – Enjoy the Silence | last aired Nov 27 | 26x
@@ -45,7 +44,6 @@ ABBA – Waterloo (English Version) | last aired Nov 28 | 23x
 Lofi Fruits Music – Plastic Love | last aired Nov 28 | 7x
 Murray Head – One Night In Bangkok (From “Chess” / Remastered 2016) | last aired Nov 28 | 24x
 Barbra Streisand – Woman in Love (Album Version) | last aired Nov 28 | 15x
-Backstreet Boys – I Want It That Way | last aired Nov 28 | 18x
 Chappell Roan – Good Luck, Babe! | last aired Nov 28 | 80x
 New Order – Blue Monday (2016 Remaster) | last aired Nov 28 | 22x
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Nov 28 | 22x
@@ -100,5 +98,7 @@ The Hollyridge Strings – Yesterday | last aired Dec 1 | 19x
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 1 | 35x
 Mac DeMarco – My Kind of Woman | last aired Dec 1 | 36x
 Glass Animals – Life Itself | last aired Dec 1 | 27x
+Depeche Mode – Just Can't Get Enough | last aired Dec 1 | 17x
+Yazoo – Only You (Remastered 2008) | last aired Dec 1 | 20x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
