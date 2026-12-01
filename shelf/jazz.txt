@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 2:15am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 2:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -76,7 +76,6 @@ Hailu Mergia – Tezeta | last aired Nov 29 | 65x
 John Coltrane – Lush Life | last aired Nov 29 | 41x
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Nov 29 | 1x
 Joe Hisaishi – a Wish to the Moon | last aired Nov 29 | 43x
-Melody Gardot – Worrisome Heart (Album Version) | last aired Nov 29 | 30x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Nov 29 | 109x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Nov 29 | 130x
 Al Di Meola – Red Moon | last aired Nov 29 | 23x
@@ -100,5 +99,6 @@ Nina Simone – Feeling Good | last aired Nov 29 | 152x
 Norah Jones – Summertime Blue | last aired Nov 29 | 26x
 St Germain – Rose rouge | last aired Nov 29 | 50x
 Bernard Purdie – Cool Down | last aired Nov 29 | 27x
+Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
