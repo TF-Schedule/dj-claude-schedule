@@ -1,9 +1,8 @@
-Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 11:15am PT.
+Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 11:30am PT.
 
 U2 – New Year's Day (Remastered 2008) | last aired Nov 23 | 5x
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Nov 23 | 37x
 Pink Floyd – Have a Cigar | last aired Nov 23 | 21x
-Roy Orbison – Oh, Pretty Woman | last aired Nov 23 | 29x
 Erik Grönwall – House of the Rising Sun | last aired Nov 24 | 8x
 Los Enanitos Verdes – Lamento Boliviano | last aired Nov 24 | 27x
 Ashra – Sunrain | last aired Nov 24 | 36x
@@ -57,7 +56,6 @@ Sum 41 – In Too Deep (Album Version) | last aired Nov 27 | 16x
 The Strokes – Last Nite | last aired Nov 27 | 85x
 Steve Miller Band – The Joker | last aired Nov 27 | 14x
 Journey – Don't Stop Believin' (Album Version) | last aired Nov 28 | 28x
-Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Nov 28 | 20x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Nov 28 | 9x
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Nov 28 | 82x
 Talk Talk – Life's What You Make It (1997 Remaster) | last aired Nov 28 | 41x
@@ -68,7 +66,6 @@ Christopher Cross – Sailing | last aired Nov 28 | 62x
 Pink Floyd – Comfortably Numb | last aired Nov 28 | 16x
 Laith Al-Deen – Dein Lied | last aired Nov 28 | 24x
 Shakespears Sister – Stay | last aired Nov 28 | 9x
-Andrés Calamaro – Flaca | last aired Nov 28 | 38x
 The Beatles – Rain (Remastered) | last aired Nov 28 | 24x
 Loverboy – Lovin' Every Minute of It | last aired Nov 28 | 11x
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Nov 28 | 15x
@@ -100,5 +97,8 @@ The Tragically Hip – Long Time Running | last aired Nov 29 | 21x
 Sheryl Crow – The First Cut Is The Deepest | last aired Nov 29 | 19x
 U2 – Beautiful Day (Remastered 2020) | last aired Nov 29 | 8x
 Electric Light Orchestra – Mr. Blue Sky | last aired Nov 29 | 56x
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Nov 29 | 62x
+Supertramp – Even In The Quietest Moments | last aired Nov 29 | 28x
+Toto – Georgy Porgy (album version) | last aired Nov 29 | 56x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
