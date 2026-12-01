@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 3:15pm PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 3:30pm PT.
 
 Nattalia Sarria – Last Summer Whisper (From "Anri") | last aired Aug 2 | 3x
 P!nk – Just Give Me a Reason | last aired Sep 12 | 1x
@@ -29,7 +29,6 @@ Lana Del Rey – Heroin | last aired Nov 10 | 24x
 Icona Pop – I Love It (feat. Charli XCX) | last aired Nov 11 | 10x
 Post Malone – Chemical | last aired Nov 11 | 17x
 The Korgis – Everybody's Got To Learn Sometime | last aired Nov 12 | 20x
-A-Ha – Take On Me (MTV Unplugged) | last aired Nov 12 | 19x
 The McCoys – Hang on Sloopy | last aired Nov 12 | 16x
 Tom Konkle – Manipulation (The Dance) | last aired Nov 14 | 7x
 Tate McRae – greedy | last aired Nov 14 | 7x
@@ -100,5 +99,6 @@ JAWNY – true | last aired Nov 27 | 9x
 Neuro-sama – LIFE | last aired Nov 27 | 4x
 Sabrina Carpenter – Please Please Please | last aired Nov 27 | 66x
 Lady Gaga – Just Dance | last aired Nov 27 | 22x
+Sadie Jean – WYD Now? | last aired Nov 27 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
