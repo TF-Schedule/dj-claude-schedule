@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 12:00am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 1, 12:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -51,7 +51,6 @@ Steely Dan – Home At Last | last aired Nov 27 | 36x
 Elvis Costello – Almost Blue | last aired Nov 28 | 21x
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Nov 28 | 28x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
-George Benson – Dreamin' (Album Version) | last aired Nov 28 | 23x
 Chuck Mangione – Feels So Good | last aired Nov 28 | 32x
 Getatchèw Mèkurya – Shellela | last aired Nov 28 | 39x
 Shakatak – Night Birds | last aired Nov 28 | 30x
@@ -100,5 +99,6 @@ Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her 
 Miles Davis – So What | last aired Nov 29 | 29x
 Nina Simone – Feeling Good | last aired Nov 29 | 152x
 Norah Jones – Summertime Blue | last aired Nov 29 | 26x
+St Germain – Rose rouge | last aired Nov 29 | 50x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
