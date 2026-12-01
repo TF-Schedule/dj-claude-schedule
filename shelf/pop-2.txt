@@ -1,6 +1,5 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 11:30am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 11:45am PT.
 
-Wir Sind Helden – Denkmal | last aired Nov 27 | 26x
 The La's – There She Goes | last aired Nov 27 | 17x
 Boy Throb – Finger | last aired Nov 27 | 8x
 New Order – True Faith | last aired Nov 27 | 24x
@@ -44,7 +43,6 @@ Mac DeMarco – Chamber Of Reflection | last aired Nov 28 | 77x
 Arcadia – The Promise (2010 Remaster) | last aired Nov 29 | 6x
 Minako Yoshida – I'll Teach You All About Love | last aired Nov 29 | 35x
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Nov 29 | 18x
-Tove Lo – No One Dies From Love | last aired Nov 29 | 191x
 ABBA – Dancing Queen | last aired Nov 29 | 47x
 P!nk – Raise Your Glass | last aired Nov 29 | 2x
 P!nk – Who Knew (Main Version) | last aired Nov 29 | 2x
@@ -53,7 +51,6 @@ P!nk – Glitter In the Air | last aired Nov 29 | 3x
 Jack Johnson – Upside Down | last aired Nov 29 | 15x
 Billy Joel – Vienna (Album Version) | last aired Nov 29 | 42x
 Nat King Cole – L-O-V-E | last aired Nov 29 | 35x
-Billy Joel – Get It Right the First Time (Album Version) | last aired Nov 29 | 21x
 Mac DeMarco – No Other Heart | last aired Nov 29 | 34x
 Nation of Language – Weak In Your Light | last aired Nov 29 | 35x
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Nov 29 | 28x
@@ -100,5 +97,8 @@ Jan Hammer – Crockett's Theme | last aired Dec 1 | 33x
 Kat Edmonson – All The Way | last aired Dec 1 | 39x
 Glasperlenspiel – Nie vergessen | last aired Dec 1 | 16x
 Harry Styles – Watermelon Sugar | last aired Dec 1 | 18x
+The Beach Boys – God Only Knows (Stereo) | last aired Dec 1 | 45x
+Christina Aguilera – Genie In a Bottle | last aired Dec 1 | 6x
+Tove Lo – No One Dies From Love | last aired Dec 1 | 191x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
