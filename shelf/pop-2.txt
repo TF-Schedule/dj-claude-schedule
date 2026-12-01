@@ -1,6 +1,5 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 12:15pm PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 12:30pm PT.
 
-Boy Throb – Finger | last aired Nov 27 | 8x
 New Order – True Faith | last aired Nov 27 | 24x
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Nov 27 | 46x
 Depeche Mode – Enjoy the Silence | last aired Nov 27 | 26x
@@ -19,7 +18,6 @@ Still Woozy – Get Down | last aired Nov 27 | 10x
 Irene Cara – Flashdance...What a Feeling (Radio Edit) | last aired Nov 27 | 19x
 Greg Shilling – Shampoo | last aired Nov 27 | 10x
 Kate Bush – Under The Ivy | last aired Nov 27 | 34x
-Her's – Blue Lips | last aired Nov 28 | 34x
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Nov 28 | 14x
 Soft Cell – Tainted Love | last aired Nov 28 | 27x
 Tears For Fears – Mad World | last aired Nov 28 | 34x
@@ -100,5 +98,7 @@ The Beach Boys – God Only Knows (Stereo) | last aired Dec 1 | 45x
 Christina Aguilera – Genie In a Bottle | last aired Dec 1 | 6x
 Tove Lo – No One Dies From Love | last aired Dec 1 | 191x
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 1 | 21x
+Lana Del Rey – Diet Mountain Dew | last aired Dec 1 | 39x
+Katy Perry – Roar | last aired Dec 1 | 114x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
