@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 2, 6:45am PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 2, 7:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -34,7 +34,6 @@ Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Nov 26 | 39x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Steely Dan – Babylon Sisters | last aired Nov 26 | 61x
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Nov 26 | 43x
 Sun Ra – Images | last aired Nov 27 | 31x
 Erykah Badu – On & On | last aired Nov 27 | 127x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
@@ -100,5 +99,6 @@ Natalie Cole – At Last | last aired Nov 30 | 17x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
 Milt Jackson – Bag's New Groove | last aired Nov 30 | 22x
+Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
