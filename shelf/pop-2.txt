@@ -1,4 +1,4 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 2, 1:00am PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 2, 1:15am PT.
 
 Depeche Mode – Policy of Truth | last aired Nov 28 | 17x
 The Carpenters – (They Long To Be) Close To You | last aired Nov 28 | 29x
@@ -14,7 +14,6 @@ Gary Numan – Cars | last aired Nov 28 | 16x
 Clannad – Theme From Harry's Game | last aired Nov 28 | 42x
 Mercury Rev – Little Rhymes | last aired Nov 28 | 13x
 Arcadia – The Promise (2010 Remaster) | last aired Nov 29 | 6x
-Minako Yoshida – I'll Teach You All About Love | last aired Nov 29 | 35x
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Nov 29 | 18x
 P!nk – Raise Your Glass | last aired Nov 29 | 2x
 P!nk – Who Knew (Main Version) | last aired Nov 29 | 2x
@@ -100,5 +99,6 @@ Icona Pop – I Love It (feat. Charli XCX) | last aired Dec 1 | 11x
 The McCoys – Hang on Sloopy | last aired Dec 1 | 17x
 Depeche Mode – Enjoy the Silence | last aired Dec 1 | 27x
 Bruno Mars – I Just Might | last aired Dec 1 | 264x
+P!nk – So What | last aired Dec 1 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
