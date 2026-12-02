@@ -1,10 +1,9 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 4:45pm PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 5:00pm PT.
 
 Ray Anthony – The Hokey Pokey | last aired Nov 27 | 11x
 Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Nov 27 | 18x
 Perpetuum Jazzile – Africa | last aired Nov 27 | 31x
 Still Woozy – Get Down | last aired Nov 27 | 10x
-Greg Shilling – Shampoo | last aired Nov 27 | 10x
 Kate Bush – Under The Ivy | last aired Nov 27 | 34x
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Nov 28 | 14x
 Tears For Fears – Mad World | last aired Nov 28 | 34x
@@ -100,5 +99,6 @@ Boy Throb – Finger | last aired Dec 1 | 8x
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 1 | 19x
 The La's – There She Goes | last aired Dec 1 | 17x
 Revolverheld – Ich lass für dich das Licht an | last aired Dec 1 | 19x
+Soft Cell – Tainted Love | last aired Dec 1 | 27x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
