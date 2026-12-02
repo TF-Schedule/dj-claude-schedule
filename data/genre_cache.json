@@ -6488,6 +6488,12 @@
 "film_hint": "",
 "genre": "Rock y Alternativo"
 },
+"Manuel Granada|La Isla Bonita (Guitar Version)": {
+"album": "Spain Olé. 50 Spanish Guitar Hits",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/42/b3/ce42b32c-3eb6-74c9-c983-9465e3c747f2/886788861848.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Latin"
+},
 "Marc Rebillet|Late To Work": {
 "album": "",
 "artwork": "",
@@ -11590,6 +11596,12 @@
 "film_hint": "",
 "genre": "Hard Rock"
 },
+"Vangelis|Conquest of Paradise": {
+"album": "1492 - Conquest of Paradise (Soundtrack from the Motion Picture)",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/79/86/e9/7986e97b-7a59-2ac5-78fe-3dd07b71525f/745099101466.jpg/100x100bb.jpg",
+"film_hint": "1492 - Conquest of Paradise (Soundtrack from the Motion Picture)",
+"genre": "Pop"
+},
 "Vangelis|La petite fille de la mer": {
 "album": "L'apocalypse des animaux (Remastered)",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c7/19/a8/c719a832-1eb2-b135-68c5-52cdb4384a05/00602547884503.rgb.jpg/100x100bb.jpg",
@@ -11667,6 +11679,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/99/03/e79903d1-f3c2-d20b-8c23-ecd6970962bd/00602547443090.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Pop"
+},
+"Vitamin String Quartet|Kiss From a Rose": {
+"album": "Geek Wedding Forever, Vol. 3",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b4/28/9a/b4289a49-ebee-cda1-6f0c-1a082e3d48f7/1595.jpg/100x100bb.jpg",
+"film_hint": "Geek Wedding Forever, Vol. 3",
+"genre": "Soundtrack"
 },
 "Voyager|Promise": {
 "album": "Promise - Single",
