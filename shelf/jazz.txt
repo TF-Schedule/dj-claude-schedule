@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 2, 7:15am PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 2, 7:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -25,7 +25,6 @@ Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Nov 
 Steely Dan – Jack of Speed (Album Version) | last aired Nov 22 | 12x
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Nov 22 | 34x
 -M- – La bonne étoile (Live 2020) | last aired Nov 22 | 9x
-Burna Boy – Last Last | last aired Nov 23 | 49x
 Acker Bilk – Stranger On The Shore | last aired Nov 23 | 18x
 Zaz – Champs-Elysées | last aired Nov 24 | 4x
 Diana Krall – How Deep Is The Ocean | last aired Nov 24 | 16x
@@ -100,5 +99,6 @@ Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
 Milt Jackson – Bag's New Groove | last aired Nov 30 | 22x
 Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
+Michael Bublé – Crazy (with Jon Batiste & Stay Human) (Live) | last aired Nov 30 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
