@@ -1,4 +1,4 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 9:30pm PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 1, 9:45pm PT.
 
 Tears For Fears – Mad World | last aired Nov 28 | 34x
 Depeche Mode – Policy of Truth | last aired Nov 28 | 17x
@@ -33,7 +33,6 @@ The Beatles – Octopus's Garden (Remastered) | last aired Nov 29 | 16x
 Air – La femme d'argent | last aired Nov 30 | 78x
 Johnny Mathis – Wonderful! Wonderful! | last aired Nov 30 | 15x
 Bryan Ferry – Reason or Rhyme | last aired Nov 30 | 10x
-Bruno Mars – I Just Might | last aired Nov 30 | 263x
 Paula Abdul – Straight Up (Single Version) | last aired Nov 30 | 16x
 Paul Mauriat – Love Is Blue (Album Version) | last aired Nov 30 | 19x
 Alexander Rybak – Fairytale | last aired Nov 30 | 21x
@@ -100,5 +99,6 @@ Greg Shilling – Shampoo | last aired Dec 1 | 11x
 Falco – Vienna Calling | last aired Dec 1 | 29x
 Duncan Sheik – Barely Breathing | last aired Dec 1 | 2x
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 1 | 8x
+Icona Pop – I Love It (feat. Charli XCX) | last aired Dec 1 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
