@@ -1,4 +1,4 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 2, 6:00am PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 2, 6:15am PT.
 
 Chappell Roan – Pink Pony Club | last aired Nov 28 | 55x
 The Chordettes – Mr. Sandman | last aired Nov 28 | 14x
@@ -20,7 +20,6 @@ P!nk – Glitter In the Air | last aired Nov 29 | 3x
 Jack Johnson – Upside Down | last aired Nov 29 | 15x
 Billy Joel – Vienna (Album Version) | last aired Nov 29 | 42x
 Nat King Cole – L-O-V-E | last aired Nov 29 | 35x
-Mac DeMarco – No Other Heart | last aired Nov 29 | 34x
 Nation of Language – Weak In Your Light | last aired Nov 29 | 35x
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Nov 29 | 28x
 The Beatles – Octopus's Garden (Remastered) | last aired Nov 29 | 16x
@@ -100,5 +99,6 @@ P!nk – So What | last aired Dec 1 | 10x
 The Chills – Pink Frost | last aired Dec 1 | 14x
 Mazzy Star – Fade Into You | last aired Dec 2 | 106x
 Minako Yoshida – I'll Teach You All About Love | last aired Dec 2 | 36x
+Bryan Ferry – Reason or Rhyme | last aired Dec 2 | 11x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
