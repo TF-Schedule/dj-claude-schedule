@@ -130,10 +130,11 @@ def main():
         return
     all_notes = read(DATA / "notes.csv")
     notes = {norm_key(n["artist"], n["title"]): n for n in all_notes}
-    # Playlist „Fake“ (Karaoke, Sound-alikes, falsche Dateien): nicht empfehlen. Nur exakt gleiche
-    # Senderdatei, damit eine echte Fassung mit anderem Namen weiter erscheint.
+    # Playlists „Fake“ (Karaoke, Sound-alikes, falsche Dateien) und „Defekt“ (kaputte Dateien, ggf.
+    # reparierbar): nicht empfehlen. Nur exakt gleiche Senderdatei, damit eine echte Fassung mit
+    # anderem Namen weiter erscheint.
     fakes = {(n["artist"], n["title"]) for n in all_notes
-             if "fake" in [x.strip().lower() for x in (n.get("lists") or "").split(",")]}
+             if {"fake", "defekt"} & {x.strip().lower() for x in (n.get("lists") or "").split(",")}}
     by = {}
     for t in tracks:
         if (t["artist"], t["title"]) in fakes:
