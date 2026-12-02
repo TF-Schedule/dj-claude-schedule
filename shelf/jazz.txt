@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 2, 5:45am PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 2, 6:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -83,7 +83,6 @@ Miles Davis – Flamenco Sketches | last aired Nov 29 | 19x
 John Coltrane – My Favorite Things | last aired Nov 29 | 59x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Nov 29 | 25x
 Miles Davis – So What | last aired Nov 29 | 29x
-Nina Simone – Feeling Good | last aired Nov 29 | 152x
 St Germain – Rose rouge | last aired Nov 29 | 50x
 Bernard Purdie – Cool Down | last aired Nov 29 | 27x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
@@ -100,5 +99,6 @@ Nancy Wilson – Guess Who I Saw Today | last aired Nov 30 | 32x
 Natalie Cole – At Last | last aired Nov 30 | 17x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
+Milt Jackson – Bag's New Groove | last aired Nov 30 | 22x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
