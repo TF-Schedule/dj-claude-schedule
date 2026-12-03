@@ -1,4 +1,4 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 8:45am PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 9:00am PT.
 
 Styx – Mr. Roboto | last aired Nov 27 | 24x
 Pink Floyd – Coming Back to Life | last aired Nov 27 | 14x
@@ -70,7 +70,6 @@ The Tragically Hip – New Orleans Is Sinking | last aired Nov 30 | 22x
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Nov 30 | 36x
 Leonard Cohen – Bird on the Wire | last aired Nov 30 | 42x
 From Fall to Spring – DRAW THE LINE | last aired Nov 30 | 5x
-Kraftwerk – Autobahn (2024 Single Edit) | last aired Nov 30 | 29x
 Sting – If You Love Somebody Set Them Free (Single Edit) | last aired Nov 30 | 9x
 Benny Sings – Sailing | last aired Dec 1 | 31x
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 1 | 58x
@@ -100,5 +99,6 @@ Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 1 | 21x
 Smash Mouth – Walkin' On The Sun | last aired Dec 1 | 15x
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 1 | 57x
 Kenny Loggins – Footloose (Album Version) | last aired Dec 1 | 36x
+The Tragically Hip – Long Time Running | last aired Dec 1 | 22x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
