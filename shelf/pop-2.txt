@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 5:45am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 6:00am PT.
 
 P!nk – Glitter In the Air | last aired Nov 29 | 3x
 Jack Johnson – Upside Down | last aired Nov 29 | 15x
@@ -39,7 +39,6 @@ Chappell Roan – HOT TO GO! | last aired Dec 1 | 99x
 Barbra Streisand – Woman in Love (Album Version) | last aired Dec 1 | 16x
 Sabrina Carpenter – Espresso | last aired Dec 1 | 122x
 Jan Hammer – Crockett's Theme | last aired Dec 1 | 33x
-Kat Edmonson – All The Way | last aired Dec 1 | 39x
 Glasperlenspiel – Nie vergessen | last aired Dec 1 | 17x
 Harry Styles – Watermelon Sugar | last aired Dec 1 | 19x
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 1 | 46x
@@ -100,5 +99,6 @@ Murray Head – One Night In Bangkok (From “Chess” / Remastered 2016) | last
 Perpetuum Jazzile – Africa | last aired Dec 3 | 32x
 Gus Dapperton – Ditch | last aired Dec 3 | 26x
 Abor & Tynna – Baller | last aired Dec 3 | 4x
+Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 3 | 23x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
