@@ -1,4 +1,4 @@
-Pop – 204 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 2:00pm PT.
+Pop – 204 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 2:15pm PT.
 
 Nattalia Sarria – Last Summer Whisper (From "Anri") | last aired Aug 2 | 3x
 P!nk – Just Give Me a Reason | last aired Sep 12 | 1x
@@ -22,7 +22,6 @@ Weird Al Yankovic – Perform This Way (Parody of "Born This Way" by Lady Gaga) 
 Roxette – See Me | last aired Nov 9 | 2x
 Lana Del Rey – Heroin | last aired Nov 10 | 24x
 Post Malone – Chemical | last aired Nov 11 | 17x
-The Korgis – Everybody's Got To Learn Sometime | last aired Nov 12 | 20x
 Tom Konkle – Manipulation (The Dance) | last aired Nov 14 | 7x
 Tate McRae – greedy | last aired Nov 14 | 7x
 Tate McRae – Miss possessive | last aired Nov 14 | 3x
@@ -100,5 +99,6 @@ P!nk – Glitter In the Air | last aired Nov 29 | 3x
 Jack Johnson – Upside Down | last aired Nov 29 | 15x
 Billy Joel – Vienna (Album Version) | last aired Nov 29 | 42x
 Nat King Cole – L-O-V-E | last aired Nov 29 | 35x
+Nation of Language – Weak In Your Light | last aired Nov 29 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
