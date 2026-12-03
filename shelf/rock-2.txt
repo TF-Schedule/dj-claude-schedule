@@ -1,4 +1,4 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 1:00am PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 1:15am PT.
 
 Meat Loaf – Dead Ringer For Love (Album Version) | last aired Nov 26 | 9x
 Pink Floyd – Wish You Were Here | last aired Nov 26 | 22x
@@ -45,7 +45,6 @@ Fito Páez – El amor después del amor | last aired Nov 29 | 31x
 Crowded House – Don't Dream It's Over | last aired Nov 29 | 17x
 Caifanes – Afuera | last aired Nov 29 | 17x
 Toto – Africa | last aired Nov 29 | 97x
-Queen – Bohemian Rhapsody (Remastered 2011) | last aired Nov 29 | 101x
 Toto – Rosanna (Album Version) | last aired Nov 29 | 84x
 Sheryl Crow – The First Cut Is The Deepest | last aired Nov 29 | 19x
 U2 – Beautiful Day (Remastered 2020) | last aired Nov 29 | 8x
@@ -53,7 +52,6 @@ Supertramp – Even In The Quietest Moments | last aired Nov 29 | 28x
 Boz Scaggs – Simone (2023 Remaster) | last aired Nov 29 | 31x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Nov 29 | 19x
 Sugadaisy – Apple of My Eye | last aired Nov 29 | 1x
-U2 – Where The Streets Have No Name (Remastered 2007) | last aired Nov 30 | 111x
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Nov 30 | 13x
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Nov 30 | 30x
 Pages – If I Saw You Again (Album Version) | last aired Nov 30 | 27x
@@ -100,5 +98,7 @@ Lordi – Hard Rock Hallelujah | last aired Dec 1 | 21x
 Måneskin – ZITTI E BUONI | last aired Dec 1 | 26x
 Måneskin – Torna a casa | last aired Dec 1 | 27x
 Journey – Lights (Album Version) | last aired Dec 1 | 24x
+Kim Carnes – More Love | last aired Dec 1 | 23x
+Bon Jovi – Livin' On A Prayer | last aired Dec 1 | 154x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
