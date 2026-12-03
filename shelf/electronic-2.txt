@@ -1,4 +1,4 @@
-Electronic – 222 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 2, 11:00pm PT.
+Electronic – 222 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 2, 11:15pm PT.
 
 Loscil – Estuarine | last aired Nov 28 | 157x
 Hooverphonic – 2 Wicky | last aired Nov 28 | 39x
@@ -14,7 +14,6 @@ Erik Wøllo – Computerlove | last aired Nov 29 | 18x
 Carbon Based Lifeforms – Photosynthesis | last aired Nov 29 | 218x
 Camille – Ta douleur | last aired Nov 29 | 18x
 Floating Points – Last Bloom | last aired Nov 29 | 103x
-Eluvium – Indoor Swimming At The Space Station | last aired Nov 29 | 113x
 The Crystal Method – Busy Child | last aired Nov 29 | 4x
 Unkle – Rabbit in Your Headlights | last aired Nov 29 | 25x
 Susumu Yokota – Saku | last aired Nov 29 | 77x
@@ -100,5 +99,6 @@ Slowdive – Erik's Song (Album Version) | last aired Dec 2 | 45x
 CHVRCHES – Clearest Blue | last aired Dec 2 | 24x
 Bonobo – Kiara | last aired Dec 2 | 114x
 Mort Garson – Plantasia | last aired Dec 2 | 56x
+Dorian Electra – Feel Good Inc. | last aired Dec 2 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/electronic-3.txt
