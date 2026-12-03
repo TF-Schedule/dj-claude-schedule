@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 12:00pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 12:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -62,7 +62,6 @@ John Coltrane – Lush Life | last aired Nov 29 | 41x
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Nov 29 | 88x
 Chet Baker – My Funny Valentine | last aired Nov 29 | 120x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
-Nina Simone – Wild Is The Wind | last aired Nov 29 | 41x
 Bobby McFerrin – Don't Worry Be Happy | last aired Nov 29 | 10x
 Miles Davis – Flamenco Sketches | last aired Nov 29 | 19x
 John Coltrane – My Favorite Things | last aired Nov 29 | 59x
@@ -100,5 +99,6 @@ Norah Jones – Summertime Blue | last aired Dec 2 | 27x
 Hailu Mergia – Tezeta | last aired Dec 2 | 66x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 2 | 18x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 2 | 11x
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 2 | 61x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
