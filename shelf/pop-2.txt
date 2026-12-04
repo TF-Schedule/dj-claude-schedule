@@ -1,6 +1,5 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 6:15pm PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 6:30pm PT.
 
-Johnny Mathis – Wonderful! Wonderful! | last aired Nov 30 | 15x
 Paul Mauriat – Love Is Blue (Album Version) | last aired Nov 30 | 19x
 Alexander Rybak – Fairytale | last aired Nov 30 | 21x
 Moes Haven – Shut Up Your Monkey | last aired Nov 30 | 10x
@@ -38,7 +37,6 @@ Leon Larregui – Locos | last aired Dec 1 | 24x
 Human League – Don't You Want Me | last aired Dec 1 | 27x
 Boy Throb – Finger | last aired Dec 1 | 9x
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 1 | 20x
-Revolverheld – Ich lass für dich das Licht an | last aired Dec 1 | 20x
 Vangelis – Conquest of Paradise | last aired Dec 1 | 1x
 Greg Shilling – Shampoo | last aired Dec 1 | 11x
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 1 | 9x
@@ -100,5 +98,7 @@ The Beach Boys – God Only Knows (Stereo) | last aired Dec 3 | 47x
 The Korgis – Everybody's Got To Learn Sometime | last aired Dec 3 | 21x
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 3 | 11x
 Ed Sheeran – Beautiful People (feat. Khalid) | last aired Dec 3 | 75x
+Tears For Fears – Mad World | last aired Dec 3 | 35x
+Backstreet Boys – I Want It That Way | last aired Dec 3 | 19x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
