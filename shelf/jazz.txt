@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 6:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 7:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -37,7 +37,6 @@ Sun Ra – Images | last aired Nov 27 | 31x
 Erykah Badu – On & On | last aired Nov 27 | 127x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
 Grover Washington Jr. – Mister Magic | last aired Nov 27 | 53x
-Sun Ra Arkestra – It's After The End Of The World | last aired Nov 27 | 27x
 Steely Dan – Home At Last | last aired Nov 27 | 36x
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Nov 28 | 28x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
@@ -100,5 +99,6 @@ Melody Gardot – This Foolish Heart Could Love You | last aired Dec 2 | 11x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 2 | 61x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 2 | 98x
 Floating Points – LesAlpx | last aired Dec 2 | 53x
+Nina Simone – Feeling Good | last aired Dec 2 | 153x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
