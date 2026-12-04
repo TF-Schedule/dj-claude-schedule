@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 10:45am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 11:01am PT.
 
 Apo Hiking Society – When I Met You | last aired Nov 30 | 13x
 Cyndi Lauper – At Last (Album Version) | last aired Nov 30 | 4x
@@ -7,7 +7,6 @@ Tom Konkle – When Did Love Become A Test | last aired Nov 30 | 8x
 Antonio Campo – I Need You More and More (Remastered) | last aired Nov 30 | 20x
 Dope Lemon – Honey Bones | last aired Dec 1 | 25x
 The Hollyridge Strings – Yesterday | last aired Dec 1 | 19x
-Mac DeMarco – My Kind of Woman | last aired Dec 1 | 36x
 Depeche Mode – Just Can't Get Enough | last aired Dec 1 | 18x
 ABBA – Waterloo (English Version) | last aired Dec 1 | 24x
 Barbra Streisand – Woman in Love (Album Version) | last aired Dec 1 | 16x
@@ -100,5 +99,6 @@ Glass Animals – Life Itself | last aired Dec 4 | 28x
 Takako Mamiya – LOVE TRIP | last aired Dec 4 | 21x
 Bruno Mars – I Just Might | last aired Dec 4 | 265x
 Christina Aguilera – Genie In a Bottle | last aired Dec 4 | 8x
+Depeche Mode – Enjoy the Silence | last aired Dec 4 | 28x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
