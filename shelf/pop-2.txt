@@ -1,4 +1,4 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 6:30pm PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 6:45pm PT.
 
 Paul Mauriat – Love Is Blue (Album Version) | last aired Nov 30 | 19x
 Alexander Rybak – Fairytale | last aired Nov 30 | 21x
@@ -17,7 +17,6 @@ Glass Animals – Life Itself | last aired Dec 1 | 27x
 Depeche Mode – Just Can't Get Enough | last aired Dec 1 | 18x
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 1 | 41x
 ABBA – Waterloo (English Version) | last aired Dec 1 | 24x
-Jvke – golden hour | last aired Dec 1 | 18x
 Cuco – One and Only | last aired Dec 1 | 28x
 Chappell Roan – HOT TO GO! | last aired Dec 1 | 99x
 Barbra Streisand – Woman in Love (Album Version) | last aired Dec 1 | 16x
@@ -30,7 +29,6 @@ Ed Sheeran – Azizam | last aired Dec 1 | 9x
 Her's – Blue Lips | last aired Dec 1 | 35x
 Rick Astley – Never Gonna Give You Up | last aired Dec 1 | 14x
 ABBA – Don't Shut Me Down | last aired Dec 1 | 16x
-ABBA – Dancing Queen | last aired Dec 1 | 48x
 Takako Mamiya – LOVE TRIP | last aired Dec 1 | 20x
 Mac DeMarco – Chamber Of Reflection | last aired Dec 1 | 78x
 Leon Larregui – Locos | last aired Dec 1 | 24x
@@ -100,5 +98,7 @@ Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 3 | 11x
 Ed Sheeran – Beautiful People (feat. Khalid) | last aired Dec 3 | 75x
 Tears For Fears – Mad World | last aired Dec 3 | 35x
 Backstreet Boys – I Want It That Way | last aired Dec 3 | 19x
+Bruno Mars – Gorilla | last aired Dec 3 | 13x
+Revolverheld – Ich lass für dich das Licht an | last aired Dec 3 | 20x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
