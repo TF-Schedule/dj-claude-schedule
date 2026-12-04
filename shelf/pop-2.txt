@@ -1,4 +1,4 @@
-Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 10:30pm PT.
+Pop – 203 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 3, 10:45pm PT.
 
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Nov 30 | 14x
 Apo Hiking Society – When I Met You | last aired Nov 30 | 13x
@@ -13,7 +13,6 @@ Mac DeMarco – My Kind of Woman | last aired Dec 1 | 36x
 Glass Animals – Life Itself | last aired Dec 1 | 27x
 Depeche Mode – Just Can't Get Enough | last aired Dec 1 | 18x
 ABBA – Waterloo (English Version) | last aired Dec 1 | 24x
-Chappell Roan – HOT TO GO! | last aired Dec 1 | 99x
 Barbra Streisand – Woman in Love (Album Version) | last aired Dec 1 | 16x
 Sabrina Carpenter – Espresso | last aired Dec 1 | 122x
 Harry Styles – Watermelon Sugar | last aired Dec 1 | 19x
@@ -100,5 +99,6 @@ The Chills – Pink Frost | last aired Dec 3 | 15x
 Alexander Rybak – Fairytale | last aired Dec 3 | 22x
 Robin Packalen – Kesärenkaat | last aired Dec 3 | 11x
 Miley Cyrus – Party In The U.S.A. | last aired Dec 3 | 10x
+Mac DeMarco – Chamber Of Reflection | last aired Dec 3 | 79x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
