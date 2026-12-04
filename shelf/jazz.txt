@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 6:00pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 6:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -82,7 +82,6 @@ Michael Bublé – Crazy (with Jon Batiste & Stay Human) (Live) | last aired Nov
 Herbie Hancock – Court And Spark | last aired Nov 30 | 1x
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Nov 30 | 13x
 Melody Gardot – Moon River | last aired Nov 30 | 15x
-Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Nov 30 | 104x
 Chet Baker – Almost Blue | last aired Nov 30 | 63x
 Bill Evans – Peace Piece (Album Version) | last aired Nov 30 | 184x
 Steely Dan – Almost Gothic (Album Version) | last aired Nov 30 | 27x
@@ -100,5 +99,6 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 2 | 18x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 2 | 11x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 2 | 61x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 2 | 98x
+Floating Points – LesAlpx | last aired Dec 2 | 53x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
