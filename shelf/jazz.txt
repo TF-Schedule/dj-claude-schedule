@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 4, 12:00am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 4, 12:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -50,7 +50,6 @@ Petra Haden – Moon River | last aired Nov 28 | 20x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Nov 28 | 5x
 Bobby Hutcherson – Stardust | last aired Nov 28 | 20x
 Lianne La Havas – Unstoppable | last aired Nov 28 | 91x
-Sade – Cherish the Day (Remastered Version) | last aired Nov 28 | 97x
 Melody Gardot – La chanson des vieux amants | last aired Nov 28 | 15x
 Melody Gardot – If I Tell You I Love You | last aired Nov 28 | 12x
 Alice Coltrane – Journey In Satchidananda | last aired Nov 29 | 20x
@@ -100,5 +99,6 @@ Nina Simone – Feeling Good | last aired Dec 2 | 153x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 2 | 44x
 Burna Boy – Last Last | last aired Dec 2 | 50x
 Laufey – Madwoman | last aired Dec 2 | 53x
+Natalie Cole – At Last | last aired Dec 2 | 18x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
