@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 8:15am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 8:30am PT.
 
 Apo Hiking Society – When I Met You | last aired Nov 30 | 13x
 Cyndi Lauper – At Last (Album Version) | last aired Nov 30 | 4x
@@ -13,7 +13,6 @@ ABBA – Waterloo (English Version) | last aired Dec 1 | 24x
 Barbra Streisand – Woman in Love (Album Version) | last aired Dec 1 | 16x
 Sabrina Carpenter – Espresso | last aired Dec 1 | 122x
 Harry Styles – Watermelon Sugar | last aired Dec 1 | 19x
-Christina Aguilera – Genie In a Bottle | last aired Dec 1 | 7x
 Lana Del Rey – Diet Mountain Dew | last aired Dec 1 | 40x
 Ed Sheeran – Azizam | last aired Dec 1 | 9x
 Her's – Blue Lips | last aired Dec 1 | 35x
@@ -27,7 +26,6 @@ Vangelis – Conquest of Paradise | last aired Dec 1 | 1x
 Greg Shilling – Shampoo | last aired Dec 1 | 11x
 Icona Pop – I Love It (feat. Charli XCX) | last aired Dec 1 | 11x
 Depeche Mode – Enjoy the Silence | last aired Dec 1 | 27x
-Bruno Mars – I Just Might | last aired Dec 1 | 264x
 P!nk – So What | last aired Dec 1 | 10x
 Mazzy Star – Fade Into You | last aired Dec 2 | 106x
 Minako Yoshida – I'll Teach You All About Love | last aired Dec 2 | 36x
@@ -100,5 +98,7 @@ Chappell Roan – HOT TO GO! | last aired Dec 3 | 100x
 Billy Joel – Vienna (Album Version) | last aired Dec 4 | 43x
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 4 | 49x
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 4 | 10x
+Glass Animals – Life Itself | last aired Dec 4 | 28x
+Takako Mamiya – LOVE TRIP | last aired Dec 4 | 20x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
