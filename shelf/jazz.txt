@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 4, 1:00pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 4, 1:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -89,7 +89,6 @@ Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 2 | 44x
 Burna Boy – Last Last | last aired Dec 2 | 50x
 Laufey – Madwoman | last aired Dec 2 | 53x
 Natalie Cole – At Last | last aired Dec 2 | 18x
-Al Di Meola – Red Moon | last aired Dec 2 | 24x
 Chet Baker – You Don't Know What Love Is | last aired Dec 2 | 34x
 Bonobo – Terrapin | last aired Dec 2 | 145x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 2 | 110x
@@ -100,5 +99,6 @@ Nat King Cole – Autumn Leaves | last aired Dec 2 | 18x
 The Dave Brubeck Quartet – Take Five | last aired Dec 2 | 60x
 GoGo Penguin – Raven | last aired Dec 2 | 90x
 Bobby McFerrin – Common Threads | last aired Dec 2 | 25x
+Steely Dan – Peg | last aired Dec 2 | 114x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
