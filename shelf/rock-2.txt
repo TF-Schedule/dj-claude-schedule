@@ -1,4 +1,4 @@
-Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 7:00am PT.
+Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 7:15am PT.
 
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Nov 27 | 35x
 Boz Scaggs – JoJo (2023 Remaster) | last aired Nov 27 | 21x
@@ -22,7 +22,6 @@ Mike Oldfield – Moonlight Shadow | last aired Nov 29 | 11x
 Robert Fripp – Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) | last aired Nov 29 | 10x
 Crowded House – Don't Dream It's Over | last aired Nov 29 | 17x
 Caifanes – Afuera | last aired Nov 29 | 17x
-Toto – Africa | last aired Nov 29 | 97x
 Toto – Rosanna (Album Version) | last aired Nov 29 | 84x
 U2 – Beautiful Day (Remastered 2020) | last aired Nov 29 | 8x
 Supertramp – Even In The Quietest Moments | last aired Nov 29 | 28x
@@ -100,5 +99,6 @@ Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 2 | 141x
 Natalie Imbruglia – Torn | last aired Dec 2 | 24x
 Gary Jules – Mad World | last aired Dec 2 | 39x
 Robbie Dupree – Steal Away | last aired Dec 2 | 20x
+Roy Orbison – Oh, Pretty Woman | last aired Dec 3 | 31x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
