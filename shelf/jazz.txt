@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 3, 11:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 4, 12:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -54,7 +54,6 @@ Sade – Cherish the Day (Remastered Version) | last aired Nov 28 | 97x
 Melody Gardot – La chanson des vieux amants | last aired Nov 28 | 15x
 Melody Gardot – If I Tell You I Love You | last aired Nov 28 | 12x
 Alice Coltrane – Journey In Satchidananda | last aired Nov 29 | 20x
-Miles Davis – Blue in Green | last aired Nov 29 | 111x
 Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
 John Coltrane – Lush Life | last aired Nov 29 | 41x
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Nov 29 | 88x
@@ -80,7 +79,6 @@ Michael Bublé – Crazy (with Jon Batiste & Stay Human) (Live) | last aired Nov
 Herbie Hancock – Court And Spark | last aired Nov 30 | 1x
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Nov 30 | 13x
 Melody Gardot – Moon River | last aired Nov 30 | 15x
-Chet Baker – Almost Blue | last aired Nov 30 | 63x
 Bill Evans – Peace Piece (Album Version) | last aired Nov 30 | 184x
 Steely Dan – Almost Gothic (Album Version) | last aired Nov 30 | 27x
 Bonobo – Kong | last aired Nov 30 | 87x
@@ -100,5 +98,7 @@ Sade – Kiss of Life (Remastered Version) | last aired Dec 2 | 98x
 Floating Points – LesAlpx | last aired Dec 2 | 53x
 Nina Simone – Feeling Good | last aired Dec 2 | 153x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 2 | 44x
+Burna Boy – Last Last | last aired Dec 2 | 50x
+Laufey – Madwoman | last aired Dec 2 | 53x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
