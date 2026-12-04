@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 4, 7:15am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 4, 7:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -40,7 +40,6 @@ Steely Dan – Home At Last | last aired Nov 27 | 36x
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Nov 28 | 28x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
 Chuck Mangione – Feels So Good | last aired Nov 28 | 32x
-Getatchèw Mèkurya – Shellela | last aired Nov 28 | 39x
 Shakatak – Night Birds | last aired Nov 28 | 30x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
 Julian Lage – Emily | last aired Nov 28 | 14x
@@ -63,7 +62,6 @@ John Coltrane – My Favorite Things | last aired Nov 29 | 59x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Nov 29 | 25x
 Miles Davis – So What | last aired Nov 29 | 29x
 St Germain – Rose rouge | last aired Nov 29 | 50x
-Bernard Purdie – Cool Down | last aired Nov 29 | 27x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 29 | 53x
@@ -100,5 +98,7 @@ Natalie Cole – At Last | last aired Dec 2 | 18x
 Al Di Meola – Red Moon | last aired Dec 2 | 24x
 Chet Baker – You Don't Know What Love Is | last aired Dec 2 | 34x
 Bonobo – Terrapin | last aired Dec 2 | 145x
+Blossom Dearie – It Amazes Me | last aired Dec 2 | 29x
+Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 2 | 110x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
