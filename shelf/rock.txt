@@ -1,4 +1,4 @@
-Rock – 269 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 6:45am PT.
+Rock – 269 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 7:00am PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -26,7 +26,6 @@ Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Nov 14 | 
 Pink Floyd – Money | last aired Nov 16 | 13x
 Tom Konkle – Light Bulb In My Head | last aired Nov 16 | 11x
 Tom Konkle – Name On A Screen | last aired Nov 16 | 10x
-Led Zeppelin – Whole Lotta Love (Remaster) | last aired Nov 17 | 1x
 The Strokes – Lonely in the Future | last aired Nov 17 | 19x
 King Crimson – In the Court of the Crimson King (Abridged) | last aired Nov 17 | 23x
 King Crimson – 21st Century Schizoid Man (Including 'Mirrors') | last aired Nov 17 | 13x
@@ -100,5 +99,6 @@ Gerry Rafferty – Baker Street | last aired Nov 28 | 37x
 Pink Floyd – Comfortably Numb | last aired Nov 28 | 16x
 Shakespears Sister – Stay | last aired Nov 28 | 9x
 The Beatles – Rain (Remastered) | last aired Nov 28 | 24x
+Loverboy – Lovin' Every Minute of It | last aired Nov 28 | 11x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
