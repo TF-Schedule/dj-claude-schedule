@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 6:30am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 6:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -86,7 +86,6 @@ Nancy Wilson – Guess Who I Saw Today | last aired Dec 2 | 33x
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 2 | 12x
 Nat King Cole – Autumn Leaves | last aired Dec 2 | 18x
 The Dave Brubeck Quartet – Take Five | last aired Dec 2 | 60x
-GoGo Penguin – Raven | last aired Dec 2 | 90x
 Bobby McFerrin – Common Threads | last aired Dec 2 | 25x
 Steely Dan – Peg | last aired Dec 2 | 114x
 Mahavishnu Orchestra – I Wonder (Album Version) | last aired Dec 2 | 33x
@@ -100,5 +99,6 @@ Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 3 | 41x
 Nat King Cole – Nature Boy | last aired Dec 3 | 58x
 Anita Baker – Sweet Love | last aired Dec 3 | 128x
 Masego – Tadow | last aired Dec 3 | 79x
+Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 3 | 42x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
