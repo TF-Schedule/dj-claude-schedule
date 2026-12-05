@@ -1,4 +1,4 @@
-Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 5, 5:15am PT.
+Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 5, 5:30am PT.
 
 Shakespears Sister – Stay | last aired Nov 28 | 9x
 The Beatles – Rain (Remastered) | last aired Nov 28 | 24x
@@ -41,7 +41,6 @@ The Rolling Stones – Street Fighting Man | last aired Dec 1 | 30x
 Andrew W.K. – Party Hard (Album Version) | last aired Dec 1 | 16x
 BETWEEN FRIENDS – affection | last aired Dec 1 | 15x
 Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 1 | 21x
-Kenny Loggins – Footloose (Album Version) | last aired Dec 1 | 36x
 David Bowie – Rebel Rebel | last aired Dec 1 | 28x
 The Doobie Brothers – What a Fool Believes | last aired Dec 1 | 89x
 Dire Straits – Sultans of Swing | last aired Dec 1 | 89x
@@ -100,5 +99,6 @@ Leonard Cohen – Bird on the Wire | last aired Dec 3 | 43x
 Laith Al-Deen – Dein Lied | last aired Dec 3 | 25x
 Gerry Rafferty – Right Down the Line | last aired Dec 3 | 26x
 Lindsey Buckingham – Trouble | last aired Dec 3 | 25x
+Fito Páez – El amor después del amor | last aired Dec 3 | 32x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
