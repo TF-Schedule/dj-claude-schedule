@@ -1,4 +1,4 @@
-Soul / R&B – 182 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 5:30am PT.
+Soul / R&B – 182 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 5:45am PT.
 
 THE FATBACK BAND – At Last | last aired Oct 20 | 9x
 SZA – Kill Bill | last aired Nov 1 | 113x
@@ -15,7 +15,6 @@ Michael Jackson – Who Is It | last aired Nov 18 | 7x
 Michael Jackson – Morphine (Album Version) | last aired Nov 19 | 7x
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Nov 20 | 41x
 Prince – Uptown (LP Version) | last aired Nov 20 | 30x
-The Weeknd – Starboy | last aired Nov 21 | 231x
 George Michael Duet with Mary J. Blige – As (Album Version) | last aired Nov 22 | 20x
 Stevie Wonder – Living For The City (Album Version) | last aired Nov 22 | 23x
 Ghostwriter – heart on my sleeve | last aired Nov 22 | 8x
@@ -100,5 +99,6 @@ Whitney Houston – I Have Nothing | last aired Dec 2 | 19x
 The Supremes – Automatically Sunshine | last aired Dec 2 | 30x
 Aretha Franklin – I Say a Little Prayer | last aired Dec 2 | 61x
 Marvin Gaye – Distant Lover | last aired Dec 2 | 50x
+Donny Hathaway – Jealous Guy (Live) | last aired Dec 2 | 23x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b-2.txt
