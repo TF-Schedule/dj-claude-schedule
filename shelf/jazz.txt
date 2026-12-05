@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 3:15am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 3:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -13,7 +13,6 @@ Charles Mingus – Medley: Mode D - Trio And Group Dancers / Mode E - Single Sol
 Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Nov 15 | 20x
 Zaz – Sous le ciel de Paris | last aired Nov 15 | 6x
 Erykah Badu – Bag Lady (Album Version) | last aired Nov 16 | 121x
-Melody Gardot – If You Love Me | last aired Nov 16 | 8x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
 Diana Krall – A Case Of You (Live) | last aired Nov 19 | 2x
 Glenn Miller & His Orchestra – At Last | last aired Nov 20 | 9x
@@ -24,7 +23,6 @@ Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Nov 
 Steely Dan – Jack of Speed (Album Version) | last aired Nov 22 | 12x
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Nov 22 | 34x
 Zaz – Champs-Elysées | last aired Nov 24 | 4x
-Diana Krall – How Deep Is The Ocean | last aired Nov 24 | 16x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Nov 26 | 39x
@@ -100,5 +98,7 @@ THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The K
 Duke Ellington – In A Sentimental Mood | last aired Dec 2 | 121x
 Betty Carter – Moonlight in Vermont | last aired Dec 2 | 33x
 Charles Lloyd – You Are So Beautiful | last aired Dec 3 | 15x
+GoGo Penguin – Hopopono | last aired Dec 3 | 90x
+Ella Fitzgerald – Summertime | last aired Dec 3 | 107x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
