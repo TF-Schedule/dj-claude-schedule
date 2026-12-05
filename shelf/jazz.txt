@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 1:15am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 5, 1:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -78,7 +78,6 @@ George Benson – Dreamin' (Album Version) | last aired Dec 1 | 24x
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 1 | 20x
 Steely Dan – Time Out Of Mind | last aired Dec 1 | 36x
 Steely Dan – Kid Charlemagne | last aired Dec 1 | 27x
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 1 | 131x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 2 | 18x
 Floating Points – LesAlpx | last aired Dec 2 | 53x
 Nina Simone – Feeling Good | last aired Dec 2 | 153x
@@ -100,5 +99,6 @@ Mahavishnu Orchestra – I Wonder (Album Version) | last aired Dec 2 | 33x
 THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The Koln Concert - Part IIc) | last aired Dec 2 | 18x
 Duke Ellington – In A Sentimental Mood | last aired Dec 2 | 121x
 Betty Carter – Moonlight in Vermont | last aired Dec 2 | 33x
+Charles Lloyd – You Are So Beautiful | last aired Dec 3 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
