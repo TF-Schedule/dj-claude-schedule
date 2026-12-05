@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 7:00pm PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 4, 7:15pm PT.
 
 Victor Leksell – Skriker mitt namn | last aired Nov 30 | 13x
 Tom Konkle – When Did Love Become A Test | last aired Nov 30 | 8x
@@ -43,7 +43,6 @@ Abor & Tynna – Baller | last aired Dec 3 | 4x
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 3 | 23x
 Zoé – Vía Láctea | last aired Dec 3 | 31x
 Kat Edmonson – All The Way | last aired Dec 3 | 40x
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 3 | 36x
 Falco – Vienna Calling | last aired Dec 3 | 30x
 The La's – There She Goes | last aired Dec 3 | 19x
 Percy Faith & His Orchestra – Black Magic Woman | last aired Dec 3 | 34x
@@ -100,5 +99,6 @@ Depeche Mode – Precious | last aired Dec 4 | 14x
 Nation of Language – Weak In Your Light | last aired Dec 4 | 36x
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 4 | 31x
 The Carpenters – (They Long To Be) Close To You | last aired Dec 4 | 31x
+Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 4 | 60x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
