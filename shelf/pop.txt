@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 1:00am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 1:15am PT.
 
 Nattalia Sarria – Last Summer Whisper (From "Anri") | last aired Aug 2 | 3x
 P!nk – Just Give Me a Reason | last aired Sep 12 | 1x
@@ -34,7 +34,6 @@ Olivia Rodrigo – the cure | last aired Nov 21 | 3x
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Nov 22 | 23x
 Neuro-sama – Colorful Array | last aired Nov 22 | 7x
 Djo – End of Beginning | last aired Nov 22 | 19x
-Nusantara Beat – Sifat Manusia | last aired Nov 22 | 8x
 Rick Springfield – Jessie's Girl | last aired Nov 22 | 7x
 Wolfsheim – Künstliche Welten | last aired Nov 22 | 9x
 Prince Fatty – The Beat Goes On | last aired Nov 22 | 3x
@@ -100,5 +99,6 @@ Sabrina Carpenter – Espresso | last aired Dec 1 | 122x
 Harry Styles – Watermelon Sugar | last aired Dec 1 | 19x
 Ed Sheeran – Azizam | last aired Dec 1 | 9x
 Her's – Blue Lips | last aired Dec 1 | 35x
+ABBA – Don't Shut Me Down | last aired Dec 1 | 16x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
