@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 1:30am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 1:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -71,7 +71,6 @@ Floating Points – LesAlpx | last aired Dec 2 | 53x
 Burna Boy – Last Last | last aired Dec 2 | 50x
 Laufey – Madwoman | last aired Dec 2 | 53x
 Natalie Cole – At Last | last aired Dec 2 | 18x
-Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 2 | 110x
 Bobby Darin – Beyond the Sea | last aired Dec 2 | 36x
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 2 | 33x
 Nat King Cole – Autumn Leaves | last aired Dec 2 | 18x
@@ -100,5 +99,6 @@ Sade – Cherish the Day (Remastered Version) | last aired Dec 4 | 98x
 Joni Mitchell – At Last (LP Version) | last aired Dec 4 | 12x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 4 | 62x
 Bernard Purdie – Cool Down | last aired Dec 4 | 28x
+Getatchèw Mèkurya – Shellela | last aired Dec 4 | 40x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
