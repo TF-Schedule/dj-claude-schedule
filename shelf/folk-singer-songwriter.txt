@@ -1,4 +1,4 @@
-Folk / Singer-Songwriter – 169 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 4:00am PT.
+Folk / Singer-Songwriter – 169 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 4:15am PT.
 
 Becky Levi and the Nightjars – Wake Me Up | last aired Oct 21 | 4x
 Mree – Into the Well | last aired Oct 25 | 5x
@@ -49,7 +49,6 @@ Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Nov 29 | 15x
 Ben Howard – Only Love | last aired Nov 29 | 12x
 The Beatles – Yesterday (Remastered) | last aired Nov 29 | 55x
 Iron & Wine – Such Great Heights | last aired Nov 29 | 18x
-Simon & Garfunkel – The Boxer | last aired Nov 30 | 106x
 Elvis Presley – Can't Help Falling in Love | last aired Nov 30 | 19x
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Nov 30 | 10x
 Sting – Fields Of Gold (My Songs Version) | last aired Nov 30 | 8x
@@ -61,7 +60,6 @@ Leonard Cohen – So Long, Marianne | last aired Nov 30 | 36x
 Side-A – Only You (There Will Never Be Another) | last aired Dec 1 | 13x
 Savath & Savalas – Te Quiero Pero Por Otro Lado. | last aired Dec 1 | 32x
 Pete Seeger – Solidarity Forever | last aired Dec 1 | 91x
-José González – Heartbeats | last aired Dec 1 | 131x
 Father John Misty – Just Dumb Enough to Try | last aired Dec 1 | 14x
 Dire Straits – Brothers in Arms | last aired Dec 1 | 29x
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 1 | 16x
@@ -100,5 +98,7 @@ Don McLean – Vincent | last aired Dec 3 | 24x
 Gilbert Bécaud – Nathalie | last aired Dec 3 | 19x
 Noah Kahan – Stick Season | last aired Dec 3 | 31x
 Adrianne Lenker – anything | last aired Dec 3 | 59x
+Amália Rodrigues – Barco negro | last aired Dec 3 | 43x
+U2 – One (Remastered 2011) | last aired Dec 4 | 3x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/folk-singer-songwriter-2.txt
