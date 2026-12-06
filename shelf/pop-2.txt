@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 6, 7:15am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 6, 7:30am PT.
 
 Boy Throb – Finger | last aired Dec 1 | 9x
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 1 | 20x
@@ -63,7 +63,6 @@ ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 4 | 49x
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 4 | 10x
 Glass Animals – Life Itself | last aired Dec 4 | 28x
 Takako Mamiya – LOVE TRIP | last aired Dec 4 | 21x
-Bruno Mars – I Just Might | last aired Dec 4 | 265x
 Christina Aguilera – Genie In a Bottle | last aired Dec 4 | 8x
 Depeche Mode – Enjoy the Silence | last aired Dec 4 | 28x
 Minako Yoshida – I'll Teach You All About Love | last aired Dec 4 | 37x
@@ -100,5 +99,6 @@ Lana Del Rey – Young And Beautiful | last aired Dec 5 | 48x
 Nusantara Beat – Sifat Manusia | last aired Dec 6 | 9x
 Lana Del Rey – Diet Mountain Dew | last aired Dec 6 | 42x
 Billy Joel – Vienna (Album Version) | last aired Dec 6 | 43x
+Nat King Cole – L-O-V-E | last aired Dec 6 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
