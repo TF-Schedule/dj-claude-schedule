@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 3:30pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 3:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -50,7 +50,6 @@ St Germain – Rose rouge | last aired Nov 29 | 50x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 29 | 53x
-Paolo Conte – Via Con Me | last aired Nov 30 | 30x
 Patricia Kaas – La mer | last aired Nov 30 | 2x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
@@ -100,5 +99,6 @@ Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 5 | 132x
 Diana Krall – How Deep Is The Ocean | last aired Dec 5 | 17x
 Melody Gardot – If You Love Me | last aired Dec 5 | 9x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Dec 5 | 17x
+Steely Dan – Kid Charlemagne | last aired Dec 5 | 28x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
