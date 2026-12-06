@@ -3938,8 +3938,11 @@
 "genre": "K-Pop"
 },
 "Glasperlenspiel|Nie vergessen": {
+"album": "Nie vergessen (Special Version) - EP",
 "apple_url": "https://music.apple.com/de/album/nie-vergessen/1446744059?i=1446744260",
-"film_hint": ""
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/1f/dd/521fddab-ad90-fb95-2734-ea3e7524ae4b/13UMGIM28533.rgb.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
 },
 "Glass Animals|Heat Waves (Stripped Back)": {
 "album": "Dreamland",
@@ -5765,12 +5768,9 @@
 "film_hint": "",
 "genre": "Electronic"
 },
-"Kraftwerk|Computer Love  (2009 Remaster)": {
-"apple_url": "https://music.apple.com/de/album/computer-love/699901844?i=699902614",
-"film_hint": ""
-},
 "Kraftwerk|Computer Love (2009 Remaster)": {
 "album": "",
+"apple_url": "https://music.apple.com/de/album/computer-love/699901844?i=699902614",
 "artwork": "",
 "film_hint": "",
 "genre": ""
@@ -6076,8 +6076,11 @@
 "genre": "Country"
 },
 "Levante|SEI TU": {
+"album": "SEI TU - Single",
 "apple_url": "https://music.apple.com/de/album/sei-tu/1876902815?i=1876903040",
-"film_hint": ""
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/95/4d/26954d69-929f-aed6-9e6c-31d815c51afe/5026854667348.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
 },
 "Liam Comerford|Front Line (action)": {
 "album": "Empires of the Undergrowth (Original Soundtrack)",
@@ -6326,8 +6329,11 @@
 "genre": "Dance"
 },
 "Luciano Pavarotti|Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley)": {
+"album": "O Holy Night (with bonus tracks)",
 "apple_url": "https://music.apple.com/de/album/panis-angelicus/1440769006?i=1440769024",
-"film_hint": ""
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/8c/b7/028cb755-3ef1-304a-dbb7-1deac0cc35f3/00028947568964.rgb.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Opera"
 },
 "Lucy Dacus|Night Shift": {
 "album": "Study Nerd",
@@ -8166,8 +8172,11 @@
 "genre": "Rock"
 },
 "Peter Gabriel|The Feeling Begins (Remastered 2002)": {
+"album": "Passion: Music for the Last Temptation of Christ",
 "apple_url": "https://music.apple.com/de/album/the-feeling-begins/994934441?i=994934462",
-"film_hint": ""
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/a6/bd/52/a6bd52ba-0438-513f-90b7-f1099469be04/Passion-iTunes.jpg/100x100bb.jpg",
+"film_hint": "Passion: Music for the Last Temptation of Christ",
+"genre": "Soundtrack"
 },
 "Peter Jablonski|Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth.": {
 "album": "Chopin: The Complete Waltzes, Polonaise",
@@ -11647,8 +11656,11 @@
 "genre": ""
 },
 "Various Interprets|Come Tomorrow (Duet With Barry Gibb (Album Version))": {
+"album": "Guilty Pleasures",
 "apple_url": "https://music.apple.com/de/album/come-tomorrow-duet-with-barry-gibb/159381576?i=159381587",
-"film_hint": ""
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/af/7b/d6/af7bd60b-1e4a-fd75-169b-c44251a14d0e/dj.horttybo.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
 },
 "Vaya Con Dios|Nah Neh Nah": {
 "album": "Night Owls",
