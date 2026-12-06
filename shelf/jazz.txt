@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 10:15am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 10:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -74,9 +74,7 @@ Steely Dan – Peg | last aired Dec 2 | 114x
 Mahavishnu Orchestra – I Wonder (Album Version) | last aired Dec 2 | 33x
 THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The Koln Concert - Part IIc) | last aired Dec 2 | 18x
 Charles Lloyd – You Are So Beautiful | last aired Dec 3 | 15x
-GoGo Penguin – Hopopono | last aired Dec 3 | 90x
 Masego – Tadow | last aired Dec 3 | 79x
-Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 3 | 42x
 Hiatus Kaiyote – By Fire | last aired Dec 3 | 135x
 Elvis Costello – Almost Blue | last aired Dec 3 | 22x
 Nina Simone – Wild Is The Wind | last aired Dec 3 | 42x
@@ -100,5 +98,7 @@ Sade – Kiss of Life (Remastered Version) | last aired Dec 4 | 99x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 4 | 80x
 Acker Bilk – Stranger On The Shore | last aired Dec 5 | 19x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 5 | 132x
+Diana Krall – How Deep Is The Ocean | last aired Dec 5 | 17x
+Melody Gardot – If You Love Me | last aired Dec 5 | 9x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
