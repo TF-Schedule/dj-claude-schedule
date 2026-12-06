@@ -135,7 +135,7 @@
       <thead><tr>
         <th data-k="title">Titel</th><th data-k="genre">Genre</th>
         <th data-k="film">Film</th><th data-k="note">Notiz</th>
-        <th data-k="plays">Plays</th><th data-k="last_played_utc">Zuletzt</th><th></th>
+        <th data-k="plays">Plays</th><th data-k="p24" id="thP24" hidden title="Läufe in den letzten 24 Stunden (nur in deinem Browser sichtbar)">24 h</th><th data-k="last_played_utc">Zuletzt</th><th></th>
       </tr></thead>
       <tbody id="tbody"></tbody>
     </table></div>
@@ -398,6 +398,16 @@ async function load() {
 
 // Cover von Apple: klein in der Liste, Tippen öffnet es groß
 let artMap = new Map(), playsBy = new Map(), openRows = new Set();
+// Spalte „24 h“ nur für Arrly: einmal mit ?ich öffnen (merkt sich der Browser), mit ?nichtich wieder aus.
+const MINE = (() => { try {
+  if (/[?&]nichtich\b/.test(location.search)) localStorage.removeItem("tf_ich");
+  else if (/[?&]ich\b/.test(location.search)) localStorage.setItem("tf_ich", "1");
+  return localStorage.getItem("tf_ich") === "1"; } catch (e) { return false; } })();
+function runs24(list) {                                     // Läufe der letzten 24 h, Stream-Neustarts (< 15 min) nicht doppelt
+  const now = Date.now(); let n = 0, prev = Infinity;
+  for (const p of list) { const t = Date.parse(p.start_utc); if (now - t > 864e5) break; if (prev - t > 9e5) n++; prev = t; }
+  return n;
+}
 function cover(url) {
   if (!url) return `<span class="cover none">♪</span>`;
   const small = url.replace(/\/\d+x\d+bb\./, "/120x120bb."), big = url.replace(/\/\d+x\d+bb\./, "/600x600bb.");
@@ -409,10 +419,10 @@ function buildRows() {
   playsBy = new Map();                                      // eigener Verlauf je Titel, neueste zuerst
   for (const p of plays) { const k = histKey(p.artist, p.title); if (!playsBy.has(k)) playsBy.set(k, []); playsBy.get(k).push(p); }
   const seen = new Set();
-  rows = tracks.map(t => { seen.add(key(t.artist, t.title)); return t; });
+  rows = tracks.map(t => { seen.add(key(t.artist, t.title)); t.p24 = runs24(playsBy.get(histKey(t.artist, t.title)) || []); return t; });
   for (const [k, n] of [...notes.entries(), ...Object.entries(pending)]) {
     if (seen.has(k)) continue; seen.add(k);
-    rows.push({ artist: n.artist, title: n.title, plays: 0, last_played_utc: "", shows: "", genre: "", album: "", film_hint: "", unplayed: true });
+    rows.push({ artist: n.artist, title: n.title, plays: 0, p24: 0, last_played_utc: "", shows: "", genre: "", album: "", film_hint: "", unplayed: true });
   }
 }
 
@@ -459,7 +469,7 @@ function render() {
   const list = filtered();
   document.getElementById("count").textContent = `${list.length} Titel`;
   const tb = document.getElementById("tbody");
-  if (!list.length) { tb.innerHTML = `<tr><td colspan="7" class="empty">Keine Titel für diese Auswahl.</td></tr>`; }
+  if (!list.length) { tb.innerHTML = `<tr><td colspan="${MINE ? 8 : 7}" class="empty">Keine Titel für diese Auswahl.</td></tr>`; }
   else tb.innerHTML = list.slice(0, 2000).map(t => {
     const n = noteFor(t), h = hoursSince(t.last_played_utc), k = key(t.artist, t.title);
     const film = n.film || t.film_hint, mine = playsBy.get(histKey(t.artist, t.title)) || [];
@@ -476,6 +486,7 @@ function render() {
       <td class="note">${esc(film)}</td>
       <td class="note">${esc(n.note)}</td>
       <td>${t.plays}</td>
+      ${MINE ? `<td>${t.p24 ? `<b class="${t.p24 > 1 ? "blocked" : ""}">${t.p24}×</b>` : ""}</td>` : ""}
       <td>${when}</td>
       <td><button class="edit" data-i="${esc(t.artist)}" data-t="${esc(t.title)}" title="Notiz bearbeiten">✎</button></td>
     </tr>${open ? detailRow(t, n, mine, film) : ""}`;
@@ -627,9 +638,10 @@ fFree.addEventListener("input", () => { fFreeCustom.style.display = fFree.value 
 for (const id of ["q", "fLand", "fGenre", "fShow", "fFree", "fFreeCustom", "fFilm", "fList", "fStatus"]) document.getElementById(id).addEventListener("input", render);
 for (const id of ["q2", "fShow2"]) document.getElementById(id).addEventListener("input", renderPlays);
 document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
-  const k = th.dataset.k; sortDir = sortK === k ? -sortDir : (k === "plays" || k === "last_played_utc" ? -1 : 1); sortK = k; render(); });
+  const k = th.dataset.k; sortDir = sortK === k ? -sortDir : (k === "plays" || k === "p24" || k === "last_played_utc" ? -1 : 1); sortK = k; render(); });
 tabTracks.onclick = () => { tabTracks.classList.add("on"); tabPlays.classList.remove("on"); viewTracks.hidden = false; viewPlays.hidden = true; };
 tabPlays.onclick = () => { tabPlays.classList.add("on"); tabTracks.classList.remove("on"); viewTracks.hidden = true; viewPlays.hidden = false; };
+if (MINE) document.getElementById("thP24").hidden = false;
 load().catch(e => { document.getElementById("stand").textContent = "Daten konnten nicht geladen werden: " + e; });
 </script>
 </body>
