@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 8:45am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 9:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -87,7 +87,6 @@ Alfa Mist – Organic Rust | last aired Dec 3 | 123x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 3 | 105x
 Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
 Miles Davis – Blue in Green | last aired Dec 3 | 112x
-Chet Baker – Almost Blue | last aired Dec 3 | 64x
 Sade – Cherish the Day (Remastered Version) | last aired Dec 4 | 98x
 -M- – La bonne étoile (Live 2020) | last aired Dec 4 | 10x
 Joni Mitchell – At Last (LP Version) | last aired Dec 4 | 12x
@@ -100,5 +99,6 @@ Hailu Mergia – Tezeta | last aired Dec 4 | 67x
 Erykah Badu – On & On | last aired Dec 4 | 128x
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 4 | 13x
 Al Di Meola – Red Moon | last aired Dec 4 | 25x
+Joe Hisaishi – a Wish to the Moon | last aired Dec 4 | 45x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
