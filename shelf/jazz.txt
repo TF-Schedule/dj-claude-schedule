@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 1:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 2:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -67,7 +67,6 @@ Nina Simone – Wild Is The Wind | last aired Dec 3 | 42x
 Alfa Mist – Organic Rust | last aired Dec 3 | 123x
 Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
 -M- – La bonne étoile (Live 2020) | last aired Dec 4 | 10x
-Joni Mitchell – At Last (LP Version) | last aired Dec 4 | 12x
 Bernard Purdie – Cool Down | last aired Dec 4 | 28x
 Getatchèw Mèkurya – Shellela | last aired Dec 4 | 40x
 Bonobo – Kong | last aired Dec 4 | 88x
@@ -100,5 +99,6 @@ Ella Fitzgerald – Summertime | last aired Dec 5 | 108x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 5 | 86x
 Bonobo – Terrapin | last aired Dec 5 | 147x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 6 | 33x
+Norah Jones – Summertime Blue | last aired Dec 6 | 29x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
