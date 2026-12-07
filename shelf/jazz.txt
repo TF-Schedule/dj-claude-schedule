@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 5:45am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 6:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -19,7 +19,6 @@ Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
 Grover Washington Jr. – Mister Magic | last aired Nov 27 | 53x
 Steely Dan – Home At Last | last aired Nov 27 | 36x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
-Chuck Mangione – Feels So Good | last aired Nov 28 | 32x
 Shakatak – Night Birds | last aired Nov 28 | 30x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
 Julian Lage – Emily | last aired Nov 28 | 14x
@@ -100,5 +99,6 @@ Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 5 | 40x
 Steely Dan – Time Out Of Mind | last aired Dec 5 | 37x
 Michael Jackson – Jam | last aired Dec 5 | 8x
 Zaz – Sous le ciel de Paris | last aired Dec 5 | 7x
+Anita Baker – Sweet Love | last aired Dec 5 | 129x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
