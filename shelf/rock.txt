@@ -1,4 +1,4 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 12:30pm PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 12:45pm PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -65,7 +65,6 @@ Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Nov 28 | 9x
 Gerry Rafferty – Baker Street | last aired Nov 28 | 37x
 Pink Floyd – Comfortably Numb | last aired Nov 28 | 16x
 Shakespears Sister – Stay | last aired Nov 28 | 9x
-Loverboy – Lovin' Every Minute of It | last aired Nov 28 | 11x
 Neil Diamond – Sweet Caroline | last aired Nov 28 | 15x
 The Good, The Bad & The Queen – History Song | last aired Nov 28 | 9x
 Ambrosia – Biggest Part of Me (Album Version) | last aired Nov 28 | 57x
@@ -100,5 +99,6 @@ Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 1 | 21x
 David Bowie – Rebel Rebel | last aired Dec 1 | 28x
 Dire Straits – Sultans of Swing | last aired Dec 1 | 89x
 Grateful Dead – Eyes of the World | last aired Dec 1 | 36x
+Dire Straits – Money for Nothing | last aired Dec 1 | 27x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
