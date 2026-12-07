@@ -1,6 +1,5 @@
-Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 6, 6:15pm PT.
+Rock – 269 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 6, 6:30pm PT.
 
-Nine Inch Nails – Hurt | last aired Nov 30 | 32x
 Fleetwood Mac – I Know I'm Not Wrong | last aired Nov 30 | 24x
 Fleetwood Mac – Sara | last aired Nov 30 | 33x
 Peter Gabriel – Sky Blue | last aired Nov 30 | 41x
@@ -100,5 +99,6 @@ Boz Scaggs – Simone (2023 Remaster) | last aired Dec 4 | 32x
 Gustavo Cerati – Crimen | last aired Dec 4 | 33x
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 4 | 38x
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 4 | 33x
+Almendra – Plegaria para un Niño Dormido | last aired Dec 4 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
