@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 12:15pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 12:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -22,7 +22,6 @@ Shakatak – Night Birds | last aired Nov 28 | 30x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
 Horace Silver Quintet – Peace | last aired Nov 28 | 33x
 Petra Haden – Moon River | last aired Nov 28 | 20x
-Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Nov 28 | 5x
 Bobby Hutcherson – Stardust | last aired Nov 28 | 20x
 Lianne La Havas – Unstoppable | last aired Nov 28 | 91x
 Melody Gardot – La chanson des vieux amants | last aired Nov 28 | 15x
@@ -76,10 +75,8 @@ Erykah Badu – On & On | last aired Dec 4 | 128x
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 4 | 13x
 Al Di Meola – Red Moon | last aired Dec 4 | 25x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 4 | 45x
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 4 | 12x
 Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Dec 4 | 28x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 4 | 99x
-Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 4 | 80x
 Acker Bilk – Stranger On The Shore | last aired Dec 5 | 19x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 5 | 132x
 Diana Krall – How Deep Is The Ocean | last aired Dec 5 | 17x
@@ -100,5 +97,8 @@ Zaz – Sous le ciel de Paris | last aired Dec 5 | 7x
 Anita Baker – Sweet Love | last aired Dec 5 | 129x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 5 | 107x
 Ella Fitzgerald – Summertime | last aired Dec 5 | 108x
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 5 | 86x
+Bonobo – Terrapin | last aired Dec 5 | 147x
+Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 6 | 33x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
