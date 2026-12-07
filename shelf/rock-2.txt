@@ -1,4 +1,4 @@
-Rock – 271 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 3:15pm PT.
+Rock – 271 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 3:30pm PT.
 
 Tom Konkle – Life Without The Living | last aired Dec 1 | 9x
 Chuck Berry – Johnny B. Goode | last aired Dec 2 | 31x
@@ -26,7 +26,6 @@ Pink Floyd – Have a Cigar | last aired Dec 3 | 22x
 The Sundays – Folk Song | last aired Dec 3 | 32x
 Freddie Mercury – Love Kills | last aired Dec 3 | 13x
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 3 | 24x
-Smash Mouth – Walkin' On The Sun | last aired Dec 3 | 16x
 Kiss – Rock And Roll All Nite | last aired Dec 3 | 12x
 Amy Macdonald – This Is The Life | last aired Dec 3 | 29x
 Pink Floyd – Breathe (In the Air) | last aired Dec 3 | 19x
@@ -81,7 +80,6 @@ The Beatles – A Day In The Life (2017 Mix) | last aired Dec 5 | 10x
 Gary Jules – Mad World | last aired Dec 5 | 40x
 The Beatles – This Boy (Remastered) | last aired Dec 5 | 18x
 Marty Friedman – Senbonzakura | last aired Dec 5 | 19x
-Sum 41 – In Too Deep (Album Version) | last aired Dec 5 | 18x
 Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | 18x
 Patti Smith – People Have the Power | last aired Dec 5 | 6x
 Guns N' Roses – November Rain | last aired Dec 5 | 2x
@@ -100,5 +98,7 @@ Roy Orbison – Oh, Pretty Woman | last aired Dec 5 | 32x
 Lordi – Hard Rock Hallelujah | last aired Dec 5 | 22x
 Måneskin – ZITTI E BUONI | last aired Dec 5 | 28x
 Aerosmith – Dream On | last aired Dec 5 | 12x
+10,000 Maniacs – Like the Weather | last aired Dec 5 | 8x
+U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 5 | 5x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
