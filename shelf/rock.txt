@@ -1,4 +1,4 @@
-Rock – 269 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 12:19am PT.
+Rock – 269 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 12:30am PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -71,7 +71,6 @@ Zucchero – Senza Una Donna (Remastered 2007) | last aired Nov 27 | 9x
 Bonnie Tyler – Total Eclipse of the Heart | last aired Nov 27 | 13x
 Smash Mouth – All Star (Album Version) | last aired Nov 27 | 9x
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Nov 27 | 31x
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Nov 27 | 35x
 Boz Scaggs – JoJo (2023 Remaster) | last aired Nov 27 | 21x
 Steve Miller Band – The Joker | last aired Nov 27 | 14x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Nov 28 | 9x
@@ -100,5 +99,6 @@ Nine Inch Nails – Hurt | last aired Nov 30 | 32x
 Fleetwood Mac – I Know I'm Not Wrong | last aired Nov 30 | 24x
 Fleetwood Mac – Sara | last aired Nov 30 | 33x
 Peter Gabriel – Sky Blue | last aired Nov 30 | 41x
+The Doors – Riders on the Storm | last aired Nov 30 | 8x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
