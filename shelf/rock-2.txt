@@ -1,7 +1,5 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 3:30am PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 3:45am PT.
 
-The Tragically Hip – New Orleans Is Sinking | last aired Nov 30 | 22x
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 1 | 58x
 Sigur Rós – Sé Lest | last aired Dec 1 | 68x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 1 | 40x
 Bon Jovi – Livin' On A Prayer | last aired Dec 1 | 154x
@@ -100,5 +98,7 @@ John Mayer – New Light | last aired Dec 4 | 196x
 Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 5 | 43x
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 5 | 10x
 Gary Jules – Mad World | last aired Dec 5 | 40x
+The Beatles – This Boy (Remastered) | last aired Dec 5 | 18x
+Marty Friedman – Senbonzakura | last aired Dec 5 | 19x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
