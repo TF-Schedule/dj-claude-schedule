@@ -1,6 +1,5 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 8:45am PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 9:00am PT.
 
-Bon Jovi – Livin' On A Prayer | last aired Dec 1 | 154x
 The Rolling Stones – Street Fighting Man | last aired Dec 1 | 30x
 Andrew W.K. – Party Hard (Album Version) | last aired Dec 1 | 16x
 BETWEEN FRIENDS – affection | last aired Dec 1 | 15x
@@ -100,5 +99,6 @@ Marty Friedman – Senbonzakura | last aired Dec 5 | 19x
 Sum 41 – In Too Deep (Album Version) | last aired Dec 5 | 18x
 Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | 37x
 Patti Smith – People Have the Power | last aired Dec 5 | 6x
+Guns N' Roses – November Rain | last aired Dec 5 | 2x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
