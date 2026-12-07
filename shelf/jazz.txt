@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 4:00am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 4:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -9,7 +9,6 @@ Charles Mingus – Track A - Solo Dancer (Stop! Look! And Listen, Sinner Jim Whi
 Charles Mingus – Medley: Mode D - Trio And Group Dancers / Mode E - Single Solos And Group Dance / Mode F - Group And Solo Dance (Album Version) | last aired Nov 12 | 23x
 Erykah Badu – Bag Lady (Album Version) | last aired Nov 16 | 121x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
-George Benson – Affirmation (Album Version) | last aired Nov 21 | 18x
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Nov 21 | 33x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Nov 22 | 24x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
@@ -100,5 +99,6 @@ Grethe & Jørgen Ingmann – Dansevise | last aired Dec 5 | 21x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 5 | 40x
 Steely Dan – Time Out Of Mind | last aired Dec 5 | 37x
 Michael Jackson – Jam | last aired Dec 5 | 8x
+Zaz – Sous le ciel de Paris | last aired Dec 5 | 7x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
