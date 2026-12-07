@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 6:00am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 6:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -21,7 +21,6 @@ Steely Dan – Home At Last | last aired Nov 27 | 36x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
 Shakatak – Night Birds | last aired Nov 28 | 30x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
-Julian Lage – Emily | last aired Nov 28 | 14x
 Horace Silver Quintet – Peace | last aired Nov 28 | 33x
 Petra Haden – Moon River | last aired Nov 28 | 20x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Nov 28 | 5x
@@ -100,5 +99,6 @@ Steely Dan – Time Out Of Mind | last aired Dec 5 | 37x
 Michael Jackson – Jam | last aired Dec 5 | 8x
 Zaz – Sous le ciel de Paris | last aired Dec 5 | 7x
 Anita Baker – Sweet Love | last aired Dec 5 | 129x
+Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 5 | 107x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
