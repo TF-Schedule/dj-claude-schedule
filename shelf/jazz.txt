@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 3:00am PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 3:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -13,7 +13,6 @@ George Benson – Affirmation (Album Version) | last aired Nov 21 | 18x
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Nov 21 | 33x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Nov 22 | 24x
 Steely Dan – Jack of Speed (Album Version) | last aired Nov 22 | 12x
-Zaz – Champs-Elysées | last aired Nov 24 | 4x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
@@ -73,7 +72,6 @@ Elvis Costello – Almost Blue | last aired Dec 3 | 22x
 Nina Simone – Wild Is The Wind | last aired Dec 3 | 42x
 Alfa Mist – Organic Rust | last aired Dec 3 | 123x
 Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
-Sade – Cherish the Day (Remastered Version) | last aired Dec 4 | 98x
 -M- – La bonne étoile (Live 2020) | last aired Dec 4 | 10x
 Joni Mitchell – At Last (LP Version) | last aired Dec 4 | 12x
 Bernard Purdie – Cool Down | last aired Dec 4 | 28x
@@ -100,5 +98,7 @@ Duke Ellington – In A Sentimental Mood | last aired Dec 5 | 122x
 The Dave Brubeck Quartet – Take Five | last aired Dec 5 | 61x
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 5 | 89x
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 5 | 21x
+Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 5 | 40x
+Steely Dan – Time Out Of Mind | last aired Dec 5 | 37x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
