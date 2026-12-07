@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 4:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 6, 5:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -19,7 +19,6 @@ Zaz – Champs-Elysées | last aired Nov 24 | 4x
 Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
-Steely Dan – Babylon Sisters | last aired Nov 26 | 61x
 Sun Ra – Images | last aired Nov 27 | 31x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Nov 27 | 76x
 Grover Washington Jr. – Mister Magic | last aired Nov 27 | 53x
@@ -100,5 +99,6 @@ Melody Gardot – If You Love Me | last aired Dec 5 | 9x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Dec 5 | 17x
 Steely Dan – Kid Charlemagne | last aired Dec 5 | 28x
 Squirrel Nut Zippers – Hell | last aired Dec 5 | 2x
+GoGo Penguin – Raven | last aired Dec 5 | 91x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
