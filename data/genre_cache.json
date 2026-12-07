@@ -6455,6 +6455,12 @@
 "film_hint": "",
 "genre": ""
 },
+"Maccabeats|Candlelight": {
+"album": "Hanukkah Anthology",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/50/1b/e6/501be673-0cbd-f7c1-be00-d97a3dc82cc2/195079512803.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Holiday"
+},
 "Madness|Our House": {
 "album": "Madness",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/78/53/f5/7853f5bf-a8ac-b387-3359-3f3c3229b737/00602557077643.rgb.jpg/100x100bb.jpg",
@@ -9416,6 +9422,12 @@
 "artwork": "",
 "film_hint": "",
 "genre": ""
+},
+"Six13|Chanukah (Shake It Off)": {
+"album": "Vol. 6: Thirteen",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/57/40/8f574060-0266-51db-ad45-12101443293d/5055834129606_cover.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
 },
 "Skid Row|I Remember You": {
 "album": "Skid Row",
