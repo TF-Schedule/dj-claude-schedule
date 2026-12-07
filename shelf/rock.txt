@@ -1,4 +1,4 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 12:45pm PT.
+Rock – 271 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 1:00pm PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -90,7 +90,6 @@ Little River Band – Cool Change | last aired Nov 30 | 21x
 The Tragically Hip – New Orleans Is Sinking | last aired Nov 30 | 22x
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 1 | 58x
 Sigur Rós – Sé Lest | last aired Dec 1 | 68x
-Queen – Killer Queen (Remastered 2011) | last aired Dec 1 | 40x
 Bon Jovi – Livin' On A Prayer | last aired Dec 1 | 154x
 The Rolling Stones – Street Fighting Man | last aired Dec 1 | 30x
 Andrew W.K. – Party Hard (Album Version) | last aired Dec 1 | 16x
@@ -100,5 +99,6 @@ David Bowie – Rebel Rebel | last aired Dec 1 | 28x
 Dire Straits – Sultans of Swing | last aired Dec 1 | 89x
 Grateful Dead – Eyes of the World | last aired Dec 1 | 36x
 Dire Straits – Money for Nothing | last aired Dec 1 | 27x
+Dire Straits – Your Latest Trick | last aired Dec 1 | 25x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
