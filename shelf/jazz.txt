@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 7:45am PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 8:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -22,7 +22,6 @@ Alice Coltrane – Journey In Satchidananda | last aired Nov 29 | 20x
 Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
 Chet Baker – My Funny Valentine | last aired Nov 29 | 120x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
-Bobby McFerrin – Don't Worry Be Happy | last aired Nov 29 | 10x
 Miles Davis – Flamenco Sketches | last aired Nov 29 | 19x
 John Coltrane – My Favorite Things | last aired Nov 29 | 59x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Nov 29 | 25x
@@ -79,7 +78,6 @@ Anita Baker – Sweet Love | last aired Dec 5 | 129x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 5 | 107x
 Ella Fitzgerald – Summertime | last aired Dec 5 | 108x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 5 | 86x
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 6 | 33x
 Chet Baker – You Don't Know What Love Is | last aired Dec 6 | 36x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 6 | 111x
 Floating Points – LesAlpx | last aired Dec 6 | 54x
@@ -100,5 +98,7 @@ Nat King Cole – Autumn Leaves | last aired Dec 6 | 19x
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | 43x
 GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
+Paolo Conte – Via Con Me | last aired Dec 6 | 31x
+Steely Dan – Peg | last aired Dec 6 | 115x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
