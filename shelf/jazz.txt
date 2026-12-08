@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 2:00pm PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 2:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -13,7 +13,6 @@ Glenn Miller & His Orchestra – In the Mood | last aired Nov 24 | 2x
 Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Sun Ra – Images | last aired Nov 27 | 31x
-Steely Dan – Home At Last | last aired Nov 27 | 36x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
 Horace Silver Quintet – Peace | last aired Nov 28 | 33x
 Petra Haden – Moon River | last aired Nov 28 | 20x
@@ -100,5 +99,6 @@ Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
 Paolo Conte – Via Con Me | last aired Dec 6 | 31x
 Steely Dan – Peg | last aired Dec 6 | 115x
 Steely Dan – Babylon Sisters | last aired Dec 6 | 62x
+Diana Krall – A Case Of You (Live) | last aired Dec 6 | 3x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
