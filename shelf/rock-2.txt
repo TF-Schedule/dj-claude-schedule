@@ -1,6 +1,5 @@
-Rock – 271 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 8:30pm PT.
+Rock – 271 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 8:45pm PT.
 
-Chris De Burgh – The Getaway | last aired Dec 2 | 15x
 Stratovarius – Black Diamond | last aired Dec 2 | 9x
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 2 | 25x
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 2 | 141x
@@ -67,7 +66,6 @@ Marty Friedman – Senbonzakura | last aired Dec 5 | 19x
 Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | 18x
 Patti Smith – People Have the Power | last aired Dec 5 | 6x
 Guns N' Roses – November Rain | last aired Dec 5 | 2x
-Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 5 | 2x
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 5 | 10x
 U2 – New Year's Day (Remastered 2008) | last aired Dec 5 | 6x
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 5 | 30x
@@ -100,5 +98,7 @@ Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | 4x
 Journey – Lights (Album Version) | last aired Dec 6 | 26x
 Toto – Africa | last aired Dec 6 | 99x
 Sheryl Crow – All I Wanna Do | last aired Dec 6 | 29x
+Richard O Brien – The Time Warp | last aired Dec 6 | 7x
+Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 6 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
