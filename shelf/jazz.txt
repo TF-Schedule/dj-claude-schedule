@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 8:15am PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 8:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -17,7 +17,6 @@ Steely Dan – Home At Last | last aired Nov 27 | 36x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
 Horace Silver Quintet – Peace | last aired Nov 28 | 33x
 Petra Haden – Moon River | last aired Nov 28 | 20x
-Lianne La Havas – Unstoppable | last aired Nov 28 | 91x
 Alice Coltrane – Journey In Satchidananda | last aired Nov 29 | 20x
 Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
 Chet Baker – My Funny Valentine | last aired Nov 29 | 120x
@@ -100,5 +99,6 @@ GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
 Paolo Conte – Via Con Me | last aired Dec 6 | 31x
 Steely Dan – Peg | last aired Dec 6 | 115x
+Steely Dan – Babylon Sisters | last aired Dec 6 | 62x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
