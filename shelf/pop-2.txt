@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 8:45am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 9:00am PT.
 
 Katy Perry – Roar | last aired Dec 3 | 116x
 The McCoys – Hang on Sloopy | last aired Dec 3 | 18x
@@ -60,7 +60,6 @@ Nusantara Beat – Sifat Manusia | last aired Dec 6 | 9x
 Billy Joel – Vienna (Album Version) | last aired Dec 6 | 44x
 Nat King Cole – L-O-V-E | last aired Dec 6 | 36x
 Harry Styles – Watermelon Sugar | last aired Dec 6 | 20x
-Bruno Mars – I Just Might | last aired Dec 6 | 266x
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 6 | 3x
 Kat Edmonson – All The Way | last aired Dec 6 | 41x
 Bryan Ferry – Reason or Rhyme | last aired Dec 6 | 13x
@@ -100,5 +99,6 @@ Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 7 | 49x
 Chappell Roan – Pink Pony Club | last aired Dec 7 | 56x
 Clannad – Theme From Harry's Game | last aired Dec 7 | 43x
 Lana Del Rey – Young And Beautiful | last aired Dec 8 | 49x
+Lana Del Rey – Heroin | last aired Dec 8 | 25x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
