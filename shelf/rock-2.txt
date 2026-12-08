@@ -1,6 +1,5 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 10:15am PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 10:30am PT.
 
-Pages – If I Saw You Again (Album Version) | last aired Dec 3 | 28x
 Zoé – Labios Rotos (Live 8.11.14) | last aired Dec 3 | 23x
 Player – Baby Come Back | last aired Dec 3 | 46x
 Mark Hollis – The Colour Of Spring | last aired Dec 3 | 34x
@@ -79,7 +78,6 @@ Simple Plan – Untitled (How Could This Happen to Me?) | last aired Dec 5 | 2x
 Crowded House – Don't Dream It's Over | last aired Dec 6 | 18x
 Fleetwood Mac – That's All for Everyone | last aired Dec 6 | 26x
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 6 | 30x
-Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 6 | 19x
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 6 | 65x
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 6 | 18x
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 6 | 186x
@@ -100,5 +98,7 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 6 | 32x
 Electric Light Orchestra – Evil Woman | last aired Dec 6 | 29x
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 6 | 29x
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 6 | 47x
+Fleetwood Mac – The Ledge | last aired Dec 6 | 23x
+The Moody Blues – A Simple Game | last aired Dec 6 | 3x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
