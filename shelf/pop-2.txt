@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 8:30am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 8:45am PT.
 
 Katy Perry – Roar | last aired Dec 3 | 116x
 The McCoys – Hang on Sloopy | last aired Dec 3 | 18x
@@ -70,7 +70,6 @@ Irene Cara – Flashdance...What a Feeling (Radio Edit) | last aired Dec 6 | 22x
 Her's – Blue Lips | last aired Dec 6 | 36x
 Mac DeMarco – Chamber Of Reflection | last aired Dec 6 | 80x
 Jan Hammer – Crockett's Theme | last aired Dec 6 | 35x
-Ed Sheeran – Azizam | last aired Dec 6 | 10x
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 6 | 21x
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 6 | 43x
 Tears For Fears – Mad World | last aired Dec 6 | 37x
@@ -100,5 +99,6 @@ Lana Del Rey – Salvatore | last aired Dec 7 | 19x
 Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 7 | 49x
 Chappell Roan – Pink Pony Club | last aired Dec 7 | 56x
 Clannad – Theme From Harry's Game | last aired Dec 7 | 43x
+Lana Del Rey – Young And Beautiful | last aired Dec 8 | 49x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
