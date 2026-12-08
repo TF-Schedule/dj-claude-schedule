@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 12:00am PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 12:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -89,7 +89,6 @@ Ella Fitzgerald – Summertime | last aired Dec 5 | 108x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 5 | 86x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 6 | 33x
 Norah Jones – Summertime Blue | last aired Dec 6 | 29x
-Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 6 | 13x
 Nina Simone – Feeling Good | last aired Dec 6 | 155x
 Chet Baker – You Don't Know What Love Is | last aired Dec 6 | 36x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 6 | 111x
@@ -100,5 +99,6 @@ Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 6 | 29x
 Baby Face Willette – At Last | last aired Dec 6 | 15x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 6 | 42x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 6 | 46x
+DJ Cam Quartet – Everybody Loves the Sunshine | last aired Dec 6 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
