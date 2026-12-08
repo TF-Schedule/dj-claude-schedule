@@ -24,7 +24,7 @@ DATA = Path(os.environ.get("DATA_DIR", "pages/data"))
 OUT = Path(os.environ.get("OUT_DIR", "pages"))
 PAGE_SIZE = 100                    # lange Seiten werden beim Abruf zusammengefasst → höchstens 100 Titel pro Seite
 
-MAIN = ["Soul / R&B", "Jazz", "Electronic", "Rock", "Alternative / Indie", "Pop", "Folk / Singer-Songwriter",
+MAIN = ["Soul / R&B", "Jazz", "Electronic", "Trip-Hop", "Rock", "Alternative / Indie", "Pop", "Folk / Singer-Songwriter",
         "Hip-Hop / Rap", "Country / Americana", "Latin / Brasil", "World / Global", "Metal", "Classical / Neo-Classical",
         "Blues", "Soundtrack / Score", "Reggae / Dub", "Disco / Dance"]
 RULES = [(g, re.compile(p)) for g, p in [   # wörtlich aus site/index.html – Reihenfolge zählt
@@ -47,6 +47,7 @@ RULES = [(g, re.compile(p)) for g, p in [   # wörtlich aus site/index.html – 
     ("Pop", r"pop|schlager|easy listening|adult contemporary|holiday|christmas|comedy|karaoke|kwela|vocal"),
 ]]
 OTHER = "Other"
+TRIP_RE = re.compile(r"trip.?hop", re.I)
 XMAS = "Christmas / Holiday"        # eigene Rubrik: Hörer wollen das fast nur im Dezember – sonst stünde es oben bei „längst ungespielt“
 XMAS_RE = re.compile(r"christmas|xmas|santa claus|santa baby|jingle|noel|noël|navidad|weihnacht|sleigh|mistletoe|rudolph|reindeer|"
                      r"let it snow|winter wonderland|silent night|stille nacht|feliz navidad|o tannenbaum|white christmas|"
@@ -78,6 +79,9 @@ def main_of(t, n):
     if norm_key(t["artist"], t["title"]) not in YEAR_ROUND and (
             "christmas" in (n.get("lists") or "").lower() or XMAS_RE.search(t["title"])):
         return XMAS
+    # Trip-Hop (seit 08.12., Arrly): eigenes Fach, sobald Genre, Stil oder Playlist „Trip-Hop“ nennen – vor allem anderen
+    if TRIP_RE.search(" ".join((n.get("genre") or "", n.get("style") or "", n.get("lists") or ""))):
+        return "Trip-Hop"
     if n.get("genre") in MAIN:
         return n["genre"]
     return (main_from(n.get("genre")) or main_from(n.get("style")) or main_from(t.get("genre"))

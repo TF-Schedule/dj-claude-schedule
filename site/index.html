@@ -317,9 +317,9 @@ function freeHours() {
 const AUTO = { "Classical": "Classic" };
 // dein Genre (im Bearbeiten-Fenster) ersetzt Apples Angabe überall; leer = Apples Genre
 const genreOf = t => noteFor(t).genre || t.genre || "";
-// Genre-Bibliothek (seit 31.10.): 17 Hauptgenres. Zuordnung automatisch – zuerst dein Genre, dann dein Stil,
+// Genre-Bibliothek (seit 31.10.): 17 Hauptgenres, seit 08.12. plus Trip-Hop. Zuordnung automatisch – zuerst dein Genre, dann dein Stil,
 // dann Apples Genre, dann deine Playlists; die erste Quelle, die eine Regel trifft, gewinnt. Die Feinheit steht im Stil.
-const MAIN = ["Soul / R&B", "Jazz", "Electronic", "Rock", "Alternative / Indie", "Pop", "Folk / Singer-Songwriter",
+const MAIN = ["Soul / R&B", "Jazz", "Electronic", "Trip-Hop", "Rock", "Alternative / Indie", "Pop", "Folk / Singer-Songwriter",
   "Hip-Hop / Rap", "Country / Americana", "Latin / Brasil", "World / Global", "Metal", "Classical / Neo-Classical",
   "Blues", "Soundtrack / Score", "Reggae / Dub", "Disco / Dance"];
 const RULES = [   // Reihenfolge zählt: Spezielles vor Allgemeinem
@@ -345,7 +345,9 @@ const RULES = [   // Reihenfolge zählt: Spezielles vor Allgemeinem
 const countryOf = t => noteFor(t).country || lands.get(normA(t.artist || "")) || "";
 function mainFrom(text) { const x = (text || "").toLowerCase(); if (!x) return ""; for (const [g, re] of RULES) if (re.test(x)) return g; return ""; }
 function autoMain(t) { const n = noteFor(t); return mainFrom(n.style) || mainFrom(t.genre) || mainFrom(n.lists) || ""; }
-function mainOf(t) { const n = noteFor(t); return MAIN.includes(n.genre) ? n.genre : (mainFrom(n.genre) || autoMain(t)); }
+// Trip-Hop (seit 08.12.): eigenes Fach, sobald Genre, Stil oder Playlist „Trip-Hop“ nennen – vor allem anderen
+const TRIP = /trip.?hop/i;
+function mainOf(t) { const n = noteFor(t); if (TRIP.test([n.genre, n.style, n.lists].join(" "))) return "Trip-Hop"; return MAIN.includes(n.genre) ? n.genre : (mainFrom(n.genre) || autoMain(t)); }
 // „Passt zu“ zeigt nur noch, was lebt: die Fixpunkte (10am PT), Specials, Art-House und Café de Paris (Herzenssendung). Alte Sendungsnamen bleiben in der Datei.
 const LIVE_FITS = new Set(["The Reverb Hour", "Soul Soup", "Jam Session", "TripHop", "Sunday Classics", "Classic", "Haunted Hour", "In Full Swing", "Art-House", "Café de Paris"]);
 const isLive = s => LIVE_FITS.has(s) || (/^(Roots|Europe Express): /.test(s) && !/Change$/.test(s));
