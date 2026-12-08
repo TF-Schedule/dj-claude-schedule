@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 4:15pm PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 4:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -35,7 +35,6 @@ Miles Davis – Flamenco Sketches | last aired Nov 29 | 19x
 John Coltrane – My Favorite Things | last aired Nov 29 | 59x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Nov 29 | 25x
 Miles Davis – So What | last aired Nov 29 | 29x
-St Germain – Rose rouge | last aired Nov 29 | 50x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 29 | 53x
@@ -64,12 +63,10 @@ Masego – Tadow | last aired Dec 3 | 79x
 Hiatus Kaiyote – By Fire | last aired Dec 3 | 135x
 Elvis Costello – Almost Blue | last aired Dec 3 | 22x
 Nina Simone – Wild Is The Wind | last aired Dec 3 | 42x
-Alfa Mist – Organic Rust | last aired Dec 3 | 123x
 Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
 -M- – La bonne étoile (Live 2020) | last aired Dec 4 | 10x
 Bernard Purdie – Cool Down | last aired Dec 4 | 28x
 Getatchèw Mèkurya – Shellela | last aired Dec 4 | 40x
-Bonobo – Kong | last aired Dec 4 | 88x
 Erykah Badu – On & On | last aired Dec 4 | 128x
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 4 | 13x
 Al Di Meola – Red Moon | last aired Dec 4 | 25x
@@ -97,8 +94,11 @@ Anita Baker – Sweet Love | last aired Dec 5 | 129x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 5 | 107x
 Ella Fitzgerald – Summertime | last aired Dec 5 | 108x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 5 | 86x
-Bonobo – Terrapin | last aired Dec 5 | 147x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 6 | 33x
 Norah Jones – Summertime Blue | last aired Dec 6 | 29x
+Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 6 | 13x
+Nina Simone – Feeling Good | last aired Dec 6 | 155x
+Chet Baker – You Don't Know What Love Is | last aired Dec 6 | 36x
+Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 6 | 111x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
