@@ -1,6 +1,5 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 11:15am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 11:30am PT.
 
-Katy Perry – Roar | last aired Dec 3 | 116x
 The McCoys – Hang on Sloopy | last aired Dec 3 | 18x
 Glasperlenspiel – Nie vergessen | last aired Dec 3 | 18x
 MIKA – Grace Kelly | last aired Dec 3 | 29x
@@ -100,5 +99,6 @@ Lana Del Rey – Young And Beautiful | last aired Dec 8 | 49x
 Lana Del Rey – Heroin | last aired Dec 8 | 25x
 Ed Sheeran – Azizam | last aired Dec 8 | 10x
 Bruno Mars – I Just Might | last aired Dec 8 | 266x
+Mazzy Star – Fade Into You | last aired Dec 8 | 108x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
