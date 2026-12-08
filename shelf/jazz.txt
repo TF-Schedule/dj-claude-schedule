@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 9:30pm PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 9:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -16,10 +16,8 @@ John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Sun Ra – Images | last aired Nov 27 | 31x
 Steely Dan – Home At Last | last aired Nov 27 | 36x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
-Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Nov 28 | 6x
 Horace Silver Quintet – Peace | last aired Nov 28 | 33x
 Petra Haden – Moon River | last aired Nov 28 | 20x
-Bobby Hutcherson – Stardust | last aired Nov 28 | 20x
 Lianne La Havas – Unstoppable | last aired Nov 28 | 91x
 Melody Gardot – La chanson des vieux amants | last aired Nov 28 | 15x
 Melody Gardot – If I Tell You I Love You | last aired Nov 28 | 12x
@@ -100,5 +98,7 @@ Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec
 Floating Points – LesAlpx | last aired Dec 6 | 54x
 Nat King Cole – Nature Boy | last aired Dec 6 | 59x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 6 | 51x
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 6 | 29x
+Baby Face Willette – At Last | last aired Dec 6 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
