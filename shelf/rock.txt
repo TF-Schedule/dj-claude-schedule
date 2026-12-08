@@ -1,4 +1,4 @@
-Rock – 271 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 7:00pm PT.
+Rock – 271 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 7, 7:15pm PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -64,7 +64,6 @@ Neil Diamond – Sweet Caroline | last aired Nov 28 | 15x
 The Good, The Bad & The Queen – History Song | last aired Nov 28 | 9x
 Ambrosia – Biggest Part of Me (Album Version) | last aired Nov 28 | 57x
 Al Stewart – Year of the Cat | last aired Nov 29 | 37x
-Talk Talk – After The Flood | last aired Nov 29 | 35x
 Mike Oldfield – Moonlight Shadow | last aired Nov 29 | 11x
 Robert Fripp – Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) | last aired Nov 29 | 10x
 Caifanes – Afuera | last aired Nov 29 | 17x
@@ -100,5 +99,6 @@ Chuck Berry – Johnny B. Goode | last aired Dec 2 | 31x
 Huey Lewis And The News – The Power Of Love | last aired Dec 2 | 18x
 Ashra – Sunrain | last aired Dec 2 | 37x
 The Replacements – Answering Machine | last aired Dec 2 | 23x
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 2 | 20x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
