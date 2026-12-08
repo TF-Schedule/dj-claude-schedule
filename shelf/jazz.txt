@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 5:15am PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 5:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -81,8 +81,6 @@ Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 5 | 107x
 Ella Fitzgerald – Summertime | last aired Dec 5 | 108x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 5 | 86x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 6 | 33x
-Norah Jones – Summertime Blue | last aired Dec 6 | 29x
-Nina Simone – Feeling Good | last aired Dec 6 | 155x
 Chet Baker – You Don't Know What Love Is | last aired Dec 6 | 36x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 6 | 111x
 Floating Points – LesAlpx | last aired Dec 6 | 54x
@@ -100,5 +98,7 @@ Julie London – Cry Me A River | last aired Dec 6 | 89x
 Miles Davis – Blue in Green | last aired Dec 6 | 113x
 Betty Carter – Moonlight in Vermont | last aired Dec 6 | 34x
 Nat King Cole – Autumn Leaves | last aired Dec 6 | 19x
+Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | 43x
+GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
