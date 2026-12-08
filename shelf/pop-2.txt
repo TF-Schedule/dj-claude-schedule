@@ -1,6 +1,5 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 12:30pm PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 12:45pm PT.
 
-Glasperlenspiel – Nie vergessen | last aired Dec 3 | 18x
 MIKA – Grace Kelly | last aired Dec 3 | 29x
 Chappell Roan – Good Luck, Babe! | last aired Dec 3 | 81x
 Taylor Swift – Cruel Summer | last aired Dec 3 | 139x
@@ -100,5 +99,6 @@ Katy Perry – Roar | last aired Dec 8 | 117x
 Harry Styles – Watermelon Sugar | last aired Dec 8 | 21x
 Billy Joel – Vienna (Album Version) | last aired Dec 8 | 45x
 ABBA – Waterloo (English Version) | last aired Dec 8 | 26x
+Alexander Rybak – Fairytale | last aired Dec 8 | 24x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
