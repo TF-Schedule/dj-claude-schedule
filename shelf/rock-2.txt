@@ -1,4 +1,4 @@
-Rock – 271 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 8:00pm PT.
+Rock – 271 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 7, 8:15pm PT.
 
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 2 | 21x
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 2 | 13x
@@ -33,7 +33,6 @@ Bruce Springsteen – Born in the U.S.A. | last aired Dec 3 | 27x
 Jeff Lynne – At Last | last aired Dec 3 | 8x
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 3 | 58x
 Kim Carnes – More Love | last aired Dec 3 | 24x
-The Stone Roses – I Wanna Be Adored | last aired Dec 3 | 3x
 Benny Sings – Sailing | last aired Dec 3 | 32x
 Golden Earring – Radar Love | last aired Dec 3 | 9x
 Ideal – Blaue Augen | last aired Dec 3 | 14x
@@ -80,7 +79,6 @@ Rammstein – Deutschland | last aired Dec 5 | 22x
 Roxette – The Look | last aired Dec 5 | 19x
 Juli – Perfekte Welle | last aired Dec 5 | 18x
 Nine Inch Nails – The Hand That Feeds | last aired Dec 5 | 14x
-Queens Of The Stone Age – No One Knows | last aired Dec 5 | 35x
 Roy Orbison – Oh, Pretty Woman | last aired Dec 5 | 32x
 Lordi – Hard Rock Hallelujah | last aired Dec 5 | 22x
 Måneskin – ZITTI E BUONI | last aired Dec 5 | 28x
@@ -100,5 +98,7 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 6 | 207x
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 6 | 18x
 Train – Drops of Jupiter (Tell Me) | last aired Dec 6 | 20x
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 6 | 186x
+Pink Floyd – Wish You Were Here | last aired Dec 6 | 23x
+Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | 4x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
