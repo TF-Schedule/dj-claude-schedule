@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 9:45am PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 10:00am PT.
 
 Katy Perry – Roar | last aired Dec 3 | 116x
 The McCoys – Hang on Sloopy | last aired Dec 3 | 18x
@@ -24,7 +24,6 @@ Tove Lo – No One Dies From Love | last aired Dec 3 | 193x
 Chappell Roan – HOT TO GO! | last aired Dec 3 | 100x
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 4 | 49x
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 4 | 10x
-Glass Animals – Life Itself | last aired Dec 4 | 28x
 Takako Mamiya – LOVE TRIP | last aired Dec 4 | 21x
 Christina Aguilera – Genie In a Bottle | last aired Dec 4 | 8x
 Depeche Mode – Enjoy the Silence | last aired Dec 4 | 28x
@@ -100,5 +99,6 @@ Clannad – Theme From Harry's Game | last aired Dec 7 | 43x
 Lana Del Rey – Young And Beautiful | last aired Dec 8 | 49x
 Lana Del Rey – Heroin | last aired Dec 8 | 25x
 Ed Sheeran – Azizam | last aired Dec 8 | 10x
+Bruno Mars – I Just Might | last aired Dec 8 | 266x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
