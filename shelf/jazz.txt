@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 9, 6:00am PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 9, 6:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -13,15 +13,12 @@ Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Sun Ra – Images | last aired Nov 27 | 31x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
-Horace Silver Quintet – Peace | last aired Nov 28 | 33x
 Petra Haden – Moon River | last aired Nov 28 | 20x
 Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
-Chet Baker – My Funny Valentine | last aired Nov 29 | 120x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
 Miles Davis – Flamenco Sketches | last aired Nov 29 | 19x
 John Coltrane – My Favorite Things | last aired Nov 29 | 59x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Nov 29 | 25x
-Miles Davis – So What | last aired Nov 29 | 29x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Sade – Is It a Crime (Remastered Version) | last aired Nov 29 | 53x
@@ -100,5 +97,8 @@ Mulatu Astatke – Yègellé Tezeta | last aired Dec 7 | 63x
 Zaz – Champs-Elysées | last aired Dec 7 | 5x
 Sade – Cherish the Day (Remastered Version) | last aired Dec 7 | 99x
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 7 | 13x
+George Benson – Affirmation (Album Version) | last aired Dec 7 | 19x
+Chuck Mangione – Feels So Good | last aired Dec 7 | 33x
+Julian Lage – Emily | last aired Dec 7 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
