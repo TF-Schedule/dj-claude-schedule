@@ -1,4 +1,4 @@
-Alternative / Indie – 247 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 5:00pm PT.
+Alternative / Indie – 247 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 5:15pm PT.
 
 The 1975 – Jesus Christ 2005 God Bless America | last aired Oct 20 | 13x
 Jerry Cantrell – Would? (2022 Remaster) | last aired Oct 21 | 10x
@@ -25,7 +25,6 @@ Supernova – Chewbaca | last aired Nov 23 | 3x
 The Jetzons – Hard Times | last aired Nov 23 | 15x
 Evan Fong – pe$o$ | last aired Nov 23 | 3x
 Lucy Dacus – Night Shift | last aired Nov 24 | 169x
-Tubeway Army – Are 'Friends' Electric? (1998 Remaster) | last aired Nov 24 | 16x
 Big Data – Put Me to Work | last aired Nov 25 | 22x
 Bikini Kill – Rebel Girl | last aired Nov 25 | 16x
 The Strokes – Ode To The Mets | last aired Nov 26 | 28x
@@ -38,7 +37,6 @@ Red Hot Chili Peppers – Californication | last aired Nov 28 | 24x
 Men At Work – Down Under | last aired Nov 29 | 10x
 Dot Allison – Bleached By The Sun | last aired Nov 29 | 16x
 Alabama 3 – Thank you | last aired Nov 29 | 12x
-Alice In Chains – Man in the Box | last aired Nov 29 | 13x
 Sun's Signature – Golden Air | last aired Nov 29 | 26x
 Mark Hollis – A Life (1895 - 1915) | last aired Nov 29 | 28x
 The Marías – Cariño | last aired Nov 29 | 20x
@@ -100,5 +98,7 @@ Tom Robinson – The Saturday Disco | last aired Dec 3 | 6x
 Caroline Polachek – Bunny Is A Rider | last aired Dec 3 | 45x
 Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 3 | 33x
 The Magnetic Fields – Papa Was a Rodeo | last aired Dec 3 | 10x
+The 1975 – Robbers | last aired Dec 4 | 21x
+U2 – The Fly (Remastered 2011) | last aired Dec 4 | 4x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/alternative-indie-2.txt
