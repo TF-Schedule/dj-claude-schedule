@@ -1,9 +1,9 @@
 Your library by genre (Thinking Frequencies)
 Everything that has aired, sorted by genre. Inside each genre: longest unplayed first, with the date it last aired.
 Just a shelf to browse when you choose freely – nothing to follow.
-Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 9, 7:30am PT).
+Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 9, 7:45am PT).
 
-Soul / R&B – 181 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b.txt
+Soul / R&B – 180 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b.txt
 Jazz – 137 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz.txt
 Electronic – 185 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/electronic.txt
 Trip-Hop – 44 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/trip-hop.txt
@@ -20,6 +20,6 @@ Classical / Neo-Classical – 76 titles: https://tf-schedule.github.io/dj-claude
 Blues – 39 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/blues.txt
 Soundtrack / Score – 70 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soundtrack-score.txt
 Reggae / Dub – 12 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/reggae-dub.txt
-Disco / Dance – 41 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/disco-dance.txt
+Disco / Dance – 42 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/disco-dance.txt
 Other – 23 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/other.txt
 Christmas / Holiday (for December) – 14 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/christmas-holiday.txt
