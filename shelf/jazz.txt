@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 9, 6:15am PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 9, 6:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -13,7 +13,6 @@ Yussef Kamaal – Strings of Light | last aired Nov 25 | 111x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Sun Ra – Images | last aired Nov 27 | 31x
 Herbie Hancock – Chameleon | last aired Nov 28 | 33x
-Petra Haden – Moon River | last aired Nov 28 | 20x
 Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
 Miles Davis – Flamenco Sketches | last aired Nov 29 | 19x
@@ -25,7 +24,6 @@ Sade – Is It a Crime (Remastered Version) | last aired Nov 29 | 53x
 Patricia Kaas – La mer | last aired Nov 30 | 2x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
-Milt Jackson – Bag's New Groove | last aired Nov 30 | 22x
 Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
 Michael Bublé – Crazy (with Jon Batiste & Stay Human) (Live) | last aired Nov 30 | 15x
 Herbie Hancock – Court And Spark | last aired Nov 30 | 1x
@@ -52,7 +50,6 @@ Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last 
 Sade – Kiss of Life (Remastered Version) | last aired Dec 4 | 99x
 Acker Bilk – Stranger On The Shore | last aired Dec 5 | 19x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 5 | 132x
-Diana Krall – How Deep Is The Ocean | last aired Dec 5 | 17x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Dec 5 | 17x
 Steely Dan – Kid Charlemagne | last aired Dec 5 | 28x
 Squirrel Nut Zippers – Hell | last aired Dec 5 | 2x
@@ -100,5 +97,8 @@ Steely Dan – Jack of Speed (Album Version) | last aired Dec 7 | 13x
 George Benson – Affirmation (Album Version) | last aired Dec 7 | 19x
 Chuck Mangione – Feels So Good | last aired Dec 7 | 33x
 Julian Lage – Emily | last aired Dec 7 | 15x
+Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | 25x
+Melody Gardot – This Foolish Heart Could Love You | last aired Dec 7 | 13x
+Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 7 | 81x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
