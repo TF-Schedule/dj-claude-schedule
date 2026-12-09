@@ -1,4 +1,4 @@
-Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 6:45pm PT.
+Pop – 202 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 7:00pm PT.
 
 Nattalia Sarria – Last Summer Whisper (From "Anri") | last aired Aug 2 | 3x
 P!nk – Just Give Me a Reason | last aired Sep 12 | 1x
@@ -29,7 +29,6 @@ Neuro-sama – Colorful Array | last aired Nov 22 | 7x
 Djo – End of Beginning | last aired Nov 22 | 19x
 Rick Springfield – Jessie's Girl | last aired Nov 22 | 7x
 Wolfsheim – Künstliche Welten | last aired Nov 22 | 9x
-Prince Fatty – The Beat Goes On | last aired Nov 22 | 3x
 Auringon Lapset – Etäpäivä | last aired Nov 22 | 17x
 P!nk – Family Portrait | last aired Nov 22 | 3x
 Dorian Electra – Hella Good | last aired Nov 22 | 8x
@@ -57,7 +56,6 @@ Jack Johnson – Upside Down | last aired Nov 29 | 15x
 Johnny Mathis – Wonderful! Wonderful! | last aired Nov 30 | 15x
 Moes Haven – Shut Up Your Monkey | last aired Nov 30 | 10x
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Nov 30 | 14x
-Apo Hiking Society – When I Met You | last aired Nov 30 | 13x
 Victor Leksell – Skriker mitt namn | last aired Nov 30 | 13x
 Tom Konkle – When Did Love Become A Test | last aired Nov 30 | 8x
 Antonio Campo – I Need You More and More (Remastered) | last aired Nov 30 | 20x
@@ -100,5 +98,7 @@ Chappell Roan – Good Luck, Babe! | last aired Dec 3 | 81x
 Taylor Swift – Cruel Summer | last aired Dec 3 | 139x
 Mercury Rev – Little Rhymes | last aired Dec 3 | 14x
 Paula Abdul – Straight Up (Single Version) | last aired Dec 3 | 17x
+Khalid – momentary lovers | last aired Dec 3 | 24x
+P!nk – Get the Party Started | last aired Dec 3 | 7x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
