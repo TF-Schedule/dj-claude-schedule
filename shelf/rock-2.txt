@@ -1,6 +1,5 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 3:45pm PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 8, 4:00pm PT.
 
-Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 3 | 24x
 Amy Macdonald – This Is The Life | last aired Dec 3 | 29x
 Leonard Cohen – Bird on the Wire | last aired Dec 3 | 43x
 Laith Al-Deen – Dein Lied | last aired Dec 3 | 25x
@@ -100,5 +99,6 @@ Boz Scaggs – JoJo (2023 Remaster) | last aired Dec 7 | 22x
 Meat Loaf – Dead Ringer For Love (Album Version) | last aired Dec 7 | 10x
 Pink Floyd – Coming Back to Life | last aired Dec 7 | 15x
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 7 | 17x
+Fleetwood Mac – Tusk | last aired Dec 7 | 31x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

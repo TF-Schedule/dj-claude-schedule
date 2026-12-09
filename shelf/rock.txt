@@ -1,4 +1,4 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 3:45pm PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 4:00pm PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -48,7 +48,6 @@ Halestorm – Do Not Disturb | last aired Nov 26 | 7x
 Styx – Mr. Roboto | last aired Nov 27 | 24x
 VAST – Thrown Away | last aired Nov 27 | 9x
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Nov 27 | 9x
-Bonnie Tyler – Total Eclipse of the Heart | last aired Nov 27 | 13x
 Smash Mouth – All Star (Album Version) | last aired Nov 27 | 9x
 Steve Miller Band – The Joker | last aired Nov 27 | 14x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Nov 28 | 9x
@@ -100,5 +99,6 @@ Mark Hollis – The Colour Of Spring | last aired Dec 3 | 34x
 Pink Floyd – Have a Cigar | last aired Dec 3 | 22x
 The Sundays – Folk Song | last aired Dec 3 | 32x
 Freddie Mercury – Love Kills | last aired Dec 3 | 13x
+Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 3 | 24x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
