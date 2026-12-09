@@ -1,4 +1,4 @@
-Rock – 270 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 5:30pm PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 8, 5:45pm PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -31,7 +31,6 @@ Blue Murder – Still Of The Night (Live In Tokyo, Japan / 1993) | last aired No
 Lou Reed – Perfect Day | last aired Nov 21 | 4x
 Rio Reiser – Für immer und dich (Album Version) | last aired Nov 21 | 3x
 Guns N' Roses – Civil War | last aired Nov 21 | 1x
-Iggy Pop – Mass Production | last aired Nov 22 | 23x
 Queen – The Fairy Feller's Master-Stroke (2026 Mix) | last aired Nov 22 | 12x
 The Cramps – Goo Goo Muck | last aired Nov 22 | 2x
 Herbert Grönemeyer – Mensch | last aired Nov 23 | 6x
@@ -49,7 +48,6 @@ Smash Mouth – All Star (Album Version) | last aired Nov 27 | 9x
 Steve Miller Band – The Joker | last aired Nov 27 | 14x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Nov 28 | 9x
 Shakespears Sister – Stay | last aired Nov 28 | 9x
-The Good, The Bad & The Queen – History Song | last aired Nov 28 | 9x
 Mike Oldfield – Moonlight Shadow | last aired Nov 29 | 11x
 Caifanes – Afuera | last aired Nov 29 | 17x
 Supertramp – Even In The Quietest Moments | last aired Nov 29 | 28x
@@ -100,5 +98,7 @@ Amy Macdonald – This Is The Life | last aired Dec 3 | 29x
 Leonard Cohen – Bird on the Wire | last aired Dec 3 | 43x
 Laith Al-Deen – Dein Lied | last aired Dec 3 | 25x
 Gerry Rafferty – Right Down the Line | last aired Dec 3 | 26x
+Lindsey Buckingham – Trouble | last aired Dec 3 | 25x
+Fito Páez – El amor después del amor | last aired Dec 3 | 32x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
