@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 801-900). Updated Dec 10, 7:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 801-900). Updated Dec 10, 7:30am PT.
 
-Vinicius Cantuaria – Lua e Estrela | last aired Dec 4 | Latin / Brasil
 Kris Kristofferson – Me and Bobby McGee | last aired Dec 4 | Country / Americana
 Randy Travis – Forever and Ever, Amen | last aired Dec 4 | Country / Americana
 Julien Baker – Hardline | last aired Dec 4 | Alternative / Indie
@@ -19,7 +18,6 @@ Depeche Mode – Enjoy the Silence | last aired Dec 4 | Pop
 The Magnetic Fields – Born on a Train | last aired Dec 4 | Alternative / Indie
 The Tragically Hip – Long Time Running | last aired Dec 4 | Rock
 Alabama 3 – Woke Up This Morning | last aired Dec 4 | Blues
-The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 4 | Rock
 The Head And The Heart – Down in the Valley | last aired Dec 4 | Folk / Singer-Songwriter
 Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 4 | Folk / Singer-Songwriter
 Sea Power – Polyhedrons | last aired Dec 4 | Soundtrack / Score
@@ -100,5 +98,7 @@ Laibach – The Whistleblowers | last aired Dec 4 | Rock
 Takako Mamiya – Nagisade Dance | last aired Dec 4 | Pop
 The Hu – Yuve Yuve Yu | last aired Dec 4 | Metal
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 4 | Folk / Singer-Songwriter
+The Cranberries – Dreams | last aired Dec 4 | Alternative / Indie
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 4 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

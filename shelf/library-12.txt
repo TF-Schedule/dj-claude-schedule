@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 10, 7:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 10, 7:30am PT.
 
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 6 | Country / Americana
-Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 6 | Soul / R&B
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 6 | Jazz
 Baby Face Willette – At Last | last aired Dec 6 | Jazz
 Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 6 | Blues
@@ -23,7 +21,6 @@ Pink Floyd – Wish You Were Here | last aired Dec 6 | Rock
 Antonio Carlos Jobim – Wave | last aired Dec 6 | Latin / Brasil
 Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | Rock
 Dolly Parton – I Will Always Love You | last aired Dec 6 | Country / Americana
-Fleetwood Mac – Albatross | last aired Dec 6 | Blues
 Talking Heads – Psycho Killer | last aired Dec 6 | Alternative / Indie
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 6 | Pop
 U2 – One (Remastered 2011) | last aired Dec 6 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 6 | Reggae / Dub
 Bon Jovi – You Give Love A Bad Name | last aired Dec 6 | Rock
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 6 | Rock
 Steely Dan – Peg | last aired Dec 6 | Jazz
+Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 6 | Soul / R&B
+Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 6 | Rock
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 6 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
