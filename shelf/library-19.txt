@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 12:16am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 12:30am PT.
 
-Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 9 | Soul / R&B
-Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 9 | Disco / Dance
 Prince – Kiss (LP Version) | last aired Dec 9 | Soul / R&B
 Tom Misch – Disco Yes | last aired Dec 9 | Disco / Dance
 Chic – Good Times (2018 Remaster) | last aired Dec 9 | Disco / Dance
@@ -78,7 +76,6 @@ TOOL – Lateralus | last aired Dec 9 | Metal
 Dream Theater – Scene Seven: I. The Dance of Eternity | last aired Dec 9 | Metal
 Iron Maiden – Still Life (2015 Remaster) | last aired Dec 9 | Metal
 King Crimson – The Sheltering Sky | last aired Dec 9 | Rock
-Massive Attack – Teardrop | last aired Dec 9 | Trip-Hop
 Massive Attack – Angel | last aired Dec 9 | Trip-Hop
 Portishead – Glory Box (Album Version) | last aired Dec 9 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 9 | Jazz
@@ -100,5 +97,8 @@ Tame Impala – The Less I Know The Better | last aired Dec 9 | Disco / Dance
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 9 | Alternative / Indie
 MGMT – Time to Pretend (Album Version) | last aired Dec 9 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 9 | Alternative / Indie
+R.E.M. – Orange Crush (Remastered) | last aired Dec 9 | Alternative / Indie
+Al Green – Let's Stay Together | last aired Dec 9 | Soul / R&B
+Etta James – I'd Rather Go Blind | last aired Dec 9 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
