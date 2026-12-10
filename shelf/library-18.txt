@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 9, 11:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 12:00am PT.
 
-Gonzales – Gogol | last aired Dec 8 | Classical / Neo-Classical
 Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 8 | Classical / Neo-Classical
 Rozen – Voice of NO Return | last aired Dec 8 | Soundtrack / Score
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 8 | Pop
@@ -79,7 +78,6 @@ Ludovico Einaudi – Nuvole Bianche | last aired Dec 9 | Classical / Neo-Classic
 Chris Snelling – Le onde | last aired Dec 9 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 9 | Classical / Neo-Classical
 Goldmund – Threnody | last aired Dec 9 | Classical / Neo-Classical
-Nils Frahm – Says | last aired Dec 9 | Classical / Neo-Classical
 Joni Mitchell – River | last aired Dec 9 | Christmas / Holiday
 Fleet Foxes – Helplessness Blues | last aired Dec 9 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 9 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Nina Simone – Wild Is The Wind | last aired Dec 9 | Jazz
 Sade – Kiss of Life (Remastered Version) | last aired Dec 9 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 9 | Jazz
 Steely Dan – Home At Last | last aired Dec 9 | Jazz
+Miles Davis – Flamenco Sketches | last aired Dec 9 | Jazz
+Earth, Wind & Fire – September | last aired Dec 9 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
