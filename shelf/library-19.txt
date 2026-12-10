@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 12:00pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 12:15pm PT.
 
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 9 | Soul / R&B
-Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 9 | Soul / R&B
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 9 | Jazz
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 9 | Soul / R&B
@@ -27,7 +25,6 @@ Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 9 | Jazz
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 9 | Soul / R&B
 Anita Baker – Sweet Love | last aired Dec 9 | Jazz
 Khruangbin – Time (You and I) | last aired Dec 9 | Soul / R&B
-Ali Farka Touré – Soukora | last aired Dec 9 | Blues
 Tinariwen – Sastanàqqàm | last aired Dec 9 | Blues
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 9 | Latin / Brasil
 Buena Vista Social Club – Chan Chan | last aired Dec 9 | World / Global
@@ -100,5 +97,8 @@ Eva Cassidy – At Last (Acoustic) | last aired Dec 10 | Folk / Singer-Songwrite
 José González – Heartbeats | last aired Dec 10 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 10 | Folk / Singer-Songwriter
 Cat Power – The Greatest | last aired Dec 10 | Folk / Singer-Songwriter
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
+Mumford & Sons – Awake My Soul | last aired Dec 10 | Folk / Singer-Songwriter
+Hozier – From Eden | last aired Dec 10 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
