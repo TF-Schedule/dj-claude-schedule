@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 9:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 10:00am PT.
 
-Massive Attack – Protection | last aired Dec 9 | Trip-Hop
-Lisa Gerrard – Until We Meet Again | last aired Dec 9 | Classical / Neo-Classical
 Portishead – Wandering Star | last aired Dec 9 | Trip-Hop
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 9 | Electronic
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 9 | Electronic
@@ -61,7 +59,6 @@ Beach House – Bluebird | last aired Dec 9 | Alternative / Indie
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 9 | Alternative / Indie
 Phoebe Bridgers – Smoke Signals | last aired Dec 9 | Folk / Singer-Songwriter
 Beatrice Rana – Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired Dec 9 | Classical / Neo-Classical
-Bebel Gilberto – Samba Da Benção | last aired Dec 9 | Latin / Brasil
 Rodrigo y Gabriela – Libertango | last aired Dec 9 | Latin / Brasil
 Gotan Project – Queremos paz | last aired Dec 9 | Latin / Brasil
 Santana – Samba Pa Ti | last aired Dec 9 | Latin / Brasil
@@ -77,7 +74,6 @@ David Bowie – Starman (2012 Remaster) | last aired Dec 9 | Rock
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
 Eagles – Take It Easy | last aired Dec 9 | Country / Americana
 Neil Young – Heart of Gold | last aired Dec 9 | Country / Americana
-Neil Young – Harvest Moon (Album Version) | last aired Dec 9 | Country / Americana
 Emmylou Harris – Mister Sandman | last aired Dec 9 | Country / Americana
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
@@ -100,5 +96,9 @@ Thievery Corporation – Omid | last aired Dec 9 | Trip-Hop
 Moloko – Being Is Bewildering | last aired Dec 9 | Trip-Hop
 Warpaint – Keep It Healthy | last aired Dec 9 | Alternative / Indie
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 9 | Alternative / Indie
+Lisa Gerrard – Sanvean - I Am Your Shadow | last aired Dec 9 | Classical / Neo-Classical
+The Strokes – Last Nite | last aired Dec 9 | Rock
+The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 9 | Alternative / Indie
+The War On Drugs – Under The Pressure | last aired Dec 9 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
