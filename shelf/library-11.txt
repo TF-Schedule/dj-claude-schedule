@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 10, 10:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 10, 10:30am PT.
 
-Aerosmith – Dream On | last aired Dec 5 | Rock
 Djivan Gasparyan – They Took My Love Away | last aired Dec 5 | World / Global
 Burial – Ghost Hardware | last aired Dec 5 | Electronic
 10,000 Maniacs – Like the Weather | last aired Dec 5 | Rock
@@ -100,5 +99,6 @@ Billy Joel – The River of Dreams (Album Version) | last aired Dec 6 | Soul / R
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 6 | Folk / Singer-Songwriter
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Dec 6 | Jazz
 Ben E. King – Stand By Me | last aired Dec 6 | Soul / R&B
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 6 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
