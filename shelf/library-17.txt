@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1601-1700). Updated Dec 10, 1:00pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1601-1700). Updated Dec 10, 1:15pm PT.
 
-Deftones – Cherry Waves | last aired Dec 8 | Metal
-Fraunhofer Diffraction – Kvrt in Space | last aired Dec 8 | Electronic
-Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 8 | Folk / Singer-Songwriter
 Soundgarden – Fell On Black Days (Album Version) | last aired Dec 8 | Alternative / Indie
 Junkie XL – Brothers In Arms | last aired Dec 8 | Soundtrack / Score
 The Orb – Blue Room (Live) | last aired Dec 8 | Electronic
@@ -100,5 +97,8 @@ Bon Iver – Skinny Love | last aired Dec 9 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 9 | Folk / Singer-Songwriter
 Stevie Wonder – Isn't She Lovely | last aired Dec 9 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 9 | Jazz
+The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 9 | Folk / Singer-Songwriter
+Lianne La Havas – Sour Flower | last aired Dec 9 | Soul / R&B
+Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
