@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 1:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 1:15am PT.
 
-The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 8 | Pop
-Susumu Yokota – Saku | last aired Dec 8 | Electronic
-Groove Armada – My Friend (Album Version) | last aired Dec 8 | Electronic
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 8 | Classical / Neo-Classical
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 8 | Classical / Neo-Classical
 The Civil Wars – The One That Got Away | last aired Dec 8 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 9 | Disco /
 Prince – Kiss (LP Version) | last aired Dec 9 | Soul / R&B
 Tom Misch – Disco Yes | last aired Dec 9 | Disco / Dance
 Chic – Good Times (2018 Remaster) | last aired Dec 9 | Disco / Dance
+Stevie Wonder – Sir Duke | last aired Dec 9 | Soul / R&B
+Earth, Wind & Fire – Shining Star | last aired Dec 9 | Soul / R&B
+The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 9 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
