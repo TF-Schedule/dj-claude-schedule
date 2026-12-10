@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1601-1700). Updated Dec 10, 10:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1601-1700). Updated Dec 10, 10:45am PT.
 
-Breakbot – Baby I'm Yours | last aired Dec 8 | Disco / Dance
 Shaboozey – A Bar Song (Tipsy) | last aired Dec 8 | Country / Americana
 Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 8 | Soundtrack / Score
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 8 | Pop
@@ -16,7 +15,7 @@ Junkie XL – Brothers In Arms | last aired Dec 8 | Soundtrack / Score
 The Orb – Blue Room (Live) | last aired Dec 8 | Electronic
 Blank & Jones – Get Down (Rediscovered) | last aired Dec 8 | Electronic
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 8 | Rock
-Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 8 | Pop
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 8 | Disco / Dance
 LeAnn Rimes – Blue | last aired Dec 8 | Country / Americana
 The Rolling Stones – Sweet Sounds Of Heaven | last aired Dec 8 | Rock
 Aretha Franklin – Wholy Holy | last aired Dec 8 | Soul / R&B
@@ -48,7 +47,7 @@ Groove Armada – My Friend (Album Version) | last aired Dec 8 | Electronic
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 8 | Classical / Neo-Classical
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 8 | Classical / Neo-Classical
 The Civil Wars – The One That Got Away | last aired Dec 8 | Folk / Singer-Songwriter
-Prince Fatty – The Beat Goes On | last aired Dec 8 | Pop
+Prince Fatty – The Beat Goes On | last aired Dec 8 | Reggae / Dub
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 8 | Soundtrack / Score
 Apo Hiking Society – When I Met You | last aired Dec 8 | Pop
 Mireille Mathieu – Together We're Strong | last aired Dec 8 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Portishead – Wandering Star | last aired Dec 9 | Trip-Hop
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 9 | Electronic
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 9 | Electronic
 Grouper – Alien Observer | last aired Dec 9 | Folk / Singer-Songwriter
+Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 9 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

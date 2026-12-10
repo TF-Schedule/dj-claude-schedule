@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 10:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 10:45am PT.
 
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 9 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 9 | Alternative / Indie
 Etta James – I'd Rather Go Blind | last aired Dec 9 | Blues
 Aretha Franklin – I Say a Little Prayer | last aired Dec 9 | Soul / R&B
@@ -90,7 +89,6 @@ Portishead – Glory Box (Album Version) | last aired Dec 10 | Trip-Hop
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 10 | Jazz
 Joni Mitchell – River | last aired Dec 10 | Christmas / Holiday
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 10 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 10 | Folk / Singer-Songwriter
 Claude Debussy – Clair de Lune: I | last aired Dec 10 | Classical / Neo-Classical
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 10 | Classical / Neo-Classical
 Joni Mitchell – A Case of You | last aired Dec 10 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Nick Drake – Northern Sky | last aired Dec 10 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 10 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 10 | Blues
 Ludovico Einaudi – Primavera | last aired Dec 10 | Classical / Neo-Classical
+Iron & Wine – Naked as We Came | last aired Dec 10 | Folk / Singer-Songwriter
+Fleet Foxes – White Winter Hymnal | last aired Dec 10 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
