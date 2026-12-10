@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 10, 12:15pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 10, 12:30pm PT.
 
-Lionel Richie – You Are | last aired Dec 7 | Soul / R&B
 Billy Joel – Honesty (Album Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Leonard Cohen – Hallelujah | last aired Dec 7 | Folk / Singer-Songwriter
 Coldplay – Talk | last aired Dec 7 | Alternative / Indie
@@ -100,5 +99,6 @@ Cocteau Twins – Ivo | last aired Dec 8 | Alternative / Indie
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 8 | Country / Americana
 Thievery Corporation – Le Coeur | last aired Dec 8 | Latin / Brasil
 Lana Del Rey – Young And Beautiful | last aired Dec 8 | Pop
+Radiohead – Paranoid Android | last aired Dec 8 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
