@@ -1,4 +1,4 @@
-Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 9, 9:30pm PT.
+Jazz – 137 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 9, 9:39pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -57,7 +57,6 @@ Steely Dan – Time Out Of Mind | last aired Dec 5 | 37x
 Michael Jackson – Jam | last aired Dec 5 | 8x
 Zaz – Sous le ciel de Paris | last aired Dec 5 | 7x
 Anita Baker – Sweet Love | last aired Dec 5 | 129x
-Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 5 | 107x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 5 | 86x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 6 | 111x
 Floating Points – LesAlpx | last aired Dec 6 | 54x
@@ -100,5 +99,6 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 8 | 19x
 Hailu Mergia – Tezeta | last aired Dec 8 | 69x
 Burna Boy – Last Last | last aired Dec 8 | 51x
 Melody Gardot – If You Love Me | last aired Dec 8 | 10x
+Melody Gardot – La chanson des vieux amants | last aired Dec 8 | 16x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

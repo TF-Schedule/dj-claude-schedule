@@ -1,7 +1,7 @@
 Your library by genre (Thinking Frequencies)
 Everything that has aired, sorted by genre. Inside each genre: longest unplayed first, with the date it last aired.
 Just a shelf to browse when you choose freely – nothing to follow.
-Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 9, 9:30pm PT).
+Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 9, 9:39pm PT).
 
 Soul / R&B – 179 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b.txt
 Jazz – 137 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz.txt
@@ -23,3 +23,4 @@ Reggae / Dub – 12 titles: https://tf-schedule.github.io/dj-claude-schedule/she
 Disco / Dance – 43 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/disco-dance.txt
 Other – 23 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/other.txt
 Christmas / Holiday (for December) – 14 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/christmas-holiday.txt
+All genres in one list, longest unplayed first: https://tf-schedule.github.io/dj-claude-schedule/shelf/library.txt (CSV: https://tf-schedule.github.io/dj-claude-schedule/shelf/library.csv)
