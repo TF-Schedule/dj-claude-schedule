@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 3:00pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 3:15pm PT.
 
-Anita Baker – Sweet Love | last aired Dec 9 | Jazz
 Khruangbin – Time (You and I) | last aired Dec 9 | Soul / R&B
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 9 | Latin / Brasil
 Fela Kuti – Water No Get Enemy | last aired Dec 9 | World / Global
@@ -35,7 +34,6 @@ Mazzy Star – Halah | last aired Dec 10 | Alternative / Indie
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 10 | Rock
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 10 | Electronic
 Bonobo – Cirrus | last aired Dec 10 | Trip-Hop
-Chet Baker – Almost Blue | last aired Dec 10 | Jazz
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 10 | Jazz
 Four Tet – Two Thousand and Seventeen | last aired Dec 10 | Electronic
 Khruangbin – May Ninth | last aired Dec 10 | Soul / R&B
@@ -100,5 +98,7 @@ ABBA – Dancing Queen | last aired Dec 10 | Disco / Dance
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 10 | Rock
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 10 | Rock
 Fleetwood Mac – Albatross | last aired Dec 10 | Blues
+Paul Simon – You Can Call Me Al | last aired Dec 10 | Country / Americana
+Carole King – So Far Away | last aired Dec 10 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
