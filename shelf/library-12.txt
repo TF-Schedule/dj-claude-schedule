@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 10, 7:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 10, 8:00am PT.
 
-Baby Face Willette – At Last | last aired Dec 6 | Jazz
-Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 6 | Blues
 Nat King Cole – L-O-V-E | last aired Dec 6 | Pop
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 6 | Soul / R&B
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 6 | Jazz
@@ -43,7 +41,6 @@ Charles Lloyd – You Are So Beautiful | last aired Dec 6 | Jazz
 Bryan Ferry – Reason or Rhyme | last aired Dec 6 | Pop
 Perpetuum Jazzile – Africa | last aired Dec 6 | Pop
 Sheryl Crow – All I Wanna Do | last aired Dec 6 | Rock
-The Beach Boys – God Only Knows (Stereo) | last aired Dec 6 | Pop
 CHVRCHES – Clearest Blue | last aired Dec 6 | Electronic
 Swan Dive – Circle | last aired Dec 6 | World / Global
 Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 6 | Blues
@@ -100,5 +97,8 @@ Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 6 | Soul / R&B
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 6 | Rock
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 6 | Pop
 Cage The Elephant – What I'm Becoming | last aired Dec 6 | Alternative / Indie
+Electric Light Orchestra – Evil Woman | last aired Dec 6 | Rock
+Tears For Fears – Mad World | last aired Dec 6 | Pop
+Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 6 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
