@@ -1,4 +1,4 @@
-Jazz – 138 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 10, 8:00am PT.
+Jazz – 138 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 10, 8:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -49,7 +49,6 @@ Steely Dan – Kid Charlemagne | last aired Dec 5 | 28x
 Squirrel Nut Zippers – Hell | last aired Dec 5 | 2x
 GoGo Penguin – Raven | last aired Dec 5 | 91x
 Glenn Miller & His Orchestra – At Last | last aired Dec 5 | 10x
-The Dave Brubeck Quartet – Take Five | last aired Dec 5 | 61x
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 5 | 21x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 5 | 40x
 Steely Dan – Time Out Of Mind | last aired Dec 5 | 37x
@@ -100,5 +99,6 @@ Melody Gardot – If I Tell You I Love You | last aired Dec 8 | 13x
 Bobby McFerrin – Common Threads | last aired Dec 8 | 26x
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 8 | 11x
 Erykah Badu – On & On | last aired Dec 8 | 129x
+Lianne La Havas – Unstoppable | last aired Dec 9 | 93x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

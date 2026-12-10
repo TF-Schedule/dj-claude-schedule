@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 8:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 8:15am PT.
 
-King Crimson – The Sheltering Sky | last aired Dec 9 | Rock
 Massive Attack – Angel | last aired Dec 9 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 9 | Jazz
 Nightmares On Wax – Les Nuits | last aired Dec 9 | Trip-Hop
@@ -31,13 +30,11 @@ Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 9 | Sou
 Chet Baker – My Funny Valentine | last aired Dec 9 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 9 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | Jazz
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 9 | Latin / Brasil
 Duke Ellington – In A Sentimental Mood | last aired Dec 9 | Jazz
 John Coltrane – Lush Life | last aired Dec 9 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 9 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 9 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 9 | Jazz
-Chet Baker – You Don't Know What Love Is | last aired Dec 9 | Jazz
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 9 | Soul / R&B
 Portishead – Sour Times | last aired Dec 9 | Trip-Hop
 TV Girl – Lovers Rock | last aired Dec 9 | Alternative / Indie
@@ -100,5 +97,8 @@ Nation of Language – Weak In Your Light | last aired Dec 10 | Pop
 Banners – Shine A Light | last aired Dec 10 | Alternative / Indie
 Yussef Kamaal – Strings of Light | last aired Dec 10 | Jazz
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 10 | Electronic
+Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 10 | Electronic
+Mazzy Star – Halah | last aired Dec 10 | Alternative / Indie
+Djivan Gasparyan – Fallen Star | last aired Dec 10 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
