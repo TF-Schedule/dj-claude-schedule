@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 6:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 6:15am PT.
 
-Joe Hisaishi – a Wish to the Moon | last aired Dec 9 | Jazz
-Henry Mancini – Moon River (Remastered) | last aired Dec 9 | Soundtrack / Score
-Hans Zimmer – S.T.A.Y. | last aired Dec 9 | Soundtrack / Score
 David Bowie – Space Oddity | last aired Dec 9 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 9 | Rock
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
@@ -54,7 +51,6 @@ Donny Hathaway – A Song for You | last aired Dec 9 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 9 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 9 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 9 | Soul / R&B
-Stevie Wonder – Superstition (Album Version) | last aired Dec 9 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 9 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 9 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 9 | Jazz
@@ -100,5 +96,9 @@ Tinariwen – Sastanàqqàm | last aired Dec 9 | Blues
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 9 | Latin / Brasil
 Cesária Evora – Sodade | last aired Dec 9 | World / Global
 Buena Vista Social Club – Chan Chan | last aired Dec 9 | World / Global
+Fela Kuti – Water No Get Enemy | last aired Dec 9 | World / Global
+Hania Rani – Glass | last aired Dec 9 | Classical / Neo-Classical
+Hania Rani – Eden | last aired Dec 9 | Classical / Neo-Classical
+Max Richter – On the Nature of Daylight | last aired Dec 9 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
