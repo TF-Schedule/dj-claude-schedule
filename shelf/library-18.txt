@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 6:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 6:45am PT.
 
-Nine Inch Nails – Hurt | last aired Dec 8 | Rock
-Maxwell – Whenever Wherever Whatever (Remastered 2021) (Album Version) | last aired Dec 8 | Soul / R&B
-Anita Baker – Angel (LP Version) | last aired Dec 8 | Soul / R&B
 Jill Scott – Golden | last aired Dec 8 | Soul / R&B
 Erykah Badu – On & On | last aired Dec 8 | Jazz
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 8 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Hans Zimmer – S.T.A.Y. | last aired Dec 9 | Soundtrack / Score
 David Bowie – Space Oddity | last aired Dec 9 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 9 | Rock
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
+Carole King – So Far Away | last aired Dec 9 | Folk / Singer-Songwriter
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 9 | Rock
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 9 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

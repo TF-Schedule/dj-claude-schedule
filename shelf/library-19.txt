@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 6:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 6:45am PT.
 
-Carole King – So Far Away | last aired Dec 9 | Folk / Singer-Songwriter
-Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 9 | Rock
-James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 9 | Folk / Singer-Songwriter
 Eagles – Take It Easy | last aired Dec 9 | Country / Americana
 Neil Young – Heart of Gold | last aired Dec 9 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 9 | Country / Americana
@@ -85,7 +82,6 @@ Janet Jackson – Any Time, Any Place | last aired Dec 9 | Soul / R&B
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 9 | Jazz
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 9 | Jazz
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 9 | Soul / R&B
-Stevie Wonder – Golden Lady | last aired Dec 9 | Soul / R&B
 Anita Baker – Sweet Love | last aired Dec 9 | Jazz
 Khruangbin – Time (You and I) | last aired Dec 9 | Soul / R&B
 Ali Farka Touré – Soukora | last aired Dec 9 | Blues
@@ -100,5 +96,9 @@ Max Richter – On the Nature of Daylight | last aired Dec 9 | Classical / Neo-C
 Arvo Pärt – Spiegel im spiegel | last aired Dec 9 | Classical / Neo-Classical
 Nils Frahm – Familiar | last aired Dec 9 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 9 | Electronic
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 9 | Classical / Neo-Classical
+Ólafur Arnalds – saman | last aired Dec 9 | Classical / Neo-Classical
+Ólafur Arnalds – Near Light | last aired Dec 9 | Classical / Neo-Classical
+Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 9 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
