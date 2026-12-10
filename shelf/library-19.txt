@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 8:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 8:45am PT.
 
-Nightmares On Wax – Les Nuits | last aired Dec 9 | Trip-Hop
 Smoke City – Underwater Love | last aired Dec 9 | Trip-Hop
 Thievery Corporation – Omid | last aired Dec 9 | Trip-Hop
 Moloko – Being Is Bewildering | last aired Dec 9 | Trip-Hop
@@ -30,7 +29,6 @@ Ella Fitzgerald – Summertime | last aired Dec 9 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 9 | Jazz
 John Coltrane – Lush Life | last aired Dec 9 | Jazz
-Diana Krall – How Deep Is The Ocean | last aired Dec 9 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 9 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 9 | Jazz
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 9 | Soul / R&B
@@ -100,5 +98,7 @@ Mazzy Star – Halah | last aired Dec 10 | Alternative / Indie
 Djivan Gasparyan – Fallen Star | last aired Dec 10 | World / Global
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 10 | Rock
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 10 | Electronic
+Bonobo – Cirrus | last aired Dec 10 | Trip-Hop
+Chet Baker – Almost Blue | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
