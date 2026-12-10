@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 11:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 11:30am PT.
 
-Sigur Rós – Sé Lest | last aired Dec 9 | Rock
 Goldmund – Threnody | last aired Dec 9 | Classical / Neo-Classical
 Fleet Foxes – Helplessness Blues | last aired Dec 9 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 9 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Radiohead – Weird Fishes / Arpeggi | last aired Dec 9 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 9 | Alternative / Indie
 Etta James – I'd Rather Go Blind | last aired Dec 9 | Blues
 Aretha Franklin – I Say a Little Prayer | last aired Dec 9 | Soul / R&B
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 9 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
