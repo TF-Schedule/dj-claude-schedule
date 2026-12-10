@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1501-1600). Updated Dec 10, 1:15pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1501-1600). Updated Dec 10, 1:30pm PT.
 
-Lana Del Rey – Heroin | last aired Dec 8 | Pop
-The National – About Today (2021 Remaster) | last aired Dec 8 | Alternative / Indie
 Stevie Wonder – Summer Soft | last aired Dec 8 | Soul / R&B
 Carlos Gardel – Por una Cabeza | last aired Dec 8 | Latin / Brasil
 Kate Bush – Coffee Homeground | last aired Dec 8 | Alternative / Indie
@@ -51,7 +49,6 @@ Tame Impala – Is It True | last aired Dec 8 | Soul / R&B
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 8 | Soul / R&B
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 8 | Alternative / Indie
 Katy Perry – Roar | last aired Dec 8 | Pop
-Michael Jackson – Rock with You (Single Version) | last aired Dec 8 | Disco / Dance
 Prince – Nothing Compares 2 U | last aired Dec 8 | Soul / R&B
 Harry Styles – Watermelon Sugar | last aired Dec 8 | Pop
 Beyoncé – TEXAS HOLD 'EM | last aired Dec 8 | Country / Americana
@@ -100,5 +97,8 @@ The Crystal Method – Busy Child | last aired Dec 8 | Electronic
 Deftones – Cherry Waves | last aired Dec 8 | Metal
 Fraunhofer Diffraction – Kvrt in Space | last aired Dec 8 | Electronic
 Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 8 | Folk / Singer-Songwriter
+Soundgarden – Fell On Black Days (Album Version) | last aired Dec 8 | Alternative / Indie
+Junkie XL – Brothers In Arms | last aired Dec 8 | Soundtrack / Score
+The Orb – Blue Room (Live) | last aired Dec 8 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
