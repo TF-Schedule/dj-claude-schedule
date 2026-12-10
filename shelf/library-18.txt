@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 12:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 1:00pm PT.
 
-Lianne La Havas – Unstoppable | last aired Dec 9 | Jazz
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 9 | Folk / Singer-Songwriter
 Lianne La Havas – Sour Flower | last aired Dec 9 | Soul / R&B
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
@@ -15,7 +14,6 @@ The Doobie Brothers – What a Fool Believes | last aired Dec 9 | Rock
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 9 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 9 | Disco / Dance
 Prince – Kiss (LP Version) | last aired Dec 9 | Soul / R&B
-Chic – Good Times (2018 Remaster) | last aired Dec 9 | Disco / Dance
 Stevie Wonder – Sir Duke | last aired Dec 9 | Soul / R&B
 Earth, Wind & Fire – Shining Star | last aired Dec 9 | Soul / R&B
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 9 | Rock
@@ -100,5 +98,7 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 9 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 9 | Soul / R&B
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 9 | Jazz
+Sade – No Ordinary Love (Remastered Version) | last aired Dec 9 | Soul / R&B
+Portishead – Sour Times | last aired Dec 9 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
