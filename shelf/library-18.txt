@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 11:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 12:00pm PT.
 
-Goldmund – Threnody | last aired Dec 9 | Classical / Neo-Classical
-Fleet Foxes – Helplessness Blues | last aired Dec 9 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 9 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 9 | Folk / Singer-Songwriter
 Stevie Wonder – Isn't She Lovely | last aired Dec 9 | Soul / R&B
@@ -100,5 +98,7 @@ Etta James – I'd Rather Go Blind | last aired Dec 9 | Blues
 Aretha Franklin – I Say a Little Prayer | last aired Dec 9 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 9 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 9 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 9 | Soul / R&B
+Lauryn Hill – Ex-Factor | last aired Dec 9 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

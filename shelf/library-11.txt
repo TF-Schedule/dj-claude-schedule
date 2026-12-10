@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 10, 11:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 10, 12:00pm PT.
 
-Burial – Ghost Hardware | last aired Dec 5 | Electronic
 10,000 Maniacs – Like the Weather | last aired Dec 5 | Rock
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 5 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 5 | Disco / Dance
@@ -70,7 +69,7 @@ Fleetwood Mac – That's All for Everyone | last aired Dec 6 | Rock
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 6 | Jazz
 Hozier – Angel Of Small Death & The Codeine Scene | last aired Dec 6 | Soul / R&B
 Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 6 | Electronic
-Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 6 | Rock
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 6 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 6 | Electronic
 Aphex Twin – Flim | last aired Dec 6 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 6 | Electronic
@@ -87,7 +86,7 @@ Bruce Springsteen – Born to Run | last aired Dec 6 | Country / Americana
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 6 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 6 | Country / Americana
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 6 | Soul / R&B
-Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 6 | Jazz
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 6 | Pop
 Baby Face Willette – At Last | last aired Dec 6 | Jazz
 Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 6 | Blues
 Nat King Cole – L-O-V-E | last aired Dec 6 | Pop
@@ -100,5 +99,6 @@ Ben E. King – Stand By Me | last aired Dec 6 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 6 | Soul / R&B
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 6 | Rock
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 6 | Reggae / Dub
+Brijean – Counting Sheep | last aired Dec 6 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
