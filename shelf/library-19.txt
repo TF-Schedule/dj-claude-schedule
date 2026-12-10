@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 1:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 1:45am PT.
 
-Angus & Julia Stone – You're The One That I Want | last aired Dec 9 | Folk / Singer-Songwriter
 Cat Power – The Greatest | last aired Dec 9 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 9 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 9 | Folk / Singer-Songwriter
@@ -24,7 +23,6 @@ Wild Nothing – Chinatown | last aired Dec 9 | Alternative / Indie
 Big Thief – Mary | last aired Dec 9 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 9 | Folk / Singer-Songwriter
 Slowdive – Erik's Song (Album Version) | last aired Dec 9 | Electronic
-Mazzy Star – Halah | last aired Dec 9 | Alternative / Indie
 Beach House – Bluebird | last aired Dec 9 | Alternative / Indie
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 9 | Alternative / Indie
 Phoebe Bridgers – Smoke Signals | last aired Dec 9 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Lauryn Hill – Ex-Factor | last aired Dec 9 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 9 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 9 | Soul / R&B
 Stevie Wonder – Superstition (Album Version) | last aired Dec 9 | Soul / R&B
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 9 | Soul / R&B
+Chet Baker – My Funny Valentine | last aired Dec 9 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
