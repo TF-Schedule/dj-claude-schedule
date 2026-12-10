@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 10, 6:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 10, 7:01am PT.
 
-Hozier – Take Me To Church | last aired Dec 7 | Blues
-Adrianne Lenker – anything | last aired Dec 7 | Folk / Singer-Songwriter
 Al Green – Love and Happiness | last aired Dec 7 | Soul / R&B
 Maccabeats – Candlelight | last aired Dec 7 | Pop
 Six13 – Chanukah (Shake It Off) | last aired Dec 7 | Pop
@@ -100,5 +98,7 @@ Marvin Gaye – Wholy Holy | last aired Dec 8 | Soul / R&B
 Lana Del Rey – Venice Bitch | last aired Dec 8 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 8 | Jazz
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 8 | Jazz
+Hailu Mergia – Tezeta | last aired Dec 8 | Jazz
+Toto – Africa | last aired Dec 8 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

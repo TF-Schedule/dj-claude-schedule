@@ -1,4 +1,4 @@
-Pop – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 10, 6:45am PT.
+Pop – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 10, 7:01am PT.
 
 ABBA – Dancing Queen | last aired Dec 3 | 49x
 Jvke – golden hour | last aired Dec 3 | 19x
@@ -60,7 +60,6 @@ Vangelis – Conquest of Paradise | last aired Dec 7 | 2x
 Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 7 | 19x
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 7 | 15x
 Roxette – See Me | last aired Dec 7 | 3x
-Harry Styles – As It Was | last aired Dec 7 | 72x
 Lady Gaga – Just Dance | last aired Dec 7 | 23x
 Weird Al Yankovic – Everything You Know Is Wrong | last aired Dec 7 | 6x
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 7 | 21x
@@ -100,5 +99,6 @@ Mazzy Star – Fade Into You | last aired Dec 10 | 112x
 Nation of Language – Weak In Your Light | last aired Dec 10 | 37x
 Jack Johnson – Upside Down | last aired Dec 10 | 16x
 Ed Sheeran – Azizam | last aired Dec 10 | 11x
+Bruno Mars – Gorilla | last aired Dec 10 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
