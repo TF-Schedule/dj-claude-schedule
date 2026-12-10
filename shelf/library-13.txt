@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1201-1300). Updated Dec 10, 2:15pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1201-1300). Updated Dec 10, 2:30pm PT.
 
-Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 6 | Classical / Neo-Classical
-David Bowie – Slip Away | last aired Dec 6 | Alternative / Indie
 The Moody Blues – A Simple Game | last aired Dec 6 | Rock
 New Order – True Faith | last aired Dec 6 | Pop
 Angélique Kidjo – Agolo | last aired Dec 6 | World / Global
@@ -100,5 +98,7 @@ Fleetwood Mac – Tusk | last aired Dec 7 | Rock
 Gorillaz – Rock the House | last aired Dec 7 | Alternative / Indie
 Gorillaz – Pac-Man (feat. ScHoolboy Q) | last aired Dec 7 | Hip-Hop / Rap
 Lady Gaga – Just Dance | last aired Dec 7 | Pop
+Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 7 | Rock
+Michael Jackson – You Are Not Alone | last aired Dec 7 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
