@@ -1823,8 +1823,6 @@ Marvin Gaye,What's Going On,2026-12-09 17:32,0,Soul / R&B
 Lauryn Hill,Ex-Factor,2026-12-09 17:36,1,Soul / R&B
 Aretha Franklin,Day Dreaming (Album Version),2026-12-09 17:43,0,Soul / R&B
 Marvin Gaye,Inner City Blues (Make Me Wanna Holler),2026-12-09 17:52,0,Soul / R&B
-Chet Baker,My Funny Valentine,2026-12-09 18:02,1,Jazz
-Ella Fitzgerald,Summertime,2026-12-09 18:04,0,Jazz
 Nat King Cole,(I Love You) For Sentimental Reasons,2026-12-09 18:10,0,Jazz
 Duke Ellington,In A Sentimental Mood,2026-12-09 18:17,0,Jazz
 John Coltrane,Lush Life,2026-12-09 18:28,0,Jazz
@@ -1906,7 +1904,6 @@ Four Tet,Two Thousand and Seventeen,2026-12-10 02:31,1,Electronic
 Khruangbin,May Ninth,2026-12-10 02:35,0,Soul / R&B
 Mulatu Astatqe,Yèkèrmo Sèw (A Man of Experience and Wisdom),2026-12-10 02:39,0,Jazz
 Portishead,Glory Box (Album Version),2026-12-10 02:43,2,Trip-Hop
-Miles Davis,Blue in Green,2026-12-10 02:48,0,Jazz
 Melody Gardot,This Foolish Heart Could Love You,2026-12-10 02:54,1,Jazz
 Joni Mitchell,River,2026-12-10 02:57,1,Christmas / Holiday
 Leonard Cohen,Famous Blue Raincoat,2026-12-10 03:05,0,Folk / Singer-Songwriter
@@ -1963,13 +1960,13 @@ Daft Punk,Something About Us,2026-12-10 06:37,1,Electronic
 Phoenix,Lisztomania,2026-12-10 06:41,0,Alternative / Indie
 Foster The People,Sit Next to Me,2026-12-10 06:45,0,Alternative / Indie
 Harry Styles,As It Was,2026-12-10 06:49,0,Pop
-MGMT,Electric Feel (Album Version),2026-12-10 06:52,0,Rock
+MGMT,Electric Feel (Album Version),2026-12-10 06:52,0,Electronic
 Tame Impala,The Less I Know The Better,2026-12-10 06:56,1,Disco / Dance
 Lord Huron,Life Is Strange,2026-12-10 06:59,0,Folk / Singer-Songwriter
 Colbie Caillat,Try,2026-12-10 07:05,0,Folk / Singer-Songwriter
 Jamiroquai,Cosmic Girl (Remastered 2013),2026-12-10 07:08,0,Jazz
 Daryl Hall & John Oates,I Can't Go For That (No Can Do) (Remastered 2003),2026-12-10 07:12,0,Soul / R&B
-ABBA,Dancing Queen,2026-12-10 07:18,0,Pop
+ABBA,Dancing Queen,2026-12-10 07:18,0,Disco / Dance
 The Beach Boys,Good Vibrations (Stereo/Remastered 2012),2026-12-10 07:22,0,Rock
 Fleetwood Mac,Dreams (2004 Remaster),2026-12-10 07:25,0,Rock
 Fleetwood Mac,Albatross,2026-12-10 07:30,0,Blues
@@ -1990,3 +1987,6 @@ Melody Gardot,Worrisome Heart (Album Version),2026-12-10 08:28,1,Jazz
 Diana Krall,How Deep Is The Ocean,2026-12-10 08:33,2,Jazz
 Norah Jones,Summertime Blue,2026-12-10 08:38,3,Jazz
 Charles Lloyd & The Marvels,You Are So Beautiful,2026-12-10 08:42,0,Jazz
+Chet Baker,My Funny Valentine,2026-12-10 08:48,2,Jazz
+Ella Fitzgerald,Summertime,2026-12-10 08:50,1,Jazz
+Miles Davis,Blue in Green,2026-12-10 08:55,1,Jazz
