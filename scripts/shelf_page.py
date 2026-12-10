@@ -188,6 +188,14 @@ def main():
                 + "\n".join(lines) + f"\n{nxt}\n", encoding="utf-8")
         tindex.append(f"{g}{' (for December)' if g == XMAS else ''} – {len(items)} titles: {BASE}shelf/{slug(g)}.txt")
         index.append(f'<li><a href="shelf/{links[0]}">{e(g)}</a> – {len(items)}{" (for December)" if g == XMAS else ""}</li>')
+    # Ganze Bibliothek in einer Liste, am längsten nicht gelaufen zuerst (seit 10.12., Arrly):
+    # shelf/library.csv (komplett) + shelf/library.txt (Teile à PAGE_SIZE). Ohne Fake/Defekt.
+    try:
+        write_library(by, BASE, stamp)
+        tindex.append(f"All genres in one list, longest unplayed first: {BASE}shelf/library.txt (CSV: {BASE}shelf/library.csv)")
+        index.append('<li><a href="shelf/library.csv">All genres in one list (CSV)</a> · <a href="shelf/library.txt">text</a></li>')
+    except Exception as ex:
+        print("library.csv übersprungen:", ex)
     (OUT / "shelf.html").write_text(
         head("Your library by genre") +
         "<h1>Your library by genre</h1>"
@@ -208,6 +216,44 @@ def main():
     except Exception as ex:                                       # Zähler darf das Regal nie stören
         print("Regal-Zähler übersprungen:", ex)
     print("shelf.html: " + ", ".join(f"{g} {len(by[g])}" for g in order))
+
+
+def write_library(by, BASE, stamp):
+    """Alle Titel aller Fächer, älteste zuerst; Wiederholungen < 24 h seit 1.12. (Neustarts < 15 min zählen nicht)."""
+    last, rep = {}, {}
+    for r in read(DATA / "plays.csv"):
+        k = (r["artist"], r["title"])
+        try:
+            t = datetime.fromisoformat(r["start_utc"].replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if k in last and r["start_utc"] >= "2026-12-01":
+            d = (t - last[k]).total_seconds()
+            if 900 < d < 86400:
+                rep[k] = rep.get(k, 0) + 1
+        last[k] = t
+    rows = [(t, g) for g, items in by.items() for t in items]
+    rows.sort(key=lambda x: (x[0]["last_played_utc"] or "", x[0]["artist"].lower(), x[0]["title"].lower()))
+    with open(OUT / "shelf" / "library.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["Artist", "Title", "Last aired (PT)", "Repeats within 24h since Dec 1", "Genre"])
+        for t, g in rows:
+            lp = t["last_played_utc"]
+            try:
+                lp = datetime.fromisoformat(lp.replace("Z", "+00:00")).astimezone(PT).strftime("%Y-%m-%d %H:%M") if lp else ""
+            except ValueError:
+                pass
+            w.writerow([t["artist"], t["title"], lp, rep.get((t["artist"], t["title"]), 0), g])
+    parts = [rows[i:i + PAGE_SIZE] for i in range(0, len(rows), PAGE_SIZE)]
+    for no, part in enumerate(parts, 1):
+        name = "library.txt" if no == 1 else f"library-{no}.txt"
+        first = (no - 1) * PAGE_SIZE + 1
+        lines = [f"{t['artist']} – {t['title']} | {aired(t['last_played_utc'])} | {g}" for t, g in part]
+        nxt = f"\nNext part: {BASE}shelf/library-{no + 1}.txt" if no < len(parts) else ""
+        (OUT / "shelf" / name).write_text(
+            f"Your whole library in one list – {len(rows)} titles, longest unplayed first "
+            f"(titles {first}-{first + len(part) - 1}). Updated {stamp}.\n\n" + "\n".join(lines) + f"\n{nxt}\n",
+            encoding="utf-8")
 
 
 if __name__ == "__main__":
