@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 7:01am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 7:15am PT.
 
-Amy Winehouse – Rehab | last aired Dec 8 | Soul / R&B
-Alicia Keys – Fallin' (Album Version) | last aired Dec 8 | Soul / R&B
 Thievery Corporation – Lebanese Blonde | last aired Dec 8 | Trip-Hop
 Cesária Evora – Petit pays | last aired Dec 8 | World / Global
 Azam Ali – La Serena | last aired Dec 8 | Folk / Singer-Songwriter
@@ -33,7 +31,6 @@ Bon Iver – Skinny Love | last aired Dec 9 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 9 | Folk / Singer-Songwriter
 Stevie Wonder – Isn't She Lovely | last aired Dec 9 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 9 | Jazz
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 9 | Jazz
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 9 | Folk / Singer-Songwriter
 Lianne La Havas – Sour Flower | last aired Dec 9 | Soul / R&B
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
@@ -100,5 +97,8 @@ James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 9 | Folk / Singe
 Eagles – Take It Easy | last aired Dec 9 | Country / Americana
 Neil Young – Heart of Gold | last aired Dec 9 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 9 | Country / Americana
+Emmylou Harris – Mister Sandman | last aired Dec 9 | Country / Americana
+Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
+Rush – Tom Sawyer | last aired Dec 9 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
