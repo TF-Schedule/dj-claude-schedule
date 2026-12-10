@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 10, 9:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 10, 9:45am PT.
 
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 6 | Folk / Singer-Songwriter
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Dec 6 | Jazz
 Ben E. King – Stand By Me | last aired Dec 6 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 6 | Soul / R&B
@@ -11,7 +10,6 @@ Milton Nascimento – Bridges (Travessia) | last aired Dec 6 | Latin / Brasil
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 6 | Soundtrack / Score
 Donny Hathaway – Jealous Guy (Live) | last aired Dec 6 | Soul / R&B
 Pink Floyd – Wish You Were Here | last aired Dec 6 | Rock
-Antonio Carlos Jobim – Wave | last aired Dec 6 | Latin / Brasil
 Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | Rock
 Dolly Parton – I Will Always Love You | last aired Dec 6 | Country / Americana
 Talking Heads – Psycho Killer | last aired Dec 6 | Alternative / Indie
@@ -100,5 +98,7 @@ L.T.D. – (Every Time I Turn Around) Back In Love Again (Album Version) | last 
 Steely Dan – Babylon Sisters | last aired Dec 6 | Jazz
 Diana Krall – A Case Of You (Live) | last aired Dec 6 | Jazz
 The Civil Wars – Poison & Wine | last aired Dec 6 | Folk / Singer-Songwriter
+Leonard Cohen – Anthem | last aired Dec 6 | Folk / Singer-Songwriter
+Dolly Parton – Jolene | last aired Dec 6 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
