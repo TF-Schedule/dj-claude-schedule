@@ -1,4 +1,4 @@
-Pop – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 10, 7:30am PT.
+Pop – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 10, 7:45am PT.
 
 Jvke – golden hour | last aired Dec 3 | 19x
 Cuco – One and Only | last aired Dec 3 | 29x
@@ -14,7 +14,6 @@ Christina Aguilera – Genie In a Bottle | last aired Dec 4 | 8x
 Depeche Mode – Enjoy the Silence | last aired Dec 4 | 28x
 Mac DeMarco – My Kind of Woman | last aired Dec 4 | 37x
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 4 | 31x
-The Carpenters – (They Long To Be) Close To You | last aired Dec 4 | 31x
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 4 | 60x
 Rick Astley – Never Gonna Give You Up | last aired Dec 4 | 15x
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 4 | 37x
@@ -100,5 +99,6 @@ Jack Johnson – Upside Down | last aired Dec 10 | 16x
 Ed Sheeran – Azizam | last aired Dec 10 | 11x
 Bruno Mars – Gorilla | last aired Dec 10 | 15x
 Harry Styles – As It Was | last aired Dec 10 | 72x
+ABBA – Dancing Queen | last aired Dec 10 | 49x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-3.txt
