@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 10:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 10:15am PT.
 
-The Killers – Mr. Brightside | last aired Dec 9 | Alternative / Indie
-Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 9 | Alternative / Indie
-The Cure – A Forest | last aired Dec 9 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 9 | Alternative / Indie
 MGMT – Time to Pretend (Album Version) | last aired Dec 9 | Electronic
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 9 | Alternative / Indie
@@ -34,7 +31,6 @@ Röyksopp – Eple | last aired Dec 9 | Trip-Hop
 Elliott Smith – Angeles | last aired Dec 9 | Folk / Singer-Songwriter
 Bill Callahan – Riding For The Feeling | last aired Dec 9 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 9 | Classical / Neo-Classical
-Nick Drake – Pink Moon | last aired Dec 9 | Folk / Singer-Songwriter
 Ben Howard – Only Love | last aired Dec 9 | Folk / Singer-Songwriter
 Sade – Is It a Crime (Remastered Version) | last aired Dec 9 | Jazz
 Maxwell – Pretty Wings (uncut) | last aired Dec 9 | Soul / R&B
@@ -100,5 +96,9 @@ Leonard Cohen – Famous Blue Raincoat | last aired Dec 10 | Folk / Singer-Songw
 Simon & Garfunkel – The Boxer | last aired Dec 10 | Folk / Singer-Songwriter
 Claude Debussy – Clair de Lune: I | last aired Dec 10 | Classical / Neo-Classical
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 10 | Classical / Neo-Classical
+Joni Mitchell – A Case of You | last aired Dec 10 | Folk / Singer-Songwriter
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 10 | Classical / Neo-Classical
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
+Nick Drake – Northern Sky | last aired Dec 10 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
