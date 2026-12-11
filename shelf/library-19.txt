@@ -1,10 +1,7 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 8:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 9:00pm PT.
 
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 10 | Classical / Neo-Classical
-Joni Mitchell – A Case of You | last aired Dec 10 | Folk / Singer-Songwriter
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 10 | Classical / Neo-Classical
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
-Nick Drake – Northern Sky | last aired Dec 10 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 10 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 10 | Blues
 Ludovico Einaudi – Primavera | last aired Dec 10 | Classical / Neo-Classical
@@ -76,7 +73,6 @@ Simon & Garfunkel – The Boxer | last aired Dec 10 | Folk / Singer-Songwriter
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 10 | Folk / Singer-Songwriter
 Jeff Buckley – Last Goodbye | last aired Dec 10 | Alternative / Indie
 Portishead – Roads | last aired Dec 10 | Trip-Hop
-Bonobo – Kiara | last aired Dec 10 | Trip-Hop
 Thievery Corporation – Lebanese Blonde | last aired Dec 10 | Trip-Hop
 Nightmares On Wax – Les Nuits | last aired Dec 10 | Trip-Hop
 Lamb – Gorecki | last aired Dec 10 | Trip-Hop
@@ -100,5 +96,9 @@ Rufus – Ain't Nobody (Album Version) | last aired Dec 10 | Disco / Dance
 Michael Jackson – Rock with You (Single Version) | last aired Dec 10 | Disco / Dance
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 10 | Disco / Dance
 Prince – Adore (2020 Remaster) | last aired Dec 10 | Soul / R&B
+Aaliyah – If Your Girl Only Knew | last aired Dec 10 | Soul / R&B
+Daft Punk – Something About Us | last aired Dec 10 | Electronic
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 10 | Soul / R&B
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 10 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
