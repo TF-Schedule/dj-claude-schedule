@@ -1,9 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 5:15pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 5:30pm PT.
 
-Sigur Rós – Hoppípolla | last aired Dec 10 | Alternative / Indie
-Cocteau Twins – Whales Tails | last aired Dec 10 | Electronic
-Tycho – Dive | last aired Dec 10 | Electronic
-Cocteau Twins – Cherry-coloured Funk | last aired Dec 10 | Alternative / Indie
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 10 | Electronic
 Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
 Nation of Language – Weak In Your Light | last aired Dec 10 | Pop
@@ -100,5 +96,9 @@ Bebel Gilberto – Samba Da Benção | last aired Dec 10 | Latin / Brasil
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
 Neil Young – Harvest Moon (Album Version) | last aired Dec 10 | Country / Americana
 Brandi Carlile – The Joke | last aired Dec 10 | Country / Americana
+Nick Drake – Pink Moon | last aired Dec 10 | Folk / Singer-Songwriter
+Bob Dylan – Girl from the North Country | last aired Dec 10 | Country / Americana
+Gilberto Gil – Aquele Abraço | last aired Dec 10 | Latin / Brasil
+Herbie Hancock – River | last aired Dec 10 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
