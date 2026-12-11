@@ -1,9 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 7:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 7:30am PT.
 
-Pixies – Ana | last aired Dec 10 | Alternative / Indie
-The Cure – A Forest | last aired Dec 10 | Alternative / Indie
-Mazzy Star – Fade Into You | last aired Dec 10 | Pop
-Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 10 | Alternative / Indie
 Siouxsie & The Banshees – Spellbound | last aired Dec 10 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 10 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 10 | Alternative / Indie
@@ -100,5 +96,9 @@ Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jazz
 Etta James – At Last | last aired Dec 11 | Blues
 Willie Nelson – On the Road Again | last aired Dec 11 | Country / Americana
+Joni Mitchell – A Case of You | last aired Dec 11 | Folk / Singer-Songwriter
+Bill Callahan – Riding For The Feeling | last aired Dec 11 | Folk / Singer-Songwriter
+Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 11 | Folk / Singer-Songwriter
+Lana Del Rey – Young And Beautiful | last aired Dec 11 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
