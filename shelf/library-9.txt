@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 801-900). Updated Dec 11, 11:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 801-900). Updated Dec 11, 11:15am PT.
 
-This Mortal Coil – Song To The Siren | last aired Dec 4 | Alternative / Indie
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 4 | Jazz
 Tlahoun Gessesse – Tchuheten Betsemu | last aired Dec 4 | Soul / R&B
 Cate Le Bon – Are You with Me Now? | last aired Dec 4 | Alternative / Indie
@@ -63,7 +62,6 @@ Leonard Cohen – Dance Me to the End of Love | last aired Dec 4 | Folk / Singer
 Johnny Flynn – Detectorists (Original Soundtrack from the TV Series) | last aired Dec 4 | Soundtrack / Score
 Tori Amos – Rattlesnakes | last aired Dec 4 | Folk / Singer-Songwriter
 Marisa Monte – Beija Eu | last aired Dec 4 | Latin / Brasil
-Minnie Riperton – Lovin' You | last aired Dec 4 | Soul / R&B
 Steve Roach – Living the Dream | last aired Dec 4 | Electronic
 Nils Frahm – All Melody | last aired Dec 4 | Classical / Neo-Classical
 Suzanne Ciani – Oceanium | last aired Dec 4 | Electronic
@@ -100,5 +98,7 @@ Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anous
 The Psychedelic Furs – The Ghost In You | last aired Dec 5 | Alternative / Indie
 Steely Dan – Kid Charlemagne | last aired Dec 5 | Jazz
 Bauhaus – Ziggy Stardust | last aired Dec 5 | Alternative / Indie
+Marty Friedman – Senbonzakura | last aired Dec 5 | Rock
+Björk – Army Of Me | last aired Dec 5 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1301-1400). Updated Dec 11, 11:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1301-1400). Updated Dec 11, 11:15am PT.
 
-Foo Fighters – Everlong | last aired Dec 7 | Alternative / Indie
-blink-182 – All The Small Things | last aired Dec 7 | Alternative / Indie
 Arctic Monkeys – No. 1 Party Anthem | last aired Dec 7 | Alternative / Indie
 Monster Magnet – Nod Scene | last aired Dec 7 | Rock
 Shellac – The End of Radio | last aired Dec 7 | Alternative / Indie
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 7 | Classical / Neo-Classic
 Marvin Gaye – Save The Children | last aired Dec 8 | Soul / R&B
 Marvin Gaye – Wholy Holy | last aired Dec 8 | Soul / R&B
 Lana Del Rey – Venice Bitch | last aired Dec 8 | Alternative / Indie
+Melody Gardot – Moon River | last aired Dec 8 | Jazz
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 8 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 11:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 11:15am PT.
 
-David Bowie – Rebel Rebel | last aired Dec 10 | Rock
-Pink Floyd – Comfortably Numb | last aired Dec 10 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 10 | Soul / R&B
@@ -10,7 +8,6 @@ Sam Cooke – A Change Is Gonna Come | last aired Dec 10 | Soul / R&B
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 10 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 10 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 10 | Soul / R&B
-The Isley Brothers – Between the Sheets | last aired Dec 10 | Soul / R&B
 Nina Simone – Feeling Good | last aired Dec 10 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 10 | Latin / Brasil
 Ella Fitzgerald – Summertime | last aired Dec 10 | Jazz
@@ -100,5 +97,8 @@ Nick Drake – Northern Sky | last aired Dec 11 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 11 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 11 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 11 | Folk / Singer-Songwriter
+Elliott Smith – Independence Day | last aired Dec 11 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 11 | Folk / Singer-Songwriter
+Neil Young – Harvest Moon (Album Version) | last aired Dec 11 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
