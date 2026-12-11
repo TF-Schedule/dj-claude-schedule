@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 10:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 10:46am PT.
 
-Sufjan Stevens – Fourth of July | last aired Dec 10 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 10 | Christmas / Holiday
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 10 | Classical / Neo-Classical
 Eva Cassidy – At Last (Acoustic) | last aired Dec 10 | Folk / Singer-Songwriter
@@ -79,7 +78,6 @@ Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 10 | Disco 
 The Replacements – Left of the Dial (Ed Stasium Mix) | last aired Dec 10 | Alternative / Indie
 Pixies – Ana | last aired Dec 10 | Alternative / Indie
 The Cure – A Forest | last aired Dec 10 | Alternative / Indie
-Mazzy Star – Fade Into You | last aired Dec 10 | Pop
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 10 | Alternative / Indie
 Siouxsie & The Banshees – Spellbound | last aired Dec 10 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 10 | Alternative / Indie
@@ -100,5 +98,7 @@ Jill Scott – Golden | last aired Dec 10 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 10 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 10 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
+Lianne La Havas – Unstoppable | last aired Dec 10 | Jazz
+Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 10 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
