@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:15pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:30pm PT.
 
-Slowdive – Alison | last aired Dec 10 | Alternative / Indie
-The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
-Nils Frahm – Familiar | last aired Dec 10 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 10 | Classical / Neo-Classical
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 10 | Soundtrack / Score
 Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ The National – About Today (2021 Remaster) | last aired Dec 11 | Alternative /
 Beck – Loser | last aired Dec 11 | Hip-Hop / Rap
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 11 | Soul / R&B
 Glass Animals – Life Itself | last aired Dec 11 | Pop
+Whitney Houston – I Have Nothing | last aired Dec 11 | Soul / R&B
+Jeff Beck – Where Were You (Live) | last aired Dec 11 | Electronic
+Steely Dan – Home At Last | last aired Dec 11 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
