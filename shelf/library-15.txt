@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 2:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 2:45am PT.
 
-Guns N' Roses – Sweet Child O' Mine | last aired Dec 7 | Folk / Singer-Songwriter
 Evanescence – Bring Me To Life | last aired Dec 7 | Metal
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | Jazz
 Shakatak – Night Birds | last aired Dec 7 | Jazz
@@ -100,5 +99,6 @@ Don McLean – Vincent | last aired Dec 8 | Folk / Singer-Songwriter
 Dolly Parton – 9 to 5 | last aired Dec 8 | Country / Americana
 Tame Impala – Is It True | last aired Dec 8 | Soul / R&B
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 8 | Soul / R&B
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 8 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
