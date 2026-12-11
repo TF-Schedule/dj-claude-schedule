@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 9:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 9:45am PT.
 
-Eagles – Desperado (Live On MTV, 1994) | last aired Dec 10 | Country / Americana
-Jill Scott – Golden | last aired Dec 10 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 10 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 10 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
@@ -11,7 +9,6 @@ Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 10 | Rock
 Steve Miller Band – The Joker | last aired Dec 10 | Blues
 Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
-The Rolling Stones – Paint It, Black | last aired Dec 10 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
 David Bowie – Rebel Rebel | last aired Dec 10 | Rock
 Pink Floyd – Comfortably Numb | last aired Dec 10 | Rock
@@ -100,5 +97,8 @@ Aphex Twin – Avril 14th | last aired Dec 11 | Electronic
 Tycho – Dive | last aired Dec 11 | Electronic
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 11 | Electronic
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 11 | Electronic
+Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 11 | Electronic
+Beach House – Space Song | last aired Dec 11 | Alternative / Indie
+Cocteau Twins – Whales Tails | last aired Dec 11 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

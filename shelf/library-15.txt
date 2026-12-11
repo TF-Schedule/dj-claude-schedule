@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 9:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 9:45am PT.
 
-Marvin Gaye – Save The Children | last aired Dec 8 | Soul / R&B
-Marvin Gaye – Wholy Holy | last aired Dec 8 | Soul / R&B
 Lana Del Rey – Venice Bitch | last aired Dec 8 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 8 | Jazz
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 8 | Jazz
@@ -100,5 +98,7 @@ Fugazi – Waiting Room | last aired Dec 8 | Alternative / Indie
 Charli XCX – 360 | last aired Dec 8 | Electronic
 AC/DC – Thunderstruck | last aired Dec 8 | Rock
 Ed Maverick – lagunas | last aired Dec 8 | Folk / Singer-Songwriter
+Pink Floyd – Breathe (In the Air) | last aired Dec 8 | Rock
+Beck – Devils Haircut | last aired Dec 8 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
