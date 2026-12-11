@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 12:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 12:45am PT.
 
-King Crimson – The Sheltering Sky | last aired Dec 9 | Rock
 Massive Attack – Angel | last aired Dec 9 | Trip-Hop
 Smoke City – Underwater Love | last aired Dec 9 | Trip-Hop
 Thievery Corporation – Omid | last aired Dec 9 | Trip-Hop
@@ -27,7 +26,6 @@ James Blake – Retrograde | last aired Dec 9 | Electronic
 The Cinematic Orchestra – To Build A Home | last aired Dec 9 | Trip-Hop
 Groove Armada – At the River | last aired Dec 9 | Electronic
 Röyksopp – Eple | last aired Dec 9 | Trip-Hop
-Bill Callahan – Riding For The Feeling | last aired Dec 9 | Folk / Singer-Songwriter
 Ben Howard – Only Love | last aired Dec 9 | Folk / Singer-Songwriter
 Sade – Is It a Crime (Remastered Version) | last aired Dec 9 | Jazz
 Maxwell – Pretty Wings (uncut) | last aired Dec 9 | Soul / R&B
@@ -64,7 +62,6 @@ Joni Mitchell – River | last aired Dec 10 | Christmas / Holiday
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 10 | Folk / Singer-Songwriter
 Claude Debussy – Clair de Lune: I | last aired Dec 10 | Classical / Neo-Classical
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 10 | Classical / Neo-Classical
-Joni Mitchell – A Case of You | last aired Dec 10 | Folk / Singer-Songwriter
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 10 | Classical / Neo-Classical
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 10 | Blues
@@ -100,5 +97,8 @@ Phoenix – Lisztomania | last aired Dec 10 | Alternative / Indie
 Foster The People – Sit Next to Me | last aired Dec 10 | Alternative / Indie
 Harry Styles – As It Was | last aired Dec 10 | Pop
 MGMT – Electric Feel (Album Version) | last aired Dec 10 | Electronic
+Tame Impala – The Less I Know The Better | last aired Dec 10 | Disco / Dance
+Lord Huron – Life Is Strange | last aired Dec 10 | Folk / Singer-Songwriter
+Colbie Caillat – Try | last aired Dec 10 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

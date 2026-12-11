@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 12:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 12:45am PT.
 
-Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 7 | Alternative / Indie
 Kiss – Rock And Roll All Nite | last aired Dec 7 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 7 | Rock
 Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | Rock
@@ -100,5 +99,6 @@ Creedence Clearwater Revival – Cotton Fields | last aired Dec 8 | Country / Am
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 8 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 8 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 8 | Country / Americana
+John Denver – Take Me Home, Country Roads | last aired Dec 8 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
