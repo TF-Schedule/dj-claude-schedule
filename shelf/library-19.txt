@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 1:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 1:30am PT.
 
-The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 10 | Rock
-Paul Simon – You Can Call Me Al | last aired Dec 10 | Country / Americana
 Carole King – So Far Away | last aired Dec 10 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
 The Carpenters – (They Long To Be) Close To You | last aired Dec 10 | Pop
@@ -100,5 +98,7 @@ Tom Petty & The Heartbreakers – American Girl | last aired Dec 10 | Country / 
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 10 | Country / Americana
 Bruce Springsteen – Thunder Road | last aired Dec 10 | Country / Americana
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 10 | Rock
+Steve Miller Band – The Joker | last aired Dec 10 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
