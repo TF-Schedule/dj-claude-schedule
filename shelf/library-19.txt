@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 2:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:00am PT.
 
-Miles Davis – Flamenco Sketches | last aired Dec 10 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 10 | Latin / Brasil
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
 Neil Young – Harvest Moon (Album Version) | last aired Dec 10 | Country / Americana
@@ -54,7 +53,6 @@ Sophie Hunger – Supermoon | last aired Dec 10 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 10 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
 The Cranberries – Dreams | last aired Dec 10 | Alternative / Indie
-Sufjan Stevens – Mystery of Love | last aired Dec 10 | Folk / Singer-Songwriter
 Norah Jones – Summertime Blue | last aired Dec 10 | Jazz
 Chet Baker – Almost Blue | last aired Dec 10 | Jazz
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 10 | Latin / Brasil
@@ -100,5 +98,7 @@ Tom Petty – Runnin' Down A Dream | last aired Dec 10 | Country / Americana
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 10 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 10 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 10 | Soul / R&B
+Sam Cooke – A Change Is Gonna Come | last aired Dec 10 | Soul / R&B
+The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 10 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
