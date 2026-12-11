@@ -1,12 +1,9 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 4:00am PT.
 
-Brandi Carlile – The Joke | last aired Dec 10 | Country / Americana
-Bob Dylan – Girl from the North Country | last aired Dec 10 | Country / Americana
 Gilberto Gil – Aquele Abraço | last aired Dec 10 | Latin / Brasil
 Herbie Hancock – River | last aired Dec 10 | Christmas / Holiday
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 10 | Jazz
 Leonard Cohen – So Long, Marianne | last aired Dec 10 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 10 | Folk / Singer-Songwriter
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 10 | Folk / Singer-Songwriter
 Jeff Buckley – Last Goodbye | last aired Dec 10 | Alternative / Indie
 Portishead – Roads | last aired Dec 10 | Trip-Hop
@@ -41,7 +38,6 @@ Al Green – Let's Stay Together | last aired Dec 10 | Soul / R&B
 The Replacements – Left of the Dial (Ed Stasium Mix) | last aired Dec 10 | Alternative / Indie
 Pixies – Ana | last aired Dec 10 | Alternative / Indie
 The Cure – A Forest | last aired Dec 10 | Alternative / Indie
-Elliott Smith – Angeles | last aired Dec 10 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 10 | Pop
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 10 | Alternative / Indie
 Siouxsie & The Banshees – Spellbound | last aired Dec 10 | Alternative / Indie
@@ -100,5 +96,9 @@ Bill Evans – Peace Piece (Album Version) | last aired Dec 10 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 10 | Jazz
 Antonio Carlos Jobim – Wave | last aired Dec 10 | Latin / Brasil
 John Coltrane – Lush Life | last aired Dec 10 | Jazz
+The Dave Brubeck Quartet – Take Five | last aired Dec 10 | Jazz
+Duke Ellington – In A Sentimental Mood | last aired Dec 10 | Jazz
+Bebel Gilberto – Samba Da Benção | last aired Dec 10 | Latin / Brasil
+Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

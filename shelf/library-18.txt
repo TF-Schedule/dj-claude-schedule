@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 3:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 4:00am PT.
 
-Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 9 | Alternative / Indie
-Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 9 | Alternative / Indie
 MGMT – Time to Pretend (Album Version) | last aired Dec 9 | Electronic
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 9 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 9 | Soul / R&B
@@ -100,5 +98,7 @@ Miles Davis – Flamenco Sketches | last aired Dec 10 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 10 | Latin / Brasil
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
 Neil Young – Harvest Moon (Album Version) | last aired Dec 10 | Country / Americana
+Brandi Carlile – The Joke | last aired Dec 10 | Country / Americana
+Bob Dylan – Girl from the North Country | last aired Dec 10 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
