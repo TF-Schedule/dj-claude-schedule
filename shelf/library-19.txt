@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 12:15pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 12:30pm PT.
 
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 10 | Latin / Brasil
-Antonio Carlos Jobim – Wave | last aired Dec 10 | Latin / Brasil
-John Coltrane – Lush Life | last aired Dec 10 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 10 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 10 | Jazz
 Bebel Gilberto – Samba Da Benção | last aired Dec 10 | Latin / Brasil
@@ -24,7 +21,6 @@ The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
 Nils Frahm – Familiar | last aired Dec 10 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 10 | Classical / Neo-Classical
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 10 | Soundtrack / Score
-Djivan Gasparyan – Together Forever | last aired Dec 10 | World / Global
 Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
 Khruangbin – August 10 | last aired Dec 10 | Soul / R&B
 Khruangbin – A Calf Born In Winter | last aired Dec 10 | Soul / R&B
@@ -100,5 +96,9 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
 Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 11 | Country / Americana
+Joni Mitchell – River | last aired Dec 11 | Christmas / Holiday
+The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 11 | Folk / Singer-Songwriter
+Sigur Rós – Hoppípolla | last aired Dec 11 | Alternative / Indie
+Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 11 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
