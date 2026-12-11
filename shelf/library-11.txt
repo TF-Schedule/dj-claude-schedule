@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 10, 11:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 12:00am PT.
 
-My Chemical Romance – I'm Not Okay (I Promise) | last aired Dec 5 | Alternative / Indie
 Green Day – American Idiot (Album Version) | last aired Dec 5 | Alternative / Indie
 Paramore – Thick Skull | last aired Dec 5 | Alternative / Indie
 New Found Glory – My Friends Over You | last aired Dec 5 | Alternative / Indie
@@ -48,7 +47,6 @@ Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 6 | Electr
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 6 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 6 | Electronic
 Aphex Twin – Flim | last aired Dec 6 | Electronic
-Tim Hecker – In the Fog I | last aired Dec 6 | Electronic
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 6 | Soundtrack / Score
 Yo-Yo Ma – Libertango | last aired Dec 6 | Latin / Brasil
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 6 | Latin / Brasil
@@ -100,5 +98,7 @@ Lou Rawls – At Last | last aired Dec 6 | Soul / R&B
 Kat Edmonson – All The Way | last aired Dec 6 | Pop
 Patti LaBelle – If Only You Knew | last aired Dec 6 | Soul / R&B
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | Jazz
+Bryan Ferry – Reason or Rhyme | last aired Dec 6 | Pop
+Perpetuum Jazzile – Africa | last aired Dec 6 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
