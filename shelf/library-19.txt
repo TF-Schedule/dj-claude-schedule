@@ -1,4 +1,4 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:15am PT.
 
 Elis Regina – Águas De Marco | last aired Dec 10 | Latin / Brasil
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
@@ -46,7 +46,6 @@ Pixies – Ana | last aired Dec 10 | Alternative / Indie
 The Cure – A Forest | last aired Dec 10 | Alternative / Indie
 Elliott Smith – Angeles | last aired Dec 10 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 10 | Pop
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 10 | Folk / Singer-Songwriter
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 10 | Alternative / Indie
 Siouxsie & The Banshees – Spellbound | last aired Dec 10 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 10 | Alternative / Indie
@@ -62,8 +61,6 @@ Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 10 | Jazz
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
 Iron & Wine – Naked as We Came | last aired Dec 10 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 10 | Folk / Singer-Songwriter
-José González – Heartbeats | last aired Dec 10 | Folk / Singer-Songwriter
-Fleet Foxes – Mykonos | last aired Dec 10 | Classical / Neo-Classical
 Lianne La Havas – Sour Flower | last aired Dec 10 | Soul / R&B
 João Gilberto – Chega de Saudade | last aired Dec 10 | Latin / Brasil
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 10 | Soul / R&B
@@ -100,5 +97,8 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 10 | Soul / R&
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 10 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 10 | Soul / R&B
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 10 | Soul / R&B
+Aretha Franklin – I Say a Little Prayer | last aired Dec 10 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 10 | Soul / R&B
+The Isley Brothers – Between the Sheets | last aired Dec 10 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
