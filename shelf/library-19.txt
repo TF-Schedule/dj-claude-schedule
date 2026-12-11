@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 4:00pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 4:15pm PT.
 
-Hania Rani – Eden | last aired Dec 9 | Classical / Neo-Classical
 Max Richter – On the Nature of Daylight | last aired Dec 9 | Classical / Neo-Classical
 Arvo Pärt – Spiegel im spiegel | last aired Dec 9 | Classical / Neo-Classical
 Nils Frahm – Familiar | last aired Dec 9 | Classical / Neo-Classical
@@ -54,7 +53,6 @@ Jack Johnson – Upside Down | last aired Dec 10 | Pop
 Sufjan Stevens – Fourth of July | last aired Dec 10 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 10 | Christmas / Holiday
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 10 | Classical / Neo-Classical
-Gregory Alan Isakov – Big Black Car | last aired Dec 10 | Folk / Singer-Songwriter
 Eva Cassidy – At Last (Acoustic) | last aired Dec 10 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 10 | Folk / Singer-Songwriter
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
@@ -90,7 +88,6 @@ Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | 
 ABBA – Dancing Queen | last aired Dec 10 | Disco / Dance
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 10 | Rock
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 10 | Rock
-Fleetwood Mac – Albatross | last aired Dec 10 | Blues
 Paul Simon – You Can Call Me Al | last aired Dec 10 | Country / Americana
 Carole King – So Far Away | last aired Dec 10 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Nina Simone – Feeling Good | last aired Dec 10 | Jazz
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
 Chet Baker – You Don't Know What Love Is | last aired Dec 10 | Jazz
+The Dave Brubeck Quartet – Take Five | last aired Dec 10 | Jazz
+Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 10 | Latin / Brasil
+Bill Evans – Peace Piece (Album Version) | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
