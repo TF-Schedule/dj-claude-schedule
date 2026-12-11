@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 9:00pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 9:15pm PT.
 
-Santana – Samba Pa Ti | last aired Dec 9 | Latin / Brasil
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 9 | Latin / Brasil
 Amadou & Mariam – M' Bife | last aired Dec 9 | World / Global
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 9 | Classical / Neo-Classical
@@ -71,7 +70,6 @@ Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 9 | C
 Ólafur Arnalds – saman | last aired Dec 9 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 9 | Classical / Neo-Classical
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 9 | Electronic
-Nils Frahm – Says | last aired Dec 9 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 9 | Classical / Neo-Classical
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 10 | Classical / Neo-Classical
 Tycho – Awake | last aired Dec 10 | Electronic
@@ -100,5 +98,7 @@ Leonard Cohen – Famous Blue Raincoat | last aired Dec 10 | Folk / Singer-Songw
 Claude Debussy – Clair de Lune: I | last aired Dec 10 | Classical / Neo-Classical
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 10 | Classical / Neo-Classical
 Joni Mitchell – A Case of You | last aired Dec 10 | Folk / Singer-Songwriter
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 10 | Classical / Neo-Classical
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
