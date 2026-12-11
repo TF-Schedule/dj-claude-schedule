@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 6:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 7:00am PT.
 
-Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 10 | Disco / Dance
-Prince – Adore (2020 Remaster) | last aired Dec 10 | Soul / R&B
-Aaliyah – If Your Girl Only Knew | last aired Dec 10 | Soul / R&B
 Daft Punk – Something About Us | last aired Dec 10 | Electronic
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 10 | Disco / Dance
 The Replacements – Left of the Dial (Ed Stasium Mix) | last aired Dec 10 | Alternative / Indie
@@ -49,7 +46,6 @@ Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
 Tom Petty – Runnin' Down A Dream | last aired Dec 10 | Country / Americana
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 10 | Soul / R&B
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 10 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 10 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 10 | Soul / R&B
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 10 | Soul / R&B
@@ -100,5 +96,9 @@ Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 10 | Electronic
 Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
+Etta James – I'd Rather Go Blind | last aired Dec 11 | Blues
+Nina Simone – Wild Is The Wind | last aired Dec 11 | Jazz
+Johnny Cash – Hurt (Album Version) | last aired Dec 11 | Blues
+Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 11 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
