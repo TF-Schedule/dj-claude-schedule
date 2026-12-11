@@ -1,4 +1,4 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 12:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 1:00am PT.
 
 Kiss – Rock And Roll All Nite | last aired Dec 7 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 7 | Rock
@@ -55,7 +55,6 @@ Lamb – Bonfire | last aired Dec 8 | Trip-Hop
 Marvin Gaye – Distant Lover | last aired Dec 8 | Soul / R&B
 Cocteau Twins – Ivo | last aired Dec 8 | Alternative / Indie
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 8 | Country / Americana
-Lana Del Rey – Young And Beautiful | last aired Dec 8 | Pop
 Radiohead – Paranoid Android | last aired Dec 8 | Alternative / Indie
 Coldplay – Yellow | last aired Dec 8 | Alternative / Indie
 Carole King – It's Too Late | last aired Dec 8 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 8 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 8 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 8 | Country / Americana
 John Denver – Take Me Home, Country Roads | last aired Dec 8 | Country / Americana
+Johnny Cash – Ring of Fire | last aired Dec 8 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

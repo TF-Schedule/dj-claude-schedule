@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 12:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 1:00am PT.
 
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 10 | Jazz
-Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 10 | Soul / R&B
 ABBA – Dancing Queen | last aired Dec 10 | Disco / Dance
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 10 | Rock
 Paul Simon – You Can Call Me Al | last aired Dec 10 | Country / Americana
@@ -71,7 +69,6 @@ Siouxsie & The Banshees – Spellbound | last aired Dec 10 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 10 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 10 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
-Cat Power – The Greatest | last aired Dec 10 | Folk / Singer-Songwriter
 The Cranberries – Dreams | last aired Dec 10 | Alternative / Indie
 Sufjan Stevens – Mystery of Love | last aired Dec 10 | Folk / Singer-Songwriter
 Norah Jones – Summertime Blue | last aired Dec 10 | Jazz
@@ -100,5 +97,8 @@ Lauryn Hill – Ex-Factor | last aired Dec 10 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
 Emmylou Harris – Mister Sandman | last aired Dec 10 | Country / Americana
 Lianne La Havas – Unstoppable | last aired Dec 10 | Jazz
+Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 10 | Soul / R&B
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 10 | Country / Americana
+Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 10 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
