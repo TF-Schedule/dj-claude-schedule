@@ -1,9 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 1:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 2:00am PT.
 
-The Carpenters – (They Long To Be) Close To You | last aired Dec 10 | Pop
-The Beatles – This Boy (Remastered) | last aired Dec 10 | Rock
-Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
-The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
 Chet Baker – You Don't Know What Love Is | last aired Dec 10 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 10 | Latin / Brasil
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 10 | Jazz
@@ -100,5 +96,9 @@ David Bowie – "Heroes" (2017 Remaster) | last aired Dec 10 | Rock
 Steve Miller Band – The Joker | last aired Dec 10 | Blues
 Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 The Rolling Stones – Paint It, Black | last aired Dec 10 | Rock
+Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 10 | Rock
+David Bowie – Rebel Rebel | last aired Dec 10 | Rock
+Pink Floyd – Comfortably Numb | last aired Dec 10 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

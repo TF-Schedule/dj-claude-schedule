@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 1:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 11, 2:00am PT.
 
-Kiss – Rock And Roll All Nite | last aired Dec 7 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 7 | Rock
 Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | Rock
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 7 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 8 |
 John Denver – Take Me Home, Country Roads | last aired Dec 8 | Country / Americana
 Johnny Cash – Ring of Fire | last aired Dec 8 | Country / Americana
 Don McLean – Vincent | last aired Dec 8 | Folk / Singer-Songwriter
+Dolly Parton – 9 to 5 | last aired Dec 8 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
