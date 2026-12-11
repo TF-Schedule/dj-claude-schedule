@@ -1,9 +1,7 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 11, 7:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1101-1200). Updated Dec 11, 7:45am PT.
 
-Mica Levi – Love | last aired Dec 6 | Soundtrack / Score
 Richard O Brien – The Time Warp | last aired Dec 6 | Rock
 Berlin – Take My Breath Away | last aired Dec 6 | Soundtrack / Score
-Whitney Houston – I Have Nothing | last aired Dec 6 | Soul / R&B
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 6 | Rock
 Simple Minds – Don't You (Forget About Me) | last aired Dec 6 | Alternative / Indie
 Survivor – Eye of the Tiger | last aired Dec 6 | Rock
@@ -100,5 +98,7 @@ Jeff Buckley – Hallelujah | last aired Dec 7 | Pop
 Dalida – Paroles paroles (Album Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 7 | Folk / Singer-Songwriter
 Mikis Theodorakis – Zorba the Greek: Zorba's Dance | last aired Dec 7 | Soundtrack / Score
+Zeynep Bastık – Her Yerde Sen (Akustik) | last aired Dec 7 | Folk / Singer-Songwriter
+Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 7 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
