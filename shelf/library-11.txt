@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 5:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 5:45am PT.
 
-R.E.M. – Endgame | last aired Dec 5 | Alternative / Indie
 Albert King – Born Under A Bad Sign | last aired Dec 5 | Blues
 Freddie King – Going Down | last aired Dec 5 | Blues
 B.B. King – The Thrill Is Gone | last aired Dec 5 | Blues
@@ -24,7 +23,6 @@ M83 – Midnight City | last aired Dec 5 | Alternative / Indie
 Peter Broderick – A Little Lost | last aired Dec 5 | Folk / Singer-Songwriter
 Cults – Gilded Lily | last aired Dec 5 | Alternative / Indie
 DIIV – Doused | last aired Dec 5 | Alternative / Indie
-Sigur Rós – Starálfur | last aired Dec 5 | Alternative / Indie
 Seatbelts – Space Lion | last aired Dec 6 | Soundtrack / Score
 9MUSES – Dolls | last aired Dec 6 | World / Global
 Nusantara Beat – Sifat Manusia | last aired Dec 6 | Pop
@@ -100,5 +98,7 @@ Her's – Blue Lips | last aired Dec 6 | Pop
 Mac DeMarco – Chamber Of Reflection | last aired Dec 6 | Pop
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 6 | Classical / Neo-Classical
 Richard Wagner – Wagner: Tristan und Isolde - Wagner: Tristan und Isolde: Prelude - Orchestra (Act One) | last aired Dec 6 | Classical / Neo-Classical
+Tori Amos – Winter | last aired Dec 6 | Folk / Singer-Songwriter
+Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 6 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
