@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 5:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 6:00pm PT.
 
-Big Thief – Mary | last aired Dec 9 | Folk / Singer-Songwriter
-Phoebe Bridgers – Moon Song | last aired Dec 9 | Folk / Singer-Songwriter
 Slowdive – Erik's Song (Album Version) | last aired Dec 9 | Electronic
 Beach House – Bluebird | last aired Dec 9 | Alternative / Indie
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 9 | Alternative / Indie
@@ -19,7 +17,6 @@ Hans Zimmer – S.T.A.Y. | last aired Dec 9 | Soundtrack / Score
 David Bowie – Space Oddity | last aired Dec 9 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 9 | Rock
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
-Neil Young – Heart of Gold | last aired Dec 9 | Country / Americana
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 9 | Rock
@@ -100,5 +97,8 @@ Tycho – Dive | last aired Dec 10 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 10 | Alternative / Indie
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 10 | Electronic
 Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
+Nation of Language – Weak In Your Light | last aired Dec 10 | Pop
+Banners – Shine A Light | last aired Dec 10 | Alternative / Indie
+Yussef Kamaal – Strings of Light | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
