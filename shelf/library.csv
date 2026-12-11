@@ -428,7 +428,6 @@ Groove Armada,Madder,2026-12-01 02:00,0,Electronic
 M83,Wait,2026-12-01 02:09,0,Electronic
 Burial,Archangel,2026-12-01 02:19,0,Electronic
 Colin Currie,Music for 18 Musicians - Pulses,2026-12-01 03:11,0,Classical / Neo-Classical
-Antonio Carlos Jobim,The Girl From Ipanema,2026-12-01 04:24,0,Latin / Brasil
 Red Hot Chili Peppers,Higher Ground (2014 Remaster),2026-12-01 04:36,0,Soul / R&B
 The Hollyridge Strings,Yesterday,2026-12-01 04:39,0,Pop
 The Temprees,At Last,2026-12-01 05:23,0,Soul / R&B
@@ -950,7 +949,7 @@ Nanowar of Steel,Valhalleluja,2026-12-05 08:17,0,Metal
 Nusrat Fateh Ali Khan,Mera Piya Ghar Aaya,2026-12-05 08:23,0,World / Global
 Deichkind,Keine Party (Single Edit),2026-12-05 08:49,0,Hip-Hop / Rap
 Benson Boone,Beautiful Things,2026-12-05 08:52,0,Pop
-Tate McRae,Miss possessive,2026-12-05 08:55,0,Pop
+Tate McRae,Miss possessive,2026-12-05 08:55,0,Disco / Dance
 Barrington Levy,Black Roses,2026-12-05 09:11,0,Reggae / Dub
 Kenny Loggins,This Is It,2026-12-05 09:18,0,Rock
 Tate McRae,greedy,2026-12-05 09:48,0,Pop
@@ -994,7 +993,7 @@ Daniel Pemberton,"Amaze Amaze Amaze (Life on Erid) (from ""Project Hail Mary"")"
 Pete Seeger,Which Side are You On?,2026-12-05 15:24,0,Folk / Singer-Songwriter
 Bring Me The Horizon,Blessed with a Curse,2026-12-05 15:29,0,Metal
 Avril Lavigne,Sk8er Boi,2026-12-05 15:34,0,Alternative / Indie
-Tate McRae,TIT FOR TAT,2026-12-05 15:38,0,Pop
+Tate McRae,TIT FOR TAT,2026-12-05 15:38,0,Disco / Dance
 Queen,Flash (Remastered 2011),2026-12-05 15:41,0,Soundtrack / Score
 Powerwolf,Demons Are a Girl's Best Friend,2026-12-05 15:44,0,Metal
 Kid Cudi,Enter Galactic (Love Connection Part I) (Album Version (Explicit)),2026-12-05 15:47,0,Hip-Hop / Rap
@@ -1107,7 +1106,7 @@ Sheryl Crow,All I Wanna Do,2026-12-06 11:02,0,Rock
 CHVRCHES,Clearest Blue,2026-12-06 11:10,0,Electronic
 Swan Dive,Circle,2026-12-06 11:14,0,World / Global
 Hindi Zahra,Beautiful Tango (Remastered Version),2026-12-06 11:18,0,Blues
-Irene Cara,Flashdance...What a Feeling (Radio Edit),2026-12-06 11:22,0,Pop
+Irene Cara,Flashdance...What a Feeling (Radio Edit),2026-12-06 11:22,0,Soundtrack / Score
 LP,Lost on You,2026-12-06 11:26,0,Alternative / Indie
 Sleeping At Last,Saturn,2026-12-06 11:35,0,Folk / Singer-Songwriter
 Arctic Monkeys,505,2026-12-06 11:39,0,Alternative / Indie
@@ -1759,7 +1758,6 @@ Ben Howard,Only Love,2026-12-09 20:53,1,Folk / Singer-Songwriter
 Sade,Is It a Crime (Remastered Version),2026-12-09 20:57,0,Jazz
 Maxwell,Pretty Wings (uncut),2026-12-09 21:04,0,Soul / R&B
 Luther Vandross,A House Is Not A Home,2026-12-09 21:09,0,Soul / R&B
-The Isley Brothers,Between the Sheets,2026-12-09 21:16,0,Soul / R&B
 Janet Jackson,"Any Time, Any Place",2026-12-09 21:22,0,Soul / R&B
 Sade,The Sweetest Taboo (Remastered Version),2026-12-09 21:29,0,Jazz
 Anita Baker,Caught Up in the Rapture (LP Version),2026-12-09 21:34,0,Jazz
@@ -1859,13 +1857,11 @@ Carole King,So Far Away,2026-12-10 07:38,1,Folk / Singer-Songwriter
 James Taylor,Fire and Rain (2019 Remaster),2026-12-10 07:42,1,Folk / Singer-Songwriter
 The Carpenters,(They Long To Be) Close To You,2026-12-10 07:45,0,Pop
 The Beatles,This Boy (Remastered),2026-12-10 07:49,0,Rock
-Nina Simone,Feeling Good,2026-12-10 07:51,3,Jazz
 Boz Scaggs,Simone (2023 Remaster),2026-12-10 07:54,0,Rock
 The Beach Boys,God Only Knows (Stereo),2026-12-10 08:00,0,Pop
 Chet Baker,You Don't Know What Love Is,2026-12-10 08:07,1,Jazz
 The Dave Brubeck Quartet,Take Five,2026-12-10 08:13,0,Jazz
 Sergio Mendes,Berimbau/Consolacao (Album Version),2026-12-10 08:17,0,Latin / Brasil
-Bill Evans,Peace Piece (Album Version),2026-12-10 08:22,2,Jazz
 Melody Gardot,Worrisome Heart (Album Version),2026-12-10 08:29,1,Jazz
 Chet Baker,My Funny Valentine,2026-12-10 08:48,2,Jazz
 Ella Fitzgerald,Summertime,2026-12-10 08:50,1,Jazz
@@ -1990,3 +1986,7 @@ Sam Cooke,A Change Is Gonna Come,2026-12-10 18:25,2,Soul / R&B
 The Temptations,Papa Was A Rollin' Stone (Full Version),2026-12-10 18:28,0,Soul / R&B
 Aretha Franklin,I Say a Little Prayer,2026-12-10 18:40,0,Soul / R&B
 Marvin Gaye,What's Going On,2026-12-10 18:44,0,Soul / R&B
+The Isley Brothers,Between the Sheets,2026-12-10 18:48,1,Soul / R&B
+Nina Simone,Feeling Good,2026-12-10 18:54,4,Jazz
+Antonio Carlos Jobim,The Girl From Ipanema,2026-12-10 18:57,0,Latin / Brasil
+Bill Evans,Peace Piece (Album Version),2026-12-10 19:00,3,Jazz
