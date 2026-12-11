@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 1:15pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 1:30pm PT.
 
-Duke Ellington – In A Sentimental Mood | last aired Dec 10 | Jazz
-Bebel Gilberto – Samba Da Benção | last aired Dec 10 | Latin / Brasil
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 10 | Jazz
 Herbie Hancock – Chameleon | last aired Dec 10 | Jazz
 Massive Attack – Teardrop | last aired Dec 10 | Trip-Hop
@@ -82,12 +80,10 @@ Nick Drake – Pink Moon | last aired Dec 11 | Folk / Singer-Songwriter
 Elliott Smith – Independence Day | last aired Dec 11 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 11 | Folk / Singer-Songwriter
 Neil Young – Harvest Moon (Album Version) | last aired Dec 11 | Country / Americana
-James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 11 | Country / Americana
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 11 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 11 | Country / Americana
-Carole King – It's Too Late | last aired Dec 11 | Folk / Singer-Songwriter
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 11 | Folk / Singer-Songwriter
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
 Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
 Moby – One of These Mornings | last aired Dec 11 | Electronic
 Sigur Rós – Starálfur | last aired Dec 11 | Alternative / Indie
 Claire Chevallier – Je te veux | last aired Dec 11 | Classical / Neo-Classical
+Bonobo – Kiara | last aired Dec 11 | Trip-Hop
+Bill Evans – Peace Piece (Album Version) | last aired Dec 11 | Jazz
+Jack Johnson – Better Together | last aired Dec 11 | Folk / Singer-Songwriter
+Jack Johnson – Upside Down | last aired Dec 11 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
