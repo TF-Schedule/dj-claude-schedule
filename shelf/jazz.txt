@@ -1,4 +1,4 @@
-Jazz – 138 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 12:45pm PT.
+Jazz – 138 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 1:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -67,7 +67,6 @@ Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | 43x
 GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
 Paolo Conte – Via Con Me | last aired Dec 6 | 31x
-Diana Krall – A Case Of You (Live) | last aired Dec 6 | 3x
 Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Dec 6 | 21x
 Zaz – Champs-Elysées | last aired Dec 7 | 5x
 Sade – Cherish the Day (Remastered Version) | last aired Dec 7 | 99x
@@ -100,5 +99,6 @@ Sade – Kiss of Life (Remastered Version) | last aired Dec 9 | 100x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 9 | 46x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | 52x
 Nat King Cole – Nature Boy | last aired Dec 9 | 60x
+Erykah Badu – Bag Lady (Album Version) | last aired Dec 9 | 122x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
