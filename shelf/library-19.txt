@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:45am PT.
 
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
-Neil Young – Harvest Moon (Album Version) | last aired Dec 10 | Country / Americana
 Brandi Carlile – The Joke | last aired Dec 10 | Country / Americana
 Bob Dylan – Girl from the North Country | last aired Dec 10 | Country / Americana
 Gilberto Gil – Aquele Abraço | last aired Dec 10 | Latin / Brasil
@@ -58,7 +56,6 @@ Diana Krall – How Deep Is The Ocean | last aired Dec 10 | Jazz
 Miles Davis – So What | last aired Dec 10 | Jazz
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 10 | Jazz
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
-Iron & Wine – Naked as We Came | last aired Dec 10 | Folk / Singer-Songwriter
 Lianne La Havas – Sour Flower | last aired Dec 10 | Soul / R&B
 João Gilberto – Chega de Saudade | last aired Dec 10 | Latin / Brasil
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 10 | Soul / R&B
@@ -100,5 +97,8 @@ The Isley Brothers – Between the Sheets | last aired Dec 10 | Soul / R&B
 Nina Simone – Feeling Good | last aired Dec 10 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 10 | Latin / Brasil
 Bill Evans – Peace Piece (Album Version) | last aired Dec 10 | Jazz
+Ella Fitzgerald – Summertime | last aired Dec 10 | Jazz
+Antonio Carlos Jobim – Wave | last aired Dec 10 | Latin / Brasil
+John Coltrane – Lush Life | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

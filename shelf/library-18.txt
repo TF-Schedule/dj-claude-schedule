@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 3:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 3:45am PT.
 
-The Killers – Mr. Brightside | last aired Dec 9 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 9 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 9 | Alternative / Indie
 MGMT – Time to Pretend (Album Version) | last aired Dec 9 | Electronic
@@ -46,7 +45,6 @@ Ludovico Einaudi – Nuvole Bianche | last aired Dec 10 | Classical / Neo-Classi
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 10 | Blues
 Ludovico Einaudi – Primavera | last aired Dec 10 | Classical / Neo-Classical
-Fleet Foxes – White Winter Hymnal | last aired Dec 10 | Country / Americana
 Jack Johnson – Better Together | last aired Dec 10 | Folk / Singer-Songwriter
 Chris Snelling – Le onde | last aired Dec 10 | Classical / Neo-Classical
 Jack Johnson – Upside Down | last aired Dec 10 | Pop
@@ -100,5 +98,7 @@ Alice Coltrane – Journey In Satchidananda | last aired Dec 10 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 10 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 10 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 10 | Latin / Brasil
+Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
+Neil Young – Harvest Moon (Album Version) | last aired Dec 10 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
