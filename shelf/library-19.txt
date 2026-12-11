@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 1:45pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 2:00pm PT.
 
-Herbie Hancock – Chameleon | last aired Dec 10 | Jazz
 Massive Attack – Teardrop | last aired Dec 10 | Trip-Hop
 Portishead – Glory Box (Album Version) | last aired Dec 10 | Trip-Hop
 Thievery Corporation – Le Coeur | last aired Dec 10 | Latin / Brasil
@@ -41,7 +40,6 @@ Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jaz
 Etta James – At Last | last aired Dec 11 | Blues
 Willie Nelson – On the Road Again | last aired Dec 11 | Country / Americana
 Joni Mitchell – A Case of You | last aired Dec 11 | Folk / Singer-Songwriter
-Bill Callahan – Riding For The Feeling | last aired Dec 11 | Folk / Singer-Songwriter
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 11 | Folk / Singer-Songwriter
 Lana Del Rey – Young And Beautiful | last aired Dec 11 | Pop
 Cat Power – The Greatest | last aired Dec 11 | Folk / Singer-Songwriter
@@ -66,11 +64,9 @@ Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 11 | Electronic
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 11 | Electronic
 Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 11 | Electronic
 Cocteau Twins – Whales Tails | last aired Dec 11 | Electronic
-Sufjan Stevens – Mystery of Love | last aired Dec 11 | Folk / Singer-Songwriter
 Ben Howard – Only Love | last aired Dec 11 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 11 | Folk / Singer-Songwriter
 Fleet Foxes – White Winter Hymnal | last aired Dec 11 | Country / Americana
-Iron & Wine – Naked as We Came | last aired Dec 11 | Folk / Singer-Songwriter
 Kings Of Convenience – Rocky Trail | last aired Dec 11 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 11 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Jack Johnson – Better Together | last aired Dec 11 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 11 | Pop
 Al Green – Let's Stay Together | last aired Dec 11 | Soul / R&B
 Earth, Wind & Fire – September | last aired Dec 11 | Disco / Dance
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 11 | Soul / R&B
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 11 | Soul / R&B
+Earth, Wind & Fire – Shining Star | last aired Dec 11 | Soul / R&B
+Stevie Wonder – Superstition (Album Version) | last aired Dec 11 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
