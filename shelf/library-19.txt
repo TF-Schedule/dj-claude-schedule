@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 4:30pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 4:45pm PT.
 
-Ólafur Arnalds – saman | last aired Dec 9 | Classical / Neo-Classical
-Ólafur Arnalds – Near Light | last aired Dec 9 | Classical / Neo-Classical
-Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 9 | Electronic
 Nils Frahm – Says | last aired Dec 9 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 9 | Classical / Neo-Classical
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 10 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Chet Baker – My Funny Valentine | last aired Dec 10 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 10 | Jazz
 Miles Davis – Blue in Green | last aired Dec 10 | Jazz
 John Coltrane – Lush Life | last aired Dec 10 | Jazz
+Herbie Hancock – Chameleon | last aired Dec 10 | Jazz
+Alice Coltrane – Journey In Satchidananda | last aired Dec 10 | Jazz
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
