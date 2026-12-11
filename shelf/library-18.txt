@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 10:30pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 10:45pm PT.
 
-Henry Mancini – Moon River (Remastered) | last aired Dec 9 | Soundtrack / Score
-Hans Zimmer – S.T.A.Y. | last aired Dec 9 | Soundtrack / Score
 David Bowie – Space Oddity | last aired Dec 9 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 9 | Rock
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
@@ -54,7 +52,6 @@ Janet Jackson – Any Time, Any Place | last aired Dec 9 | Soul / R&B
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 9 | Jazz
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 9 | Jazz
 Anita Baker – Sweet Love | last aired Dec 9 | Jazz
-Khruangbin – Time (You and I) | last aired Dec 9 | Soul / R&B
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 9 | Latin / Brasil
 Fela Kuti – Water No Get Enemy | last aired Dec 9 | World / Global
 Hania Rani – Glass | last aired Dec 9 | Classical / Neo-Classical
@@ -69,7 +66,6 @@ Cocteau Twins – Whales Tails | last aired Dec 10 | Electronic
 Tycho – Dive | last aired Dec 10 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 10 | Alternative / Indie
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 10 | Electronic
-Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
 Nation of Language – Weak In Your Light | last aired Dec 10 | Pop
 Banners – Shine A Light | last aired Dec 10 | Alternative / Indie
 Yussef Kamaal – Strings of Light | last aired Dec 10 | Jazz
@@ -100,5 +96,9 @@ Sufjan Stevens – Fourth of July | last aired Dec 10 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 10 | Christmas / Holiday
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 10 | Classical / Neo-Classical
 Eva Cassidy – At Last (Acoustic) | last aired Dec 10 | Folk / Singer-Songwriter
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
+Mumford & Sons – Awake My Soul | last aired Dec 10 | Folk / Singer-Songwriter
+Hozier – From Eden | last aired Dec 10 | Soul / R&B
+The Avett Brothers – The Ballad of Love and Hate | last aired Dec 10 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 10:30pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 10:45pm PT.
 
-Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
-Mumford & Sons – Awake My Soul | last aired Dec 10 | Folk / Singer-Songwriter
-Hozier – From Eden | last aired Dec 10 | Soul / R&B
-The Avett Brothers – The Ballad of Love and Hate | last aired Dec 10 | Country / Americana
 Ed Sheeran – Azizam | last aired Dec 10 | Disco / Dance
 Hozier – Wasteland, Baby! | last aired Dec 10 | Soul / R&B
 Leon Bridges – Coming Home | last aired Dec 10 | Soul / R&B
@@ -100,5 +96,9 @@ R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
 Cat Power – The Greatest | last aired Dec 10 | Folk / Singer-Songwriter
 The Cranberries – Dreams | last aired Dec 10 | Alternative / Indie
 Sufjan Stevens – Mystery of Love | last aired Dec 10 | Folk / Singer-Songwriter
+Norah Jones – Summertime Blue | last aired Dec 10 | Jazz
+Chet Baker – Almost Blue | last aired Dec 10 | Jazz
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 10 | Latin / Brasil
+Diana Krall – How Deep Is The Ocean | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
