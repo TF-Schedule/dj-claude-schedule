@@ -1,10 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 12:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 12:30am PT.
 
-Alestorm – Drink | last aired Dec 9 | Metal
-Nightwish – Wishmaster | last aired Dec 9 | Metal
-TOOL – Lateralus | last aired Dec 9 | Metal
-Dream Theater – Scene Seven: I. The Dance of Eternity | last aired Dec 9 | Metal
-Iron Maiden – Still Life (2015 Remaster) | last aired Dec 9 | Metal
 King Crimson – The Sheltering Sky | last aired Dec 9 | Rock
 Massive Attack – Angel | last aired Dec 9 | Trip-Hop
 Smoke City – Underwater Love | last aired Dec 9 | Trip-Hop
@@ -100,5 +95,10 @@ Dua Lipa – Don't Start Now | last aired Dec 10 | Disco / Dance
 Daft Punk – One More Time | last aired Dec 10 | Electronic
 Bruno Mars – Gorilla | last aired Dec 10 | Soul / R&B
 Parcels – Overnight - from Hansa Studios, Berlin | last aired Dec 10 | Disco / Dance
+Stevie Wonder – Golden Lady | last aired Dec 10 | Soul / R&B
+Phoenix – Lisztomania | last aired Dec 10 | Alternative / Indie
+Foster The People – Sit Next to Me | last aired Dec 10 | Alternative / Indie
+Harry Styles – As It Was | last aired Dec 10 | Pop
+MGMT – Electric Feel (Album Version) | last aired Dec 10 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

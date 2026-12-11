@@ -1,4 +1,4 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 12:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 12:30am PT.
 
 Green Day – American Idiot (Album Version) | last aired Dec 5 | Alternative / Indie
 Paramore – Thick Skull | last aired Dec 5 | Alternative / Indie
@@ -8,7 +8,6 @@ Bad Religion – 21st Century (Digital Boy) | last aired Dec 5 | Alternative / I
 The Smashing Pumpkins – 1979 | last aired Dec 5 | Alternative / Indie
 Garbage – Only Happy When It Rains | last aired Dec 5 | Alternative / Indie
 R.E.M. – Endgame | last aired Dec 5 | Alternative / Indie
-Etta James – At Last | last aired Dec 5 | Blues
 Albert King – Born Under A Bad Sign | last aired Dec 5 | Blues
 Freddie King – Going Down | last aired Dec 5 | Blues
 B.B. King – The Thrill Is Gone | last aired Dec 5 | Blues
@@ -81,7 +80,6 @@ Dolly Parton – I Will Always Love You | last aired Dec 6 | Country / Americana
 Talking Heads – Psycho Killer | last aired Dec 6 | Alternative / Indie
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 6 | Pop
 U2 – One (Remastered 2011) | last aired Dec 6 | Folk / Singer-Songwriter
-Johnny Cash – Hurt (Album Version) | last aired Dec 6 | Country / Americana
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 6 | Alternative / Indie
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 6 | Soul / R&B
 Led Zeppelin – Going to California (Remaster) | last aired Dec 6 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Charles Lloyd – You Are So Beautiful | last aired Dec 6 | Jazz
 Bryan Ferry – Reason or Rhyme | last aired Dec 6 | Pop
 Perpetuum Jazzile – Africa | last aired Dec 6 | Pop
 Sheryl Crow – All I Wanna Do | last aired Dec 6 | Rock
+CHVRCHES – Clearest Blue | last aired Dec 6 | Electronic
+Swan Dive – Circle | last aired Dec 6 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
