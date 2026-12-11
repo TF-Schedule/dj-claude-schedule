@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 1:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 1:45am PT.
 
-Thievery Corporation – Omid | last aired Dec 9 | Trip-Hop
 Moloko – Being Is Bewildering | last aired Dec 9 | Trip-Hop
 Warpaint – Keep It Healthy | last aired Dec 9 | Alternative / Indie
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 9 | Alternative / Indie
@@ -44,7 +43,6 @@ Boards of Canada – Olson | last aired Dec 10 | Electronic
 Cocteau Twins – Whales Tails | last aired Dec 10 | Electronic
 Tycho – Dive | last aired Dec 10 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 10 | Alternative / Indie
-Yussef Kamaal – Strings of Light | last aired Dec 10 | Jazz
 Mazzy Star – Halah | last aired Dec 10 | Alternative / Indie
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 10 | Rock
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 10 | Electronic
@@ -100,5 +98,7 @@ Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | 
 ABBA – Dancing Queen | last aired Dec 10 | Disco / Dance
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 10 | Rock
 Paul Simon – You Can Call Me Al | last aired Dec 10 | Country / Americana
+Carole King – So Far Away | last aired Dec 10 | Folk / Singer-Songwriter
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 10 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
