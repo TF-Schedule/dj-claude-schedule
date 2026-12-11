@@ -1,4 +1,4 @@
-Rock – 268 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 6:15am PT.
+Rock – 271 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 6:30am PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -46,6 +46,7 @@ Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Nov 28 | 9x
 Shakespears Sister – Stay | last aired Nov 28 | 9x
 Mike Oldfield – Moonlight Shadow | last aired Nov 29 | 11x
 Caifanes – Afuera | last aired Nov 29 | 17x
+P!nk – Raise Your Glass | last aired Nov 29 | 2x
 Supertramp – Even In The Quietest Moments | last aired Nov 29 | 28x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Nov 29 | 19x
 Sugadaisy – Apple of My Eye | last aired Nov 29 | 1x
@@ -65,6 +66,7 @@ Dire Straits – Money for Nothing | last aired Dec 1 | 27x
 Dire Straits – Your Latest Trick | last aired Dec 1 | 25x
 Enjambre – Vida En El Espejo | last aired Dec 1 | 27x
 Tom Konkle – Life Without The Living | last aired Dec 1 | 9x
+P!nk – So What | last aired Dec 1 | 10x
 Chuck Berry – Johnny B. Goode | last aired Dec 2 | 31x
 Huey Lewis And The News – The Power Of Love | last aired Dec 2 | 18x
 Ashra – Sunrain | last aired Dec 2 | 37x
@@ -84,6 +86,7 @@ Mark Hollis – The Colour Of Spring | last aired Dec 3 | 34x
 Pink Floyd – Have a Cigar | last aired Dec 3 | 22x
 The Sundays – Folk Song | last aired Dec 3 | 32x
 Freddie Mercury – Love Kills | last aired Dec 3 | 13x
+The McCoys – Hang on Sloopy | last aired Dec 3 | 18x
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 3 | 24x
 Amy Macdonald – This Is The Life | last aired Dec 3 | 29x
 Leonard Cohen – Bird on the Wire | last aired Dec 3 | 43x
@@ -97,8 +100,5 @@ indigo la End – Haru No Iutoori | last aired Dec 3 | 25x
 Olivia Rodrigo – vampire | last aired Dec 3 | 128x
 Jeff Lynne – At Last | last aired Dec 3 | 8x
 Kim Carnes – More Love | last aired Dec 3 | 24x
-Benny Sings – Sailing | last aired Dec 3 | 32x
-Golden Earring – Radar Love | last aired Dec 3 | 9x
-Ideal – Blaue Augen | last aired Dec 3 | 14x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
