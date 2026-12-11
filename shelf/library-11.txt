@@ -1,4 +1,4 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 12:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 12:15am PT.
 
 Green Day – American Idiot (Album Version) | last aired Dec 5 | Alternative / Indie
 Paramore – Thick Skull | last aired Dec 5 | Alternative / Indie
@@ -33,7 +33,6 @@ Peter Broderick – A Little Lost | last aired Dec 5 | Folk / Singer-Songwriter
 Cults – Gilded Lily | last aired Dec 5 | Alternative / Indie
 DIIV – Doused | last aired Dec 5 | Alternative / Indie
 Sigur Rós – Starálfur | last aired Dec 5 | Alternative / Indie
-Tom Waits – House Where Nobody Lives | last aired Dec 6 | Folk / Singer-Songwriter
 Seatbelts – Space Lion | last aired Dec 6 | Soundtrack / Score
 9MUSES – Dolls | last aired Dec 6 | World / Global
 Nusantara Beat – Sifat Manusia | last aired Dec 6 | Pop
@@ -100,5 +99,6 @@ Patti LaBelle – If Only You Knew | last aired Dec 6 | Soul / R&B
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | Jazz
 Bryan Ferry – Reason or Rhyme | last aired Dec 6 | Pop
 Perpetuum Jazzile – Africa | last aired Dec 6 | Pop
+Sheryl Crow – All I Wanna Do | last aired Dec 6 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

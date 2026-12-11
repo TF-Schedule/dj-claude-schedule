@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 12:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 12:15am PT.
 
-King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 | Rock
 Alestorm – Drink | last aired Dec 9 | Metal
 Nightwish – Wishmaster | last aired Dec 9 | Metal
 TOOL – Lateralus | last aired Dec 9 | Metal
@@ -21,7 +20,6 @@ The Killers – Mr. Brightside | last aired Dec 9 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 9 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 9 | Alternative / Indie
 MGMT – Time to Pretend (Album Version) | last aired Dec 9 | Electronic
-Etta James – I'd Rather Go Blind | last aired Dec 9 | Blues
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 9 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 9 | Soul / R&B
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | Jazz
@@ -100,5 +98,7 @@ Earth, Wind & Fire – September | last aired Dec 10 | Disco / Dance
 Stevie Wonder – Superstition (Album Version) | last aired Dec 10 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 10 | Disco / Dance
 Daft Punk – One More Time | last aired Dec 10 | Electronic
+Bruno Mars – Gorilla | last aired Dec 10 | Soul / R&B
+Parcels – Overnight - from Hansa Studios, Berlin | last aired Dec 10 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
