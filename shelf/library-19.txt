@@ -1,9 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 9:30pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 10, 9:45pm PT.
 
-Ludovico Einaudi – Primavera | last aired Dec 10 | Classical / Neo-Classical
-Fleet Foxes – White Winter Hymnal | last aired Dec 10 | Country / Americana
-Jack Johnson – Better Together | last aired Dec 10 | Folk / Singer-Songwriter
-Chris Snelling – Le onde | last aired Dec 10 | Classical / Neo-Classical
 Jack Johnson – Upside Down | last aired Dec 10 | Pop
 Sufjan Stevens – Fourth of July | last aired Dec 10 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 10 | Christmas / Holiday
@@ -100,5 +96,9 @@ Al Green – Let's Stay Together | last aired Dec 10 | Soul / R&B
 The Replacements – Left of the Dial (Ed Stasium Mix) | last aired Dec 10 | Alternative / Indie
 Pixies – Ana | last aired Dec 10 | Alternative / Indie
 The Cure – A Forest | last aired Dec 10 | Alternative / Indie
+Elliott Smith – Angeles | last aired Dec 10 | Folk / Singer-Songwriter
+Mazzy Star – Fade Into You | last aired Dec 10 | Pop
+Sufjan Stevens – Casimir Pulaski Day | last aired Dec 10 | Folk / Singer-Songwriter
+Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 10 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
