@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 10, 5:30pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 10, 5:45pm PT.
 
-Grace Jones – Slave To The Rhythm (Hot Blooded Version) | last aired Dec 7 | Disco / Dance
 Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 7 | Alternative / Indie
 Michael Jackson – Thriller | last aired Dec 7 | Disco / Dance
 Daft Punk – Around the World | last aired Dec 7 | Electronic
@@ -20,7 +19,6 @@ Kiss – Rock And Roll All Nite | last aired Dec 7 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 7 | Rock
 Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | Rock
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 7 | Folk / Singer-Songwriter
-Pink Floyd – Comfortably Numb | last aired Dec 7 | Rock
 Evanescence – Bring Me To Life | last aired Dec 7 | Metal
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | Jazz
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 7 | Jazz
@@ -100,5 +98,7 @@ Bobby McFerrin – Don't Worry Be Happy | last aired Dec 8 | Jazz
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 8 | Soundtrack / Score
 Khruangbin – August 10 | last aired Dec 8 | Soul / R&B
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 8 | Folk / Singer-Songwriter
+Billie Eilish – BIRDS OF A FEATHER | last aired Dec 8 | Alternative / Indie
+Billie Eilish – when the party's over | last aired Dec 8 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
