@@ -1,13 +1,10 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 11:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 11:45am PT.
 
-Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 10 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 10 | Soul / R&B
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 10 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 10 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 10 | Soul / R&B
-Nina Simone – Feeling Good | last aired Dec 10 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 10 | Latin / Brasil
-Ella Fitzgerald – Summertime | last aired Dec 10 | Jazz
 Antonio Carlos Jobim – Wave | last aired Dec 10 | Latin / Brasil
 John Coltrane – Lush Life | last aired Dec 10 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 10 | Jazz
@@ -100,5 +97,8 @@ Neil Young – Harvest Moon (Album Version) | last aired Dec 11 | Country / Amer
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
 Carole King – So Far Away | last aired Dec 11 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 11 | Country / Americana
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 11 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
+John Denver – Take Me Home, Country Roads | last aired Dec 11 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
