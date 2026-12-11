@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 11:30pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 10, 11:45pm PT.
 
-Rush – Tom Sawyer | last aired Dec 9 | Rock
-Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 9 | Rock
 Alestorm – Captain Morgan`s Revenge | last aired Dec 9 | Metal
 Blind Guardian – Mirror Mirror (Remastered 2007) | last aired Dec 9 | Metal
 Rhapsody Of Fire – Emerald Sword (Re-Recorded) | last aired Dec 9 | Metal
@@ -60,7 +58,6 @@ Boards of Canada – Olson | last aired Dec 10 | Electronic
 Cocteau Twins – Whales Tails | last aired Dec 10 | Electronic
 Tycho – Dive | last aired Dec 10 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 10 | Alternative / Indie
-Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 10 | Electronic
 Nation of Language – Weak In Your Light | last aired Dec 10 | Pop
 Banners – Shine A Light | last aired Dec 10 | Alternative / Indie
 Yussef Kamaal – Strings of Light | last aired Dec 10 | Jazz
@@ -100,5 +97,8 @@ Leon Bridges – Coming Home | last aired Dec 10 | Soul / R&B
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 10 | Jazz
 Jungle – Keep Moving | last aired Dec 10 | Electronic
 Jungle – Busy Earnin' | last aired Dec 10 | Electronic
+Al Green – Simply Beautiful | last aired Dec 10 | Soul / R&B
+Tom Misch – Disco Yes | last aired Dec 10 | Disco / Dance
+Earth, Wind & Fire – September | last aired Dec 10 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
