@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 6:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 6:45am PT.
 
-Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 10 | Soul / R&B
-Michael Jackson – Rock with You (Single Version) | last aired Dec 10 | Disco / Dance
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 10 | Disco / Dance
 Prince – Adore (2020 Remaster) | last aired Dec 10 | Soul / R&B
 Aaliyah – If Your Girl Only Knew | last aired Dec 10 | Soul / R&B
@@ -45,7 +43,6 @@ Steve Miller Band – The Joker | last aired Dec 10 | Blues
 Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 The Rolling Stones – Paint It, Black | last aired Dec 10 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
-Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 10 | Rock
 David Bowie – Rebel Rebel | last aired Dec 10 | Rock
 Pink Floyd – Comfortably Numb | last aired Dec 10 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
@@ -100,5 +97,8 @@ Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 10 | Electroni
 Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
 Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
 Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
+Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
+Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 10 | Electronic
+Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
