@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 12:00pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 12:15pm PT.
 
-Marvin Gaye – What's Going On | last aired Dec 10 | Soul / R&B
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 10 | Latin / Brasil
 Antonio Carlos Jobim – Wave | last aired Dec 10 | Latin / Brasil
 John Coltrane – Lush Life | last aired Dec 10 | Jazz
@@ -64,7 +63,6 @@ Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 11 | Electronic
 Yussef Kamaal – Strings of Light | last aired Dec 11 | Jazz
 Unkle – Rabbit in Your Headlights | last aired Dec 11 | Trip-Hop
-Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 11 | Classical / Neo-Classical
 Boards of Canada – Olson | last aired Dec 11 | Electronic
 Tycho – Awake | last aired Dec 11 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 11 | Electronic
@@ -100,5 +98,7 @@ John Denver – Take Me Home, Country Roads | last aired Dec 11 | Country / Amer
 Carole King – It's Too Late | last aired Dec 11 | Folk / Singer-Songwriter
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 11 | Folk / Singer-Songwriter
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
+Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
+Paul Simon – Further to Fly | last aired Dec 11 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
