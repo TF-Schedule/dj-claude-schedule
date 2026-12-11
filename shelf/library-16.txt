@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1501-1600). Updated Dec 11, 9:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1501-1600). Updated Dec 11, 9:30am PT.
 
-AC/DC – Thunderstruck | last aired Dec 8 | Rock
-Ed Maverick – lagunas | last aired Dec 8 | Folk / Singer-Songwriter
 Pink Floyd – Breathe (In the Air) | last aired Dec 8 | Rock
 Beck – Devils Haircut | last aired Dec 8 | Alternative / Indie
 Gerry Rafferty – Baker Street | last aired Dec 8 | Rock
@@ -100,5 +98,7 @@ Sufjan Stevens – Should Have Known Better | last aired Dec 9 | Folk / Singer-S
 Stevie Wonder – Isn't She Lovely | last aired Dec 9 | Soul / R&B
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 9 | Jazz
+Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
+Petra Haden – Moon River | last aired Dec 9 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
