@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:30am PT.
 
-Elis Regina – Águas De Marco | last aired Dec 10 | Latin / Brasil
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
 Neil Young – Harvest Moon (Album Version) | last aired Dec 10 | Country / Americana
 Brandi Carlile – The Joke | last aired Dec 10 | Country / Americana
@@ -60,13 +59,11 @@ Miles Davis – So What | last aired Dec 10 | Jazz
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 10 | Jazz
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
 Iron & Wine – Naked as We Came | last aired Dec 10 | Folk / Singer-Songwriter
-Fleet Foxes – Helplessness Blues | last aired Dec 10 | Folk / Singer-Songwriter
 Lianne La Havas – Sour Flower | last aired Dec 10 | Soul / R&B
 João Gilberto – Chega de Saudade | last aired Dec 10 | Latin / Brasil
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 10 | Soul / R&B
 Eagles – Take It Easy | last aired Dec 10 | Country / Americana
 Fleetwood Mac – Albatross | last aired Dec 10 | Blues
-Gregory Alan Isakov – Big Black Car | last aired Dec 10 | Folk / Singer-Songwriter
 Dolly Parton – Coat of Many Colors | last aired Dec 10 | Country / Americana
 Judy Collins – Bread and Roses | last aired Dec 10 | Folk / Singer-Songwriter
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 10 | Country / Americana
@@ -100,5 +97,8 @@ The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 10 
 Aretha Franklin – I Say a Little Prayer | last aired Dec 10 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 10 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 10 | Soul / R&B
+Nina Simone – Feeling Good | last aired Dec 10 | Jazz
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 10 | Latin / Brasil
+Bill Evans – Peace Piece (Album Version) | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
