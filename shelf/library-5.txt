@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 401-500). Updated Dec 11, 8:45am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 401-500). Updated Dec 11, 9:00am PT.
 
-Soul Coughing – Screenwriter's Blues | last aired Nov 30 | Alternative / Indie
 The Tragically Hip – New Orleans Is Sinking | last aired Nov 30 | Rock
 Bloodhound Gang – Mope (Album Version) | last aired Nov 30 | Other
 Eiffel 65 – Blue (Flume Remix) | last aired Nov 30 | Disco / Dance
@@ -55,7 +54,6 @@ Manuel Granada – La Isla Bonita (Guitar Version) | last aired Dec 1 | Latin / 
 Greg Shilling – Shampoo | last aired Dec 1 | Alternative / Indie
 Siddhartha – 00:00 | last aired Dec 1 | Alternative / Indie
 Stan Bush – The Touch | last aired Dec 1 | Soundtrack / Score
-Dire Straits – Brothers in Arms | last aired Dec 1 | Folk / Singer-Songwriter
 Grateful Dead – Eyes of the World | last aired Dec 1 | Rock
 Dire Straits – Money for Nothing | last aired Dec 1 | Rock
 Dire Straits – Your Latest Trick | last aired Dec 1 | Rock
@@ -100,5 +98,7 @@ Huey Lewis And The News – The Power Of Love | last aired Dec 2 | Rock
 Mac DeMarco – No Other Heart | last aired Dec 2 | Pop
 Tammy Wynette – Stand By Your Man (Album Version) | last aired Dec 2 | Country / Americana
 Airiel – Bloom | last aired Dec 2 | Alternative / Indie
+Vaya Con Dios – Nah Neh Nah | last aired Dec 2 | Folk / Singer-Songwriter
+Mariya Takeuchi – Plastic Love | last aired Dec 2 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-6.txt
