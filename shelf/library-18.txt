@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 8:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 8:45am PT.
 
-Electric Light Orchestra – Mr. Blue Sky | last aired Dec 10 | Rock
-Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 10 | Electronic
-Mulatu Astatke – Yègellé Tezeta | last aired Dec 10 | Jazz
 Khruangbin – May Ninth | last aired Dec 10 | Soul / R&B
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 10 | Jazz
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 10 | Jazz
@@ -100,5 +97,8 @@ Radiohead – Weird Fishes / Arpeggi | last aired Dec 10 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
 The Cranberries – Dreams | last aired Dec 10 | Alternative / Indie
 Chet Baker – Almost Blue | last aired Dec 10 | Jazz
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 10 | Latin / Brasil
+Diana Krall – How Deep Is The Ocean | last aired Dec 10 | Jazz
+Miles Davis – So What | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
