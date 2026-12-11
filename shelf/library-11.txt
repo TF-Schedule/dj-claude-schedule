@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 11:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1001-1100). Updated Dec 11, 11:30am PT.
 
-Howlin' Wolf – Smokestack Lightnin' | last aired Dec 5 | Blues
 Muddy Waters – Mannish Boy | last aired Dec 5 | Blues
 Frank Ocean – Pink + White | last aired Dec 5 | Soul / R&B
 Stevie Wonder – I Wish | last aired Dec 5 | Soul / R&B
@@ -49,7 +48,6 @@ Stevie Wonder – Master Blaster (Jammin') | last aired Dec 6 | Reggae / Dub
 Brijean – Counting Sheep | last aired Dec 6 | Alternative / Indie
 Milton Nascimento – Bridges (Travessia) | last aired Dec 6 | Latin / Brasil
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 6 | Soundtrack / Score
-Donny Hathaway – Jealous Guy (Live) | last aired Dec 6 | Soul / R&B
 Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | Rock
 Dolly Parton – I Will Always Love You | last aired Dec 6 | Country / Americana
 Talking Heads – Psycho Killer | last aired Dec 6 | Alternative / Indie
@@ -100,5 +98,7 @@ Kenny Rogers – The Gambler | last aired Dec 6 | Country / Americana
 Kacey Musgraves – Deeper Well | last aired Dec 6 | Country / Americana
 Tyler Childers – Feathered Indians | last aired Dec 6 | Country / Americana
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 6 | Country / Americana
+Noah Kahan – Stick Season | last aired Dec 6 | Folk / Singer-Songwriter
+Dolly Parton – I Dreamed About Elvis | last aired Dec 6 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
