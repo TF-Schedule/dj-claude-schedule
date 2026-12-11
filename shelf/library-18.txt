@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 2:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 2:30am PT.
 
-The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 9 | Alternative / Indie
 The War On Drugs – Under The Pressure | last aired Dec 9 | Country / Americana
 The Killers – Mr. Brightside | last aired Dec 9 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 9 | Alternative / Indie
@@ -34,7 +33,6 @@ Arvo Pärt – Spiegel im spiegel | last aired Dec 9 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 9 | Classical / Neo-Classical
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 10 | Classical / Neo-Classical
 Cocteau Twins – Whales Tails | last aired Dec 10 | Electronic
-Tycho – Dive | last aired Dec 10 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 10 | Alternative / Indie
 Mazzy Star – Halah | last aired Dec 10 | Alternative / Indie
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 10 | Rock
@@ -100,5 +98,7 @@ Chet Baker – You Don't Know What Love Is | last aired Dec 10 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 10 | Latin / Brasil
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 10 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 10 | Jazz
+Miles Davis – Blue in Green | last aired Dec 10 | Jazz
+Alice Coltrane – Journey In Satchidananda | last aired Dec 10 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
