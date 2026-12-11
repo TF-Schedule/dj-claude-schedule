@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 8:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 8:30am PT.
 
-The Cranberries – Dreams | last aired Dec 10 | Alternative / Indie
-Chet Baker – Almost Blue | last aired Dec 10 | Jazz
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 10 | Latin / Brasil
 Diana Krall – How Deep Is The Ocean | last aired Dec 10 | Jazz
 Miles Davis – So What | last aired Dec 10 | Jazz
@@ -19,7 +17,6 @@ Lauryn Hill – Ex-Factor | last aired Dec 10 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 10 | Jazz
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 10 | Soul / R&B
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 10 | Country / Americana
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 10 | Rock
 Steve Miller Band – The Joker | last aired Dec 10 | Blues
@@ -100,5 +97,8 @@ Max Richter – On the Nature of Daylight | last aired Dec 11 | Classical / Neo-
 Banners – Shine A Light | last aired Dec 11 | Alternative / Indie
 Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 11 | Electronic
+Yussef Kamaal – Strings of Light | last aired Dec 11 | Jazz
+Unkle – Rabbit in Your Headlights | last aired Dec 11 | Trip-Hop
+Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 11 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
