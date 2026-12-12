@@ -1,9 +1,8 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 11:45pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 12, 12:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
 John T. Williams – Anything Goes | last aired Oct 15 | 9x
-DJ Benjii – Aykedashem Lebe | last aired Oct 29 | 15x
 Charles Mingus – Track A - Solo Dancer (Stop! Look! And Listen, Sinner Jim Whitney!) (Album Version) | last aired Nov 6 | 19x
 Charles Mingus – Medley: Mode D - Trio And Group Dancers / Mode E - Single Solos And Group Dance / Mode F - Group And Solo Dance (Album Version) | last aired Nov 12 | 23x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
@@ -21,7 +20,6 @@ Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Nov 30 | 19x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
 Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
-Michael Bublé – Crazy (with Jon Batiste & Stay Human) (Live) | last aired Nov 30 | 15x
 Steely Dan – Almost Gothic (Album Version) | last aired Nov 30 | 27x
 George Benson – Dreamin' (Album Version) | last aired Dec 1 | 24x
 Yuji Ohno Trio – Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version) | last aired Dec 1 | 1x
@@ -100,5 +98,7 @@ Petra Haden – Moon River | last aired Dec 9 | 21x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 9 | 46x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | 52x
 Nat King Cole – Nature Boy | last aired Dec 9 | 60x
+Erykah Badu – Bag Lady (Album Version) | last aired Dec 9 | 122x
+Sade – Is It a Crime (Remastered Version) | last aired Dec 9 | 54x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
