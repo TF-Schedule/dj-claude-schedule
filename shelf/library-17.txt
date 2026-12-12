@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 7:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 7:15am PT.
 
-Erykah Badu – Bag Lady (Album Version) | last aired Dec 9 | Jazz
-Rhye – Open | last aired Dec 9 | Electronic
 The Cinematic Orchestra – To Build A Home | last aired Dec 9 | Trip-Hop
 Groove Armada – At the River | last aired Dec 9 | Electronic
 Röyksopp – Eple | last aired Dec 9 | Trip-Hop
@@ -29,7 +27,6 @@ Hozier – Wasteland, Baby! | last aired Dec 10 | Soul / R&B
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 10 | Jazz
 Jungle – Keep Moving | last aired Dec 10 | Electronic
 Jungle – Busy Earnin' | last aired Dec 10 | Electronic
-Tom Misch – Disco Yes | last aired Dec 10 | Disco / Dance
 Dua Lipa – Don't Start Now | last aired Dec 10 | Disco / Dance
 Bruno Mars – Gorilla | last aired Dec 10 | Soul / R&B
 Parcels – Overnight - from Hansa Studios, Berlin | last aired Dec 10 | Disco / Dance
@@ -100,5 +97,8 @@ Khruangbin – Time (You and I) | last aired Dec 10 | Soul / R&B
 Khruangbin – People Everywhere ii | last aired Dec 10 | Soul / R&B
 Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
+Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
+Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
+Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

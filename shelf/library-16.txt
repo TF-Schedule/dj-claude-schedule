@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1501-1600). Updated Dec 12, 7:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1501-1600). Updated Dec 12, 7:15am PT.
 
-Susumu Yokota – Saku | last aired Dec 8 | Electronic
 Groove Armada – My Friend (Album Version) | last aired Dec 8 | Electronic
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 8 | Classical / Neo-Classical
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 8 | Classical / Neo-Classical
@@ -9,7 +8,6 @@ Prince Fatty – The Beat Goes On | last aired Dec 8 | Reggae / Dub
 Apo Hiking Society – When I Met You | last aired Dec 8 | Pop
 Mireille Mathieu – Together We're Strong | last aired Dec 8 | Folk / Singer-Songwriter
 Evergrey – In Orbit | last aired Dec 8 | Metal
-Bonobo – Terrapin | last aired Dec 8 | Trip-Hop
 Caifanes – La Negra Tomasa (Bilongo - Version Tropical) | last aired Dec 8 | Latin / Brasil
 Styx – Mr. Roboto | last aired Dec 8 | Rock
 Quad City DJ's – Space Jam | last aired Dec 8 | Hip-Hop / Rap
@@ -100,5 +98,7 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 9 | Jazz
 Portishead – Sour Times | last aired Dec 9 | Trip-Hop
 TV Girl – Lovers Rock | last aired Dec 9 | Alternative / Indie
+Erykah Badu – Bag Lady (Album Version) | last aired Dec 9 | Jazz
+Rhye – Open | last aired Dec 9 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
