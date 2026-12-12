@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 2:45am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 3:00am PT.
 
-Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / Americana
-Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 11 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 11 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 11 | Rock
@@ -100,5 +97,8 @@ The Dave Brubeck Quartet – Take Five | last aired Dec 11 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 11 | Jazz
 John Coltrane – Lush Life | last aired Dec 11 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 11 | Latin / Brasil
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jazz
+Nat King Cole – L-O-V-E | last aired Dec 11 | Pop
+João Gilberto – Chega de Saudade | last aired Dec 11 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

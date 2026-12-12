@@ -1,4 +1,4 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 2:45am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 3:00am PT.
 
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
@@ -36,7 +36,6 @@ Willie Nelson – On the Road Again | last aired Dec 11 | Country / Americana
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 11 | Folk / Singer-Songwriter
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 11 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 11 | Country / Americana
-Ólafur Arnalds – Near Light | last aired Dec 11 | Classical / Neo-Classical
 Banners – Shine A Light | last aired Dec 11 | Alternative / Indie
 Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 11 | Electronic
@@ -44,7 +43,6 @@ Yussef Kamaal – Strings of Light | last aired Dec 11 | Jazz
 Unkle – Rabbit in Your Headlights | last aired Dec 11 | Trip-Hop
 Helios – First Dream Called Ocean | last aired Dec 11 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 11 | Electronic
-Boards of Canada – Dayvan Cowboy | last aired Dec 11 | Electronic
 Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 11 | Classical / Neo-Classical
 Ben Howard – Only Love | last aired Dec 11 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 11 | Folk / Singer-Songwriter
@@ -62,7 +60,6 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
 Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 11 | Folk / Singer-Songwriter
-Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 11 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 11 | Classical / Neo-Classical
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
 Moby – One of These Mornings | last aired Dec 11 | Electronic
@@ -100,5 +97,8 @@ Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
 Dire Straits – Money for Nothing | last aired Dec 11 | Rock
 Fleetwood Mac – Albatross | last aired Dec 11 | Blues
 Neil Young – Heart of Gold | last aired Dec 11 | Country / Americana
+Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / Americana
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
