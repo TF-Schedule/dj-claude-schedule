@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 6:00pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 6:15pm PT.
 
-Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 10 | Electronic
-Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
 Etta James – I'd Rather Go Blind | last aired Dec 11 | Blues
 Johnny Cash – Hurt (Album Version) | last aired Dec 11 | Blues
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 11 | Fo
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 11 | Rock
 Fleet Foxes – Mykonos | last aired Dec 11 | Classical / Neo-Classical
+Radiohead – Weird Fishes / Arpeggi | last aired Dec 11 | Alternative / Indie
+Fleet Foxes – Helplessness Blues | last aired Dec 11 | Folk / Singer-Songwriter
+Radiohead – Paranoid Android | last aired Dec 11 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

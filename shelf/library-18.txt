@@ -1,13 +1,11 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 6:00pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 6:15pm PT.
 
 The Carpenters – (They Long To Be) Close To You | last aired Dec 10 | Pop
 The Beatles – This Boy (Remastered) | last aired Dec 10 | Rock
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
-Chet Baker – You Don't Know What Love Is | last aired Dec 10 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 10 | Latin / Brasil
 Chet Baker – My Funny Valentine | last aired Dec 10 | Jazz
-Miles Davis – Blue in Green | last aired Dec 10 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 10 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 10 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 10 | Jazz
@@ -74,7 +72,6 @@ Sam Cooke – A Change Is Gonna Come | last aired Dec 10 | Soul / R&B
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 10 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 10 | Soul / R&B
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 10 | Latin / Brasil
-Antonio Carlos Jobim – Wave | last aired Dec 10 | Latin / Brasil
 John Coltrane – Lush Life | last aired Dec 10 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 10 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 10 | Jazz
@@ -100,5 +97,8 @@ Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 10 | Electroni
 Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
 Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
 Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
+Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
+Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 10 | Electronic
+Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
