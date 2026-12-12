@@ -1,4 +1,4 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 12:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 12:15am PT.
 
 Steely Dan – Babylon Sisters | last aired Dec 11 | Jazz
 Tame Impala – The Less I Know The Better | last aired Dec 11 | Disco / Dance
@@ -71,7 +71,6 @@ Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 11 | Jazz
 Paul Simon – You Can Call Me Al | last aired Dec 11 | Country / Americana
 Carole King – It's Too Late | last aired Dec 11 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
-Nick Drake – Northern Sky | last aired Dec 11 | Folk / Singer-Songwriter
 Brandi Carlile – The Joke | last aired Dec 11 | Country / Americana
 Lord Huron – Life Is Strange | last aired Dec 11 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 11 | Folk / Singer-Songwriter
@@ -80,7 +79,6 @@ Bill Callahan – Riding For The Feeling | last aired Dec 11 | Folk / Singer-Son
 Sufjan Stevens – Fourth of July | last aired Dec 11 | Folk / Singer-Songwriter
 Cat Power – The Greatest | last aired Dec 11 | Folk / Singer-Songwriter
 Beach House – Space Song | last aired Dec 11 | Alternative / Indie
-Mazzy Star – Fade Into You | last aired Dec 11 | Pop
 Damien Rice – The Blower's Daughter | last aired Dec 11 | Folk / Singer-Songwriter
 Beach House – Bluebird | last aired Dec 11 | Alternative / Indie
 Mazzy Star – Halah | last aired Dec 11 | Alternative / Indie
@@ -100,5 +98,7 @@ Nightmares On Wax – Les Nuits | last aired Dec 11 | Trip-Hop
 Four Tet – Two Thousand and Seventeen | last aired Dec 11 | Electronic
 Khruangbin – A Calf Born In Winter | last aired Dec 11 | Soul / R&B
 Boards of Canada – Olson | last aired Dec 11 | Electronic
+Steely Dan – Peg | last aired Dec 11 | Jazz
+The Doobie Brothers – What a Fool Believes | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
