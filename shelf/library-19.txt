@@ -1,9 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 2:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 2:45am PT.
 
-Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
-Dire Straits – Money for Nothing | last aired Dec 11 | Rock
-Fleetwood Mac – Albatross | last aired Dec 11 | Blues
-Neil Young – Heart of Gold | last aired Dec 11 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / Americana
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 11 | Rock
@@ -100,5 +96,9 @@ Chet Baker – You Don't Know What Love Is | last aired Dec 11 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 11 | Latin / Brasil
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 11 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 11 | Jazz
+The Dave Brubeck Quartet – Take Five | last aired Dec 11 | Jazz
+Ella Fitzgerald – Summertime | last aired Dec 11 | Jazz
+John Coltrane – Lush Life | last aired Dec 11 | Jazz
+Elis Regina – Águas De Marco | last aired Dec 11 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
