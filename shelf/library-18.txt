@@ -1,13 +1,9 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 9:45pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 10:00pm PT.
 
-Cesária Evora – Sodade | last aired Dec 10 | World / Global
-Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 10 | Latin / Brasil
-Ali Farka Touré – Soukora | last aired Dec 10 | Blues
 Astor Piazzolla – Milonga Del Angel | last aired Dec 10 | Latin / Brasil
 Tinariwen – Sastanàqqàm | last aired Dec 10 | Blues
 Paco de Lucía – Entre Dos Aguas | last aired Dec 10 | Latin / Brasil
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 10 | World / Global
-Buena Vista Social Club – Chan Chan | last aired Dec 10 | World / Global
 Astor Piazzolla – Adiós Nonino | last aired Dec 10 | Latin / Brasil
 James Brown – I Got You (I Feel Good) | last aired Dec 10 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 10 | Soul / R&B
@@ -100,5 +96,9 @@ Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 1
 Neil Young – Harvest Moon (Album Version) | last aired Dec 11 | Country / Americana
 Bob Dylan – Girl from the North Country | last aired Dec 11 | Country / Americana
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 11 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
+John Denver – Take Me Home, Country Roads | last aired Dec 11 | Country / Americana
+Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 11 | Folk / Singer-Songwriter
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
