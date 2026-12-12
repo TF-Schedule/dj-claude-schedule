@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1101-1200). Updated Dec 12, 1:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1101-1200). Updated Dec 12, 1:28am PT.
 
-Julio Iglesias – Quiero | last aired Dec 6 | Latin / Brasil
 Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 6 | Classical / Neo-Classical
 Miriam Makeba – Pata Pata | last aired Dec 6 | World / Global
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 6 | Reggae / Dub
@@ -33,7 +32,6 @@ Tycho – A Walk | last aired Dec 6 | Electronic
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 6 | Classical / Neo-Classical
 David Bowie – Slip Away | last aired Dec 6 | Alternative / Indie
 The Moody Blues – A Simple Game | last aired Dec 6 | Rock
-New Order – True Faith | last aired Dec 6 | Pop
 Angélique Kidjo – Agolo | last aired Dec 6 | World / Global
 Pulp – Common People (Full Length Version; Album Version) | last aired Dec 6 | Alternative / Indie
 Peter Fox – Haus am See | last aired Dec 6 | Reggae / Dub
@@ -100,5 +98,7 @@ Sophie Hunger – Le vent nous portera | last aired Dec 7 | Folk / Singer-Songwr
 Grand Corps Malade – Mais je t'aime | last aired Dec 7 | Folk / Singer-Songwriter
 Gal Costa – Baby (Original Album) | last aired Dec 7 | Latin / Brasil
 Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 7 | Soundtrack / Score
+Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 7 | Pop
+Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 7 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

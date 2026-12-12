@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1301-1400). Updated Dec 12, 1:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1301-1400). Updated Dec 12, 1:28am PT.
 
-John Mayer – New Light | last aired Dec 7 | Rock
-Christopher Cross – Sailing | last aired Dec 7 | Rock
 Toto – Georgy Porgy (album version) | last aired Dec 7 | Rock
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 7 | Rock
 Lionel Richie – You Are | last aired Dec 7 | Soul / R&B
@@ -38,7 +36,6 @@ Daft Punk – Touch It / Technologic | last aired Dec 7 | Electronic
 Chappell Roan – Pink Pony Club | last aired Dec 7 | Pop
 Gary Moore – Parisienne Walkways | last aired Dec 7 | Blues
 Al Stewart – Year of the Cat | last aired Dec 7 | Rock
-The Stone Roses – I Wanna Be Adored | last aired Dec 7 | Rock
 Queens Of The Stone Age – No One Knows | last aired Dec 7 | Rock
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 7 | Alternative / Indie
 Kiss – Rock And Roll All Nite | last aired Dec 7 | Rock
@@ -100,5 +97,8 @@ Marvin Gaye – Let's Get It On | last aired Dec 8 | Soul / R&B
 Lana Del Rey – Heroin | last aired Dec 8 | Pop
 Stevie Wonder – Summer Soft | last aired Dec 8 | Soul / R&B
 Carlos Gardel – Por una Cabeza | last aired Dec 8 | Latin / Brasil
+Kate Bush – Coffee Homeground | last aired Dec 8 | Alternative / Indie
+Bobby McFerrin – Common Threads | last aired Dec 8 | Jazz
+John Lennon – Imagine (Remastered 2010) | last aired Dec 8 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
