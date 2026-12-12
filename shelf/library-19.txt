@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 12:15pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 12:30pm PT.
 
-Vangelis – Conquest of Paradise | last aired Dec 11 | Soundtrack / Score
-M83 – Wait | last aired Dec 11 | Electronic
 Sigur Rós – Starálfur | last aired Dec 11 | Alternative / Indie
 Max Richter – On the Nature of Daylight | last aired Dec 11 | Classical / Neo-Classical
 Tycho – Awake | last aired Dec 11 | Electronic
@@ -80,7 +78,6 @@ Gregory Alan Isakov – Big Black Car | last aired Dec 12 | Folk / Singer-Songwr
 Iron & Wine – Naked as We Came | last aired Dec 12 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 12 | Folk / Singer-Songwriter
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 12 | Jazz
-Azam Ali – La Serena | last aired Dec 12 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 12 | Christmas / Holiday
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 12 | Jazz
 Norah Jones – Summertime Blue | last aired Dec 12 | Jazz
@@ -100,5 +97,8 @@ Norah Jones – The Christmas Waltz | last aired Dec 12 | Christmas / Holiday
 Bill Withers – Lovely Day | last aired Dec 12 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 12 | Soul / R&B
 Stevie Wonder – Golden Lady | last aired Dec 12 | Soul / R&B
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 12 | Soul / R&B
+Sam Cooke – A Change Is Gonna Come | last aired Dec 12 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 12 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
