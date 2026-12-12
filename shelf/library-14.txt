@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1301-1400). Updated Dec 12, 1:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1301-1400). Updated Dec 12, 1:15am PT.
 
-Pearl Jam – Yellow Ledbetter | last aired Dec 7 | Alternative / Indie
-Muse – Feeling Good | last aired Dec 7 | Alternative / Indie
 John Mayer – New Light | last aired Dec 7 | Rock
 Christopher Cross – Sailing | last aired Dec 7 | Rock
 Toto – Georgy Porgy (album version) | last aired Dec 7 | Rock
@@ -100,5 +98,7 @@ Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 8 | Count
 Coldplay – Yellow | last aired Dec 8 | Alternative / Indie
 Marvin Gaye – Let's Get It On | last aired Dec 8 | Soul / R&B
 Lana Del Rey – Heroin | last aired Dec 8 | Pop
+Stevie Wonder – Summer Soft | last aired Dec 8 | Soul / R&B
+Carlos Gardel – Por una Cabeza | last aired Dec 8 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
