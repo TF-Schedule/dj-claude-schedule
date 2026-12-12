@@ -1,4 +1,4 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 2:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 2:15am PT.
 
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
@@ -22,7 +22,6 @@ The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
 Khruangbin – Time (You and I) | last aired Dec 10 | Soul / R&B
 Khruangbin – People Everywhere ii | last aired Dec 10 | Soul / R&B
-Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 10 | Electronic
 Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
 Hammock – Tape Recorder | last aired Dec 10 | Electronic
@@ -31,7 +30,6 @@ Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
 Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
 Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 10 | Electronic
 Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
 Etta James – I'd Rather Go Blind | last aired Dec 11 | Blues
 Johnny Cash – Hurt (Album Version) | last aired Dec 11 | Blues
@@ -51,7 +49,6 @@ Helios – First Dream Called Ocean | last aired Dec 11 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 11 | Electronic
 Boards of Canada – Dayvan Cowboy | last aired Dec 11 | Electronic
 Aphex Twin – Avril 14th | last aired Dec 11 | Electronic
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 11 | Electronic
 Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 11 | Classical / Neo-Classical
 Ben Howard – Only Love | last aired Dec 11 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Tears For Fears – Everybody Wants To Rule The World | last aired Dec 11 | Pop
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 11 | Country / Americana
 Supertramp – Even In The Quietest Moments | last aired Dec 11 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 11 | Rock
+Eagles – Hotel California (2013 Remaster) | last aired Dec 11 | Country / Americana
+The Band – The Weight (Remastered 2000) | last aired Dec 11 | Country / Americana
+The Doors – Riders on the Storm | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

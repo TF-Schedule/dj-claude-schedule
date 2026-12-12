@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 2:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 2:15am PT.
 
-Eagles – Hotel California (2013 Remaster) | last aired Dec 11 | Country / Americana
-The Band – The Weight (Remastered 2000) | last aired Dec 11 | Country / Americana
-The Doors – Riders on the Storm | last aired Dec 11 | Rock
 Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
 Dire Straits – Money for Nothing | last aired Dec 11 | Rock
 Fleetwood Mac – Albatross | last aired Dec 11 | Blues
@@ -100,5 +97,8 @@ Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 11 | Lati
 Antonio Carlos Jobim – Wave | last aired Dec 11 | Latin / Brasil
 Miles Davis – Blue in Green | last aired Dec 11 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 11 | Jazz
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 11 | Latin / Brasil
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 11 | Jazz
+Duke Ellington – In A Sentimental Mood | last aired Dec 11 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
