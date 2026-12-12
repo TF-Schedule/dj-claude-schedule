@@ -1,10 +1,8 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 3:45pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 4:00pm PT.
 
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 10 | Classical / Neo-Classical
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 10 | Soundtrack / Score
 Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
-Khruangbin – August 10 | last aired Dec 10 | Soul / R&B
-Khruangbin – A Calf Born In Winter | last aired Dec 10 | Soul / R&B
 Khruangbin – Time (You and I) | last aired Dec 10 | Soul / R&B
 Khruangbin – People Everywhere ii | last aired Dec 10 | Soul / R&B
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 10 | Electronic
@@ -37,7 +35,6 @@ Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 11 | Electronic
 Yussef Kamaal – Strings of Light | last aired Dec 11 | Jazz
 Unkle – Rabbit in Your Headlights | last aired Dec 11 | Trip-Hop
-Boards of Canada – Olson | last aired Dec 11 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 11 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 11 | Electronic
 Boards of Canada – Dayvan Cowboy | last aired Dec 11 | Electronic
@@ -84,7 +81,6 @@ Rufus – Ain't Nobody (Album Version) | last aired Dec 11 | Disco / Dance
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 11 | Rock
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 11 | Soul / R&B
 The Doobie Brothers – What a Fool Believes | last aired Dec 11 | Rock
-Steely Dan – Peg | last aired Dec 11 | Jazz
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 11 | Soul / R&B
 Mavis Staples – We're Gonna Make It | last aired Dec 11 | Soul / R&B
 Steely Dan – Babylon Sisters | last aired Dec 11 | Jazz
@@ -100,5 +96,9 @@ Steely Dan – Home At Last | last aired Dec 11 | Jazz
 Supertramp – School (Remastered 2010) | last aired Dec 11 | Rock
 Eagles – Take It Easy | last aired Dec 11 | Country / Americana
 Dire Straits – Sultans of Swing | last aired Dec 11 | Rock
+Tom Petty – Runnin' Down A Dream | last aired Dec 11 | Country / Americana
+Bruce Springsteen – Thunder Road | last aired Dec 11 | Country / Americana
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 11 | Pop
+Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 11 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
