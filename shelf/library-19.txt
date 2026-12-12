@@ -1,4 +1,4 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 8:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 8:15am PT.
 
 Thievery Corporation – Le Coeur | last aired Dec 11 | Latin / Brasil
 Morcheeba – Trigger Hippie | last aired Dec 11 | Trip-Hop
@@ -24,12 +24,9 @@ Sleeping At Last – Saturn | last aired Dec 11 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 11 | Jazz
 Big Thief – Mary | last aired Dec 11 | Folk / Singer-Songwriter
 Sade – By Your Side (Remastered Version) | last aired Dec 11 | Alternative / Indie
-Chet Baker – Almost Blue | last aired Dec 11 | Jazz
-Miles Davis – Blue in Green | last aired Dec 11 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 11 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 11 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 11 | Jazz
-Ella Fitzgerald – Summertime | last aired Dec 11 | Jazz
 John Coltrane – Lush Life | last aired Dec 11 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 11 | Latin / Brasil
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jazz
@@ -100,5 +97,8 @@ Lana Del Rey – Young And Beautiful | last aired Dec 12 | Pop
 The Clash – London Calling | last aired Dec 12 | Alternative / Indie
 Kate Bush – Under The Ivy | last aired Dec 12 | Pop
 Glass Animals – Life Itself | last aired Dec 12 | Pop
+Portishead – Wandering Star | last aired Dec 12 | Trip-Hop
+The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
+New Order – True Faith | last aired Dec 12 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
