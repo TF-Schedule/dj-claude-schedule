@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 11, 7:45pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 11, 8:00pm PT.
 
-Jorge Ben Jor – Mas, Que Nada! | last aired Dec 9 | Latin / Brasil
-Amadou & Mariam – M' Bife | last aired Dec 9 | World / Global
-Joe Hisaishi – a Wish to the Moon | last aired Dec 9 | Jazz
 Henry Mancini – Moon River (Remastered) | last aired Dec 9 | Soundtrack / Score
 Hans Zimmer – S.T.A.Y. | last aired Dec 9 | Soundtrack / Score
 David Bowie – Space Oddity | last aired Dec 9 | Rock
@@ -100,5 +97,8 @@ Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
 Chet Baker – My Funny Valentine | last aired Dec 10 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 10 | Jazz
+Miles Davis – Flamenco Sketches | last aired Dec 10 | Jazz
+Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
+Gilberto Gil – Aquele Abraço | last aired Dec 10 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
