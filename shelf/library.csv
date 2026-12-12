@@ -1,5 +1,4 @@
 Artist,Title,Last aired (PT),Repeats within 24h since Dec 1,Genre
-Nattalia Sarria,"Last Summer Whisper (From ""Anri"")",2026-08-02 12:45,0,Pop
 Martin Ditcham,Maureen,2026-08-18 15:36,0,Other
 Kenny G,At Last,2026-08-27 08:01,0,Jazz
 MC WINDHUND,Uschi (Trance Edit),2026-09-04 02:18,0,Electronic
@@ -1412,7 +1411,6 @@ Bruce Springsteen,Streets of Philadelphia (Single Edit),2026-12-08 10:39,0,Count
 Johnny Cash,Ring of Fire,2026-12-08 10:48,0,Country / Americana
 Don McLean,Vincent,2026-12-08 10:54,0,Folk / Singer-Songwriter
 Dolly Parton,9 to 5,2026-12-08 10:56,0,Country / Americana
-Tame Impala,Is It True,2026-12-08 11:06,0,Soul / R&B
 Cyndi Lauper,Girls Just Want to Have Fun,2026-12-08 11:12,0,Alternative / Indie
 Katy Perry,Roar,2026-12-08 11:16,0,Pop
 Prince,Nothing Compares 2 U,2026-12-08 11:26,0,Soul / R&B
@@ -1768,12 +1766,10 @@ Melody Gardot,This Foolish Heart Could Love You,2026-12-11 12:24,1,Jazz
 Djivan Gasparyan,Together Forever,2026-12-11 12:28,1,World / Global
 Nina Simone,Wild Is The Wind,2026-12-11 12:38,4,Jazz
 Diana Krall,A Case Of You (Live),2026-12-11 12:51,0,Jazz
-Paul Simon,You Can Call Me Al,2026-12-11 13:21,0,Country / Americana
 Brandi Carlile,The Joke,2026-12-11 13:37,0,Country / Americana
 Lord Huron,Life Is Strange,2026-12-11 13:42,1,Folk / Singer-Songwriter
 Bill Callahan,Riding For The Feeling,2026-12-11 13:54,2,Folk / Singer-Songwriter
 Cat Power,The Greatest,2026-12-11 14:05,5,Folk / Singer-Songwriter
-Beach House,Bluebird,2026-12-11 14:23,2,Alternative / Indie
 Mazzy Star,Halah,2026-12-11 14:27,1,Alternative / Indie
 Massive Attack,Teardrop,2026-12-11 14:33,6,Trip-Hop
 Portishead,Glory Box (Album Version),2026-12-11 14:38,4,Trip-Hop
@@ -1896,7 +1892,6 @@ Simon Trpčeski,"Suite bergamasque, CD 82, L. 75: III. Clair de lune",2026-12-12
 Ludovico Einaudi,Nuvole Bianche,2026-12-12 03:02,2,Classical / Neo-Classical
 Arvo Pärt,Spiegel im spiegel,2026-12-12 03:08,2,Classical / Neo-Classical
 Daniel Barenboim,"Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2",2026-12-12 03:16,1,Classical / Neo-Classical
-Nick Drake,Pink Moon,2026-12-12 03:21,6,Folk / Singer-Songwriter
 Alexandre Tharaud,Gnossienne No.1 - Gnossienne: No. 1,2026-12-12 03:23,4,Classical / Neo-Classical
 Ludovico Einaudi,Primavera,2026-12-12 03:27,0,Classical / Neo-Classical
 Ólafur Arnalds,saman,2026-12-12 03:34,0,Classical / Neo-Classical
@@ -1991,3 +1986,7 @@ MGMT,Electric Feel (Album Version),2026-12-12 10:00,0,Electronic
 Tame Impala,The Less I Know The Better,2026-12-12 10:03,1,Disco / Dance
 MGMT,Time to Pretend (Album Version),2026-12-12 10:07,0,Electronic
 Beach House,Space Song,2026-12-12 10:11,7,Alternative / Indie
+Beach House,Bluebird,2026-12-12 10:17,3,Alternative / Indie
+Tame Impala,Is It True,2026-12-12 10:21,0,Soul / R&B
+Paul Simon,You Can Call Me Al,2026-12-12 10:25,1,Country / Americana
+Nick Drake,Pink Moon,2026-12-12 10:30,7,Folk / Singer-Songwriter

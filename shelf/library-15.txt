@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1401-1500). Updated Dec 12, 10:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1401-1500). Updated Dec 12, 10:30am PT.
 
-OneRepublic – I Lived | last aired Dec 8 | Rock
 Bruno Mars – I Just Might | last aired Dec 8 | Pop
 Dua Lipa – Future Nostalgia | last aired Dec 8 | Disco / Dance
 Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 8 | Electronic
@@ -13,7 +12,6 @@ Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 8 |
 Johnny Cash – Ring of Fire | last aired Dec 8 | Country / Americana
 Don McLean – Vincent | last aired Dec 8 | Folk / Singer-Songwriter
 Dolly Parton – 9 to 5 | last aired Dec 8 | Country / Americana
-Tame Impala – Is It True | last aired Dec 8 | Soul / R&B
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 8 | Alternative / Indie
 Katy Perry – Roar | last aired Dec 8 | Pop
 Prince – Nothing Compares 2 U | last aired Dec 8 | Soul / R&B
@@ -100,5 +98,7 @@ Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last air
 The Civil Wars – The One That Got Away | last aired Dec 8 | Folk / Singer-Songwriter
 Prince Fatty – The Beat Goes On | last aired Dec 8 | Reggae / Dub
 Apo Hiking Society – When I Met You | last aired Dec 8 | Pop
+Mireille Mathieu – Together We're Strong | last aired Dec 8 | Folk / Singer-Songwriter
+Evergrey – In Orbit | last aired Dec 8 | Metal
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
