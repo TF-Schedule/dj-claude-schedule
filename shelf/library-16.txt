@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1501-1600). Updated Dec 12, 6:45am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1501-1600). Updated Dec 12, 7:00am PT.
 
-Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 8 | Classical / Neo-Classical
-Rozen – Voice of NO Return | last aired Dec 8 | Soundtrack / Score
-The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 8 | Pop
 Susumu Yokota – Saku | last aired Dec 8 | Electronic
 Groove Armada – My Friend (Album Version) | last aired Dec 8 | Electronic
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 8 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 9 | Alternative 
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 9 | Alternative / Indie
 MGMT – Time to Pretend (Album Version) | last aired Dec 9 | Electronic
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | Jazz
+Nat King Cole – Nature Boy | last aired Dec 9 | Jazz
+Portishead – Sour Times | last aired Dec 9 | Trip-Hop
+TV Girl – Lovers Rock | last aired Dec 9 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
