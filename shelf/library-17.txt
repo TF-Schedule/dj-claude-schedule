@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 11, 10:45pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 11, 11:00pm PT.
 
-Nightwish – Wishmaster | last aired Dec 9 | Metal
 TOOL – Lateralus | last aired Dec 9 | Metal
 Dream Theater – Scene Seven: I. The Dance of Eternity | last aired Dec 9 | Metal
 Iron Maiden – Still Life (2015 Remaster) | last aired Dec 9 | Metal
@@ -47,7 +46,6 @@ Khruangbin – May Ninth | last aired Dec 10 | Soul / R&B
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 10 | Jazz
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 10 | Folk / Singer-Songwriter
 Claude Debussy – Clair de Lune: I | last aired Dec 10 | Classical / Neo-Classical
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 10 | Classical / Neo-Classical
 Ben Harper – Yard Sale | last aired Dec 10 | Blues
 Ludovico Einaudi – Primavera | last aired Dec 10 | Classical / Neo-Classical
 Chris Snelling – Le onde | last aired Dec 10 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Astor Piazzolla – Milonga Del Angel | last aired Dec 10 | Latin / Brasil
 Paco de Lucía – Entre Dos Aguas | last aired Dec 10 | Latin / Brasil
 Astor Piazzolla – Adiós Nonino | last aired Dec 10 | Latin / Brasil
 James Brown – I Got You (I Feel Good) | last aired Dec 10 | Soul / R&B
+Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 10 | Soul / R&B
+Michael Jackson – Rock with You (Single Version) | last aired Dec 10 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
