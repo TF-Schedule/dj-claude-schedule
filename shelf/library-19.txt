@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 9:15pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 9:30pm PT.
 
-Elliott Smith – Independence Day | last aired Dec 11 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 11 | Folk / Singer-Songwriter
-Neil Young – Harvest Moon (Album Version) | last aired Dec 11 | Country / Americana
 Bob Dylan – Girl from the North Country | last aired Dec 11 | Country / Americana
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 11 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Nick Drake – Northern Sky | last aired Dec 11 | Folk / Singer-Songwriter
 Brandi Carlile – The Joke | last aired Dec 11 | Country / Americana
 Lord Huron – Life Is Strange | last aired Dec 11 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 11 | Folk / Singer-Songwriter
+Sufjan Stevens – Mystery of Love | last aired Dec 11 | Folk / Singer-Songwriter
+Bill Callahan – Riding For The Feeling | last aired Dec 11 | Folk / Singer-Songwriter
+Sufjan Stevens – Fourth of July | last aired Dec 11 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

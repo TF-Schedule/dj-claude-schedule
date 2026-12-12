@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 9:15pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 9:30pm PT.
 
-Lamb – Gorecki | last aired Dec 10 | Trip-Hop
 Cibo Matto – Sugar Water (Album Version) | last aired Dec 10 | Trip-Hop
 Azam Ali – La Serena | last aired Dec 10 | Folk / Singer-Songwriter
 Cesária Evora – Sodade | last aired Dec 10 | World / Global
@@ -28,11 +27,9 @@ R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
 The Cranberries – Dreams | last aired Dec 10 | Alternative / Indie
 Miles Davis – So What | last aired Dec 10 | Jazz
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
-Sade – No Ordinary Love (Remastered Version) | last aired Dec 10 | Soul / R&B
 Dolly Parton – Coat of Many Colors | last aired Dec 10 | Country / Americana
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 10 | Country / Americana
 Jill Scott – Golden | last aired Dec 10 | Soul / R&B
-Alicia Keys – Fallin' (Album Version) | last aired Dec 10 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 10 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
@@ -100,5 +97,8 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 11 | Country / Americana
 Kings Of Convenience – Rocky Trail | last aired Dec 11 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 11 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 11 | Folk / Singer-Songwriter
+Elliott Smith – Independence Day | last aired Dec 11 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 11 | Folk / Singer-Songwriter
+Neil Young – Harvest Moon (Album Version) | last aired Dec 11 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
