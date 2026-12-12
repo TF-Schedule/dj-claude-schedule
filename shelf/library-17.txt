@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 3:15pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 3:30pm PT.
 
-The Carpenters – (They Long To Be) Close To You | last aired Dec 10 | Pop
-The Beatles – This Boy (Remastered) | last aired Dec 10 | Rock
-Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
 Alice Coltrane – Journey In Satchidananda | last aired Dec 10 | Jazz
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
@@ -100,5 +97,8 @@ Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired 
 Supertramp – Even In The Quietest Moments | last aired Dec 11 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 11 | Rock
 The Band – The Weight (Remastered 2000) | last aired Dec 11 | Country / Americana
+The Doors – Riders on the Storm | last aired Dec 11 | Rock
+Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
+Dire Straits – Money for Nothing | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
