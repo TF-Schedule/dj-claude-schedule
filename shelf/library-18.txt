@@ -1,9 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 7:30pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 11, 7:45pm PT.
 
-Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
-The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
-Chet Baker – My Funny Valentine | last aired Dec 10 | Jazz
-Alice Coltrane – Journey In Satchidananda | last aired Dec 10 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 10 | Jazz
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
 Gilberto Gil – Aquele Abraço | last aired Dec 10 | Latin / Brasil
@@ -100,5 +96,9 @@ Max Richter – On the Nature of Daylight | last aired Dec 11 | Classical / Neo-
 Ólafur Arnalds – Near Light | last aired Dec 11 | Classical / Neo-Classical
 Banners – Shine A Light | last aired Dec 11 | Alternative / Indie
 Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
+Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 11 | Electronic
+Yussef Kamaal – Strings of Light | last aired Dec 11 | Jazz
+Unkle – Rabbit in Your Headlights | last aired Dec 11 | Trip-Hop
+Helios – First Dream Called Ocean | last aired Dec 11 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
