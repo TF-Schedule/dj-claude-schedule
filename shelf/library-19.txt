@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 11:30am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 11:45am PT.
 
-Donna Summer – I Feel Love | last aired Dec 11 | Disco / Dance
-Daft Punk – One More Time | last aired Dec 11 | Electronic
-Justice – D.A.N.C.E. | last aired Dec 11 | Electronic
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 11 | Disco / Dance
 Kylie Minogue – Spinning Around | last aired Dec 11 | Disco / Dance
 Daft Punk – Around the World | last aired Dec 11 | Electronic
@@ -52,7 +49,6 @@ Leonard Cohen – Bird on the Wire | last aired Dec 12 | Rock
 Cocteau Twins – Whales Tails | last aired Dec 12 | Electronic
 Damien Rice – The Blower's Daughter | last aired Dec 12 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 12 | Folk / Singer-Songwriter
-Lana Del Rey – Young And Beautiful | last aired Dec 12 | Pop
 The Clash – London Calling | last aired Dec 12 | Alternative / Indie
 Kate Bush – Under The Ivy | last aired Dec 12 | Pop
 Glass Animals – Life Itself | last aired Dec 12 | Pop
@@ -100,5 +96,9 @@ Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 12 | Soul / R
 Fleet Foxes – White Winter Hymnal | last aired Dec 12 | Country / Americana
 Bon Iver – Skinny Love | last aired Dec 12 | Folk / Singer-Songwriter
 Joni Mitchell – At Last (LP Version) | last aired Dec 12 | Jazz
+Sufjan Stevens – Should Have Known Better | last aired Dec 12 | Folk / Singer-Songwriter
+Sufjan Stevens – Casimir Pulaski Day | last aired Dec 12 | Folk / Singer-Songwriter
+José González – Heartbeats | last aired Dec 12 | Folk / Singer-Songwriter
+Eva Cassidy – At Last (Acoustic) | last aired Dec 12 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
