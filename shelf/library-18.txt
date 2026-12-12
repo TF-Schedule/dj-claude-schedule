@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 3:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 3:30am PT.
 
-Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
 Steve Miller Band – The Joker | last aired Dec 10 | Blues
 Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
@@ -60,7 +59,6 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
 Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 11 | Folk / Singer-Songwriter
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 11 | Classical / Neo-Classical
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
 Moby – One of These Mornings | last aired Dec 11 | Electronic
 Claire Chevallier – Je te veux | last aired Dec 11 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Neil Young – Heart of Gold | last aired Dec 11 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / Americana
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 11 | Rock
+David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
+Pink Floyd – Wish You Were Here | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
