@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 8:30pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 8:45pm PT.
 
-Ben Howard – Only Love | last aired Dec 11 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 11 | Folk / Singer-Songwriter
 Fleet Foxes – White Winter Hymnal | last aired Dec 11 | Country / Americana
 Kings Of Convenience – Rocky Trail | last aired Dec 11 | Folk / Singer-Songwriter
@@ -22,7 +21,6 @@ Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 11 | 
 Khruangbin – Friday Morning | last aired Dec 11 | Soul / R&B
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
 Moby – One of These Mornings | last aired Dec 11 | Electronic
-Sigur Rós – Starálfur | last aired Dec 11 | Alternative / Indie
 Claire Chevallier – Je te veux | last aired Dec 11 | Classical / Neo-Classical
 Jack Johnson – Better Together | last aired Dec 11 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 11 | Pop
@@ -100,5 +98,7 @@ Carole King – So Far Away | last aired Dec 11 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 11 | Christmas / Holiday
 Paul Simon – Further to Fly | last aired Dec 11 | Country / Americana
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 11 | Jazz
+Paul Simon – You Can Call Me Al | last aired Dec 11 | Country / Americana
+Carole King – It's Too Late | last aired Dec 11 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
