@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 11:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 11:30am PT.
 
-Crosby, Stills, Nash & Young – Helpless | last aired Dec 11 | Folk / Singer-Songwriter
-John Denver – Take Me Home, Country Roads | last aired Dec 11 | Country / Americana
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
 Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 11 | Folk / Singer-Songwriter
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
@@ -100,5 +97,8 @@ João Gilberto – Chega de Saudade | last aired Dec 11 | Latin / Brasil
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
 Chic – Good Times (2018 Remaster) | last aired Dec 11 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 11 | Jazz
+Rufus – Ain't Nobody (Album Version) | last aired Dec 11 | Disco / Dance
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 11 | Disco / Dance
+Stevie Wonder – Sir Duke | last aired Dec 11 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
