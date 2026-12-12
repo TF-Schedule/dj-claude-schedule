@@ -156,7 +156,7 @@ The Jetzons,You,2026-11-21 14:32,0,Alternative / Indie
 Marilyn Manson,The Love Song,2026-11-21 14:35,0,Metal
 Vylet Pony,ANTONYMPH,2026-11-21 14:38,0,Electronic
 TV Girl,Hate Yourself,2026-11-21 14:47,0,Pop
-Olivia Rodrigo,the cure,2026-11-21 15:05,0,Pop
+Olivia Rodrigo,the cure,2026-11-21 15:05,0,Alternative / Indie
 Alex Andre,"thanks, my day is ruined",2026-11-21 15:56,0,Electronic
 Gene Watson,At Last,2026-11-21 18:07,0,Country / Americana
 Jean-Luc Ponty,Computer Incantations for World Peace,2026-11-21 23:43,0,Jazz
@@ -308,7 +308,7 @@ Camille,Ta douleur,2026-11-29 06:00,0,Electronic
 Caifanes,Afuera,2026-11-29 06:39,0,Rock
 Men At Work,Down Under,2026-11-29 08:01,0,Alternative / Indie
 Tomaso Albinoni,Adagio in G Minor,2026-11-29 08:37,0,Classical / Neo-Classical
-The Beatles,Golden Slumbers (Remastered),2026-11-29 08:55,0,Folk / Singer-Songwriter
+The Beatles,Golden Slumbers (Remastered),2026-11-29 08:55,0,Classical / Neo-Classical
 Glenn Gould,"3 Klavierstücke, Op. 11 - No. 2, Mässige Achtel (Instrumental)",2026-11-29 09:31,0,Classical / Neo-Classical
 Belcea Quartet,"Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato",2026-11-29 09:50,0,Classical / Neo-Classical
 Joe Hisaishi,Merry-Go-Round of Life (from 'Howl’s Moving Castle'),2026-11-29 09:55,0,Soundtrack / Score
@@ -1280,7 +1280,6 @@ Christopher Cross,Sailing,2026-12-07 15:56,0,Rock
 Toto,Georgy Porgy (album version),2026-12-07 16:01,0,Rock
 Michael McDonald,I Keep Forgettin' (Every Time You're Near),2026-12-07 16:05,0,Rock
 Billy Joel,Honesty (Album Version),2026-12-07 16:31,0,Folk / Singer-Songwriter
-Coldplay,Talk,2026-12-07 16:39,0,Alternative / Indie
 Ed Sheeran,Beautiful People (feat. Khalid),2026-12-07 16:44,0,Pop
 Tom Konkle,Name On A Screen,2026-12-07 16:48,0,Rock
 Tom Konkle,Losing Faith,2026-12-07 16:55,0,Rock
@@ -1565,10 +1564,8 @@ Moloko,Being Is Bewildering,2026-12-09 15:43,0,Trip-Hop
 Warpaint,Keep It Healthy,2026-12-09 15:50,0,Alternative / Indie
 Fiona Apple,Better Version Of Me (Album Version),2026-12-09 15:54,0,Alternative / Indie
 Lisa Gerrard,Sanvean - I Am Your Shadow,2026-12-09 15:57,0,Classical / Neo-Classical
-The National,Bloodbuzz Ohio (Live in Rome),2026-12-09 16:05,0,Alternative / Indie
 The War On Drugs,Under The Pressure,2026-12-09 16:10,0,Country / Americana
 The Killers,Mr. Brightside,2026-12-09 16:19,0,Alternative / Indie
-Arctic Monkeys,Fake Tales Of San Francisco,2026-12-09 16:23,0,Alternative / Indie
 Belle and Sebastian,The Boy with the Arab Strap,2026-12-09 16:35,0,Alternative / Indie
 Nat King Cole,(I Love You) For Sentimental Reasons,2026-12-09 18:10,0,Jazz
 TV Girl,Lovers Rock,2026-12-09 19:08,0,Alternative / Indie
@@ -1711,7 +1708,6 @@ The Band,The Weight (Remastered 2000),2026-12-11 08:42,0,Country / Americana
 The Doors,Riders on the Storm,2026-12-11 08:46,0,Rock
 Dire Straits,Brothers in Arms,2026-12-11 08:54,0,Folk / Singer-Songwriter
 Dire Straits,Money for Nothing,2026-12-11 09:01,0,Rock
-Fleetwood Mac,Albatross,2026-12-11 09:09,2,Blues
 Neil Young,Heart of Gold,2026-12-11 09:13,2,Country / Americana
 Queen,Killer Queen (Remastered 2011),2026-12-11 09:16,0,Rock
 Tom Petty & The Heartbreakers,American Girl,2026-12-11 09:19,2,Country / Americana
@@ -1990,3 +1986,7 @@ Coldplay,Yellow,2026-12-12 13:56,1,Alternative / Indie
 The National,About Today (2021 Remaster),2026-12-12 14:00,0,Alternative / Indie
 Radiohead,Weird Fishes / Arpeggi,2026-12-12 14:04,2,Alternative / Indie
 Radiohead,Paranoid Android,2026-12-12 14:10,0,Alternative / Indie
+Coldplay,Talk,2026-12-12 14:16,0,Alternative / Indie
+The National,Bloodbuzz Ohio (Live in Rome),2026-12-12 14:21,0,Alternative / Indie
+Arctic Monkeys,Fake Tales Of San Francisco,2026-12-12 14:26,0,Alternative / Indie
+Fleetwood Mac,Albatross,2026-12-12 14:29,2,Blues

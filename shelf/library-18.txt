@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 2:15pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 2:30pm PT.
 
-Dire Straits – Sultans of Swing | last aired Dec 11 | Rock
-Tom Petty – Runnin' Down A Dream | last aired Dec 11 | Country / Americana
-Bruce Springsteen – Thunder Road | last aired Dec 11 | Country / Americana
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 11 | Pop
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 11 | Country / Americana
 Supertramp – Even In The Quietest Moments | last aired Dec 11 | Rock
@@ -12,7 +9,6 @@ The Band – The Weight (Remastered 2000) | last aired Dec 11 | Country / Americ
 The Doors – Riders on the Storm | last aired Dec 11 | Rock
 Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
 Dire Straits – Money for Nothing | last aired Dec 11 | Rock
-Fleetwood Mac – Albatross | last aired Dec 11 | Blues
 Neil Young – Heart of Gold | last aired Dec 11 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / Americana
@@ -100,5 +96,9 @@ James Blake – Retrograde | last aired Dec 11 | Electronic
 Frank Ocean – Pyramids | last aired Dec 11 | Soul / R&B
 Amy Winehouse – Rehab | last aired Dec 11 | Soul / R&B
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 11 | Jazz
+Cesária Evora – Petit pays | last aired Dec 11 | World / Global
+Buena Vista Social Club – Chan Chan | last aired Dec 11 | World / Global
+Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 11 | Latin / Brasil
+Gotan Project – Santa María (del Buen Ayre) | last aired Dec 11 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
