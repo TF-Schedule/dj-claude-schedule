@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 3:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 3:45am PT.
 
-The Rolling Stones – Paint It, Black | last aired Dec 11 | Rock
-Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 11 | Rock
 Fleet Foxes – Mykonos | last aired Dec 11 | Classical / Neo-Classical
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 11 | Alternative / Indie
@@ -100,5 +97,8 @@ Earth, Wind & Fire – Shining Star | last aired Dec 11 | Soul / R&B
 Stevie Wonder – Superstition (Album Version) | last aired Dec 11 | Soul / R&B
 Chic – Good Times (2018 Remaster) | last aired Dec 11 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 11 | Jazz
+Rufus – Ain't Nobody (Album Version) | last aired Dec 11 | Disco / Dance
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 11 | Disco / Dance
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 11 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

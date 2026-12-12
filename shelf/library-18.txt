@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 3:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 3:45am PT.
 
-Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
-Steve Miller Band – The Joker | last aired Dec 10 | Blues
 Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
 David Bowie – Rebel Rebel | last aired Dec 10 | Rock
@@ -61,7 +59,6 @@ Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 11 | Folk / Singer-Songwriter
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
 Moby – One of These Mornings | last aired Dec 11 | Electronic
-Claire Chevallier – Je te veux | last aired Dec 11 | Classical / Neo-Classical
 Jack Johnson – Better Together | last aired Dec 11 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 11 | Pop
 Al Green – Let's Stay Together | last aired Dec 11 | Soul / R&B
@@ -100,5 +97,8 @@ Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / 
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 11 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 11 | Rock
+The Rolling Stones – Paint It, Black | last aired Dec 11 | Rock
+Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
