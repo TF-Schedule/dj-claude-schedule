@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 4:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 4:45am PT.
 
-The Killers – Mr. Brightside | last aired Dec 9 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 9 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 9 | Alternative / Indie
 MGMT – Time to Pretend (Album Version) | last aired Dec 9 | Electronic
@@ -34,7 +33,6 @@ Chris Snelling – Le onde | last aired Dec 10 | Classical / Neo-Classical
 Norah Jones – The Christmas Waltz | last aired Dec 10 | Christmas / Holiday
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 10 | Classical / Neo-Classical
 Eva Cassidy – At Last (Acoustic) | last aired Dec 10 | Folk / Singer-Songwriter
-Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 10 | Soul / R&B
 Mumford & Sons – Awake My Soul | last aired Dec 10 | Folk / Singer-Songwriter
 The Avett Brothers – The Ballad of Love and Hate | last aired Dec 10 | Country / Americana
 Ed Sheeran – Azizam | last aired Dec 10 | Disco / Dance
@@ -100,5 +98,7 @@ Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
 Steve Miller Band – The Joker | last aired Dec 10 | Blues
 Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
+David Bowie – Rebel Rebel | last aired Dec 10 | Rock
+Pink Floyd – Comfortably Numb | last aired Dec 10 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

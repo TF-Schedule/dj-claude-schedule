@@ -1,9 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 4:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 4:45am PT.
 
-Radiohead – Paranoid Android | last aired Dec 11 | Alternative / Indie
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 11 | Folk / Singer-Songwriter
-Phoebe Bridgers – Moon Song | last aired Dec 11 | Folk / Singer-Songwriter
-Alvvays – Belinda Says | last aired Dec 11 | Alternative / Indie
 Cigarettes After Sex – Apocalypse | last aired Dec 11 | Electronic
 Leon Bridges – Coming Home | last aired Dec 11 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 11 | Soul / R&B
@@ -100,5 +96,9 @@ Daft Punk – Around the World | last aired Dec 11 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 11 | Rock
 Sigur Rós – Hoppípolla | last aired Dec 11 | Alternative / Indie
 Hans Zimmer – S.T.A.Y. | last aired Dec 11 | Soundtrack / Score
+Vangelis – Conquest of Paradise | last aired Dec 11 | Soundtrack / Score
+M83 – Wait | last aired Dec 11 | Electronic
+Sigur Rós – Starálfur | last aired Dec 11 | Alternative / Indie
+Max Richter – On the Nature of Daylight | last aired Dec 11 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
