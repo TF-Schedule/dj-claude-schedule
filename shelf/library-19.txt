@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 9:30pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 9:45pm PT.
 
-Bob Dylan – Girl from the North Country | last aired Dec 11 | Country / Americana
-Crosby, Stills, Nash & Young – Helpless | last aired Dec 11 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 11 | Country / Americana
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Iron & Wine – Naked as We Came | last aired Dec 11 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 11 | Folk / Singer-Songwriter
 Bill Callahan – Riding For The Feeling | last aired Dec 11 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 11 | Folk / Singer-Songwriter
+Cat Power – The Greatest | last aired Dec 11 | Folk / Singer-Songwriter
+Beach House – Space Song | last aired Dec 11 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
