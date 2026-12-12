@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 7:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1601-1700). Updated Dec 12, 7:30am PT.
 
-The Cinematic Orchestra – To Build A Home | last aired Dec 9 | Trip-Hop
-Groove Armada – At the River | last aired Dec 9 | Electronic
 Röyksopp – Eple | last aired Dec 9 | Trip-Hop
 Sade – Is It a Crime (Remastered Version) | last aired Dec 9 | Jazz
 Maxwell – Pretty Wings (uncut) | last aired Dec 9 | Soul / R&B
@@ -24,7 +22,6 @@ Mumford & Sons – Awake My Soul | last aired Dec 10 | Folk / Singer-Songwriter
 The Avett Brothers – The Ballad of Love and Hate | last aired Dec 10 | Country / Americana
 Ed Sheeran – Azizam | last aired Dec 10 | Disco / Dance
 Hozier – Wasteland, Baby! | last aired Dec 10 | Soul / R&B
-Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 10 | Jazz
 Jungle – Keep Moving | last aired Dec 10 | Electronic
 Jungle – Busy Earnin' | last aired Dec 10 | Electronic
 Dua Lipa – Don't Start Now | last aired Dec 10 | Disco / Dance
@@ -100,5 +97,8 @@ Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
 Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
 Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
 Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
+Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
+Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
+Etta James – I'd Rather Go Blind | last aired Dec 11 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

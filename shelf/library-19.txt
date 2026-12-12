@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 7:15am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 7:30am PT.
 
-Mazzy Star – Halah | last aired Dec 11 | Alternative / Indie
-Massive Attack – Teardrop | last aired Dec 11 | Trip-Hop
-Portishead – Glory Box (Album Version) | last aired Dec 11 | Trip-Hop
 Bonobo – Kiara | last aired Dec 11 | Trip-Hop
 Thievery Corporation – Facing East | last aired Dec 11 | Trip-Hop
 Air – La femme d'argent | last aired Dec 11 | Trip-Hop
@@ -21,7 +18,6 @@ The Doobie Brothers – What a Fool Believes | last aired Dec 11 | Rock
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 11 | Soul / R&B
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 11 | Soul / R&B
 Sade – Kiss of Life (Remastered Version) | last aired Dec 11 | Jazz
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 11 | Soul / R&B
 Herbie Hancock – Chameleon | last aired Dec 11 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 11 | Jazz
 Lianne La Havas – Sour Flower | last aired Dec 11 | Soul / R&B
@@ -100,5 +96,9 @@ Nick Drake – Northern Sky | last aired Dec 12 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 12 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 12 | Pop
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 12 | Folk / Singer-Songwriter
+Elliott Smith – Angeles | last aired Dec 12 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 12 | Folk / Singer-Songwriter
+Sufjan Stevens – Fourth of July | last aired Dec 12 | Folk / Singer-Songwriter
+Leonard Cohen – Bird on the Wire | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
