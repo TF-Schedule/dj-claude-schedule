@@ -1,4 +1,4 @@
-Rock – 273 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 12, 12:30am PT.
+Rock – 273 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 12, 12:45am PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
@@ -86,7 +86,6 @@ Freddie Mercury – Love Kills | last aired Dec 3 | 13x
 The McCoys – Hang on Sloopy | last aired Dec 3 | 18x
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 3 | 24x
 Amy Macdonald – This Is The Life | last aired Dec 3 | 29x
-Leonard Cohen – Bird on the Wire | last aired Dec 3 | 43x
 Laith Al-Deen – Dein Lied | last aired Dec 3 | 25x
 Gerry Rafferty – Right Down the Line | last aired Dec 3 | 26x
 Lindsey Buckingham – Trouble | last aired Dec 3 | 25x
@@ -100,5 +99,6 @@ Kim Carnes – More Love | last aired Dec 3 | 24x
 Benny Sings – Sailing | last aired Dec 3 | 32x
 Golden Earring – Radar Love | last aired Dec 3 | 9x
 Ideal – Blaue Augen | last aired Dec 3 | 14x
+gesunokiwamiotome – watashi igai watashi ja naino | last aired Dec 3 | 12x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
