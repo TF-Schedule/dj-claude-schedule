@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 5:15pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 5:30pm PT.
 
-Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
-Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
-Hammock – Tape Recorder | last aired Dec 10 | Electronic
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 10 | Electronic
 Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
 Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Fleetwood Mac – Albatross | last aired Dec 11 | Blues
 Neil Young – Heart of Gold | last aired Dec 11 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / Americana
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 11 | Rock
+David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
+Pink Floyd – Wish You Were Here | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
