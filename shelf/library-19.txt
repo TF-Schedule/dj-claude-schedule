@@ -1,6 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 8:00pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 8:15pm PT.
 
-Tycho – Dive | last aired Dec 11 | Electronic
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 11 | Electronic
 Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 11 | Electronic
 Cocteau Twins – Whales Tails | last aired Dec 11 | Electronic
@@ -21,7 +20,6 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 11 | Country / Americana
 Judy Collins – Bread and Roses | last aired Dec 11 | Folk / Singer-Songwriter
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 11 | Folk / Singer-Songwriter
-Sigur Rós – Hoppípolla | last aired Dec 11 | Alternative / Indie
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 11 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 11 | Classical / Neo-Classical
 Khruangbin – Friday Morning | last aired Dec 11 | Soul / R&B
@@ -100,5 +98,7 @@ Melody Gardot – This Foolish Heart Could Love You | last aired Dec 11 | Jazz
 Djivan Gasparyan – Together Forever | last aired Dec 11 | World / Global
 Norah Jones – Summertime Blue | last aired Dec 11 | Jazz
 Nina Simone – Wild Is The Wind | last aired Dec 11 | Jazz
+Diana Krall – A Case Of You (Live) | last aired Dec 11 | Jazz
+Carole King – So Far Away | last aired Dec 11 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
