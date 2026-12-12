@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 5:45pm PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 11, 6:00pm PT.
 
-Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
-Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 10 | Electronic
 Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
@@ -55,7 +53,6 @@ Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
 Moby – One of These Mornings | last aired Dec 11 | Electronic
 Sigur Rós – Starálfur | last aired Dec 11 | Alternative / Indie
 Claire Chevallier – Je te veux | last aired Dec 11 | Classical / Neo-Classical
-Bill Evans – Peace Piece (Album Version) | last aired Dec 11 | Jazz
 Jack Johnson – Better Together | last aired Dec 11 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 11 | Pop
 Al Green – Let's Stay Together | last aired Dec 11 | Soul / R&B
@@ -100,5 +97,8 @@ David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 11 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 11 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
+Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 11 | Rock
+Fleet Foxes – Mykonos | last aired Dec 11 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
