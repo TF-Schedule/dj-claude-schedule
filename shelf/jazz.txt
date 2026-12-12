@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 4:00pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 4:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -17,6 +17,7 @@ Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her 
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Patricia Kaas – La mer | last aired Nov 30 | 2x
+Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Nov 30 | 19x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
 Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
@@ -36,6 +37,7 @@ Elvis Costello – Almost Blue | last aired Dec 3 | 22x
 Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
 SWV – Weak | last aired Dec 3 | 24x
 -M- – La bonne étoile (Live 2020) | last aired Dec 4 | 10x
+Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 4 | 26x
 Bernard Purdie – Cool Down | last aired Dec 4 | 28x
 Getatchèw Mèkurya – Shellela | last aired Dec 4 | 40x
 Luca Di Sabatino – Switched-on Wendy | last aired Dec 4 | 14x
@@ -77,6 +79,7 @@ George Benson – Affirmation (Album Version) | last aired Dec 7 | 19x
 Chuck Mangione – Feels So Good | last aired Dec 7 | 33x
 Julian Lage – Emily | last aired Dec 7 | 15x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | 25x
+Al Di Meola – Double Concerto | last aired Dec 7 | 20x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 7 | 6x
 Joni Mitchell – At Last (LP Version) | last aired Dec 7 | 13x
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | 54x
@@ -97,8 +100,5 @@ Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | 3x
 Horace Silver Quintet – Peace | last aired Dec 9 | 34x
 Milt Jackson – Bag's New Groove | last aired Dec 9 | 23x
 Petra Haden – Moon River | last aired Dec 9 | 21x
-Sade – Kiss of Life (Remastered Version) | last aired Dec 9 | 100x
-Joe Hisaishi – a Wish to the Moon | last aired Dec 9 | 46x
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | 52x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
