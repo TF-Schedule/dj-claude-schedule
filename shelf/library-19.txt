@@ -1,8 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 1:30am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 1:45am PT.
 
-Tom Petty – Runnin' Down A Dream | last aired Dec 11 | Country / Americana
-Bruce Springsteen – Thunder Road | last aired Dec 11 | Country / Americana
-Tears For Fears – Everybody Wants To Rule The World | last aired Dec 11 | Pop
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 11 | Country / Americana
 Supertramp – Even In The Quietest Moments | last aired Dec 11 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 11 | Rock
@@ -100,5 +97,8 @@ Sleeping At Last – Saturn | last aired Dec 11 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 11 | Jazz
 Big Thief – Mary | last aired Dec 11 | Folk / Singer-Songwriter
 Sade – By Your Side (Remastered Version) | last aired Dec 11 | Alternative / Indie
+Chet Baker – Almost Blue | last aired Dec 11 | Jazz
+Bill Evans – Peace Piece (Album Version) | last aired Dec 11 | Jazz
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 11 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
