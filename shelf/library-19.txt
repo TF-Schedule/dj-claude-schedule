@@ -1,7 +1,5 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 12:45am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 1:00am PT.
 
-Beck – Loser | last aired Dec 11 | Hip-Hop / Rap
-Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 11 | Soul / R&B
 Glass Animals – Life Itself | last aired Dec 11 | Pop
 Whitney Houston – I Have Nothing | last aired Dec 11 | Soul / R&B
 Jeff Beck – Where Were You (Live) | last aired Dec 11 | Electronic
@@ -33,7 +31,6 @@ David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 11 | Rock
 Fleet Foxes – Mykonos | last aired Dec 11 | Classical / Neo-Classical
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 11 | Alternative / Indie
-Fleet Foxes – Helplessness Blues | last aired Dec 11 | Folk / Singer-Songwriter
 Radiohead – Paranoid Android | last aired Dec 11 | Alternative / Indie
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 11 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Marvin Gaye – What's Going On | last aired Dec 11 | Soul / R&B
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 11 | Soul / R&B
 Sade – Kiss of Life (Remastered Version) | last aired Dec 11 | Jazz
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 11 | Soul / R&B
+Herbie Hancock – Chameleon | last aired Dec 11 | Jazz
+Herbie Hancock – Court And Spark | last aired Dec 11 | Jazz
+Lianne La Havas – Sour Flower | last aired Dec 11 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
