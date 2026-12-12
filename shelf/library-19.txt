@@ -1,4 +1,4 @@
-Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 3:00am PT.
+Your whole library in one list – 1992 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 3:15am PT.
 
 David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 11 | Rock
@@ -24,7 +24,6 @@ Donny Hathaway – Jealous Guy (Live) | last aired Dec 11 | Soul / R&B
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 11 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 11 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 11 | Classical / Neo-Classical
-Arvo Pärt – Spiegel im spiegel | last aired Dec 11 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 11 | Classical / Neo-Classical
 Djivan Gasparyan – Fallen Star | last aired Dec 11 | World / Global
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 11 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Elis Regina – Águas De Marco | last aired Dec 11 | Latin / Brasil
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 11 | Pop
 João Gilberto – Chega de Saudade | last aired Dec 11 | Latin / Brasil
+Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
