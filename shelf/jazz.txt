@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 4:15pm PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 11, 4:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -79,7 +79,6 @@ George Benson – Affirmation (Album Version) | last aired Dec 7 | 19x
 Chuck Mangione – Feels So Good | last aired Dec 7 | 33x
 Julian Lage – Emily | last aired Dec 7 | 15x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | 25x
-Al Di Meola – Double Concerto | last aired Dec 7 | 20x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 7 | 6x
 Joni Mitchell – At Last (LP Version) | last aired Dec 7 | 13x
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | 54x
@@ -100,5 +99,6 @@ Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | 3x
 Horace Silver Quintet – Peace | last aired Dec 9 | 34x
 Milt Jackson – Bag's New Groove | last aired Dec 9 | 23x
 Petra Haden – Moon River | last aired Dec 9 | 21x
+Joe Hisaishi – a Wish to the Moon | last aired Dec 9 | 46x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
