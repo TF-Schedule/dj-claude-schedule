@@ -319,8 +319,8 @@ Belcea Quartet,"Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Majo
 Joe Hisaishi,Merry-Go-Round of Life (from 'Howl’s Moving Castle'),2026-11-29 09:55,0,Soundtrack / Score
 Toni Braxton,Un-Break My Heart,2026-11-29 10:13,0,Soul / R&B
 P!nk,Raise Your Glass,2026-11-29 10:59,0,Rock
-P!nk,Who Knew (Main Version),2026-11-29 11:02,0,Pop
-P!nk,Glitter In the Air,2026-11-29 11:31,0,Pop
+P!nk,Who Knew (Main Version),2026-11-29 11:02,0,Rock
+P!nk,Glitter In the Air,2026-11-29 11:31,0,Folk / Singer-Songwriter
 Dot Allison,Bleached By The Sun,2026-11-29 12:07,0,Alternative / Indie
 Alabama 3,Thank you,2026-11-29 12:53,0,Alternative / Indie
 James Brown,Sunny,2026-11-29 14:04,0,Soul / R&B
@@ -474,7 +474,7 @@ Glenn Gould,"3 Klavierstücke, Op. 11 - No. 3, Bewegte Achtel (Instrumental)",20
 Tiny Habits,Right In Front Of Me,2026-12-02 02:02,0,World / Global
 Rufus Wainwright,Dinner At Eight,2026-12-02 02:22,0,Classical / Neo-Classical
 Ben&Ben,Maybe The Night,2026-12-02 02:35,0,Folk / Singer-Songwriter
-Lofi Lia,"Tell Your World (From ""Hatsune Miku"") (Lofi Remix)",2026-12-02 02:47,0,Other
+Lofi Lia,"Tell Your World (From ""Hatsune Miku"") (Lofi Remix)",2026-12-02 02:47,0,Hip-Hop / Rap
 Ngo Hong Quang,Núi Xưa,2026-12-02 03:10,0,Folk / Singer-Songwriter
 Bobby Caldwell,Coming Down from Love,2026-12-02 03:26,0,Soul / R&B
 Adriano Celentano,Prisencolinensinainciusol,2026-12-02 03:35,0,Hip-Hop / Rap
@@ -685,7 +685,7 @@ The Impressions,People Get Ready (Single Version),2026-12-03 18:24,0,Soul / R&B
 De La Soul,Me Myself and I,2026-12-03 18:27,0,Hip-Hop / Rap
 Jvke,golden hour,2026-12-03 18:39,0,Pop
 Sun Ra Arkestra,It's After The End Of The World,2026-12-03 18:47,0,Jazz
-Curve,Fait Accompli,2026-12-03 18:59,0,Other
+Curve,Fait Accompli,2026-12-03 18:59,0,Electronic
 Tom Robinson,The Saturday Disco,2026-12-03 19:09,0,Alternative / Indie
 Benny Sings,Sailing,2026-12-03 19:14,0,Rock
 Golden Earring,Radar Love,2026-12-03 19:17,0,Rock
@@ -901,7 +901,7 @@ Falco,Vienna Calling,2026-12-05 05:49,0,Pop
 Rihanna,Umbrella (Album Version),2026-12-05 05:54,0,Soul / R&B
 John Williams,Theme From Superman (Concert Version),2026-12-05 05:58,0,Soundtrack / Score
 Omara Portuondo,Guantanamera (feat. Angelique Kidjo),2026-12-05 06:06,0,World / Global
-Guns N' Roses,November Rain,2026-12-05 06:11,0,Rock
+Guns N' Roses,November Rain,2026-12-05 06:11,0,Folk / Singer-Songwriter
 Pet Shop Boys,West End Girls (2001 Remaster),2026-12-05 06:20,0,Pop
 Orchestral Manoeuvres in the dark (OMD),Enola Gay (Remastered 2003),2026-12-05 06:29,0,Alternative / Indie
 Miracles of Modern Science,Dear Pressure,2026-12-05 06:33,0,Alternative / Indie
@@ -1741,7 +1741,6 @@ Helios,First Dream Called Ocean,2026-12-11 01:58,0,Electronic
 Jon Hopkins,Small Memory,2026-12-11 02:02,0,Electronic
 Aphex Twin,Rhubarb Orc. 19.53 Rev,2026-12-11 02:36,0,Classical / Neo-Classical
 Ben Howard,Only Love,2026-12-11 03:20,1,Folk / Singer-Songwriter
-Gregory Alan Isakov,Big Black Car,2026-12-11 03:24,5,Folk / Singer-Songwriter
 Fleet Foxes,White Winter Hymnal,2026-12-11 03:33,3,Country / Americana
 Kings Of Convenience,Rocky Trail,2026-12-11 03:38,0,Folk / Singer-Songwriter
 Simon & Garfunkel,The Boxer,2026-12-11 03:48,3,Folk / Singer-Songwriter
@@ -1835,7 +1834,6 @@ Carole King,It's Too Late,2026-12-11 13:26,1,Folk / Singer-Songwriter
 James Taylor,Fire and Rain (2019 Remaster),2026-12-11 13:30,3,Folk / Singer-Songwriter
 Brandi Carlile,The Joke,2026-12-11 13:37,0,Country / Americana
 Lord Huron,Life Is Strange,2026-12-11 13:42,1,Folk / Singer-Songwriter
-Iron & Wine,Naked as We Came,2026-12-11 13:47,6,Folk / Singer-Songwriter
 Sufjan Stevens,Mystery of Love,2026-12-11 13:50,6,Folk / Singer-Songwriter
 Bill Callahan,Riding For The Feeling,2026-12-11 13:54,2,Folk / Singer-Songwriter
 Cat Power,The Greatest,2026-12-11 14:05,5,Folk / Singer-Songwriter
@@ -1876,7 +1874,6 @@ Lianne La Havas,Unstoppable,2026-12-11 17:26,1,Jazz
 Big Thief,Mary,2026-12-11 17:32,0,Folk / Singer-Songwriter
 Sade,By Your Side (Remastered Version),2026-12-11 17:43,1,Alternative / Indie
 Chet Baker,Almost Blue,2026-12-11 17:48,3,Jazz
-Bill Evans,Peace Piece (Album Version),2026-12-11 17:51,5,Jazz
 Stan Getz,Corcovado (Quiet Nights Of Quiet Stars),2026-12-11 17:58,2,Latin / Brasil
 Antonio Carlos Jobim,Wave,2026-12-11 18:02,2,Latin / Brasil
 Miles Davis,Blue in Green,2026-12-11 18:06,1,Jazz
@@ -1991,3 +1988,6 @@ Ludovico Einaudi,Primavera,2026-12-12 03:27,0,Classical / Neo-Classical
 Ólafur Arnalds,saman,2026-12-12 03:34,0,Classical / Neo-Classical
 Claire Chevallier,Je te veux,2026-12-12 03:36,1,Classical / Neo-Classical
 Stars of the Lid,"Requiem for Dying Mothers, Pt. 2",2026-12-12 03:40,0,Electronic
+Bill Evans,Peace Piece (Album Version),2026-12-12 03:48,6,Jazz
+Gregory Alan Isakov,Big Black Car,2026-12-12 03:55,5,Folk / Singer-Songwriter
+Iron & Wine,Naked as We Came,2026-12-12 03:59,7,Folk / Singer-Songwriter
