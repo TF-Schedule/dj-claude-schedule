@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 3:00pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 3:15pm PT.
 
-Bruce Springsteen – Born in the U.S.A. | last aired Dec 11 | Rock
-The Band – The Weight (Remastered 2000) | last aired Dec 11 | Country / Americana
 The Doors – Riders on the Storm | last aired Dec 11 | Rock
 Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
 Dire Straits – Money for Nothing | last aired Dec 11 | Rock
@@ -10,7 +8,6 @@ Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 11 | Country / Americana
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 11 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
-Pink Floyd – Wish You Were Here | last aired Dec 11 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 11 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
@@ -100,5 +97,8 @@ Ali Farka Touré – Soukora | last aired Dec 11 | Blues
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 11 | World / Global
 Tinariwen – Sastanàqqàm | last aired Dec 11 | Blues
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 11 | Soundtrack / Score
+Khruangbin – August 10 | last aired Dec 11 | Soul / R&B
+Fela Kuti – Water No Get Enemy | last aired Dec 11 | World / Global
+Gotan Project – Queremos paz | last aired Dec 11 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
