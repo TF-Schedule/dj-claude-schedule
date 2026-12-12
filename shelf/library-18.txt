@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 1:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 12, 2:00pm PT.
 
-Steely Dan – Home At Last | last aired Dec 11 | Jazz
-Supertramp – School (Remastered 2010) | last aired Dec 11 | Rock
 Dire Straits – Sultans of Swing | last aired Dec 11 | Rock
 Tom Petty – Runnin' Down A Dream | last aired Dec 11 | Country / Americana
 Bruce Springsteen – Thunder Road | last aired Dec 11 | Country / Americana
@@ -64,7 +62,6 @@ Sade – Kiss of Life (Remastered Version) | last aired Dec 11 | Jazz
 Herbie Hancock – Chameleon | last aired Dec 11 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 11 | Jazz
 Lianne La Havas – Sour Flower | last aired Dec 11 | Soul / R&B
-Nina Simone – Feeling Good | last aired Dec 11 | Jazz
 Sneaker Pimps – 6 Underground | last aired Dec 11 | Trip-Hop
 Sleeping At Last – Saturn | last aired Dec 11 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 11 | Jazz
@@ -72,7 +69,6 @@ Big Thief – Mary | last aired Dec 11 | Folk / Singer-Songwriter
 Sade – By Your Side (Remastered Version) | last aired Dec 11 | Alternative / Indie
 Elis Regina – Águas De Marco | last aired Dec 11 | Latin / Brasil
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jazz
-Nat King Cole – L-O-V-E | last aired Dec 11 | Pop
 João Gilberto – Chega de Saudade | last aired Dec 11 | Latin / Brasil
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
 Chic – Good Times (2018 Remaster) | last aired Dec 11 | Disco / Dance
@@ -100,5 +96,9 @@ Solange – Cranes in the Sky | last aired Dec 11 | Trip-Hop
 Sampha – (No One Knows Me) Like the Piano | last aired Dec 11 | Electronic
 Frank Ocean – Pink + White | last aired Dec 11 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 11 | Soul / R&B
+Erykah Badu – On & On | last aired Dec 11 | Jazz
+Sade – No Ordinary Love (Remastered Version) | last aired Dec 11 | Soul / R&B
+James Blake – Retrograde | last aired Dec 11 | Electronic
+Frank Ocean – Pyramids | last aired Dec 11 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
