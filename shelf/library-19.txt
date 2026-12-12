@@ -1,9 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 11:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 11:15am PT.
 
-João Gilberto – Chega de Saudade | last aired Dec 11 | Latin / Brasil
-Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
-Chic – Good Times (2018 Remaster) | last aired Dec 11 | Disco / Dance
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 11 | Jazz
 Rufus – Ain't Nobody (Album Version) | last aired Dec 11 | Disco / Dance
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 11 | Disco / Dance
 Stevie Wonder – Sir Duke | last aired Dec 11 | Soul / R&B
@@ -100,5 +96,9 @@ Sufjan Stevens – Mystery of Love | last aired Dec 12 | Folk / Singer-Songwrite
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 12 | Jazz
 Azam Ali – La Serena | last aired Dec 12 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 12 | Christmas / Holiday
+Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 12 | Jazz
+Norah Jones – Summertime Blue | last aired Dec 12 | Jazz
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 12 | Jazz
+Fleet Foxes – Mykonos | last aired Dec 12 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
