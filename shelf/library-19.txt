@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 10:00am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 10:15am PT.
 
-Pink Floyd – Breathe (In the Air) | last aired Dec 12 | Rock
-Pink Floyd – Money | last aired Dec 12 | Rock
-Pink Floyd – Coming Back to Life | last aired Dec 12 | Rock
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 12 | Rock
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 13 | Country / Americana
 Sufjan Stevens – Mystery of Love | last aired Dec 13 | Folk / Singer-Songwriter
 Portishead – Glory Box (Album Version) | last aired Dec 13 | Trip-Hop
 Hozier – Wasteland, Baby! | last aired Dec 13 | Soul / R&B
+Tycho – Awake | last aired Dec 13 | Electronic
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 13 | Folk / Singer-Songwriter
+Lana Del Rey – Young And Beautiful | last aired Dec 13 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

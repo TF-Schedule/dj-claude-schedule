@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1501-1600). Updated Dec 13, 10:00am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1501-1600). Updated Dec 13, 10:15am PT.
 
-Henry Mancini – Moon River (Remastered) | last aired Dec 9 | Soundtrack / Score
-David Bowie – Space Oddity | last aired Dec 9 | Rock
-Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 9 | Rock
@@ -100,5 +97,8 @@ Khruangbin – People Everywhere ii | last aired Dec 10 | Soul / R&B
 Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
 Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
+Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
+Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
+Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
