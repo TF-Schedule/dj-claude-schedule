@@ -1,7 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1501-1600). Updated Dec 13, 9:15am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1501-1600). Updated Dec 13, 9:30am PT.
 
-Amadou & Mariam – M' Bife | last aired Dec 9 | World / Global
-Joe Hisaishi – a Wish to the Moon | last aired Dec 9 | Jazz
 Henry Mancini – Moon River (Remastered) | last aired Dec 9 | Soundtrack / Score
 David Bowie – Space Oddity | last aired Dec 9 | Rock
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
@@ -62,7 +60,6 @@ The Carpenters – (They Long To Be) Close To You | last aired Dec 10 | Pop
 The Beatles – This Boy (Remastered) | last aired Dec 10 | Rock
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 10 | Latin / Brasil
 Herbie Hancock – River | last aired Dec 10 | Christmas / Holiday
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 10 | Folk / Singer-Songwriter
 Jeff Buckley – Last Goodbye | last aired Dec 10 | Alternative / Indie
@@ -100,5 +97,8 @@ Slowdive – Alison | last aired Dec 10 | Alternative / Indie
 The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – energy flow | last aired Dec 10 | Classical / Neo-Classical
 Khruangbin – Time (You and I) | last aired Dec 10 | Soul / R&B
+Khruangbin – People Everywhere ii | last aired Dec 10 | Soul / R&B
+Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
+Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
