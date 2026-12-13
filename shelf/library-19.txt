@@ -1,7 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 9:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 9:45am PT.
 
-Pink Floyd – Wish You Were Here | last aired Dec 12 | Rock
-Pink Floyd – Comfortably Numb | last aired Dec 12 | Rock
 Pink Floyd – Breathe (In the Air) | last aired Dec 12 | Rock
 Pink Floyd – Money | last aired Dec 12 | Rock
 Pink Floyd – Coming Back to Life | last aired Dec 12 | Rock
@@ -85,7 +83,6 @@ Ali Farka Touré – Soukora | last aired Dec 13 | Blues
 Santana – Samba Pa Ti | last aired Dec 13 | Latin / Brasil
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 13 | Latin / Brasil
 Santana – Maria Maria | last aired Dec 13 | Latin / Brasil
-Gilberto Gil – Aquele Abraço | last aired Dec 13 | Latin / Brasil
 João Gilberto – Chega de Saudade | last aired Dec 13 | Latin / Brasil
 Tinariwen – Sastanàqqàm | last aired Dec 13 | Blues
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | Jazz
@@ -100,5 +97,8 @@ Sufjan Stevens – Casimir Pulaski Day | last aired Dec 13 | Folk / Singer-Songw
 Bon Iver – Skinny Love | last aired Dec 13 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 13 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 13 | Folk / Singer-Songwriter
+Tycho – A Walk | last aired Dec 13 | Electronic
+Mazzy Star – Halah | last aired Dec 13 | Alternative / Indie
+Fleet Foxes – White Winter Hymnal | last aired Dec 13 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

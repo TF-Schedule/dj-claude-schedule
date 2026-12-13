@@ -1,10 +1,8 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 9:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 9:45am PT.
 
-James Blake – Retrograde | last aired Dec 11 | Electronic
 Frank Ocean – Pyramids | last aired Dec 11 | Soul / R&B
 Amy Winehouse – Rehab | last aired Dec 11 | Soul / R&B
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 11 | Jazz
-Gotan Project – Santa María (del Buen Ayre) | last aired Dec 11 | Latin / Brasil
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 11 | World / Global
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 11 | Soundtrack / Score
 Khruangbin – August 10 | last aired Dec 11 | Soul / R&B
@@ -100,5 +98,7 @@ The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 Fleetwood Mac – Sara | last aired Dec 12 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 12 | Country / Americana
 Fleetwood Mac – Tusk | last aired Dec 12 | Rock
+Pink Floyd – Wish You Were Here | last aired Dec 12 | Rock
+Pink Floyd – Comfortably Numb | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
