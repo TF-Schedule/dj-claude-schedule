@@ -602,6 +602,7 @@
 "Arctic Monkeys|Fake Tales Of San Francisco": {
 "album": "Whatever People Say I Am, That's What I'm Not",
 "apple_url": "https://music.apple.com/de/album/fake-tales-of-san-francisco/111153953?i=111153415",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/cf/9b/96/cf9b9637-f619-eceb-5382-e9b4d44e74fb/dj.npwkgmai.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative"
 },
@@ -777,10 +778,11 @@
 "genre": "Pop"
 },
 "Backyard Babies|Minus Celsius": {
-"album": "Total 13",
+"album": "Stockholm Syndrome",
 "apple_url": "https://music.apple.com/de/album/minus-celsius/274068251?i=274068393",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/78/35/mzi.dqomukrc.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Rock"
+"genre": "Hard Rock"
 },
 "Bad Religion|21st Century (Digital Boy)": {
 "album": "Stranger Than Fiction (Deluxe Edition Remastered)",
@@ -966,6 +968,7 @@
 "Benjamin Francis Leftwich|Ticket To Ride": {
 "album": "Home Covers (2010-2014)",
 "apple_url": "https://music.apple.com/de/album/ticket-to-ride/1510407026?i=1510407470",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/23/b2/eb/23b2eb65-7e24-20e5-a66f-71e5e8b11da7/192641489365_Cover.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative"
 },

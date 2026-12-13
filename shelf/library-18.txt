@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 11:00am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 11:15am PT.
 
-Khruangbin – Friday Morning | last aired Dec 11 | Soul / R&B
 Nils Frahm – Ambre | last aired Dec 11 | Classical / Neo-Classical
 Elliott Smith – Angeles | last aired Dec 12 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 12 | Rock
@@ -24,7 +23,6 @@ Ludovico Einaudi – Primavera | last aired Dec 12 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 12 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 12 | Electronic
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 12 | Soul / R&B
-Joni Mitchell – At Last (LP Version) | last aired Dec 12 | Jazz
 Eva Cassidy – At Last (Acoustic) | last aired Dec 12 | Folk / Singer-Songwriter
 The Isley Brothers – Between the Sheets | last aired Dec 12 | Soul / R&B
 James Brown – I Got You (I Feel Good) | last aired Dec 12 | Soul / R&B
@@ -100,5 +98,7 @@ Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Rufus – Ain't Nobody (Album Version) | last aired Dec 12 | Disco / Dance
 Earth, Wind & Fire – September | last aired Dec 12 | Disco / Dance
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
+Earth, Wind & Fire – Shining Star | last aired Dec 12 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
