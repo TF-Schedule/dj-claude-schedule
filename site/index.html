@@ -574,7 +574,7 @@ document.addEventListener("click", e => {
   editing = { artist: b.dataset.i, title: b.dataset.t };
   const n = noteFor(editing);
   dlgTitle.textContent = editing.title; dlgArtist.textContent = editing.artist;
-  fitSel = [...split(n.fits_show).filter(isLive), ...split(n.lists).filter(x => !split(n.fits_show).includes(x))]; fitHidden = split(n.fits_show).filter(s => !isLive(s)); drawFits(); eFilm.value = n.film; eNote.value = n.note; eStyle.value = n.style || ""; eCountry.value = n.country || ""; eCountry.placeholder = lands.get(normA(editing.artist)) || "z. B. Mongolei";
+  fitSel = [...split(n.fits_show).filter(isLive), ...split(n.lists).filter(x => !split(n.fits_show).filter(isLive).includes(x))]; fitHidden = split(n.fits_show).filter(s => !isLive(s)); drawFits(); eFilm.value = n.film; eNote.value = n.note; eStyle.value = n.style || ""; eCountry.value = n.country || ""; eCountry.placeholder = lands.get(normA(editing.artist)) || "z. B. Mongolei";
   const apple = (tracks.find(t => key(t.artist, t.title) === key(editing.artist, editing.title)) || {}).genre || "";
   const t0 = rows.find(t => key(t.artist, t.title) === key(editing.artist, editing.title)) || { genre: apple };
   drawGenre(n.genre || "", apple, autoMain(t0));
