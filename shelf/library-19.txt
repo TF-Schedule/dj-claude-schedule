@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 7:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 7:45am PT.
 
-Massive Attack – Teardrop | last aired Dec 12 | Trip-Hop
 Azam Ali – La Serena | last aired Dec 12 | Folk / Singer-Songwriter
 Massive Attack – Angel | last aired Dec 12 | Trip-Hop
 Portishead – Sour Times | last aired Dec 12 | Trip-Hop
@@ -34,7 +33,6 @@ Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Rufus – Ain't Nobody (Album Version) | last aired Dec 12 | Disco / Dance
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 12 | Soul / R&B
 Earth, Wind & Fire – September | last aired Dec 12 | Disco / Dance
-Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 12 | Soul / R&B
 Stevie Wonder – Superstition (Album Version) | last aired Dec 12 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 12 | Soul / R&B
@@ -100,5 +98,7 @@ Mazzy Star – Fade Into You | last aired Dec 13 | Pop
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 13 | Country / Americana
 Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 13 | Soul / R&B
+Mercury Rev – Little Rhymes | last aired Dec 13 | Pop
+Cat Power – The Greatest | last aired Dec 13 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
