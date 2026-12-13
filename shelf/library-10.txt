@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 901-1000). Updated Dec 13, 2:15pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 901-1000). Updated Dec 13, 2:30pm PT.
 
-Roy Orbison – Oh, Pretty Woman | last aired Dec 5 | Rock
 Salvador Sobral – Amar pelos Dois | last aired Dec 5 | World / Global
 Barbara Pravi – Voilà | last aired Dec 5 | Folk / Singer-Songwriter
 Go_A – SHUM | last aired Dec 5 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Led Zeppelin – Going to California (Remaster) | last aired Dec 6 | Folk / Sing
 Journey – Lights (Album Version) | last aired Dec 6 | Rock
 Blossom Dearie – It Amazes Me | last aired Dec 6 | Jazz
 Betty Carter – Moonlight in Vermont | last aired Dec 6 | Jazz
+Nat King Cole – Autumn Leaves | last aired Dec 6 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
