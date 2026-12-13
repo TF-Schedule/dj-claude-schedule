@@ -684,8 +684,9 @@
 "Astor Piazzolla|Adiós Nonino": {
 "album": "Collector (Edition spéciale 20 ans)",
 "apple_url": "https://music.apple.com/de/album/adi%C3%B3s-nonino/1676489988?i=1676489989",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/55/91/175591a0-f961-487d-e81a-1c71ef5fd346/886449852130.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Classical"
+"genre": "Jazz"
 },
 "Astor Piazzolla|Milonga Del Angel": {
 "album": "Tango: Zero Hour",
@@ -6016,6 +6017,7 @@
 "Leonard Bernstein|Candide: Overture": {
 "album": "Candide (Original Broadway Cast Recording)",
 "apple_url": "https://music.apple.com/de/album/candide-act-i-overture-remastered/1276458008?i=1276458431",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f7/9f/5d/f79f5dbc-1fb5-2ce3-f8fe-328fd4ef5981/886446466668.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Classical"
 },

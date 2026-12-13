@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 901-1000). Updated Dec 13, 9:00am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 901-1000). Updated Dec 13, 9:15am PT.
 
-Tate McRae – greedy | last aired Dec 5 | Pop
 Rammstein – Deutschland | last aired Dec 5 | Rock
 Roxette – The Look | last aired Dec 5 | Rock
 Juli – Perfekte Welle | last aired Dec 5 | Rock
@@ -100,5 +99,6 @@ John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 6 | Folk 
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Dec 6 | Jazz
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 6 | Reggae / Dub
 Brijean – Counting Sheep | last aired Dec 6 | Alternative / Indie
+Milton Nascimento – Bridges (Travessia) | last aired Dec 6 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
