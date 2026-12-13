@@ -1,9 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 5:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 5:30am PT.
 
-Cage The Elephant – What I'm Becoming | last aired Dec 12 | Alternative / Indie
-The Strokes – Last Nite | last aired Dec 12 | Rock
-Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
-Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 Mumford & Sons – Awake My Soul | last aired Dec 12 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Al Green – Simply Beautiful | last aired Dec 12 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 12 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 12 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 12 | Soul / R&B
+Ella Fitzgerald – Summertime | last aired Dec 12 | Jazz
+Nina Simone – Wild Is The Wind | last aired Dec 12 | Jazz
+Julie London – Cry Me A River | last aired Dec 12 | Jazz
+Chet Baker – My Funny Valentine | last aired Dec 12 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
