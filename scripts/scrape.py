@@ -506,7 +506,7 @@ def main():
     try:
         box = {}
         for n in read_csv(NOTES, NOTE_COLS):
-            m = re.match(r"\s*(https://music\.apple\.com/\S+?\?i=\d+)", n.get("film") or "")
+            m = re.search(r"(https://music\.apple\.com/\S+?\?i=\d+)", n.get("film") or "")   # auch hinter einem Filmtitel
             if m:
                 box[norm_key(n["artist"], n["title"])] = m.group(1)
         for (ar, ti) in agg:
