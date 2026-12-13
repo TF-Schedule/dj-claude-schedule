@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 2:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 3:00am PT.
 
-Elis Regina – Águas De Marco | last aired Dec 11 | Latin / Brasil
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
 Chic – Good Times (2018 Remaster) | last aired Dec 11 | Disco / Dance
@@ -67,10 +66,8 @@ Ludovico Einaudi – Primavera | last aired Dec 12 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 12 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 12 | Electronic
 Gregory Alan Isakov – Big Black Car | last aired Dec 12 | Folk / Singer-Songwriter
-Sufjan Stevens – Mystery of Love | last aired Dec 12 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 12 | Christmas / Holiday
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 12 | Soul / R&B
-Fleet Foxes – White Winter Hymnal | last aired Dec 12 | Country / Americana
 Joni Mitchell – At Last (LP Version) | last aired Dec 12 | Jazz
 Sufjan Stevens – Should Have Known Better | last aired Dec 12 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 12 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 12 | Folk / Sing
 Simon & Garfunkel – The Boxer | last aired Dec 12 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 12 | Folk / Singer-Songwriter
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 12 | Folk / Singer-Songwriter
+Carole King – It's Too Late | last aired Dec 12 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 12 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 12 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
