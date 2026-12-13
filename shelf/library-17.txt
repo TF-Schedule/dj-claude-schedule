@@ -1,7 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1601-1700). Updated Dec 13, 12:30pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1601-1700). Updated Dec 13, 12:45pm PT.
 
-Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
-Yussef Kamaal – Strings of Light | last aired Dec 11 | Jazz
 Unkle – Rabbit in Your Headlights | last aired Dec 11 | Trip-Hop
 Helios – First Dream Called Ocean | last aired Dec 11 | Electronic
 Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 11 | Classical / Neo-Classical
@@ -85,7 +83,6 @@ Sampha – (No One Knows Me) Like the Piano | last aired Dec 11 | Electronic
 Frank Ocean – Pink + White | last aired Dec 11 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 11 | Soul / R&B
 Erykah Badu – On & On | last aired Dec 11 | Jazz
-Sade – No Ordinary Love (Remastered Version) | last aired Dec 11 | Soul / R&B
 James Blake – Retrograde | last aired Dec 11 | Electronic
 Frank Ocean – Pyramids | last aired Dec 11 | Soul / R&B
 Amy Winehouse – Rehab | last aired Dec 11 | Soul / R&B
@@ -100,5 +97,8 @@ Elliott Smith – Angeles | last aired Dec 12 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 12 | Rock
 Cocteau Twins – Whales Tails | last aired Dec 12 | Electronic
 The Clash – London Calling | last aired Dec 12 | Alternative / Indie
+Kate Bush – Under The Ivy | last aired Dec 12 | Pop
+Glass Animals – Life Itself | last aired Dec 12 | Pop
+The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
