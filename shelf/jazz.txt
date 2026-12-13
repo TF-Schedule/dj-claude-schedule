@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 12, 9:15pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 12, 9:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -13,7 +13,6 @@ Sun Ra – Images | last aired Nov 27 | 31x
 Fiona Apple – Slow Like Honey | last aired Nov 29 | 30x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
 John Coltrane – My Favorite Things | last aired Nov 29 | 59x
-Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Nov 29 | 25x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Patricia Kaas – La mer | last aired Nov 30 | 2x
@@ -100,5 +99,6 @@ Sade – Is It a Crime (Remastered Version) | last aired Dec 9 | 54x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 9 | 82x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 10 | 66x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 10 | 87x
+Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 10 | 107x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
