@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 8:00am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 8:15am PT.
 
-Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
-Etta James – At Last | last aired Dec 12 | Blues
-Nat King Cole – Nature Boy | last aired Dec 12 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 12 | Pop
 Coldplay – Yellow | last aired Dec 12 | Alternative / Indie
 The National – About Today (2021 Remaster) | last aired Dec 12 | Alternative / Indie
@@ -100,5 +97,8 @@ Leonard Cohen – Suzanne | last aired Dec 13 | Folk / Singer-Songwriter
 Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 13 | Folk / Singer-Songwriter
 Buena Vista Social Club – Chan Chan | last aired Dec 13 | World / Global
+Ali Farka Touré – Soukora | last aired Dec 13 | Blues
+Santana – Samba Pa Ti | last aired Dec 13 | Latin / Brasil
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 13 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
