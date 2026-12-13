@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 7:00pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 7:15pm PT.
 
-The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
-New Order – True Faith | last aired Dec 12 | Pop
-The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 12 | Blues
 Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 12 | Alternative / Indie
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 12 | Soul / R&B
@@ -100,5 +97,8 @@ Lord Huron – Life Is Strange | last aired Dec 12 | Folk / Singer-Songwriter
 Wild Nothing – Chinatown | last aired Dec 12 | Alternative / Indie
 Cage The Elephant – What I'm Becoming | last aired Dec 12 | Alternative / Indie
 The Strokes – Last Nite | last aired Dec 12 | Rock
+Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
+Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
+Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
