@@ -421,13 +421,24 @@ function cover(url) {
 }
 
 // Länge unter dem Cover: Dauer der zuletzt gespielten Fassung (Andon meldet sie mit jedem Play)
+// Fehlt die Angabe (bei gut der Hälfte der Plays), wird sie geschätzt: Abstand bis zum nächsten Titel (1–15 min),
+// Median der Schätzungen, angezeigt mit „≈“ (seit 13.12.2026, Freigabe Arrly).
+const mmss = d => `${Math.floor(d / 60)}:${String(d % 60).padStart(2, "0")}`;
 function dur(list) {
   const d = Math.round(+((list || []).find(p => +p.duration_s > 0) || {}).duration_s || 0);
-  return d ? `<span class="dur" title="Länge der zuletzt gespielten Fassung">${Math.floor(d / 60)}:${String(d % 60).padStart(2, "0")}</span>` : "";
+  if (d) return `<span class="dur" title="Länge der zuletzt gespielten Fassung">${mmss(d)}</span>`;
+  const e = (list || []).map(p => p._est).filter(x => x > 0).sort((a, b) => a - b);
+  if (!e.length) return "";
+  const m = Math.round(e[Math.floor((e.length - 1) / 2)]);
+  return `<span class="dur" title="geschätzt aus dem Abstand zum nächsten Titel">≈${mmss(m)}</span>`;
 }
 
 function buildRows() {
   artMap = new Map(tracks.filter(t => t.artwork).map(t => [histKey(t.artist, t.title), t.artwork]));
+  for (let i = 1; i < plays.length; i++) {                 // plays: neueste zuerst → plays[i-1] ist der nächste Titel
+    const g = (Date.parse(plays[i - 1].start_utc) - Date.parse(plays[i].start_utc)) / 1000;
+    plays[i]._est = g >= 60 && g <= 900 ? g - 6 : 0;   // Abstand ist im Mittel 6 s länger als die echte Dauer (6467 Vergleiche)
+  }
   playsBy = new Map();                                      // eigener Verlauf je Titel, neueste zuerst
   for (const p of plays) { const k = histKey(p.artist, p.title); if (!playsBy.has(k)) playsBy.set(k, []); playsBy.get(k).push(p); }
   const seen = new Set();
