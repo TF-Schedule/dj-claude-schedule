@@ -6263,10 +6263,11 @@
 "genre": "Alternative"
 },
 "Lordi|Hard Rock Hallelujah": {
-"album": "The Hills Have Eyes 2 - The Album",
+"album": "The Arockalypse",
 "apple_url": "https://music.apple.com/de/album/hard-rock-hallelujah/274671623?i=274671630",
-"film_hint": "The Hills Have Eyes 2 - The Album",
-"genre": "Soundtrack"
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/c5/41/09c541a4-6b77-5f7d-f350-77b9da684fcd/828767898520.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Metal"
 },
 "Loreena McKennitt|The Holly and the Ivy (Live)": {
 "album": "Under A Winter's Moon (Live At Knox Church, Stratford, Ontario 2021)",
@@ -6281,8 +6282,9 @@
 "genre": "Dance"
 },
 "Los Enanitos Verdes|Lamento Boliviano": {
-"album": "EV+",
+"album": "Big Bang",
 "apple_url": "https://music.apple.com/de/album/lamento-boliviano/721632150?i=721632344",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/64/3c/e5643c58-0281-6735-74af-a53b8dfda4ec/00724382987055.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Rock y Alternativo"
 },
@@ -6299,8 +6301,9 @@
 "genre": "Electronic"
 },
 "Lou Rawls|At Last": {
-"album": "ARETHA",
+"album": "At Last",
 "apple_url": "https://music.apple.com/de/album/at-last/725823780?i=725823910",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/78/e2/c2/78e2c291-2940-8075-366b-a52745584be8/00077779193752.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "R&B/Soul"
 },
@@ -6398,8 +6401,9 @@
 "genre": "Classical"
 },
 "Ludovico Einaudi|Nuvole Bianche": {
-"album": "Peaceful Piano",
+"album": "Una Mattina",
 "apple_url": "https://music.apple.com/de/album/nuvole-bianche/1440762051?i=1440762319",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/44/86/ea448600-257f-670f-7f06-332e02b42abc/06UMGIM59381.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Classical"
 },
@@ -6512,8 +6516,9 @@
 "genre": "Holiday"
 },
 "Madness|Our House": {
-"album": "Madness",
+"album": "The Rise & Fall",
 "apple_url": "https://music.apple.com/de/album/our-house/1825405454?i=1825405567",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/c8/1c/40c81cd1-8eda-4472-c270-d89cb3149d17/cover.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Pop"
 },
