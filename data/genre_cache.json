@@ -735,16 +735,18 @@
 "genre": "Blues"
 },
 "BABYMETAL|Gimme Chocolate!!": {
-"album": "",
+"album": "BABYMETAL",
 "apple_url": "https://music.apple.com/de/album/gimme-chocolate/1830273487?i=1830273490",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/b1/84/25b18443-a659-5425-470f-b2e72a33318d/116513.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Rock"
 },
 "BABYMETAL|Megitsune": {
-"album": "",
+"album": "BABYMETAL",
 "apple_url": "https://music.apple.com/de/album/megitsune/1830273487?i=1830273489",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/b1/84/25b18443-a659-5425-470f-b2e72a33318d/116513.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Rock"
 },
 "BETWEEN FRIENDS|affection": {
 "album": "we just need some time together - EP",
@@ -861,10 +863,11 @@
 "genre": "Classical"
 },
 "Beats by Luca|52 CHICKEN NUGGET (McRave)": {
-"album": "",
+"album": "52 CHICKEN NUGGET (McRave) - Single",
 "apple_url": "https://music.apple.com/de/album/52-chicken-nugget-mcrave/6802344412?i=6802344744",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/50/bc/aa50bcfd-ca2e-4cd8-ff81-4db3fa4643cb/26UM1IM04638.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Dance"
 },
 "Bebel Gilberto|Samba Da Benção": {
 "album": "Tanto Tempo",
@@ -1239,10 +1242,11 @@
 "genre": "Disco"
 },
 "Bloodhound Gang|Mope (Album Version)": {
-"album": "",
+"album": "Hooray For Boobies (Expanded Edition)",
 "apple_url": "https://music.apple.com/de/album/mope/1789846669?i=1789846677",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/24/2e/d9242e29-c1eb-29de-b9c0-7571c37ed0b5/19UMGIM99093.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Rock"
 },
 "Blossom Dearie|It Amazes Me": {
 "album": "Once Upon a Summertime...",
@@ -7128,10 +7132,11 @@
 "genre": "Alternative"
 },
 "Mizuki Tomoda|Marunouchi sadistic (Cover)": {
-"album": "",
+"album": "A Woman Sings3 (2024 Remastered)",
 "apple_url": "https://music.apple.com/de/album/marunouchi-sadistic-cover/1752833446?i=1752834221",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/4d/79/ee4d79ff-b58e-309c-90ed-a5281ba51e4f/0198448537148_cover.png/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "J-Pop"
 },
 "Moby|In My Heart": {
 "album": "18 & 18 B-Sides",
