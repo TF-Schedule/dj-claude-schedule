@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 12:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 12:30am PT.
 
-Khruangbin – A Calf Born In Winter | last aired Dec 11 | Soul / R&B
 Boards of Canada – Olson | last aired Dec 11 | Electronic
 Steely Dan – Peg | last aired Dec 11 | Jazz
 The Doobie Brothers – What a Fool Believes | last aired Dec 11 | Rock
@@ -55,7 +54,6 @@ Gotan Project – Queremos paz | last aired Dec 11 | Latin / Brasil
 Khruangbin – Friday Morning | last aired Dec 11 | Soul / R&B
 Nils Frahm – Ambre | last aired Dec 11 | Classical / Neo-Classical
 Bon Iver – Holocene | last aired Dec 12 | Folk / Singer-Songwriter
-Mazzy Star – Fade Into You | last aired Dec 12 | Pop
 Elliott Smith – Angeles | last aired Dec 12 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 12 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 12 | Rock
@@ -100,5 +98,7 @@ Joni Mitchell – At Last (LP Version) | last aired Dec 12 | Jazz
 Sufjan Stevens – Should Have Known Better | last aired Dec 12 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 12 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 12 | Folk / Singer-Songwriter
+Eva Cassidy – At Last (Acoustic) | last aired Dec 12 | Folk / Singer-Songwriter
+Jack Johnson – Better Together | last aired Dec 12 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
