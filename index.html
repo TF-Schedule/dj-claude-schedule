@@ -363,6 +363,8 @@ const EMPTY = { fits_show: "", film: "", note: "", lists: "", style: "", genre: 
 
 function loadPending() { try { pending = JSON.parse(localStorage.getItem(LS) || "{}"); } catch (e) { pending = {}; } }
 function savePending() { try { localStorage.setItem(LS, JSON.stringify(pending)); } catch (e) {} }
+// Filmfeld als Cover-Briefkasten (seit 13.12.2026): ein Apple-Link dort ist kein Film und wird nicht als Film angezeigt
+const filmOf = n => /^\s*https?:/.test(n.film || "") ? "" : (n.film || "");
 function noteFor(t) { const k = key(t.artist, t.title); return pending[k] || notes.get(k) || EMPTY; }
 // Anzeige: abweichender Künstlername aus den Notizen (z. B. „Sol Gabetta & Hélène Grimaud“), Zuordnung bleibt gleich
 const shownArtist = t => { const a = noteFor(t).artist; return a && a !== t.artist ? a : t.artist; };
@@ -464,7 +466,7 @@ function filtered() {
     if (st === "new" && !t.unplayed) return false;
     if (st === "mine" && !pending[key(t.artist, t.title)]) return false;
     if (free && hoursSince(t.last_played_utc) < free) return false;
-    if (film && !(n.film || t.film_hint)) return false;
+    if (film && !(filmOf(n) || t.film_hint)) return false;
     if (q && !hit(fold([t.artist, t.title, mainOf(t), genreOf(t), t.genre, t.shows, t.album, n.fits_show, n.film, n.note, n.lists, n.style, countryOf(t)].join(" ")))) return false;
     return true;
   }).sort((a, b) => {
@@ -482,7 +484,7 @@ function render() {
   if (!list.length) { tb.innerHTML = `<tr><td colspan="${MINE ? 8 : 7}" class="empty">Keine Titel für diese Auswahl.</td></tr>`; }
   else tb.innerHTML = list.slice(0, 2000).map(t => {
     const n = noteFor(t), h = hoursSince(t.last_played_utc), k = key(t.artist, t.title);
-    const film = n.film || t.film_hint, mine = playsBy.get(histKey(t.artist, t.title)) || [];
+    const film = filmOf(n) || t.film_hint, mine = playsBy.get(histKey(t.artist, t.title)) || [];
     const lastShow = (mine[0] && mine[0].show) || split(t.shows).slice(-1)[0] || "";
     const others = new Set(mine.map(p => p.show).filter(x => x && x !== lastShow)).size;
     const when = t.unplayed ? `<span class="new">noch nicht gelaufen</span>`
@@ -635,7 +637,7 @@ dlCsv.onclick = () => {
   for (const t of filtered()) {
     const n = noteFor(t), h = hoursSince(t.last_played_utc);
     const status = t.unplayed ? "noch nicht gelaufen" : (h >= (freeHours() || 36) ? "frei" : `vor ${Math.round(h)} Std.`);
-    lines.push([t.artist, countryOf(t), t.title, mainOf(t), n.style, fitsOf(t).filter(isLive).join(", "), listsOf(t).join(", "), n.film || t.film_hint, n.note, String(t.plays), fmt(t.last_played_utc), status]
+    lines.push([t.artist, countryOf(t), t.title, mainOf(t), n.style, fitsOf(t).filter(isLive).join(", "), listsOf(t).join(", "), filmOf(n) || t.film_hint, n.note, String(t.plays), fmt(t.last_played_utc), status]
       .map(v => csvCell(String(v ?? ""))).join(","));
   }
   const parts = [fList.value, fShow.value, fGenre.value].filter(Boolean).join("_") || "Plattenregal";
