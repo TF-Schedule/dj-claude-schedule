@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 2:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 2:15am PT.
 
-Sleeping At Last – Saturn | last aired Dec 11 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 11 | Jazz
 Big Thief – Mary | last aired Dec 11 | Folk / Singer-Songwriter
 Elis Regina – Águas De Marco | last aired Dec 11 | Latin / Brasil
@@ -75,7 +74,6 @@ Gregory Alan Isakov – Big Black Car | last aired Dec 12 | Folk / Singer-Songwr
 Iron & Wine – Naked as We Came | last aired Dec 12 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 12 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 12 | Christmas / Holiday
-Fleet Foxes – Mykonos | last aired Dec 12 | Classical / Neo-Classical
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 12 | Soul / R&B
 Fleet Foxes – White Winter Hymnal | last aired Dec 12 | Country / Americana
 Bon Iver – Skinny Love | last aired Dec 12 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Beastie Boys – Sabotage | last aired Dec 12 | Hip-Hop / Rap
 Peter Fox – Haus am See | last aired Dec 12 | Reggae / Dub
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 12 | Jazz
 Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
+Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
+Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
