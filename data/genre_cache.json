@@ -298,8 +298,9 @@
 "Alestorm|Captain Morgan`s Revenge": {
 "album": "Captain Morgan's Revenge",
 "apple_url": "https://music.apple.com/de/album/captain-morgans-revenge/1184712464?i=1184712601",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/d9/c2/cdd9c2c6-d082-099f-c062-d7952128c459/819224014737.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Metal"
 },
 "Alestorm|Drink": {
 "album": "Captain Morgan's Revenge (10th Anniversary Edition)",
@@ -1700,8 +1701,9 @@
 "genre": "Rock"
 },
 "Busta Rhymes|Gimme Some More": {
-"album": "E.L.E. (Extinction Level Event): The Final World Front",
+"album": "Follow If You Can",
 "apple_url": "https://music.apple.com/de/album/gimme-some-more/1036963830?i=1036964407",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/15/ba/c4/15bac4f9-3269-f246-8f1d-fc179839367b/mzm.mhvykcuo.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Hip-Hop/Rap"
 },
@@ -7092,10 +7094,11 @@
 "genre": "J-Pop"
 },
 "Ministry|Just One Fix (Album Version)": {
-"album": "Psalm 69",
+"album": "Psalm 69: The Way to Succeed and the Way to Suck Eggs",
 "apple_url": "https://music.apple.com/de/album/just-one-fix/297744447?i=297744457",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1a/7d/cf/1a7dcf89-0fa5-607f-a5be-f2dd0f0922e5/mzi.gkmvpsud.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Metal"
 },
 "Minnie Riperton|Lovin' You": {
 "album": "Perfect Angel",
@@ -7426,6 +7429,7 @@
 "Nekrogoblikon|Powercore": {
 "album": "The Boiling Sea",
 "apple_url": "https://music.apple.com/de/album/powercore-live/1867012384?i=1867012731",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/22/fd/fd22fd8d-1bed-6804-8760-08294de6f63c/199806915387.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Death Metal/Black Metal"
 },
