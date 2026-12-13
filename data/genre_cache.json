@@ -1868,14 +1868,16 @@
 "genre": "Pop"
 },
 "Cesária Evora|Petit pays": {
-"album": "Anthologie / Mornas & Coladeras",
+"album": "Cesaria",
 "apple_url": "https://music.apple.com/de/album/petit-pays/1244418130?i=1244418611",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/38/f2/3a38f24a-41b8-d34f-4492-7489d4317f84/888880761941.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Worldwide"
 },
 "Cesária Evora|Sodade": {
-"album": "Anthologie / Mornas & Coladeras",
+"album": "Miss Perfumado",
 "apple_url": "https://music.apple.com/de/album/sodade/1857941789?i=1857941790",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/f8/a9/9df8a9bc-9f1c-6d01-595d-d72995aeb136/886445095258.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Worldwide"
 },

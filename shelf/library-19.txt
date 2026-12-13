@@ -1,9 +1,6 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 11:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 11:45am PT.
 
-Diana Krall – How Deep Is The Ocean | last aired Dec 12 | Jazz
-Air – La femme d'argent | last aired Dec 12 | Trip-Hop
 Bonobo – Terrapin | last aired Dec 12 | Trip-Hop
-Nightmares On Wax – Les Nuits | last aired Dec 12 | Trip-Hop
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 12 | Electronic
 Bonobo – Kong | last aired Dec 12 | Trip-Hop
 Diana Krall – A Case Of You (Live) | last aired Dec 12 | Jazz
@@ -100,5 +97,8 @@ Bon Iver – Holocene | last aired Dec 13 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 13 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 13 | Folk / Singer-Songwriter
 Bonobo – Kiara | last aired Dec 13 | Trip-Hop
+Hammock – Tape Recorder | last aired Dec 13 | Electronic
+Sigur Rós – Starálfur | last aired Dec 13 | Alternative / Indie
+Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 13 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
