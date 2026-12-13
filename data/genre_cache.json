@@ -1565,6 +1565,7 @@
 "Brian Eno|The Big Ship (2004 Remaster)": {
 "album": "Another Green World",
 "apple_url": "https://music.apple.com/de/album/the-big-ship/724357753?i=724357853",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/fe/b1/a4feb15b-126f-ce68-c6a0-a525005eb8e8/13UABIM29259.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Prog-Rock/Art Rock"
 },
@@ -1649,6 +1650,7 @@
 "Buckcherry|Crazy Bitch": {
 "album": "15",
 "apple_url": "https://music.apple.com/de/album/crazy-bitch/1695704092?i=1695704101",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/6e/cd/d26ecdb4-4e07-d715-7c34-cd9cdb5d99cd/0846070000164.png/100x100bb.jpg",
 "film_hint": "",
 "genre": "Rock"
 },
@@ -1762,10 +1764,11 @@
 "genre": "Rock y Alternativo"
 },
 "Caifanes|La Negra Tomasa (Bilongo - Version Tropical)": {
-"album": "Las Flores de la Vída",
+"album": "Caifanes",
 "apple_url": "https://music.apple.com/de/album/la-negra-tomasa-versi%C3%B3n-tropical/205701061?i=205701093",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/b5/5b/ce/b55bce7b-452e-74e2-e5e3-622cea2942ba/dj.ulbhshuf.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Música tropical"
+"genre": "Rock y Alternativo"
 },
 "Camille Thomas|Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra )": {
 "album": "Voice of Hope",
@@ -1848,6 +1851,7 @@
 "Cate Le Bon|Are You with Me Now?": {
 "album": "Mug Museum",
 "apple_url": "https://music.apple.com/de/album/are-you-with-me-now/1648183292?i=1648183521",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/91/fe/34/91fe349a-b83a-456c-0efa-9e8f866829c3/196925292092.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative"
 },
