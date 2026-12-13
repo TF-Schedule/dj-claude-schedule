@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 10:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 10:45am PT.
 
-Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Rufus – Ain't Nobody (Album Version) | last aired Dec 12 | Disco / Dance
 Earth, Wind & Fire – September | last aired Dec 12 | Disco / Dance
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
@@ -100,5 +99,6 @@ Lana Del Rey – Young And Beautiful | last aired Dec 13 | Pop
 Sufjan Stevens – Fourth of July | last aired Dec 13 | Folk / Singer-Songwriter
 Boards of Canada – Roygbiv | last aired Dec 13 | Electronic
 Leonard Cohen – Hallelujah | last aired Dec 13 | Folk / Singer-Songwriter
+Lana Del Rey – Heroin | last aired Dec 13 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
