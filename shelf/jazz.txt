@@ -1,4 +1,4 @@
-Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 12, 9:00pm PT.
+Jazz – 141 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 12, 9:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -62,7 +62,6 @@ Baby Face Willette – At Last | last aired Dec 6 | 15x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 6 | 46x
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Dec 6 | 35x
 Blossom Dearie – It Amazes Me | last aired Dec 6 | 31x
-Julie London – Cry Me A River | last aired Dec 6 | 89x
 Betty Carter – Moonlight in Vermont | last aired Dec 6 | 34x
 Nat King Cole – Autumn Leaves | last aired Dec 6 | 19x
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | 43x
@@ -100,5 +99,6 @@ Erykah Badu – Bag Lady (Album Version) | last aired Dec 9 | 122x
 Sade – Is It a Crime (Remastered Version) | last aired Dec 9 | 54x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 9 | 82x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 10 | 66x
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 10 | 87x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
