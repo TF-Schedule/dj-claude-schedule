@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 2:15am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 2:30am PT.
 
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 12 | Latin / Brasil
-Miles Davis – Flamenco Sketches | last aired Dec 12 | Jazz
-Carole King – So Far Away | last aired Dec 12 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 12 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 12 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 12 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Melody Gardot – This Foolish Heart Could Love You | last aired Dec 12 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 12 | Jazz
 Air – La femme d'argent | last aired Dec 12 | Trip-Hop
 Bonobo – Kiara | last aired Dec 12 | Trip-Hop
+Bonobo – Terrapin | last aired Dec 12 | Trip-Hop
+Nightmares On Wax – Les Nuits | last aired Dec 12 | Trip-Hop
+Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 12 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
