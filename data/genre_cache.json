@@ -2408,6 +2408,7 @@
 "Daft Punk|Harder, Better, Faster, Stronger": {
 "album": "Discovery",
 "apple_url": "https://music.apple.com/de/album/harder-better-faster-stronger/697194953?i=697195787",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Dance"
 },
@@ -3070,8 +3071,9 @@
 "Echo And The Bunnymen|The Killing Moon": {
 "album": "Ocean Rain",
 "apple_url": "https://music.apple.com/de/album/the-killing-moon/476108997?i=476109181",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/62/7e/mzi.anyacuiz.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Pop"
+"genre": "Rock"
 },
 "Ed Maverick|lagunas": {
 "album": "",
