@@ -500,6 +500,25 @@ def main():
             a["new_utc"] = r["first_utc"] if r and r["kind"] == "neu" else ""
     except Exception as e:
         print("Neu-gekauft-Erkennung übersprungen:", e)
+    # Cover-Briefkasten (seit 13.12.2026): Arrly trägt neue Apple-Links mit „?i=“ ins Filmfeld einer Notiz ein.
+    # Sie werden als von Hand korrigierter Link übernommen (genre_cache.json: apple_url), das Cover wird neu geholt.
+    # notes.csv bleibt unverändert; die Webseite zeigt einen Link im Filmfeld nicht als Film an.
+    try:
+        box = {}
+        for n in read_csv(NOTES, NOTE_COLS):
+            m = re.match(r"\s*(https://music\.apple\.com/\S+?\?i=\d+)", n.get("film") or "")
+            if m:
+                box[norm_key(n["artist"], n["title"])] = m.group(1)
+        for (ar, ti) in agg:
+            url = box.get(norm_key(ar, ti))
+            if url:
+                c = cache.setdefault(f"{ar}|{ti}", {"film_hint": ""})
+                if c.get("apple_url") != url:
+                    c["apple_url"] = url
+                    c.pop("artwork", None)
+                    print("Cover-Briefkasten:", ar, "–", ti)
+    except Exception as e:
+        print("Cover-Briefkasten übersprungen:", e)
     # Von Hand korrigierte Apple-Links (genre_cache.json: apple_url) haben Vorrang vor dem Stream-Link
     for (ar, ti), a in agg.items():
         fixed = (cache.get(f"{ar}|{ti}") or {}).get("apple_url")
