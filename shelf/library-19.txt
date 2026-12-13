@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 6:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 7:00pm PT.
 
-Kate Bush – Under The Ivy | last aired Dec 12 | Pop
-Glass Animals – Life Itself | last aired Dec 12 | Pop
 The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
 New Order – True Faith | last aired Dec 12 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
@@ -44,7 +42,6 @@ José González – Heartbeats | last aired Dec 12 | Folk / Singer-Songwriter
 Eva Cassidy – At Last (Acoustic) | last aired Dec 12 | Folk / Singer-Songwriter
 Jack Johnson – Better Together | last aired Dec 12 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 12 | Pop
-Norah Jones – The Christmas Waltz | last aired Dec 12 | Christmas / Holiday
 Aretha Franklin – I Say a Little Prayer | last aired Dec 12 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 12 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 12 | Soul / R&B
@@ -100,5 +97,8 @@ Leonard Cohen – Dance Me to the End of Love | last aired Dec 12 | Folk / Singe
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 12 | Soul / R&B
 Alvvays – Belinda Says | last aired Dec 12 | Alternative / Indie
 Lord Huron – Life Is Strange | last aired Dec 12 | Folk / Singer-Songwriter
+Wild Nothing – Chinatown | last aired Dec 12 | Alternative / Indie
+Cage The Elephant – What I'm Becoming | last aired Dec 12 | Alternative / Indie
+The Strokes – Last Nite | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
