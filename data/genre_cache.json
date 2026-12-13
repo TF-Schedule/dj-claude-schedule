@@ -925,7 +925,7 @@
 },
 "Belle and Sebastian|The Boy with the Arab Strap": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/the-boy-with-the-arab-strap/1589191937?i=1589191987",
 "film_hint": "",
 "genre": ""
 },
@@ -2372,13 +2372,13 @@
 },
 "DJ Cam Quartet|Boss Guitar": {
 "album": "Christmas Guitar",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d5/b2/ba/d5b2ba96-da2c-58bb-4391-d0f6a6d386d0/96741070228.jpg/100x100bb.jpg",
+"apple_url": "https://music.apple.com/de/album/boss-guitar/583381724?i=583382269",
 "film_hint": "",
 "genre": "Christmas"
 },
 "DJ Cam Quartet|Everybody Loves the Sunshine": {
 "album": "Magical Mystery Tour",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/43/0e/37/430e3790-75d5-c96a-1380-f9d9803aa700/18UMGIM31245.rgb.jpg/100x100bb.jpg",
+"apple_url": "https://music.apple.com/de/album/everybody-loves-the-sunshine-feat-inlove/583381724?i=583381728",
 "film_hint": "",
 "genre": "Rock"
 },
@@ -3185,7 +3185,7 @@
 },
 "Elton John|Electricity (Remastered)": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/electricity-remastered/1652668529?i=1652669055",
 "film_hint": "",
 "genre": ""
 },
@@ -3310,7 +3310,7 @@
 },
 "Erykah Badu|Tyrone (Live Version)": {
 "album": "Live",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/tyrone-live/1440749382?i=1440750305",
 "film_hint": "",
 "genre": "R&B/Soul"
 },
@@ -3552,7 +3552,7 @@
 },
 "Fireboy DML|GODDESS": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/goddess/6811251407?i=6811251718",
 "film_hint": "",
 "genre": ""
 },
@@ -3690,7 +3690,7 @@
 },
 "Frank Ocean|Pyramids": {
 "album": "Novacane - Single",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/pyramids/1440765580?i=1440766589",
 "film_hint": "",
 "genre": "Alternative"
 },
@@ -3912,7 +3912,7 @@
 },
 "Gianna Nannini|La differenza (Gold)": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/la-differenza-gold/6823433501?i=6823433758",
 "film_hint": "",
 "genre": ""
 },
@@ -4758,7 +4758,7 @@
 },
 "Ike & Tina Turner|Proud Mary": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/proud-mary/1443174391?i=1443174795",
 "film_hint": "",
 "genre": ""
 },
@@ -6306,7 +6306,7 @@
 },
 "Louis Prima|Jump, Jive, An' Wail (Remastered)": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/jump-jive-an-wail/725786218?i=725786770",
 "film_hint": "",
 "genre": ""
 },
@@ -6541,7 +6541,7 @@
 },
 "Marc Rebillet|Late To Work": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/late-to-work/1716451388?i=1716451390",
 "film_hint": "",
 "genre": ""
 },
@@ -8560,7 +8560,7 @@
 },
 "Queen|Killer Queen (Remastered 2011)": {
 "album": "News Of The World (Deluxe Edition)",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/25/81/3a258183-09c1-e6ee-b517-258288ca3d03/602527717487.jpg/100x100bb.jpg",
+"apple_url": "https://music.apple.com/de/album/killer-queen/6781078143?i=6781078418",
 "film_hint": "",
 "genre": "Rock"
 },
@@ -9698,7 +9698,7 @@
 },
 "Steely Dan|Almost Gothic (Album Version)": {
 "album": "",
-"artwork": "",
+"apple_url": "https://music.apple.com/de/album/almost-gothic/1597714010?i=1597715509",
 "film_hint": "",
 "genre": ""
 },
@@ -11975,7 +11975,6 @@
 "Yo La Tengo|You Can Have It All": {
 "album": "And Then Nothing Turned Itself Inside-Out",
 "apple_url": "https://music.apple.com/de/album/you-can-have-it-all/1589242414?i=1589242770",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/a9/48/8ca94808-6ff9-85e4-48b3-7c76ddfa0fdd/744861037132.png/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative"
 },
