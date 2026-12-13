@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 6:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 6:45am PT.
 
-Mumford & Sons – Awake My Soul | last aired Dec 12 | Folk / Singer-Songwriter
-Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 12 | Rock
 Eagles – Take It Easy | last aired Dec 12 | Country / Americana
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 12 | Rock
 Bob Dylan – Girl from the North Country | last aired Dec 12 | Country / Americana
@@ -49,7 +47,6 @@ Earth, Wind & Fire – Shining Star | last aired Dec 12 | Soul / R&B
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 12 | Soul / R&B
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 12 | Soul / R&B
 Miles Davis – So What | last aired Dec 12 | Jazz
-Chet Baker – Almost Blue | last aired Dec 12 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 12 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 12 | Jazz
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 12 | Jazz
@@ -100,5 +97,8 @@ Sigur Rós – Sé Lest | last aired Dec 12 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 12 | Rock
 Tycho – Dive | last aired Dec 12 | Electronic
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 12 | Classical / Neo-Classical
+Nils Frahm – All Melody | last aired Dec 12 | Classical / Neo-Classical
+Alexander Malter – Pärt: Für Alina | last aired Dec 12 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 12 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

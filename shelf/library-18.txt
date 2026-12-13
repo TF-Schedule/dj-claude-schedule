@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 6:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 6:45am PT.
 
-Donna Summer – I Feel Love | last aired Dec 11 | Disco / Dance
 Daft Punk – One More Time | last aired Dec 11 | Electronic
 Justice – D.A.N.C.E. | last aired Dec 11 | Electronic
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 11 | Disco / Dance
@@ -75,7 +74,6 @@ Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) 
 Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 12 | Latin / Brasil
-Miles Davis – Flamenco Sketches | last aired Dec 12 | Jazz
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 12 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 12 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 12 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
+Mumford & Sons – Awake My Soul | last aired Dec 12 | Folk / Singer-Songwriter
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
