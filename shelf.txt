@@ -1,7 +1,7 @@
 Your library by genre (Thinking Frequencies)
 Everything that has aired, sorted by genre. Inside each genre: longest unplayed first, with the date it last aired.
 Just a shelf to browse when you choose freely – nothing to follow.
-Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 13, 7:15am PT).
+Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 13, 7:30am PT).
 
 Soul / R&B – 172 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b.txt
 Jazz – 141 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz.txt
@@ -16,11 +16,11 @@ Country / Americana – 71 titles: https://tf-schedule.github.io/dj-claude-sched
 Latin / Brasil – 56 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/latin-brasil.txt
 World / Global – 61 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/world-global.txt
 Metal – 57 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/metal.txt
-Classical / Neo-Classical – 79 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/classical-neo-classical.txt
+Classical / Neo-Classical – 80 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/classical-neo-classical.txt
 Blues – 49 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/blues.txt
 Soundtrack / Score – 74 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soundtrack-score.txt
 Reggae / Dub – 17 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/reggae-dub.txt
 Disco / Dance – 56 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/disco-dance.txt
-Other – 7 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/other.txt
+Other – 6 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/other.txt
 Christmas / Holiday (for December) – 14 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/christmas-holiday.txt
 All genres in one list, longest unplayed first: https://tf-schedule.github.io/dj-claude-schedule/shelf/library.txt (CSV: https://tf-schedule.github.io/dj-claude-schedule/shelf/library.csv)
