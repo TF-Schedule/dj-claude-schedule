@@ -1,10 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 7:45am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 8:00am PT.
 
-Azam Ali – La Serena | last aired Dec 12 | Folk / Singer-Songwriter
-Massive Attack – Angel | last aired Dec 12 | Trip-Hop
-Portishead – Sour Times | last aired Dec 12 | Trip-Hop
-Portishead – Wandering Star | last aired Dec 12 | Trip-Hop
-Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 12 | Trip-Hop
 Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
 Etta James – At Last | last aired Dec 12 | Blues
 Nat King Cole – Nature Boy | last aired Dec 12 | Jazz
@@ -100,5 +95,10 @@ Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 13 | Soul / R&B
 Mercury Rev – Little Rhymes | last aired Dec 13 | Pop
 Cat Power – The Greatest | last aired Dec 13 | Folk / Singer-Songwriter
+Hozier – From Eden | last aired Dec 13 | Soul / R&B
+Leonard Cohen – Suzanne | last aired Dec 13 | Folk / Singer-Songwriter
+Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
+Leonard Cohen – Dance Me to the End of Love | last aired Dec 13 | Folk / Singer-Songwriter
+Buena Vista Social Club – Chan Chan | last aired Dec 13 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
