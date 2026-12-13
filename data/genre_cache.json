@@ -6531,6 +6531,7 @@
 "Mahalia Jackson|How I Got Over (Live)": {
 "album": "Recorded Live In Europe During Her Latest Concert Tour",
 "apple_url": "https://music.apple.com/de/album/how-i-got-over-live/190638081?i=190639008",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/39/f2/cd/mzi.ghxnohsb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Christian"
 },
@@ -6632,8 +6633,9 @@
 "genre": "Hard Rock"
 },
 "Marisa Monte|Beija Eu": {
-"album": "Barulhinho Bom",
+"album": "Mais",
 "apple_url": "https://music.apple.com/de/album/beija-eu/1512215938?i=1512215943",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a0/85/35/a0853513-70a2-d47a-72c2-61bac4a4992b/195081551227.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "MPB"
 },
@@ -6668,10 +6670,11 @@
 "genre": "Rock"
 },
 "Martha And The Muffins|Echo Beach": {
-"album": "Marthology: The In and Outtakes",
+"album": "Metro Music",
 "apple_url": "https://music.apple.com/de/album/echo-beach/714738306?i=714738520",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/82/ab/5282ab6f-4807-7ac4-940a-0238ec8a8ee0/00724354260155.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Alternative"
+"genre": "Rock"
 },
 "Martin Ditcham|Maureen": {
 "album": "",

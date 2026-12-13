@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1101-1200). Updated Dec 13, 2:00pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1101-1200). Updated Dec 13, 2:15pm PT.
 
-Eluvium – Taken | last aired Dec 6 | Electronic
 Carbon Based Lifeforms – Photosynthesis | last aired Dec 6 | Electronic
 Hariprasad Chaurasia – Bhupali | last aired Dec 7 | World / Global
 Hans Zimmer – Cornfield Chase | last aired Dec 7 | Soundtrack / Score
@@ -10,7 +9,6 @@ Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 7 | Rock
 The Tallest Man On Earth – The Gardener | last aired Dec 7 | Folk / Singer-Songwriter
 Willy DeVille – Heaven Stood Still | last aired Dec 7 | Rock
 Yo La Tengo – You Can Have It All | last aired Dec 7 | Alternative / Indie
-Jeff Buckley – Hallelujah | last aired Dec 7 | Pop
 Dalida – Paroles paroles (Album Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 7 | Folk / Singer-Songwriter
 Mikis Theodorakis – Zorba the Greek: Zorba's Dance | last aired Dec 7 | Soundtrack / Score
@@ -100,5 +98,7 @@ Queen – Somebody To Love | last aired Dec 7 | Soul / R&B
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 7 | Rock
 Queen – Under Pressure (Remastered 2011) | last aired Dec 7 | Rock
 Lil Jon – Get Low [Explicit] | last aired Dec 7 | Hip-Hop / Rap
+Tim Hecker – Harmony in Blue I | last aired Dec 7 | Electronic
+Howard Shore – Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired Dec 7 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
