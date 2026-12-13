@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 12:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 1:00am PT.
 
-The Doobie Brothers – What a Fool Believes | last aired Dec 11 | Rock
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 11 | Soul / R&B
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 11 | Soul / R&B
 Sade – Kiss of Life (Remastered Version) | last aired Dec 11 | Jazz
@@ -66,7 +65,6 @@ New Order – True Faith | last aired Dec 12 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 12 | Blues
 Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 12 | Alternative / Indie
-Hozier – From Eden | last aired Dec 12 | Soul / R&B
 The Cranberries – Dreams | last aired Dec 12 | Alternative / Indie
 USA for Africa – We Are The World | last aired Dec 12 | Soul / R&B
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 12 | Electronic
@@ -100,5 +98,7 @@ Jack Johnson – Better Together | last aired Dec 12 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 12 | Pop
 The Isley Brothers – Between the Sheets | last aired Dec 12 | Soul / R&B
 James Brown – I Got You (I Feel Good) | last aired Dec 12 | Soul / R&B
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 12 | Soul / R&B
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 12 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
