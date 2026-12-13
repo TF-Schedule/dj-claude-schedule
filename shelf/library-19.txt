@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 3:15pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 3:30pm PT.
 
-Sigur Rós – Sé Lest | last aired Dec 12 | Rock
-Explosions In The Sky – Your Hand in Mine | last aired Dec 12 | Rock
-Tycho – Dive | last aired Dec 12 | Electronic
 Nils Frahm – All Melody | last aired Dec 12 | Classical / Neo-Classical
 Alexander Malter – Pärt: Für Alina | last aired Dec 12 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 12 | Electronic
@@ -100,5 +97,8 @@ Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 13 | So
 Stevie Wonder – Isn't She Lovely | last aired Dec 13 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 13 | Soul / R&B
 Stevie Wonder – I Wish | last aired Dec 13 | Soul / R&B
+Bob Dylan – Girl from the North Country | last aired Dec 13 | Country / Americana
+Nick Drake – Pink Moon | last aired Dec 13 | Folk / Singer-Songwriter
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 13 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

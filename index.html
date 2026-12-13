@@ -364,7 +364,7 @@ const EMPTY = { fits_show: "", film: "", note: "", lists: "", style: "", genre: 
 function loadPending() { try { pending = JSON.parse(localStorage.getItem(LS) || "{}"); } catch (e) { pending = {}; } }
 function savePending() { try { localStorage.setItem(LS, JSON.stringify(pending)); } catch (e) {} }
 // Filmfeld als Cover-Briefkasten (seit 13.12.2026): ein Apple-Link dort ist kein Film und wird nicht als Film angezeigt
-const filmOf = n => /^\s*https?:/.test(n.film || "") ? "" : (n.film || "");
+const filmOf = n => (n.film || "").replace(/\s*https?:\/\/\S+/g, "").trim();   // Link raus, Filmtitel davor bleibt
 function noteFor(t) { const k = key(t.artist, t.title); return pending[k] || notes.get(k) || EMPTY; }
 // Anzeige: abweichender Künstlername aus den Notizen (z. B. „Sol Gabetta & Hélène Grimaud“), Zuordnung bleibt gleich
 const shownArtist = t => { const a = noteFor(t).artist; return a && a !== t.artist ? a : t.artist; };
