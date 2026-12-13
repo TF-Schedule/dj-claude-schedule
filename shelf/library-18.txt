@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 3:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 3:15am PT.
 
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
 Chic – Good Times (2018 Remaster) | last aired Dec 11 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 11 | Jazz
@@ -15,7 +14,6 @@ Hans Zimmer – S.T.A.Y. | last aired Dec 11 | Soundtrack / Score
 Vangelis – Conquest of Paradise | last aired Dec 11 | Soundtrack / Score
 M83 – Wait | last aired Dec 11 | Electronic
 Sigur Rós – Starálfur | last aired Dec 11 | Alternative / Indie
-Tycho – Awake | last aired Dec 11 | Electronic
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 11 | Soul / R&B
 Solange – Cranes in the Sky | last aired Dec 11 | Trip-Hop
 Sampha – (No One Knows Me) Like the Piano | last aired Dec 11 | Electronic
@@ -100,5 +98,7 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Carole King – It's Too Late | last aired Dec 12 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 12 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 12 | Folk / Singer-Songwriter
+Paul Simon – Further to Fly | last aired Dec 12 | Country / Americana
+Leonard Cohen – Hallelujah | last aired Dec 12 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

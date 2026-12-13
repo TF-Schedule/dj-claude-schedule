@@ -1,7 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 3:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 3:15am PT.
 
-Paul Simon – Further to Fly | last aired Dec 12 | Country / Americana
-Leonard Cohen – Hallelujah | last aired Dec 12 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 12 | Folk / Singer-Songwriter
 Phoenix – Lisztomania | last aired Dec 12 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 12 | Electronic
@@ -12,7 +10,6 @@ Beach House – Bluebird | last aired Dec 12 | Alternative / Indie
 Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
 Paul Simon – You Can Call Me Al | last aired Dec 12 | Country / Americana
 Nick Drake – Pink Moon | last aired Dec 12 | Folk / Singer-Songwriter
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 12 | Folk / Singer-Songwriter
 Cunninlynguists – My Habit (I Haven't Changed) | last aired Dec 12 | Hip-Hop / Rap
 Tyler, The Creator – Ring Ring Ring | last aired Dec 12 | Hip-Hop / Rap
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 12 | Soul / R&B
@@ -100,5 +97,8 @@ Diana Krall – Christmas Time Is Here | last aired Dec 12 | Christmas / Holiday
 Morcheeba – Trigger Hippie | last aired Dec 12 | Trip-Hop
 Sneaker Pimps – 6 Underground | last aired Dec 12 | Trip-Hop
 Thievery Corporation – Lebanese Blonde | last aired Dec 12 | Trip-Hop
+Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 12 | Trip-Hop
+Tricky – Hell Is Round The Corner | last aired Dec 12 | Trip-Hop
+Thievery Corporation – Facing East | last aired Dec 12 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
