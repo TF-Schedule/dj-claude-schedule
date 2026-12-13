@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 12, 3:45pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1001-1100). Updated Dec 12, 4:00pm PT.
 
-Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 6 | Folk / Singer-Songwriter
 Bruce Springsteen – Born to Run | last aired Dec 6 | Country / Americana
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 6 | Jazz
 Baby Face Willette – At Last | last aired Dec 6 | Jazz
@@ -100,5 +99,6 @@ Fleetwood Mac – The Ledge | last aired Dec 6 | Rock
 Amália Rodrigues – Barco negro | last aired Dec 6 | Folk / Singer-Songwriter
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 6 | Christmas / Holiday
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 6 | Folk / Singer-Songwriter
+Sarah McLachlan – Building a Mystery | last aired Dec 6 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
