@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 3:00pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 3:15pm PT.
 
-Nils Frahm – Familiar | last aired Dec 12 | Classical / Neo-Classical
-Arvo Pärt – Spiegel im spiegel | last aired Dec 12 | Classical / Neo-Classical
-Nils Frahm – Says | last aired Dec 12 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Dec 12 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 12 | Rock
 Tycho – Dive | last aired Dec 12 | Electronic
@@ -100,5 +97,8 @@ Stevie Wonder – As | last aired Dec 13 | Soul / R&B
 Marvin Gaye – Distant Lover | last aired Dec 13 | Soul / R&B
 Stevie Wonder – Summer Soft | last aired Dec 13 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 13 | Soul / R&B
+Stevie Wonder – Isn't She Lovely | last aired Dec 13 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 13 | Soul / R&B
+Stevie Wonder – I Wish | last aired Dec 13 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
