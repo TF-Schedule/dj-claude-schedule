@@ -1,4 +1,4 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 4:30pm PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 12, 4:45pm PT.
 
 Sufjan Stevens – Fourth of July | last aired Dec 12 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 12 | Rock
@@ -36,7 +36,6 @@ Ludovico Einaudi – Primavera | last aired Dec 12 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 12 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 12 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 12 | Electronic
-Bill Evans – Peace Piece (Album Version) | last aired Dec 12 | Jazz
 Gregory Alan Isakov – Big Black Car | last aired Dec 12 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 12 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 12 | Folk / Singer-Songwriter
@@ -57,7 +56,6 @@ Eva Cassidy – At Last (Acoustic) | last aired Dec 12 | Folk / Singer-Songwrite
 Jack Johnson – Better Together | last aired Dec 12 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 12 | Pop
 Norah Jones – The Christmas Waltz | last aired Dec 12 | Christmas / Holiday
-Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 12 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 12 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 12 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 12 | Soul / R&B
@@ -74,7 +72,6 @@ Kendrick Lamar – Alright | last aired Dec 12 | Hip-Hop / Rap
 Bonobo – Terrapin | last aired Dec 12 | Trip-Hop
 Beastie Boys – Sabotage | last aired Dec 12 | Hip-Hop / Rap
 Peter Fox – Haus am See | last aired Dec 12 | Reggae / Dub
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 12 | Soul / R&B
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 12 | Jazz
 Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
@@ -85,7 +82,6 @@ Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 12 | Latin / Bra
 The Dave Brubeck Quartet – Take Five | last aired Dec 12 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 12 | Jazz
 Chet Baker – Almost Blue | last aired Dec 12 | Jazz
-Miles Davis – Blue in Green | last aired Dec 12 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 12 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 12 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 12 | Jazz
@@ -100,5 +96,9 @@ Joni Mitchell – A Case of You | last aired Dec 12 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 12 | Folk / Singer-Songwriter
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 12 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 12 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 12 | Folk / Singer-Songwriter
+Leonard Cohen – Suzanne | last aired Dec 12 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 12 | Folk / Singer-Songwriter
+Paul Simon – Further to Fly | last aired Dec 12 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
