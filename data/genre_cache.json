@@ -5929,8 +5929,9 @@
 "genre": "Alternative"
 },
 "Lana Del Rey|Heroin": {
-"album": "Norman Fucking Rockwell!",
+"album": "Lust for Life",
 "apple_url": "https://music.apple.com/de/album/heroin/1440903292?i=1440903641",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/96/90/029690bb-44ad-4ee8-6354-648d3151037a/17UM1IM12438.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative"
 },
@@ -5943,6 +5944,7 @@
 "Lana Del Rey|Venice Bitch": {
 "album": "Norman Fucking Rockwell!",
 "apple_url": "https://music.apple.com/de/album/venice-bitch/1474669063?i=1474669067",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c6/5f/b9/c65fb9eb-da2f-89a9-b640-2fff1fc3a660/19UMGIM61350.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative"
 },
