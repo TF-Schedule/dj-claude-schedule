@@ -1,6 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 5:00am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 5:15am PT.
 
-Wild Nothing – Chinatown | last aired Dec 12 | Alternative / Indie
 Cage The Elephant – What I'm Becoming | last aired Dec 12 | Alternative / Indie
 The Strokes – Last Nite | last aired Dec 12 | Rock
 Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
@@ -63,8 +62,6 @@ Chet Baker – Almost Blue | last aired Dec 12 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 12 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 12 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 12 | Jazz
-Norah Jones – Summertime Blue | last aired Dec 12 | Jazz
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 12 | Jazz
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 12 | Jazz
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 12 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 12 | Jazz
@@ -100,5 +97,8 @@ Donny Hathaway – A Song for You | last aired Dec 12 | Soul / R&B
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 12 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 12 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 12 | Soul / R&B
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 12 | Soul / R&B
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 12 | Soul / R&B
+Al Green – Let's Stay Together | last aired Dec 12 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
