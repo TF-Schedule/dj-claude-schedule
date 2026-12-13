@@ -1,4 +1,4 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 9:45am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 10:00am PT.
 
 Pink Floyd – Breathe (In the Air) | last aired Dec 12 | Rock
 Pink Floyd – Money | last aired Dec 12 | Rock
@@ -8,9 +8,7 @@ Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Rufus – Ain't Nobody (Album Version) | last aired Dec 12 | Disco / Dance
-Stevie Wonder – Higher Ground (Album Version) | last aired Dec 12 | Soul / R&B
 Earth, Wind & Fire – September | last aired Dec 12 | Disco / Dance
-Stevie Wonder – Superstition (Album Version) | last aired Dec 12 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 12 | Soul / R&B
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 12 | Soul / R&B
@@ -57,7 +55,6 @@ Nils Frahm – Says | last aired Dec 12 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Dec 12 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 12 | Rock
 Tycho – Dive | last aired Dec 12 | Electronic
-Max Richter – Dream 3 (in the midst of my life) | last aired Dec 12 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 12 | Classical / Neo-Classical
 Alexander Malter – Pärt: Für Alina | last aired Dec 12 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 12 | Electronic
@@ -100,5 +97,8 @@ Iron & Wine – Naked as We Came | last aired Dec 13 | Folk / Singer-Songwriter
 Tycho – A Walk | last aired Dec 13 | Electronic
 Mazzy Star – Halah | last aired Dec 13 | Alternative / Indie
 Fleet Foxes – White Winter Hymnal | last aired Dec 13 | Country / Americana
+Sufjan Stevens – Mystery of Love | last aired Dec 13 | Folk / Singer-Songwriter
+Portishead – Glory Box (Album Version) | last aired Dec 13 | Trip-Hop
+Hozier – Wasteland, Baby! | last aired Dec 13 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
