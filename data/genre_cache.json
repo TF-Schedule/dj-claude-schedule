@@ -1347,6 +1347,12 @@
 "film_hint": "",
 "genre": "Pop"
 },
+"Bobby Helms|Jingle Bell Rock": {
+"album": "The Classic Years: 1956-1962",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/03/7c/66037cbf-5efb-327d-74e7-f0913a40d26a/19UMGIM21040.rgb.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Holiday"
+},
 "Bobby Hutcherson|Stardust": {
 "album": "Stardust (Remastered) - Single",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d6/6d/d1/d66dd141-4e73-328d-e158-b8145f99adaa/Bobby_Hackett_-_Stardust.jpg/100x100bb.jpg",
@@ -7425,6 +7431,12 @@
 "film_hint": "",
 "genre": "Pop"
 },
+"Nat King Cole|The Christmas Song (Merry Christmas To You)": {
+"album": "The Christmas Song (Expanded Edition)",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Holiday"
+},
 "Natalie Cole|At Last": {
 "album": "Unforgettable...With Love",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/04/82/07048202-a054-8c3f-7c3e-8d8a286c71cc/19CRGIM10645.rgb.jpg/100x100bb.jpg",
@@ -11833,6 +11845,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/3d/11/b23d11f9-81b4-858e-e00a-795914df6b2e/196872784923.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Pop"
+},
+"Vince Guaraldi Trio|Christmas Time Is Here (Instrumental)": {
+"album": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [Expanded Edition]",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/38/ab/b838ab1f-be3d-8992-b2ae-9b2e31cb21b7/12CMGIM34347.rgb.jpg/100x100bb.jpg",
+"film_hint": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [Expanded Edition]",
+"genre": "Holiday"
 },
 "Vinicius Cantuaria|Lua e Estrela": {
 "album": "Série 2 em 1: Vinícius Cantuária",
