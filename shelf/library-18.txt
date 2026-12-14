@@ -1,6 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 5:30am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 5:45am PT.
 
-Fleetwood Mac – Tusk | last aired Dec 12 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 12 | Rock
 Pink Floyd – Comfortably Numb | last aired Dec 12 | Rock
 Pink Floyd – Breathe (In the Air) | last aired Dec 12 | Rock
@@ -24,7 +23,6 @@ Anita Baker – Angel (LP Version) | last aired Dec 12 | Soul / R&B
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 12 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 12 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 12 | Soul / R&B
-Al Green – Let's Stay Together | last aired Dec 12 | Soul / R&B
 Julie London – Cry Me A River | last aired Dec 12 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | Jazz
 Explosions In The Sky – Your Hand in Mine | last aired Dec 12 | Rock
@@ -61,7 +59,6 @@ Simon & Garfunkel – The Boxer | last aired Dec 13 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 13 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 13 | Country / Americana
 Al Green – Simply Beautiful | last aired Dec 13 | Soul / R&B
-Sam Cooke – A Change Is Gonna Come | last aired Dec 13 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 13 | Soul / R&B
 Ben E. King – Stand By Me | last aired Dec 13 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 13 | Soul / R&B
@@ -100,5 +97,8 @@ Stevie Wonder – Higher Ground (Album Version) | last aired Dec 13 | Soul / R&B
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 13 | Soundtrack / Score
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 13 | Soundtrack / Score
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 13 | Soundtrack / Score
+Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 13 | Classical / Neo-Classical
+Joe Hisaishi – a Wish to the Moon | last aired Dec 13 | Jazz
+Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 13 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
