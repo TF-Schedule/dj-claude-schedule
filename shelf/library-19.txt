@@ -1,8 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 7:45am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 8:00am PT.
 
-Air – La femme d'argent | last aired Dec 13 | Trip-Hop
-Thievery Corporation – Facing East | last aired Dec 13 | Trip-Hop
-Thievery Corporation – Le Coeur | last aired Dec 13 | Latin / Brasil
 Khruangbin – Friday Morning | last aired Dec 13 | Soul / R&B
 Lianne La Havas – Sour Flower | last aired Dec 13 | Soul / R&B
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 13 | Jazz
@@ -100,5 +97,8 @@ Bon Iver – Holocene | last aired Dec 14 | Folk / Singer-Songwriter
 Sigur Rós – Hoppípolla | last aired Dec 14 | Alternative / Indie
 Joni Mitchell – River | last aired Dec 14 | Christmas / Holiday
 Fleet Foxes – Mykonos | last aired Dec 14 | Classical / Neo-Classical
+Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 14 | Trip-Hop
+Elliott Smith – Angeles | last aired Dec 14 | Folk / Singer-Songwriter
+Radiohead – Weird Fishes / Arpeggi | last aired Dec 14 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
