@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1501-1600). Updated Dec 14, 9:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1501-1600). Updated Dec 14, 10:00am PT.
 
-Boz Scaggs – Simone (2023 Remaster) | last aired Dec 10 | Rock
-The Beach Boys – God Only Knows (Stereo) | last aired Dec 10 | Pop
-Herbie Hancock – River | last aired Dec 10 | Christmas / Holiday
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 10 | Folk / Singer-Songwriter
 Cibo Matto – Sugar Water (Album Version) | last aired Dec 10 | Trip-Hop
 Paco de Lucía – Entre Dos Aguas | last aired Dec 10 | Latin / Brasil
@@ -100,5 +97,8 @@ Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | 
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 11 | Soul / R&B
 Herbie Hancock – Chameleon | last aired Dec 11 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 11 | Jazz
+Sleeping At Last – Saturn | last aired Dec 11 | Folk / Singer-Songwriter
+Big Thief – Mary | last aired Dec 11 | Folk / Singer-Songwriter
+Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

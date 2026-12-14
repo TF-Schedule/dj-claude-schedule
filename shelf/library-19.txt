@@ -1,8 +1,5 @@
-Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 9:45am PT.
+Your whole library in one list – 1991 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 10:00am PT.
 
-The Cinematic Orchestra – To Build A Home | last aired Dec 13 | Trip-Hop
-Boards of Canada – Dayvan Cowboy | last aired Dec 13 | Electronic
-Röyksopp – Eple | last aired Dec 13 | Trip-Hop
 Tycho – Dive | last aired Dec 13 | Electronic
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 13 | Electronic
 Boards of Canada – Roygbiv | last aired Dec 13 | Electronic
@@ -84,7 +81,6 @@ Radiohead – Weird Fishes / Arpeggi | last aired Dec 14 | Alternative / Indie
 Joni Mitchell – A Case of You | last aired Dec 14 | Folk / Singer-Songwriter
 Sigur Rós – Starálfur | last aired Dec 14 | Alternative / Indie
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 14 | Electronic
-Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 14 | Soundtrack / Score
 Fleet Foxes – Helplessness Blues | last aired Dec 14 | Folk / Singer-Songwriter
 Slowdive – Erik's Song (Album Version) | last aired Dec 14 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 14 | Rock
@@ -100,5 +96,9 @@ Floating Points – LesAlpx | last aired Dec 14 | Jazz
 Floating Points – Birth4000 | last aired Dec 14 | Electronic
 Hania Rani – Glass | last aired Dec 14 | Classical / Neo-Classical
 Bonobo – Terrapin | last aired Dec 14 | Trip-Hop
+Nils Frahm – Ambre | last aired Dec 14 | Classical / Neo-Classical
+Hania Rani – Eden | last aired Dec 14 | Classical / Neo-Classical
+Jon Hopkins – Small Memory | last aired Dec 14 | Electronic
+Arvo Pärt – Spiegel im spiegel | last aired Dec 14 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
