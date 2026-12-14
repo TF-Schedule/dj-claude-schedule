@@ -1,4 +1,4 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 4:00am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 4:15am PT.
 
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 Stevie Wonder – Superstition (Album Version) | last aired Dec 13 | Soul / R&B
@@ -20,7 +20,6 @@ Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 
 Massive Attack – Teardrop | last aired Dec 13 | Trip-Hop
 Diana Krall – How Deep Is The Ocean | last aired Dec 13 | Jazz
 Djivan Gasparyan – Together Forever | last aired Dec 13 | World / Global
-Djivan Gasparyan – Fallen Star | last aired Dec 13 | World / Global
 Djivan Gasparyan – Take My Heart | last aired Dec 13 | World / Global
 Manal – MORAK | last aired Dec 13 | Hip-Hop / Rap
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
@@ -56,7 +55,6 @@ Khruangbin – People Everywhere ii | last aired Dec 13 | Soul / R&B
 Khruangbin – A Calf Born In Winter | last aired Dec 13 | Soul / R&B
 Khruangbin – May Ninth | last aired Dec 13 | Soul / R&B
 Nina Simone – Wild Is The Wind | last aired Dec 13 | Jazz
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 13 | Jazz
 Beatrice Rana – Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired Dec 13 | Classical / Neo-Classical
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 13 | Latin / Brasil
 Astor Piazzolla – Milonga Del Angel | last aired Dec 13 | Latin / Brasil
@@ -82,7 +80,6 @@ Boards of Canada – Olson | last aired Dec 13 | Electronic
 Portishead – Roads | last aired Dec 13 | Trip-Hop
 Portishead – Wandering Star | last aired Dec 13 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 13 | Jazz
-Nightmares On Wax – Les Nuits | last aired Dec 13 | Trip-Hop
 Lamb – Gorecki | last aired Dec 13 | Trip-Hop
 Morcheeba – Trigger Hippie | last aired Dec 13 | Trip-Hop
 Massive Attack – Angel | last aired Dec 13 | Trip-Hop
@@ -100,5 +97,8 @@ Gilberto Gil – Aquele Abraço | last aired Dec 13 | Latin / Brasil
 Fela Kuti – Water No Get Enemy | last aired Dec 13 | World / Global
 Astor Piazzolla – Adiós Nonino | last aired Dec 13 | Latin / Brasil
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 13 | Latin / Brasil
+Bebel Gilberto – Samba Da Benção | last aired Dec 13 | Latin / Brasil
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 13 | Latin / Brasil
+Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 13 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
