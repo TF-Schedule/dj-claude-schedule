@@ -1,7 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 12:30am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 12:45am PT.
 
-Cage The Elephant – What I'm Becoming | last aired Dec 12 | Alternative / Indie
-The Strokes – Last Nite | last aired Dec 12 | Rock
 Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
@@ -82,7 +80,6 @@ Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-Songwriter
 Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
 Sigur Rós – Hoppípolla | last aired Dec 13 | Alternative / Indie
-Bon Iver – Holocene | last aired Dec 13 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 13 | Folk / Singer-Songwriter
 Hammock – Tape Recorder | last aired Dec 13 | Electronic
 Sigur Rós – Starálfur | last aired Dec 13 | Alternative / Indie
@@ -100,5 +97,8 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 13 | Soul / R&
 Ben E. King – Stand By Me | last aired Dec 13 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 13 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 13 | Jazz
+The Dave Brubeck Quartet – Take Five | last aired Dec 13 | Jazz
+Chet Baker – Almost Blue | last aired Dec 13 | Jazz
+Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
