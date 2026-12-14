@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 14, 4:30am PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 14, 4:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -79,7 +79,6 @@ Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 7 | 7x
 Bobby Hutcherson – Stardust | last aired Dec 7 | 21x
 Ken Thomson And Slow/Fast – We Are Not All in This Together | last aired Dec 7 | 15x
 Melody Gardot – Moon River | last aired Dec 8 | 16x
-Hailu Mergia – Tezeta | last aired Dec 8 | 69x
 Melody Gardot – If You Love Me | last aired Dec 8 | 10x
 Melody Gardot – La chanson des vieux amants | last aired Dec 8 | 16x
 Melody Gardot – If I Tell You I Love You | last aired Dec 8 | 13x
@@ -100,5 +99,6 @@ Herbie Hancock – Court And Spark | last aired Dec 11 | 2x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | 79x
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 11 | 92x
 Erykah Badu – On & On | last aired Dec 11 | 130x
+Alice Coltrane – Journey In Satchidananda | last aired Dec 12 | 24x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
