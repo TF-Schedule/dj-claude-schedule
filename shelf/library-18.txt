@@ -1,4 +1,4 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 12:45am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 1:00am PT.
 
 Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
@@ -67,7 +67,6 @@ Santana – Samba Pa Ti | last aired Dec 13 | Latin / Brasil
 Santana – Maria Maria | last aired Dec 13 | Latin / Brasil
 João Gilberto – Chega de Saudade | last aired Dec 13 | Latin / Brasil
 Santana – Black Magic Woman | last aired Dec 13 | Latin / Brasil
-Fleet Foxes – Mykonos | last aired Dec 13 | Classical / Neo-Classical
 Bon Iver – Skinny Love | last aired Dec 13 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 13 | Folk / Singer-Songwriter
 Fleet Foxes – White Winter Hymnal | last aired Dec 13 | Country / Americana
@@ -79,7 +78,6 @@ Leonard Cohen – Hallelujah | last aired Dec 13 | Folk / Singer-Songwriter
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-Songwriter
 Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
-Sigur Rós – Hoppípolla | last aired Dec 13 | Alternative / Indie
 Fleet Foxes – Helplessness Blues | last aired Dec 13 | Folk / Singer-Songwriter
 Hammock – Tape Recorder | last aired Dec 13 | Electronic
 Sigur Rós – Starálfur | last aired Dec 13 | Alternative / Indie
@@ -100,5 +98,7 @@ Chet Baker – My Funny Valentine | last aired Dec 13 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 13 | Jazz
 Chet Baker – Almost Blue | last aired Dec 13 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
+Bill Withers – Lovely Day | last aired Dec 13 | Soul / R&B
+Donny Hathaway – A Song for You | last aired Dec 13 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
