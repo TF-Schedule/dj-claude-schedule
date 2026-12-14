@@ -1,13 +1,10 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 8:15am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 8:30am PT.
 
-Khruangbin – Time (You and I) | last aired Dec 13 | Soul / R&B
-Lianne La Havas – Unstoppable | last aired Dec 13 | Jazz
 Khruangbin – August 10 | last aired Dec 13 | Soul / R&B
 Tom Misch – Disco Yes | last aired Dec 13 | Disco / Dance
 Khruangbin – People Everywhere ii | last aired Dec 13 | Soul / R&B
 Khruangbin – A Calf Born In Winter | last aired Dec 13 | Soul / R&B
 Khruangbin – May Ninth | last aired Dec 13 | Soul / R&B
-Nina Simone – Wild Is The Wind | last aired Dec 13 | Jazz
 Beatrice Rana – Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired Dec 13 | Classical / Neo-Classical
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 13 | Latin / Brasil
 Astor Piazzolla – Milonga Del Angel | last aired Dec 13 | Latin / Brasil
@@ -100,5 +97,8 @@ Joni Mitchell – A Case of You | last aired Dec 14 | Folk / Singer-Songwriter
 Sigur Rós – Starálfur | last aired Dec 14 | Alternative / Indie
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 14 | Electronic
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 14 | Soundtrack / Score
+Nick Drake – Pink Moon | last aired Dec 14 | Folk / Singer-Songwriter
+Fleet Foxes – Helplessness Blues | last aired Dec 14 | Folk / Singer-Songwriter
+Slowdive – Erik's Song (Album Version) | last aired Dec 14 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
