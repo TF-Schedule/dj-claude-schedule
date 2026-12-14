@@ -1,7 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 10:30pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 10:45pm PT.
 
-Beach House – Bluebird | last aired Dec 12 | Alternative / Indie
-Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
 Paul Simon – You Can Call Me Al | last aired Dec 12 | Country / Americana
 Cunninlynguists – My Habit (I Haven't Changed) | last aired Dec 12 | Hip-Hop / Rap
 Tyler, The Creator – Ring Ring Ring | last aired Dec 12 | Hip-Hop / Rap
@@ -59,7 +57,6 @@ Roberta Flack – Killing Me Softly With His Song | last aired Dec 12 | Soul / R
 Al Green – Let's Stay Together | last aired Dec 12 | Soul / R&B
 Julie London – Cry Me A River | last aired Dec 12 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | Jazz
-Nils Frahm – Familiar | last aired Dec 12 | Classical / Neo-Classical
 Arvo Pärt – Spiegel im spiegel | last aired Dec 12 | Classical / Neo-Classical
 Nils Frahm – Says | last aired Dec 12 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Dec 12 | Rock
@@ -100,5 +97,8 @@ Bon Iver – Holocene | last aired Dec 13 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 13 | Folk / Singer-Songwriter
 Hammock – Tape Recorder | last aired Dec 13 | Electronic
 Sigur Rós – Starálfur | last aired Dec 13 | Alternative / Indie
+Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 13 | Electronic
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 13 | Classical / Neo-Classical
+Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 13 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
