@@ -1,4 +1,4 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 6:30am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 6:45am PT.
 
 Pink Floyd – Breathe (In the Air) | last aired Dec 12 | Rock
 Pink Floyd – Money | last aired Dec 12 | Rock
@@ -68,8 +68,6 @@ Stevie Wonder – As | last aired Dec 13 | Soul / R&B
 Marvin Gaye – Distant Lover | last aired Dec 13 | Soul / R&B
 Stevie Wonder – Summer Soft | last aired Dec 13 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 13 | Soul / R&B
-Stevie Wonder – Isn't She Lovely | last aired Dec 13 | Soul / R&B
-Stevie Wonder – I Wish | last aired Dec 13 | Soul / R&B
 Bob Dylan – Girl from the North Country | last aired Dec 13 | Country / Americana
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 13 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 13 | Country / Americana
@@ -83,7 +81,6 @@ Elis Regina – Águas De Marco | last aired Dec 13 | Latin / Brasil
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 13 | Latin / Brasil
 Milton Nascimento – Bridges (Travessia) | last aired Dec 13 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
-Stevie Wonder – Superstition (Album Version) | last aired Dec 13 | Soul / R&B
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 13 | Soundtrack / Score
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 13 | Soundtrack / Score
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 13 | Soundtrack / Score
@@ -100,5 +97,8 @@ Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
 Diana Krall – A Case Of You (Live) | last aired Dec 13 | Jazz
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 13 | Jazz
+Jeff Buckley – Lilac Wine | last aired Dec 13 | Folk / Singer-Songwriter
+Jeff Buckley – Last Goodbye | last aired Dec 13 | Alternative / Indie
+Jeff Buckley – Grace | last aired Dec 13 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
