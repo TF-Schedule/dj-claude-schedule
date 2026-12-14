@@ -1,6 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 2:45am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 3:00am PT.
 
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 11 | Rock
 Phoebe Bridgers – Moon Song | last aired Dec 11 | Folk / Singer-Songwriter
 Cigarettes After Sex – Apocalypse | last aired Dec 11 | Electronic
@@ -41,7 +40,6 @@ Erykah Badu – On & On | last aired Dec 11 | Jazz
 James Blake – Retrograde | last aired Dec 11 | Electronic
 Frank Ocean – Pyramids | last aired Dec 11 | Soul / R&B
 Amy Winehouse – Rehab | last aired Dec 11 | Soul / R&B
-Nils Frahm – Ambre | last aired Dec 11 | Classical / Neo-Classical
 Leonard Cohen – Bird on the Wire | last aired Dec 12 | Rock
 The Clash – London Calling | last aired Dec 12 | Alternative / Indie
 Kate Bush – Under The Ivy | last aired Dec 12 | Pop
@@ -100,5 +98,7 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 12 | Rock
 Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
 Etta James – At Last | last aired Dec 12 | Blues
 Coldplay – Yellow | last aired Dec 12 | Alternative / Indie
+The National – About Today (2021 Remaster) | last aired Dec 12 | Alternative / Indie
+Radiohead – Paranoid Android | last aired Dec 12 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
