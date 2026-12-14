@@ -1,6 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 11:45am PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 12:00pm PT.
 
-Thievery Corporation – Lebanese Blonde | last aired Dec 13 | Trip-Hop
 Moloko – Over & Over | last aired Dec 13 | Trip-Hop
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 13 | Electronic
 Cesária Evora – Petit pays | last aired Dec 13 | World / Global
@@ -34,7 +33,6 @@ Carlos Gardel – Por una Cabeza | last aired Dec 13 | Latin / Brasil
 Cesária Evora – Sodade | last aired Dec 13 | World / Global
 Nils Frahm – Familiar | last aired Dec 13 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 13 | Classical / Neo-Classical
-Max Richter – On the Nature of Daylight | last aired Dec 13 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 13 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 13 | Electronic
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 13 | Electronic
@@ -63,7 +61,6 @@ Fleet Foxes – Helplessness Blues | last aired Dec 14 | Folk / Singer-Songwrite
 Slowdive – Erik's Song (Album Version) | last aired Dec 14 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 14 | Rock
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 14 | Electronic
-Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 14 | Classical / Neo-Classical
 Bill Evans – Peace Piece (Album Version) | last aired Dec 14 | Jazz
 Bonobo – Kiara | last aired Dec 14 | Trip-Hop
 Tycho – Awake | last aired Dec 14 | Electronic
@@ -100,5 +97,8 @@ Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 14 | T
 Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 14 | Latin / Brasil
 João Gilberto – Garota de Ipanema (Live) | last aired Dec 14 | Latin / Brasil
+Gilberto Gil – Aquele Abraço | last aired Dec 14 | Latin / Brasil
+Jack Johnson – Better Together | last aired Dec 14 | Folk / Singer-Songwriter
+Bill Withers – Lovely Day | last aired Dec 14 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
