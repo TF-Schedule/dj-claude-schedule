@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 13, 9:15pm PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 13, 9:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -89,7 +89,6 @@ Bobby McFerrin – Don't Worry Be Happy | last aired Dec 8 | 11x
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | 3x
 Horace Silver Quintet – Peace | last aired Dec 9 | 34x
 Milt Jackson – Bag's New Groove | last aired Dec 9 | 23x
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 9 | 52x
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 9 | 122x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 10 | 66x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 10 | 87x
@@ -100,5 +99,6 @@ Steely Dan – Home At Last | last aired Dec 11 | 39x
 Steely Dan – Peg | last aired Dec 11 | 117x
 Herbie Hancock – Chameleon | last aired Dec 11 | 36x
 Herbie Hancock – Court And Spark | last aired Dec 11 | 2x
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 11 | 79x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

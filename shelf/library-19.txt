@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 9:15pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 9:30pm PT.
 
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 13 | Folk / Singer-Songwriter
 Lana Del Rey – Young And Beautiful | last aired Dec 13 | Pop
 Leonard Cohen – Hallelujah | last aired Dec 13 | Folk / Singer-Songwriter
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
@@ -27,9 +26,6 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 13 | Soul / R&
 Ben E. King – Stand By Me | last aired Dec 13 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 13 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 13 | Jazz
-Miles Davis – Blue in Green | last aired Dec 13 | Jazz
-Ella Fitzgerald – Summertime | last aired Dec 13 | Jazz
-Duke Ellington – In A Sentimental Mood | last aired Dec 13 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 13 | Jazz
 Chet Baker – Almost Blue | last aired Dec 13 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
@@ -100,5 +96,9 @@ Nick Drake – Northern Sky | last aired Dec 13 | Folk / Singer-Songwriter
 Jeff Buckley – Last Goodbye | last aired Dec 13 | Alternative / Indie
 Jeff Buckley – Grace | last aired Dec 13 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 13 | Alternative / Indie
+Sade – Kiss of Life (Remastered Version) | last aired Dec 13 | Jazz
+Massive Attack – Protection | last aired Dec 13 | Trip-Hop
+Jeff Buckley – Lover, You Should've Come Over | last aired Dec 13 | Folk / Singer-Songwriter
+Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 13 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
