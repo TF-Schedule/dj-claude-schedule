@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 3:45pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 4:00pm PT.
 
-Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 12 | Electronic
-Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 12 | Electronic
-Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 12 | Electronic
 Portishead – Roads | last aired Dec 13 | Trip-Hop
 Mazzy Star – Fade Into You | last aired Dec 13 | Pop
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 13 | Country / Americana
@@ -100,5 +97,8 @@ Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 13 | Country
 Neil Young – Harvest Moon (Album Version) | last aired Dec 13 | Country / Americana
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 13 | Folk / Singer-Songwriter
 Neil Young – Heart of Gold | last aired Dec 13 | Country / Americana
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 13 | Folk / Singer-Songwriter
+Joni Mitchell – River | last aired Dec 13 | Christmas / Holiday
+Brandi Carlile – The Joke | last aired Dec 13 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

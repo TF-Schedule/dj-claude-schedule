@@ -7406,10 +7406,11 @@
 "genre": "Pop"
 },
 "Nat King Cole|Autumn Leaves": {
-"album": "The World of Nat King Cole",
+"album": "Sings for Two In Love",
 "apple_url": "https://music.apple.com/de/album/autumn-leaves/716233124?i=716233720",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e6/18/d8/e618d8a0-a06d-1f72-f6dd-adfb6428d945/05099921383953.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Jazz"
+"genre": "Pop"
 },
 "Nat King Cole|L-O-V-E": {
 "album": "L-O-V-E",
@@ -7572,6 +7573,7 @@
 "Nick Drake|Pink Moon": {
 "album": "Pink Moon",
 "apple_url": "https://music.apple.com/de/album/pink-moon/1567147188?i=1567147189",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/66/d5/9a/66d59a9f-c2d4-8da2-7053-ea2e97f0b7f7/21UMGIM38174.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative Folk"
 },

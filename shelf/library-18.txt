@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 3:45pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 4:00pm PT.
 
-Diana Ross – I'm Coming Out | last aired Dec 12 | Soul / R&B
-The Supremes – Automatically Sunshine | last aired Dec 12 | Soul / R&B
-Lionel Richie – You Are | last aired Dec 12 | Soul / R&B
 De La Soul – Me Myself and I | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Alright | last aired Dec 12 | Hip-Hop / Rap
 Beastie Boys – Sabotage | last aired Dec 12 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ Tycho – Dive | last aired Dec 12 | Electronic
 Nils Frahm – All Melody | last aired Dec 12 | Classical / Neo-Classical
 Alexander Malter – Pärt: Für Alina | last aired Dec 12 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 12 | Electronic
+Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 12 | Electronic
+Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 12 | Electronic
+Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 12 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
