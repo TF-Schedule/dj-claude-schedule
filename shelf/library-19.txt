@@ -1,8 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 2:30pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 2:45pm PT.
 
-Nat King Cole – Nature Boy | last aired Dec 13 | Jazz
-Nat King Cole – L-O-V-E | last aired Dec 13 | Pop
-Miles Davis – So What | last aired Dec 13 | Jazz
 Lamb – Bonfire | last aired Dec 13 | Trip-Hop
 Thievery Corporation – Omid | last aired Dec 13 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 13 | Trip-Hop
@@ -100,5 +97,8 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 14 | Rock
 Simon & Garfunkel – The Boxer | last aired Dec 14 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 14 | Folk / Singer-Songwriter
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 14 | Rock
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 14 | Folk / Singer-Songwriter
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 14 | Rock
+Eagles – Take It Easy | last aired Dec 14 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
