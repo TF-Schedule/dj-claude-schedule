@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 10:00pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 10:15pm PT.
 
-Sigur Rós – Hoppípolla | last aired Dec 13 | Alternative / Indie
-Ólafur Arnalds – Near Light | last aired Dec 13 | Classical / Neo-Classical
-Bon Iver – Holocene | last aired Dec 13 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 13 | Folk / Singer-Songwriter
 Hammock – Tape Recorder | last aired Dec 13 | Electronic
 Sigur Rós – Starálfur | last aired Dec 13 | Alternative / Indie
@@ -52,7 +49,6 @@ Gregory Alan Isakov – Big Black Car | last aired Dec 13 | Folk / Singer-Songwr
 Jack Johnson – Upside Down | last aired Dec 13 | Pop
 Antonio Carlos Jobim – Wave | last aired Dec 13 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 13 | Latin / Brasil
-Vinicius Cantuaria – Lua e Estrela | last aired Dec 13 | Latin / Brasil
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 13 | Latin / Brasil
 Milton Nascimento – Bridges (Travessia) | last aired Dec 13 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
@@ -100,5 +96,9 @@ Jeff Buckley – Hallelujah | last aired Dec 13 | Pop
 Ryuichi Sakamoto – energy flow | last aired Dec 13 | Classical / Neo-Classical
 Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
 Joe Hisaishi – Asian Dream Song | last aired Dec 13 | Soundtrack / Score
+Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | Jazz
+Air – La femme d'argent | last aired Dec 13 | Trip-Hop
+Bonobo – Cirrus | last aired Dec 13 | Trip-Hop
+Thievery Corporation – Facing East | last aired Dec 13 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

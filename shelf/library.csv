@@ -70,7 +70,7 @@ Haute & Freddy,Shy Girl,2026-11-08 18:43,0,Pop
 The Beatles,Revolution 9 (Remastered 2009),2026-11-09 13:05,0,Electronic
 Dream Theater,Panic Attack (Album Version),2026-11-09 13:23,0,Metal
 Tiny Tim,Tip Toe Thru' the Tulips with Me (Single Version),2026-11-09 13:32,0,Pop
-Weird Al Yankovic,"Perform This Way (Parody of ""Born This Way"" by Lady Gaga)",2026-11-09 13:52,0,Pop
+Weird Al Yankovic,"Perform This Way (Parody of ""Born This Way"" by Lady Gaga)",2026-11-09 13:52,0,Rock
 Skid Row,Quicksand Jesus,2026-11-09 14:02,0,Rock
 Leonard Bernstein,The Rite of Spring (1913 Version) - Le Sacre du Printemps (The Rite of Spring): Les augures printaniers (Danses des adolescentes) [The Augurs of Spring (Dance of the Young Girls)] (1913 Version),2026-11-09 18:39,0,Classical / Neo-Classical
 Confetti,People Suck [Explicit],2026-11-10 08:32,0,Alternative / Indie
@@ -1163,7 +1163,7 @@ Lady Gaga,Just Dance,2026-12-07 07:26,0,Pop
 Fleetwood Mac,I Know I'm Not Wrong,2026-12-07 07:30,0,Rock
 Michael Jackson,You Are Not Alone,2026-12-07 07:33,0,Soul / R&B
 Michael Damian,Rock On,2026-12-07 07:39,0,Rock
-Weird Al Yankovic,Everything You Know Is Wrong,2026-12-07 07:43,0,Pop
+Weird Al Yankovic,Everything You Know Is Wrong,2026-12-07 07:43,0,Alternative / Indie
 The Cure,Just Like Heaven (Album Version),2026-12-07 07:47,0,Alternative / Indie
 The Cure,Plainsong (Remastered),2026-12-07 07:55,0,Alternative / Indie
 Lou Reed,Goodnight Ladies,2026-12-07 08:01,0,Rock
@@ -1750,7 +1750,6 @@ Chaka Khan,What Cha' Gonna Do for Me,2026-12-12 16:25,1,Disco / Dance
 "Earth, Wind & Fire",Shining Star,2026-12-12 16:29,4,Soul / R&B
 Alice Coltrane,Journey In Satchidananda,2026-12-12 17:24,1,Jazz
 Sneaker Pimps,6 Underground,2026-12-12 19:08,0,Trip-Hop
-Tricky,Hell Is Round The Corner,2026-12-12 19:20,3,Trip-Hop
 Groove Armada,At the River,2026-12-12 19:50,0,Electronic
 Anita Baker,Caught Up in the Rapture (LP Version),2026-12-12 19:56,1,Jazz
 Leon Bridges,Coming Home,2026-12-12 20:01,4,Soul / R&B
@@ -1781,11 +1780,9 @@ Hozier,From Eden,2026-12-13 00:48,1,Soul / R&B
 Leonard Cohen,Suzanne,2026-12-13 00:53,1,Folk / Singer-Songwriter
 Rufus Wainwright,Dinner At Eight,2026-12-13 00:57,0,Classical / Neo-Classical
 Leonard Cohen,Dance Me to the End of Love,2026-12-13 01:01,1,Folk / Singer-Songwriter
-Ali Farka Touré,Soukora,2026-12-13 01:11,3,Blues
 Santana,Samba Pa Ti,2026-12-13 01:17,0,Latin / Brasil
 Santana,Maria Maria,2026-12-13 01:27,0,Latin / Brasil
 João Gilberto,Chega de Saudade,2026-12-13 01:41,1,Latin / Brasil
-Tinariwen,Sastanàqqàm,2026-12-13 01:44,2,Blues
 Santana,Black Magic Woman,2026-12-13 01:56,0,Latin / Brasil
 Fleet Foxes,Mykonos,2026-12-13 02:10,7,Classical / Neo-Classical
 Bon Iver,Skinny Love,2026-12-13 02:32,1,Folk / Singer-Songwriter
@@ -1851,7 +1848,6 @@ Gregory Alan Isakov,Big Black Car,2026-12-13 08:42,5,Folk / Singer-Songwriter
 Jack Johnson,Upside Down,2026-12-13 08:49,1,Pop
 Antonio Carlos Jobim,Wave,2026-12-13 08:58,5,Latin / Brasil
 Elis Regina,Águas De Marco,2026-12-13 09:01,0,Latin / Brasil
-Vinicius Cantuaria,Lua e Estrela,2026-12-13 09:09,0,Latin / Brasil
 Antonio Carlos Jobim,The Girl From Ipanema,2026-12-13 09:13,2,Latin / Brasil
 Milton Nascimento,Bridges (Travessia),2026-12-13 09:15,0,Latin / Brasil
 Marisa Monte,Beija Eu,2026-12-13 09:28,0,Latin / Brasil
@@ -1989,3 +1985,7 @@ Nat King Cole,L-O-V-E,2026-12-13 21:40,1,Pop
 Miles Davis,So What,2026-12-13 21:43,1,Jazz
 Lamb,Bonfire,2026-12-13 21:52,0,Trip-Hop
 Thievery Corporation,Omid,2026-12-13 21:56,0,Trip-Hop
+Tricky,Hell Is Round The Corner,2026-12-13 22:00,3,Trip-Hop
+Ali Farka Touré,Soukora,2026-12-13 22:04,4,Blues
+Tinariwen,Sastanàqqàm,2026-12-13 22:11,3,Blues
+Vinicius Cantuaria,Lua e Estrela,2026-12-13 22:14,1,Latin / Brasil
