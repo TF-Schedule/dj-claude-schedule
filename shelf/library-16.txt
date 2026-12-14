@@ -1,6 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1501-1600). Updated Dec 14, 3:15am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1501-1600). Updated Dec 14, 3:30am PT.
 
-The Avett Brothers – The Ballad of Love and Hate | last aired Dec 10 | Country / Americana
 Ed Sheeran – Azizam | last aired Dec 10 | Disco / Dance
 Jungle – Keep Moving | last aired Dec 10 | Electronic
 Jungle – Busy Earnin' | last aired Dec 10 | Electronic
@@ -100,5 +99,6 @@ David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 11 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 11 | Rock
+Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 11 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
