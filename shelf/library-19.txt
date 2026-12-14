@@ -1,9 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 5:45am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 6:00am PT.
 
-Ryuichi Sakamoto – andata | last aired Dec 13 | Classical / Neo-Classical
-Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 13 | Classical / Neo-Classical
-Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 13 | Soul / R&B
-Stevie Wonder – Living For The City (Album Version) | last aired Dec 13 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 13 | Soul / R&B
 Yo-Yo Ma – Libertango | last aired Dec 13 | Latin / Brasil
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 13 | Soul / R&B
@@ -100,5 +96,9 @@ Tinariwen – Sastanàqqàm | last aired Dec 13 | Blues
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 13 | Latin / Brasil
 Rodrigo y Gabriela – Libertango | last aired Dec 13 | Latin / Brasil
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 13 | World / Global
+Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 13 | Blues
+Carlos Gardel – Por una Cabeza | last aired Dec 13 | Latin / Brasil
+Cesária Evora – Sodade | last aired Dec 13 | World / Global
+Nils Frahm – Familiar | last aired Dec 13 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
