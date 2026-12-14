@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 7:15pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 7:30pm PT.
 
-Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 Leonard Cohen – So Long, Marianne | last aired Dec 12 | Folk / Singer-Songwriter
 Phoenix – Lisztomania | last aired Dec 12 | Alternative / Indie
@@ -27,7 +26,6 @@ Mumford & Sons – Awake My Soul | last aired Dec 12 | Folk / Singer-Songwriter
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 12 | Rock
 Eagles – Take It Easy | last aired Dec 12 | Country / Americana
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 12 | Rock
-Portishead – Sour Times | last aired Dec 12 | Trip-Hop
 Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
 Etta James – At Last | last aired Dec 12 | Blues
 Nat King Cole – Nature Boy | last aired Dec 12 | Jazz
@@ -100,5 +98,7 @@ Buena Vista Social Club – Chan Chan | last aired Dec 13 | World / Global
 Ali Farka Touré – Soukora | last aired Dec 13 | Blues
 Santana – Samba Pa Ti | last aired Dec 13 | Latin / Brasil
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 13 | Latin / Brasil
+Santana – Maria Maria | last aired Dec 13 | Latin / Brasil
+João Gilberto – Chega de Saudade | last aired Dec 13 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1401-1500). Updated Dec 13, 7:15pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1401-1500). Updated Dec 13, 7:30pm PT.
 
-Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 8 | Rock
 LeAnn Rimes – Blue | last aired Dec 8 | Country / Americana
 The Rolling Stones – Sweet Sounds Of Heaven | last aired Dec 8 | Rock
 Aretha Franklin – Wholy Holy | last aired Dec 8 | Soul / R&B
@@ -100,5 +99,6 @@ Moloko – Being Is Bewildering | last aired Dec 9 | Trip-Hop
 Warpaint – Keep It Healthy | last aired Dec 9 | Alternative / Indie
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 9 | Alternative / Indie
 Lisa Gerrard – Sanvean - I Am Your Shadow | last aired Dec 9 | Classical / Neo-Classical
+The War On Drugs – Under The Pressure | last aired Dec 9 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
