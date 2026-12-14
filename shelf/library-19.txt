@@ -1,9 +1,7 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 7:00am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 7:15am PT.
 
-Jeff Buckley – Lover, You Should've Come Over | last aired Dec 13 | Folk / Singer-Songwriter
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 13 | Jazz
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 13 | Soundtrack / Score
-Diana Krall – Christmas Time Is Here | last aired Dec 13 | Christmas / Holiday
 Jeff Buckley – Hallelujah | last aired Dec 13 | Pop
 Ryuichi Sakamoto – energy flow | last aired Dec 13 | Classical / Neo-Classical
 Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
@@ -26,7 +24,6 @@ Nina Simone – Wild Is The Wind | last aired Dec 13 | Jazz
 Beatrice Rana – Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired Dec 13 | Classical / Neo-Classical
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 13 | Latin / Brasil
 Astor Piazzolla – Milonga Del Angel | last aired Dec 13 | Latin / Brasil
-Norah Jones – The Christmas Waltz | last aired Dec 13 | Christmas / Holiday
 Nina Simone – Feeling Good | last aired Dec 13 | Jazz
 The Cinematic Orchestra – To Build A Home | last aired Dec 13 | Trip-Hop
 Boards of Canada – Dayvan Cowboy | last aired Dec 13 | Electronic
@@ -37,7 +34,6 @@ Boards of Canada – Roygbiv | last aired Dec 13 | Electronic
 Mazzy Star – Fade Into You | last aired Dec 13 | Pop
 Sufjan Stevens – Fourth of July | last aired Dec 13 | Folk / Singer-Songwriter
 Cat Power – The Greatest | last aired Dec 13 | Folk / Singer-Songwriter
-Ben Howard – Only Love | last aired Dec 13 | Folk / Singer-Songwriter
 Mazzy Star – Halah | last aired Dec 13 | Alternative / Indie
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 13 | Folk / Singer-Songwriter
 Khruangbin – White Gloves | last aired Dec 13 | Soul / R&B
@@ -100,5 +96,9 @@ Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 13 | Elect
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 13 | Electronic
 Beach House – Space Song | last aired Dec 14 | Alternative / Indie
 Floating Points – Last Bloom | last aired Dec 14 | Electronic
+Tycho – A Walk | last aired Dec 14 | Electronic
+Bonobo – Cirrus | last aired Dec 14 | Trip-Hop
+Cocteau Twins – Whales Tails | last aired Dec 14 | Electronic
+Four Tet – Two Thousand and Seventeen | last aired Dec 14 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
