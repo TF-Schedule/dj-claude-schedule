@@ -1,4 +1,4 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 7:45pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 8:00pm PT.
 
 Leonard Cohen – So Long, Marianne | last aired Dec 12 | Folk / Singer-Songwriter
 Phoenix – Lisztomania | last aired Dec 12 | Alternative / Indie
@@ -56,7 +56,6 @@ Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 12 | Soul / R&B
 Miles Davis – So What | last aired Dec 12 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 12 | Jazz
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 12 | Electronic
 Sneaker Pimps – 6 Underground | last aired Dec 12 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 12 | Trip-Hop
 Thievery Corporation – Omid | last aired Dec 12 | Trip-Hop
@@ -72,7 +71,6 @@ Al Green – Let's Stay Together | last aired Dec 12 | Soul / R&B
 Julie London – Cry Me A River | last aired Dec 12 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 12 | Jazz
-Cesária Evora – Petit pays | last aired Dec 12 | World / Global
 Nils Frahm – Familiar | last aired Dec 12 | Classical / Neo-Classical
 Arvo Pärt – Spiegel im spiegel | last aired Dec 12 | Classical / Neo-Classical
 Nils Frahm – Says | last aired Dec 12 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Santana – Maria Maria | last aired Dec 13 | Latin / Brasil
 João Gilberto – Chega de Saudade | last aired Dec 13 | Latin / Brasil
 Tinariwen – Sastanàqqàm | last aired Dec 13 | Blues
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | Jazz
+Santana – Black Magic Woman | last aired Dec 13 | Latin / Brasil
+Fleet Foxes – Mykonos | last aired Dec 13 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
