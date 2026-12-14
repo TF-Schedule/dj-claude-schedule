@@ -1,7 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 1:30pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 1:45pm PT.
 
-Sade – Cherish the Day (Remastered Version) | last aired Dec 13 | Jazz
-John Coltrane – Lush Life | last aired Dec 13 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 13 | Jazz
 Miles Davis – Blue in Green | last aired Dec 13 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 13 | Jazz
@@ -71,7 +69,6 @@ Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 14 | Jazz
 Nightmares On Wax – Les Nuits | last aired Dec 14 | Trip-Hop
 Diana Krall – How Deep Is The Ocean | last aired Dec 14 | Jazz
-Joni Mitchell – At Last (LP Version) | last aired Dec 14 | Jazz
 Manal – MORAK | last aired Dec 14 | Hip-Hop / Rap
 Massive Attack – Teardrop | last aired Dec 14 | Trip-Hop
 Hailu Mergia – Tezeta | last aired Dec 14 | Jazz
@@ -100,5 +97,8 @@ Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 14 | Disco 
 Stevie Wonder – I Wish | last aired Dec 14 | Soul / R&B
 Stevie Wonder – Superstition (Album Version) | last aired Dec 14 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 14 | Soul / R&B
+Earth, Wind & Fire – Shining Star | last aired Dec 14 | Soul / R&B
+Stevie Wonder – Living For The City (Album Version) | last aired Dec 14 | Soul / R&B
+Stevie Wonder – As | last aired Dec 14 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

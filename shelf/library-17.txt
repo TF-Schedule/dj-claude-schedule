@@ -1,4 +1,4 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 1:30pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 1:45pm PT.
 
 Alicia Keys – Fallin' (Album Version) | last aired Dec 11 | Soul / R&B
 Erykah Badu – On & On | last aired Dec 11 | Jazz
@@ -49,7 +49,6 @@ Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
-Mumford & Sons – Awake My Soul | last aired Dec 12 | Folk / Singer-Songwriter
 Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
 Coldplay – Yellow | last aired Dec 12 | Alternative / Indie
 The National – About Today (2021 Remaster) | last aired Dec 12 | Alternative / Indie
@@ -100,5 +99,6 @@ Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-
 Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
 Hammock – Tape Recorder | last aired Dec 13 | Electronic
 Paul Simon – Further to Fly | last aired Dec 13 | Country / Americana
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 13 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
