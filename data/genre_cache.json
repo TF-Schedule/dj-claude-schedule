@@ -8767,6 +8767,7 @@
 "Remi Wolf|Disco Man": {
 "album": "Disco Man - Single",
 "apple_url": "https://music.apple.com/de/album/disco-man/1514025324?i=1514025433",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fa/9b/dd/fa9bdd02-73a7-e842-e538-a67af18da79c/20UMGIM38533.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Pop"
 },
@@ -8813,10 +8814,11 @@
 "genre": "Soundtrack"
 },
 "Richard Sanderson|Reality (Extrait de \"La boum\")": {
-"album": "Les plus grands succès de Vladimir Cosma, vol. 1",
+"album": "Ready for Love (Claude Pinoteau's Original Motion Picture Soundtrack)",
 "apple_url": "https://music.apple.com/de/album/reality/956529001?i=956529003",
-"film_hint": "",
-"genre": "Musicals"
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/d5/f2/bed5f298-0a82-69b9-22a4-76b77d5f8d1d/cover.jpg/100x100bb.jpg",
+"film_hint": "Ready for Love (Claude Pinoteau's Original Motion Picture Soundtrack)",
+"genre": "Original Score"
 },
 "Richard Wagner|Wagner: Tristan und Isolde - Wagner: Tristan und Isolde: Prelude - Orchestra (Act One)": {
 "album": "Wagner: Orchestral Pieces from Parsifal, Tristan und Isolde & Tannhäuser",
@@ -9006,8 +9008,9 @@
 "genre": "Metal"
 },
 "Rush|Tom Sawyer": {
-"album": "Moving Pictures",
+"album": "Moving Pictures (Remastered)",
 "apple_url": "https://music.apple.com/de/album/tom-sawyer/1440798539?i=1440798881",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/39/78/19397873-9581-13e0-07f3-3071f38527ac/12UMGIM19114.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Hard Rock"
 },
@@ -9036,10 +9039,11 @@
 "genre": "Classical"
 },
 "Ryuichi Sakamoto|energy flow": {
-"album": "Playing the Piano 12122020",
+"album": "BTTB - 20th Anniversary Edition",
 "apple_url": "https://music.apple.com/de/album/energy-flow/1717829350?i=1717831052",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/8d/82/6e8d82ee-ee42-9020-51ed-daa71ea624ad/881036000154_cover.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Classical Crossover"
+"genre": "Classical"
 },
 "RÜFÜS DU SOL|Innerbloom (Live from Joshua Tree)": {
 "album": "Live from Joshua Tree",
