@@ -1,6 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 5:00am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 5:15am PT.
 
-Eagles – Hotel California (2013 Remaster) | last aired Dec 12 | Country / Americana
 Fleetwood Mac – Tusk | last aired Dec 12 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 12 | Rock
 Pink Floyd – Comfortably Numb | last aired Dec 12 | Rock
@@ -100,5 +99,6 @@ Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 13 | Latin / Bra
 Milton Nascimento – Bridges (Travessia) | last aired Dec 13 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 Stevie Wonder – Superstition (Album Version) | last aired Dec 13 | Soul / R&B
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 13 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
