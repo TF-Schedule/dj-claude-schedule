@@ -1,4 +1,4 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 9:39pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 13, 9:45pm PT.
 
 MGMT – Electric Feel (Album Version) | last aired Dec 12 | Electronic
 Tame Impala – The Less I Know The Better | last aired Dec 12 | Disco / Dance
@@ -25,7 +25,6 @@ Eagles – Take It Easy | last aired Dec 12 | Country / Americana
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 12 | Rock
 Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
 Etta James – At Last | last aired Dec 12 | Blues
-Nat King Cole – L-O-V-E | last aired Dec 12 | Pop
 Coldplay – Yellow | last aired Dec 12 | Alternative / Indie
 The National – About Today (2021 Remaster) | last aired Dec 12 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 12 | Alternative / Indie
@@ -51,7 +50,6 @@ Rufus – Ain't Nobody (Album Version) | last aired Dec 12 | Disco / Dance
 Earth, Wind & Fire – September | last aired Dec 12 | Disco / Dance
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 12 | Soul / R&B
-Miles Davis – So What | last aired Dec 12 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 12 | Jazz
 Sneaker Pimps – 6 Underground | last aired Dec 12 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 12 | Trip-Hop
@@ -100,5 +98,7 @@ Portishead – Glory Box (Album Version) | last aired Dec 13 | Trip-Hop
 Hozier – Wasteland, Baby! | last aired Dec 13 | Soul / R&B
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 13 | Folk / Singer-Songwriter
 Lana Del Rey – Young And Beautiful | last aired Dec 13 | Pop
+Leonard Cohen – Hallelujah | last aired Dec 13 | Folk / Singer-Songwriter
+Lana Del Rey – Heroin | last aired Dec 13 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
