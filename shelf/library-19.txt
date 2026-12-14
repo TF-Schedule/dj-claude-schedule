@@ -1,9 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 7:30am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 7:45am PT.
 
-Ryuichi Sakamoto – energy flow | last aired Dec 13 | Classical / Neo-Classical
-Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
-Joe Hisaishi – Asian Dream Song | last aired Dec 13 | Soundtrack / Score
-Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | Jazz
 Air – La femme d'argent | last aired Dec 13 | Trip-Hop
 Thievery Corporation – Facing East | last aired Dec 13 | Trip-Hop
 Thievery Corporation – Le Coeur | last aired Dec 13 | Latin / Brasil
@@ -100,5 +96,9 @@ Four Tet – Two Thousand and Seventeen | last aired Dec 14 | Electronic
 Beach House – Bluebird | last aired Dec 14 | Alternative / Indie
 Nick Drake – Northern Sky | last aired Dec 14 | Folk / Singer-Songwriter
 Slowdive – Alison | last aired Dec 14 | Alternative / Indie
+Bon Iver – Holocene | last aired Dec 14 | Folk / Singer-Songwriter
+Sigur Rós – Hoppípolla | last aired Dec 14 | Alternative / Indie
+Joni Mitchell – River | last aired Dec 14 | Christmas / Holiday
+Fleet Foxes – Mykonos | last aired Dec 14 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
