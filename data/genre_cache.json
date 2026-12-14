@@ -10460,8 +10460,9 @@
 "genre": "Rock"
 },
 "The Beatles|Rain (Remastered)": {
-"album": "Past Masters (Vols. 1 & 2 / Remastered)",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/71/4f/8c714fd9-cc4e-c898-07b2-212f33d5ee6f/13UMGIM63896.rgb.jpg/100x100bb.jpg",
+"album": "Hey Jude",
+"apple_url": "https://music.apple.com/de/album/rain/1468023095?i=1468032534",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f3/ad/d2/f3add268-3a49-10d4-e7f7-154b9ffc9042/00602537669035.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Rock"
 },
@@ -10478,8 +10479,9 @@
 "genre": "Rock"
 },
 "The Beatles|This Boy (Remastered)": {
-"album": "Past Masters (Vols. 1 & 2 / Remastered)",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/71/4f/8c714fd9-cc4e-c898-07b2-212f33d5ee6f/13UMGIM63896.rgb.jpg/100x100bb.jpg",
+"album": "Meet The Beatles!",
+"apple_url": "https://music.apple.com/de/album/this-boy/1468023095?i=1468023763",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/56/3c/83563c70-437e-af42-4327-32842b34d467/00602537669042.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Rock"
 },

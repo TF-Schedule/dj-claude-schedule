@@ -1,8 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 6:00am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 6:15am PT.
 
-Marvin Gaye – Let's Get It On | last aired Dec 13 | Soul / R&B
-Yo-Yo Ma – Libertango | last aired Dec 13 | Latin / Brasil
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 13 | Soul / R&B
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
 Diana Krall – A Case Of You (Live) | last aired Dec 13 | Jazz
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 13 | Jazz
@@ -100,5 +97,8 @@ Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 13 | Blues
 Carlos Gardel – Por una Cabeza | last aired Dec 13 | Latin / Brasil
 Cesária Evora – Sodade | last aired Dec 13 | World / Global
 Nils Frahm – Familiar | last aired Dec 13 | Classical / Neo-Classical
+Ólafur Arnalds – Near Light | last aired Dec 13 | Classical / Neo-Classical
+Max Richter – On the Nature of Daylight | last aired Dec 13 | Classical / Neo-Classical
+Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 13 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
