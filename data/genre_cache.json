@@ -7957,8 +7957,9 @@
 "Pages|If I Saw You Again (Album Version)": {
 "album": "Pages",
 "apple_url": "https://music.apple.com/de/album/if-i-saw-you-again/403427597?i=403427685",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/7f/8f/857f8fef-40bb-9ca4-dc32-4df340d159ed/884977709766.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Pop"
+"genre": "Alternative"
 },
 "Pale Saints|Kinky Love": {
 "album": "Flesh Balloon - EP",
@@ -8495,10 +8496,11 @@
 "genre": "Dance"
 },
 "Prince Fatty|The Beat Goes On": {
-"album": "In Case You're In Love",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/da/d6/20/mzi.zvlkejby.jpg/100x100bb.jpg",
+"album": "Prince Fatty Versus the Drunken Gambler",
+"apple_url": "https://music.apple.com/de/album/the-beat-goes-on-feat-hollie-cook/781204898?i=781204904",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/30/1b/14/301b14d6-b092-6c41-0a9b-582c35962f5e/cover.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Pop"
+"genre": "Reggae"
 },
 "Prince|Adore (2020 Remaster)": {
 "album": "Sign O' The Times",
