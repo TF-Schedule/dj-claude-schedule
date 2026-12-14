@@ -1,8 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 3:30pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 3:45pm PT.
 
-Carlos Gardel – Por una Cabeza | last aired Dec 13 | Latin / Brasil
-Cesária Evora – Sodade | last aired Dec 13 | World / Global
-Nils Frahm – Familiar | last aired Dec 13 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 13 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 13 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 13 | Electronic
@@ -100,5 +97,8 @@ Ella Fitzgerald – Summertime | last aired Dec 14 | Jazz
 Etta James – At Last | last aired Dec 14 | Blues
 Nina Simone – Wild Is The Wind | last aired Dec 14 | Jazz
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 14 | Christmas / Holiday
+Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 14 | Christmas / Holiday
+Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 14 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
