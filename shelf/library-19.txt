@@ -1,8 +1,6 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 5:45pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 6:00pm PT.
 
-Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 13 | Soul / R&B
 Mercury Rev – Little Rhymes | last aired Dec 13 | Pop
-Cat Power – The Greatest | last aired Dec 13 | Folk / Singer-Songwriter
 Hozier – From Eden | last aired Dec 13 | Soul / R&B
 Leonard Cohen – Suzanne | last aired Dec 13 | Folk / Singer-Songwriter
 Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
@@ -21,7 +19,6 @@ Jon Hopkins – Small Memory | last aired Dec 13 | Electronic
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 13 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 13 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 13 | Folk / Singer-Songwriter
-Iron & Wine – Naked as We Came | last aired Dec 13 | Folk / Singer-Songwriter
 Mazzy Star – Halah | last aired Dec 13 | Alternative / Indie
 Fleet Foxes – White Winter Hymnal | last aired Dec 13 | Country / Americana
 Sufjan Stevens – Mystery of Love | last aired Dec 13 | Folk / Singer-Songwriter
@@ -36,7 +33,6 @@ Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
 Sigur Rós – Hoppípolla | last aired Dec 13 | Alternative / Indie
 Ólafur Arnalds – Near Light | last aired Dec 13 | Classical / Neo-Classical
 Bon Iver – Holocene | last aired Dec 13 | Folk / Singer-Songwriter
-José González – Heartbeats | last aired Dec 13 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 13 | Folk / Singer-Songwriter
 Hammock – Tape Recorder | last aired Dec 13 | Electronic
 Sigur Rós – Starálfur | last aired Dec 13 | Alternative / Indie
@@ -100,5 +96,9 @@ Milton Nascimento – Bridges (Travessia) | last aired Dec 13 | Latin / Brasil
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 13 | Latin / Brasil
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 13 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
+Gilberto Gil – Aquele Abraço | last aired Dec 13 | Latin / Brasil
+Stevie Wonder – Superstition (Album Version) | last aired Dec 13 | Soul / R&B
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 13 | Soul / R&B
+Max Richter – Dream 3 (in the midst of my life) | last aired Dec 13 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
