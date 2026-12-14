@@ -1,6 +1,5 @@
-Rock – 273 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 13, 10:45pm PT.
+Rock – 270 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 13, 11:00pm PT.
 
-Måneskin – Torna a casa | last aired Dec 3 | 28x
 Daikaiju – Magic Wanda | last aired Dec 3 | 15x
 Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 4 | 38x
 The Beatles – Strawberry Fields Forever | last aired Dec 4 | 30x
@@ -28,7 +27,6 @@ Tina Turner – Private Dancer (Single Edit) | last aired Dec 5 | 3x
 Marty Friedman – Senbonzakura | last aired Dec 5 | 19x
 Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | 18x
 Patti Smith – People Have the Power | last aired Dec 5 | 6x
-U2 – New Year's Day (Remastered 2008) | last aired Dec 5 | 6x
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 5 | 30x
 Kenny Loggins – This Is It | last aired Dec 5 | 43x
 Rammstein – Deutschland | last aired Dec 5 | 22x
@@ -100,5 +98,7 @@ Talk Talk – After The Flood | last aired Dec 7 | 36x
 Al Stewart – Year of the Cat | last aired Dec 7 | 38x
 Queens Of The Stone Age – No One Knows | last aired Dec 7 | 36x
 Kiss – Rock And Roll All Nite | last aired Dec 7 | 13x
+The Rolling Stones – Street Fighting Man | last aired Dec 7 | 31x
+Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | 3x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

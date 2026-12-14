@@ -548,7 +548,7 @@ Child Seat,Heart To Heart,2026-12-03 00:12,0,Alternative / Indie
 The Sundays,Wild Horses,2026-12-03 00:19,0,Alternative / Indie
 Shearwater,Empty Orchestra,2026-12-03 00:41,0,Alternative / Indie
 Spandau Ballet,Gold (2003 Remaster),2026-12-03 01:01,0,Alternative / Indie
-U2,Where The Streets Have No Name (Remastered 2007),2026-12-03 01:06,0,Rock
+U2,Where The Streets Have No Name (Remastered 2007),2026-12-03 01:06,0,Alternative / Indie
 Murray Head,One Night In Bangkok (From “Chess” / Remastered 2016),2026-12-03 01:18,0,Pop
 Canned Heat,On The Road Again,2026-12-03 01:21,0,Blues
 Pages,If I Saw You Again (Album Version),2026-12-03 01:46,0,Rock
@@ -878,7 +878,7 @@ THE TEARDROP EXPLODES,Reward,2026-12-05 07:03,0,Alternative / Indie
 Glenn Miller & His Orchestra,At Last,2026-12-05 07:06,0,Jazz
 Prince,Uptown (LP Version),2026-12-05 07:17,0,Soul / R&B
 Love and Rockets,Haunted When the Minutes Drag,2026-12-05 07:23,0,Alternative / Indie
-U2,New Year's Day (Remastered 2008),2026-12-05 07:31,0,Rock
+U2,New Year's Day (Remastered 2008),2026-12-05 07:31,0,Alternative / Indie
 Kate Bush,Suspended In Gaffa (2018 Remaster),2026-12-05 07:55,0,Alternative / Indie
 Nothing More,SPIRITS,2026-12-05 07:59,0,Metal
 David Bowie,Let's Dance (2018 Remaster),2026-12-05 08:04,0,Rock
@@ -1245,7 +1245,7 @@ Tom Konkle,Camouflage (Album Mix),2026-12-07 16:59,0,Rock
 Soundgarden,Holy Water (Album Version),2026-12-07 17:04,0,Alternative / Indie
 Tom Konkle,Light Bulb In My Head,2026-12-07 17:15,0,Rock
 Fat Bard,Crashlands!,2026-12-07 17:20,0,World / Global
-U2,Angel Of Harlem,2026-12-07 17:24,0,Country / Americana
+U2,Angel Of Harlem,2026-12-07 17:24,0,Soul / R&B
 Metallica,Enter Sandman,2026-12-07 17:28,0,Metal
 AWOLNATION,Burn It Down,2026-12-07 17:33,0,Alternative / Indie
 Robert Plant,Please Read The Letter,2026-12-07 17:36,0,Country / Americana
@@ -1378,7 +1378,7 @@ AC/DC,Thunderstruck,2026-12-08 13:32,0,Rock
 Ed Maverick,lagunas,2026-12-08 13:37,0,Folk / Singer-Songwriter
 Beck,Devils Haircut,2026-12-08 13:49,0,Alternative / Indie
 Gerry Rafferty,Baker Street,2026-12-08 14:07,0,Rock
-U2,Beautiful Day (Remastered 2020),2026-12-08 14:21,0,Rock
+U2,Beautiful Day (Remastered 2020),2026-12-08 14:21,0,Alternative / Indie
 Breakbot,Baby I'm Yours,2026-12-08 14:23,0,Disco / Dance
 Shaboozey,A Bar Song (Tipsy),2026-12-08 14:26,0,Country / Americana
 Yann Tiersen,"Comptine d'un autre été, l'après-midi",2026-12-08 14:38,0,Soundtrack / Score
@@ -1791,12 +1791,10 @@ Lana Del Rey,Heroin,2026-12-13 03:35,0,Pop
 Sufjan Stevens,Should Have Known Better,2026-12-13 03:41,3,Folk / Singer-Songwriter
 Hozier,Cherry Wine (Live),2026-12-13 03:46,0,Folk / Singer-Songwriter
 Sigur Rós,Hoppípolla,2026-12-13 03:58,5,Alternative / Indie
-Ólafur Arnalds,Near Light,2026-12-13 04:03,6,Classical / Neo-Classical
 Bon Iver,Holocene,2026-12-13 04:06,7,Folk / Singer-Songwriter
 Fleet Foxes,Helplessness Blues,2026-12-13 04:15,3,Folk / Singer-Songwriter
 Hammock,Tape Recorder,2026-12-13 04:24,0,Electronic
 Sigur Rós,Starálfur,2026-12-13 04:30,1,Alternative / Indie
-Brian Eno,Deep Blue Day (Remastered 2019),2026-12-13 04:45,5,Electronic
 Ludovico Einaudi,Nuvole Bianche,2026-12-13 04:49,2,Classical / Neo-Classical
 Simon Trpčeski,"Suite bergamasque, CD 82, L. 75: III. Clair de lune",2026-12-13 04:54,4,Classical / Neo-Classical
 Carole King,So Far Away,2026-12-13 04:59,5,Folk / Singer-Songwriter
@@ -1854,7 +1852,6 @@ Joe Hisaishi,Departures (from 'Departures'),2026-12-13 10:14,0,Soundtrack / Scor
 Daniel Barenboim,"Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2",2026-12-13 10:22,1,Classical / Neo-Classical
 Joe Hisaishi,a Wish to the Moon,2026-12-13 10:26,0,Jazz
 Joe Hisaishi,Summer (from 'Kikujiro'),2026-12-13 10:35,0,Soundtrack / Score
-Max Richter,On the Nature of Daylight,2026-12-13 10:39,8,Classical / Neo-Classical
 Hania Rani,Glass,2026-12-13 10:46,0,Classical / Neo-Classical
 Ryuichi Sakamoto,andata,2026-12-13 10:50,2,Classical / Neo-Classical
 Victor Babin,"Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939)",2026-12-13 10:55,0,Classical / Neo-Classical
@@ -1989,3 +1986,6 @@ Hindi Zahra,Beautiful Tango (Remastered Version),2026-12-13 22:27,0,Blues
 Carlos Gardel,Por una Cabeza,2026-12-13 22:31,0,Latin / Brasil
 Cesária Evora,Sodade,2026-12-13 22:36,2,World / Global
 Nils Frahm,Familiar,2026-12-13 22:41,3,Classical / Neo-Classical
+Ólafur Arnalds,Near Light,2026-12-13 22:47,7,Classical / Neo-Classical
+Max Richter,On the Nature of Daylight,2026-12-13 22:51,9,Classical / Neo-Classical
+Brian Eno,Deep Blue Day (Remastered 2019),2026-12-13 22:57,6,Electronic
