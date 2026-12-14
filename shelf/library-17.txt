@@ -1,7 +1,5 @@
-Your whole library in one list – 1988 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 8:00am PT.
+Your whole library in one list – 1988 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 8:15am PT.
 
-Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 11 | Electronic
-Bill Callahan – Riding For The Feeling | last aired Dec 11 | Folk / Singer-Songwriter
 Steely Dan – Peg | last aired Dec 11 | Jazz
 The Doobie Brothers – What a Fool Believes | last aired Dec 11 | Rock
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 11 | Soul / R&B
@@ -80,7 +78,6 @@ Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 Mumford & Sons – Awake My Soul | last aired Dec 12 | Folk / Singer-Songwriter
 Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
-Etta James – At Last | last aired Dec 12 | Blues
 Coldplay – Yellow | last aired Dec 12 | Alternative / Indie
 The National – About Today (2021 Remaster) | last aired Dec 12 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 12 | Alternative / Indie
@@ -100,5 +97,8 @@ Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 12 | Ro
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
+Rufus – Ain't Nobody (Album Version) | last aired Dec 12 | Disco / Dance
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
+Alice Coltrane – Journey In Satchidananda | last aired Dec 12 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
