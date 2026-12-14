@@ -1,8 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 13, 11:45pm PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 12:00am PT.
 
-Al Green – Simply Beautiful | last aired Dec 13 | Soul / R&B
-Sam Cooke – A Change Is Gonna Come | last aired Dec 13 | Soul / R&B
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 13 | Soul / R&B
 Ben E. King – Stand By Me | last aired Dec 13 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 13 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 13 | Jazz
@@ -100,5 +97,8 @@ Tom Misch – Disco Yes | last aired Dec 13 | Disco / Dance
 Khruangbin – People Everywhere ii | last aired Dec 13 | Soul / R&B
 Khruangbin – A Calf Born In Winter | last aired Dec 13 | Soul / R&B
 Khruangbin – May Ninth | last aired Dec 13 | Soul / R&B
+Nina Simone – Wild Is The Wind | last aired Dec 13 | Jazz
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 13 | Jazz
+Norah Jones – Summertime Blue | last aired Dec 13 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
