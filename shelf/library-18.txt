@@ -1,6 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 1:00am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 1:15am PT.
 
-Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
@@ -12,7 +11,6 @@ Al Green – Love and Happiness | last aired Dec 12 | Soul / R&B
 Etta James – At Last | last aired Dec 12 | Blues
 Coldplay – Yellow | last aired Dec 12 | Alternative / Indie
 The National – About Today (2021 Remaster) | last aired Dec 12 | Alternative / Indie
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 12 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 12 | Alternative / Indie
 Coldplay – Talk | last aired Dec 12 | Alternative / Indie
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 12 | Alternative / Indie
@@ -100,5 +98,7 @@ Chet Baker – Almost Blue | last aired Dec 13 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
 Bill Withers – Lovely Day | last aired Dec 13 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 13 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 13 | Soul / R&B
+Stevie Wonder – Golden Lady | last aired Dec 13 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

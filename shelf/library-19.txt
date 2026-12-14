@@ -1,7 +1,5 @@
-Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 1:00am PT.
+Your whole library in one list – 1990 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 1:15am PT.
 
-Marvin Gaye – What's Going On | last aired Dec 13 | Soul / R&B
-Stevie Wonder – Golden Lady | last aired Dec 13 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 13 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 13 | Soul / R&B
 Stevie Wonder – As | last aired Dec 13 | Soul / R&B
@@ -20,7 +18,6 @@ Neil Young – Heart of Gold | last aired Dec 13 | Country / Americana
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 13 | Folk / Singer-Songwriter
 Brandi Carlile – The Joke | last aired Dec 13 | Country / Americana
 Jack Johnson – Better Together | last aired Dec 13 | Folk / Singer-Songwriter
-Joni Mitchell – A Case of You | last aired Dec 13 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 13 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 13 | Pop
 Antonio Carlos Jobim – Wave | last aired Dec 13 | Latin / Brasil
@@ -100,5 +97,8 @@ Boards of Canada – Dayvan Cowboy | last aired Dec 13 | Electronic
 Röyksopp – Eple | last aired Dec 13 | Trip-Hop
 Tycho – Awake | last aired Dec 13 | Electronic
 Tycho – Dive | last aired Dec 13 | Electronic
+Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 13 | Electronic
+Boards of Canada – Roygbiv | last aired Dec 13 | Electronic
+Mazzy Star – Fade Into You | last aired Dec 13 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
