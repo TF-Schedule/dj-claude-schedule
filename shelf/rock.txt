@@ -1,9 +1,7 @@
-Rock – 269 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 14, 1:15am PT.
+Rock – 267 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 14, 1:30am PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
-The Vampire Lestat – Dancing With Myself | last aired Oct 17 | 4x
 Iron Mountain – Enthralldom | last aired Oct 23 | 6x
-The Vampire Lestat – La Fontaine De Sang | last aired Oct 25 | 3x
 Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Oct 26 | 11x
 Weird Al Yankovic – Perform This Way (Parody of "Born This Way" by Lady Gaga) | last aired Nov 9 | 3x
 Skid Row – Quicksand Jesus | last aired Nov 9 | 3x
@@ -100,5 +98,7 @@ Golden Earring – Radar Love | last aired Dec 3 | 9x
 Ideal – Blaue Augen | last aired Dec 3 | 14x
 gesunokiwamiotome – watashi igai watashi ja naino | last aired Dec 3 | 12x
 Måneskin – Torna a casa | last aired Dec 3 | 28x
+Daikaiju – Magic Wanda | last aired Dec 3 | 15x
+Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 4 | 38x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
