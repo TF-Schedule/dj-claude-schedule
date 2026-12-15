@@ -1,9 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 9:15pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 9:30pm PT.
 
-Gilberto Gil – Aquele Abraço | last aired Dec 14 | Latin / Brasil
-Carole King – So Far Away | last aired Dec 14 | Folk / Singer-Songwriter
-Al Green – Let's Stay Together | last aired Dec 14 | Soul / R&B
-Bonobo – Kong | last aired Dec 14 | Trip-Hop
 The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
 Jack Johnson – Upside Down | last aired Dec 14 | Pop
 João Gilberto – Chega de Saudade | last aired Dec 14 | Latin / Brasil
@@ -100,5 +96,9 @@ Damien Rice – The Blower's Daughter | last aired Dec 14 | Folk / Singer-Songwr
 Jack Johnson – Better Together | last aired Dec 14 | Folk / Singer-Songwriter
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 14 | Jazz
 Fleet Foxes – Mykonos | last aired Dec 14 | Classical / Neo-Classical
+Lord Huron – Life Is Strange | last aired Dec 14 | Folk / Singer-Songwriter
+Gregory Alan Isakov – Big Black Car | last aired Dec 14 | Folk / Singer-Songwriter
+Mumford & Sons – Awake My Soul | last aired Dec 14 | Folk / Singer-Songwriter
+Bob Dylan – Girl from the North Country | last aired Dec 14 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
