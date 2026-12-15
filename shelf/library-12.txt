@@ -1,7 +1,6 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1101-1200). Updated Dec 15, 3:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1101-1200). Updated Dec 15, 4:00am PT.
 
 Chico Buarque – Construção | last aired Dec 7 | Folk / Singer-Songwriter
-Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 7 | Soul / R&B
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 7 | Soundtrack / Score
 Sophie Hunger – Le vent nous portera | last aired Dec 7 | Folk / Singer-Songwriter
 Grand Corps Malade – Mais je t'aime | last aired Dec 7 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Linkin Park – Numb | last aired Dec 7 | Metal
 Muse – Won’t Stand Down | last aired Dec 7 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 7 | Alternative / Indie
 Muse – Feeling Good | last aired Dec 7 | Alternative / Indie
+John Mayer – New Light | last aired Dec 7 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

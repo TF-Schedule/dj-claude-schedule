@@ -1,6 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1201-1300). Updated Dec 15, 3:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1201-1300). Updated Dec 15, 4:00am PT.
 
-John Mayer – New Light | last aired Dec 7 | Rock
 Christopher Cross – Sailing | last aired Dec 7 | Rock
 Toto – Georgy Porgy (album version) | last aired Dec 7 | Rock
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 7 | Rock
@@ -60,7 +59,6 @@ Mitski – My Love Mine All Mine | last aired Dec 7 | Folk / Singer-Songwriter
 Mark Knopfler – The Long Road | last aired Dec 7 | Country / Americana
 Tom Konkle – One Last Time | last aired Dec 7 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 7 | Classical / Neo-Classical
-Marvin Gaye – Save The Children | last aired Dec 8 | Soul / R&B
 Marvin Gaye – Wholy Holy | last aired Dec 8 | Soul / R&B
 Melody Gardot – Moon River | last aired Dec 8 | Jazz
 Toto – Africa | last aired Dec 8 | Rock
@@ -100,5 +98,7 @@ Dua Lipa – Future Nostalgia | last aired Dec 8 | Disco / Dance
 Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 8 | Electronic
 Men I Trust – Show Me How | last aired Dec 8 | Alternative / Indie
 Creedence Clearwater Revival – Cotton Fields | last aired Dec 8 | Country / Americana
+Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 8 | Country / Americana
+Johnny Cash – Ring of Fire | last aired Dec 8 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
