@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 11:45am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 12:00pm PT.
 
-Bonobo – Cirrus | last aired Dec 14 | Trip-Hop
-Lamb – Gorecki | last aired Dec 14 | Trip-Hop
 Röyksopp – Eple | last aired Dec 14 | Trip-Hop
 Tycho – Dive | last aired Dec 14 | Electronic
 The War On Drugs – Under The Pressure | last aired Dec 14 | Country / Americana
@@ -43,7 +41,6 @@ Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pa
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 14 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 14 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 14 | Rock
-Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 14 | Soul / R&B
 Nick Drake – Northern Sky | last aired Dec 14 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 14 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 15 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Fleet Foxes – Mykonos | last aired Dec 15 | Classical / Neo-Classical
 Max Richter – On the Nature of Daylight | last aired Dec 15 | Classical / Neo-Classical
 Hammock – Tape Recorder | last aired Dec 15 | Electronic
 Nils Frahm – Says | last aired Dec 15 | Classical / Neo-Classical
+Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
+Nils Frahm – Ambre | last aired Dec 15 | Classical / Neo-Classical
+Fleet Foxes – White Winter Hymnal | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
