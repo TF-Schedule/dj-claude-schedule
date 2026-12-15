@@ -1,6 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 1:30am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 1:45am PT.
 
-Tom Waits – House Where Nobody Lives | last aired Dec 11 | Blues
 Etta James – I'd Rather Go Blind | last aired Dec 11 | Blues
 Johnny Cash – Hurt (Album Version) | last aired Dec 11 | Blues
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 11 | Folk / Singer-Songwriter
@@ -34,7 +33,6 @@ Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired 
 Supertramp – Even In The Quietest Moments | last aired Dec 11 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 11 | Rock
 The Band – The Weight (Remastered 2000) | last aired Dec 11 | Country / Americana
-The Doors – Riders on the Storm | last aired Dec 11 | Rock
 Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
 Dire Straits – Money for Nothing | last aired Dec 11 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
@@ -100,5 +98,7 @@ Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) 
 Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 Leonard Cohen – So Long, Marianne | last aired Dec 12 | Folk / Singer-Songwriter
+Phoenix – Lisztomania | last aired Dec 12 | Alternative / Indie
+MGMT – Electric Feel (Album Version) | last aired Dec 12 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
