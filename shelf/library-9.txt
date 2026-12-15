@@ -1,4 +1,4 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 801-900). Updated Dec 14, 7:00pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 801-900). Updated Dec 14, 7:15pm PT.
 
 David Bowie – Slow Burn | last aired Dec 4 | Rock
 Hikaru Utada – First Love | last aired Dec 4 | World / Global
@@ -10,7 +10,6 @@ Tori Amos – Rattlesnakes | last aired Dec 4 | Folk / Singer-Songwriter
 Steve Roach – Living the Dream | last aired Dec 4 | Electronic
 Suzanne Ciani – Oceanium | last aired Dec 4 | Electronic
 Johnny Cash – Redemption Day (Album Version) | last aired Dec 5 | Country / Americana
-The Cure – Pictures of You | last aired Dec 5 | Folk / Singer-Songwriter
 Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 5 | Rock
 Thee Sacred Souls – Live For You | last aired Dec 5 | Soul / R&B
 The Altons – When You Go (That's When You'll Know) | last aired Dec 5 | Soul / R&B
@@ -100,5 +99,6 @@ Aerosmith – Dream On | last aired Dec 5 | Rock
 Djivan Gasparyan – They Took My Love Away | last aired Dec 5 | World / Global
 Burial – Ghost Hardware | last aired Dec 5 | Electronic
 10,000 Maniacs – Like the Weather | last aired Dec 5 | Rock
+U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 5 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
