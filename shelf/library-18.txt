@@ -1,8 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 7:00am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 7:15am PT.
 
-Thievery Corporation – Omid | last aired Dec 13 | Trip-Hop
-Ali Farka Touré – Soukora | last aired Dec 13 | Blues
-Tinariwen – Sastanàqqàm | last aired Dec 13 | Blues
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 13 | Latin / Brasil
 Rodrigo y Gabriela – Libertango | last aired Dec 13 | Latin / Brasil
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 13 | World / Global
@@ -47,7 +44,6 @@ Stevie Wonder – As | last aired Dec 14 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 14 | Christmas / Holiday
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 14 | Rock
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 14 | Folk / Singer-Songwriter
-Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 14 | Rock
 Fleetwood Mac – Sara | last aired Dec 14 | Rock
 Judy Collins – Bread and Roses | last aired Dec 14 | Folk / Singer-Songwriter
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 14 | Country / Americana
@@ -100,5 +96,9 @@ Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last air
 Alexander Malter – Pärt: Für Alina | last aired Dec 14 | Classical / Neo-Classical
 Djivan Gasparyan – Fallen Star | last aired Dec 14 | World / Global
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 14 | Classical / Neo-Classical
+Claire Chevallier – Je te veux | last aired Dec 14 | Classical / Neo-Classical
+Camille Thomas – Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra ) | last aired Dec 14 | Classical / Neo-Classical
+Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 14 | Classical / Neo-Classical
+Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 14 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
