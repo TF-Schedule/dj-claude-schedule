@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 3:15pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 3:30pm PT.
 
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 14 | Jazz
-Diana Krall – How Deep Is The Ocean | last aired Dec 14 | Jazz
-Groove Armada – At the River | last aired Dec 14 | Electronic
 Moloko – The Time Is Now | last aired Dec 14 | Trip-Hop
 Morcheeba – Trigger Hippie | last aired Dec 14 | Trip-Hop
 Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
@@ -55,7 +52,6 @@ Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 15 | Electronic
 Jeff Buckley – Lilac Wine | last aired Dec 15 | Folk / Singer-Songwriter
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 15 | Latin / Brasil
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 15 | Soul / R&B
-Joni Mitchell – A Case of You | last aired Dec 15 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 15 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 15 | Folk / Singer-Songwriter
 Etta James – I'd Rather Go Blind | last aired Dec 15 | Blues
@@ -100,5 +96,9 @@ Stevie Wonder – Sir Duke | last aired Dec 15 | Soul / R&B
 Earth, Wind & Fire – September | last aired Dec 15 | Disco / Dance
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 15 | Soul / R&B
 Earth, Wind & Fire – Shining Star | last aired Dec 15 | Soul / R&B
+Stevie Wonder – Isn't She Lovely | last aired Dec 15 | Soul / R&B
+Stevie Wonder – Superstition (Album Version) | last aired Dec 15 | Soul / R&B
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 15 | Disco / Dance
+Stevie Wonder – Golden Lady | last aired Dec 15 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
