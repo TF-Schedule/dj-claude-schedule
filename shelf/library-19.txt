@@ -1,8 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 3:45pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 4:00pm PT.
 
-Ólafur Arnalds – Near Light | last aired Dec 13 | Classical / Neo-Classical
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 13 | Electronic
-Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 13 | Electronic
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 13 | Electronic
 Nils Frahm – All Melody | last aired Dec 13 | Classical / Neo-Classical
 Nils Frahm – Says | last aired Dec 13 | Classical / Neo-Classical
@@ -58,7 +55,6 @@ Gilberto Gil – Aquele Abraço | last aired Dec 14 | Latin / Brasil
 Bill Withers – Lovely Day | last aired Dec 14 | Soul / R&B
 Carole King – So Far Away | last aired Dec 14 | Folk / Singer-Songwriter
 Al Green – Let's Stay Together | last aired Dec 14 | Soul / R&B
-Sam Cooke – A Change Is Gonna Come | last aired Dec 14 | Soul / R&B
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
 The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
 Jack Johnson – Upside Down | last aired Dec 14 | Pop
@@ -100,5 +96,9 @@ Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | las
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 14 | Christmas / Holiday
 Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 14 | Jazz
+Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 14 | Jazz
+Nina Simone – Feeling Good | last aired Dec 14 | Jazz
+Fleetwood Mac – Albatross | last aired Dec 14 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
