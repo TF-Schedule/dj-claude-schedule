@@ -1,4 +1,4 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1001-1100). Updated Dec 15, 3:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1001-1100). Updated Dec 15, 3:15pm PT.
 
 Daft Punk – Face to Face | last aired Dec 6 | Disco / Dance
 Men At Work – Overkill | last aired Dec 6 | Alternative / Indie
@@ -13,7 +13,6 @@ Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired
 Miriam Makeba – Pata Pata | last aired Dec 6 | World / Global
 Bon Jovi – You Give Love A Bad Name | last aired Dec 6 | Rock
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 6 | Rock
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 6 | Rock
 Electric Light Orchestra – Evil Woman | last aired Dec 6 | Rock
 Tears For Fears – Mad World | last aired Dec 6 | Pop
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 6 | Rock
@@ -100,5 +99,6 @@ Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 7 | Blues
 Hayley Williams – Simmer (Acoustic) | last aired Dec 7 | Folk / Singer-Songwriter
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 7 | Rock
 Chuck Mangione – Feels So Good | last aired Dec 7 | Jazz
+Julian Lage – Emily | last aired Dec 7 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

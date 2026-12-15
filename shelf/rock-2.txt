@@ -1,4 +1,4 @@
-Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 15, 3:00pm PT.
+Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 15, 3:15pm PT.
 
 Robbie Dupree – Steal Away | last aired Dec 4 | 21x
 Christopher Cross – I Really Don't Know Anymore (2019 Remaster) | last aired Dec 4 | 14x
@@ -37,7 +37,6 @@ Café Tacvba – Eres (Album Version) | last aired Dec 6 | 45x
 Thin Lizzy – Emerald | last aired Dec 6 | 31x
 Bon Jovi – You Give Love A Bad Name | last aired Dec 6 | 20x
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 6 | 43x
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 6 | 32x
 Electric Light Orchestra – Evil Woman | last aired Dec 6 | 29x
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 6 | 47x
 Fleetwood Mac – The Ledge | last aired Dec 6 | 23x
@@ -100,5 +99,6 @@ AC/DC – Thunderstruck | last aired Dec 8 | 12x
 Gerry Rafferty – Baker Street | last aired Dec 8 | 38x
 David Soul – Silver Lady | last aired Dec 8 | 4x
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 8 | 58x
+Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 8 | 14x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
