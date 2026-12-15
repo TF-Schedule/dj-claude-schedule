@@ -1,7 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 9:15am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 9:30am PT.
 
-Massive Attack – Protection | last aired Dec 14 | Trip-Hop
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 14 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 14 | Country / Americana
 Don McLean – Vincent | last aired Dec 14 | Folk / Singer-Songwriter
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 14 | Rock
@@ -42,7 +40,6 @@ Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
 Miles Davis – Blue in Green | last aired Dec 14 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 14 | Jazz
 Leon Bridges – Coming Home | last aired Dec 14 | Soul / R&B
-The Carpenters – (They Long To Be) Close To You | last aired Dec 14 | Pop
 John Coltrane – Lush Life | last aired Dec 14 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 14 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 14 | Jazz
@@ -100,5 +97,8 @@ Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 15 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 15 | Pop
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 15 | Rock
+Chet Baker – Almost Blue | last aired Dec 15 | Jazz
+Bill Evans – Peace Piece (Album Version) | last aired Dec 15 | Jazz
+Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 15 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
