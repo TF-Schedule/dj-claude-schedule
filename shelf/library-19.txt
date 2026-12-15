@@ -1,6 +1,5 @@
-Your whole library in one list – 1995 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 12:26am PT.
+Your whole library in one list – 1995 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 12:30am PT.
 
-Crosby, Stills, Nash & Young – Helpless | last aired Dec 14 | Folk / Singer-Songwriter
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 14 | Rock
 Eagles – Take It Easy | last aired Dec 14 | Country / Americana
 Fleetwood Mac – Sara | last aired Dec 14 | Rock
@@ -100,5 +99,6 @@ Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired De
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 14 | Rock
 Tom Petty – I Won't Back Down | last aired Dec 14 | Country / Americana
 Sam Cooke – A Change Is Gonna Come | last aired Dec 14 | Soul / R&B
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 14 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
