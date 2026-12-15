@@ -1,7 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 4:30pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1801-1900). Updated Dec 14, 4:45pm PT.
 
-Beach House – Space Song | last aired Dec 14 | Alternative / Indie
-Floating Points – Last Bloom | last aired Dec 14 | Electronic
 Tycho – A Walk | last aired Dec 14 | Electronic
 Bonobo – Cirrus | last aired Dec 14 | Trip-Hop
 Cocteau Twins – Whales Tails | last aired Dec 14 | Electronic
@@ -46,7 +44,6 @@ Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 14 | Latin / Brasil
 João Gilberto – Garota de Ipanema (Live) | last aired Dec 14 | Latin / Brasil
 Gilberto Gil – Aquele Abraço | last aired Dec 14 | Latin / Brasil
-Bill Withers – Lovely Day | last aired Dec 14 | Soul / R&B
 Carole King – So Far Away | last aired Dec 14 | Folk / Singer-Songwriter
 Al Green – Let's Stay Together | last aired Dec 14 | Soul / R&B
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
@@ -100,5 +97,8 @@ Bon Iver – Skinny Love | last aired Dec 14 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 14 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 14 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 14 | Folk / Singer-Songwriter
+Bon Iver – Holocene | last aired Dec 14 | Folk / Singer-Songwriter
+Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 14 | Christmas / Holiday
+Bobby Helms – Jingle Bell Rock | last aired Dec 14 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
