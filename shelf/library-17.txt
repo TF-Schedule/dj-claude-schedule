@@ -1,8 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1601-1700). Updated Dec 15, 8:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1601-1700). Updated Dec 15, 9:00am PT.
 
-Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
-Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
-Alice Coltrane – Journey In Satchidananda | last aired Dec 12 | Jazz
 Anita Baker – Sweet Love | last aired Dec 12 | Jazz
 Anita Baker – Angel (LP Version) | last aired Dec 12 | Soul / R&B
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 12 | Soul / R&B
@@ -100,5 +97,8 @@ Cocteau Twins – Whales Tails | last aired Dec 14 | Electronic
 Slowdive – Alison | last aired Dec 14 | Alternative / Indie
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 14 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 14 | Electronic
+Sigur Rós – Sé Lest | last aired Dec 14 | Rock
+Bonobo – Kiara | last aired Dec 14 | Trip-Hop
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 14 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
