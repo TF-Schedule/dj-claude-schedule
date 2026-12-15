@@ -1,7 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 7:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 8:00am PT.
 
-Bob Dylan – Girl from the North Country | last aired Dec 14 | Country / Americana
-Joni Mitchell – At Last (LP Version) | last aired Dec 14 | Jazz
 Nightmares On Wax – Les Nuits | last aired Dec 14 | Trip-Hop
 Portishead – Roads | last aired Dec 14 | Trip-Hop
 Massive Attack – Teardrop | last aired Dec 14 | Trip-Hop
@@ -14,7 +12,6 @@ Massive Attack – Angel | last aired Dec 14 | Trip-Hop
 Portishead – Wandering Star | last aired Dec 14 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 14 | Trip-Hop
 Massive Attack – Protection | last aired Dec 14 | Trip-Hop
-Bruce Springsteen – Thunder Road | last aired Dec 14 | Country / Americana
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 14 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 14 | Country / Americana
 Don McLean – Vincent | last aired Dec 14 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ José González – Heartbeats | last aired Dec 15 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 15 | Folk / Singer-Songwriter
 Sigur Rós – Hoppípolla | last aired Dec 15 | Alternative / Indie
 Mazzy Star – Fade Into You | last aired Dec 15 | Pop
+Beach House – Space Song | last aired Dec 15 | Alternative / Indie
+Damien Rice – The Blower's Daughter | last aired Dec 15 | Folk / Singer-Songwriter
+Cigarettes After Sex – Apocalypse | last aired Dec 15 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

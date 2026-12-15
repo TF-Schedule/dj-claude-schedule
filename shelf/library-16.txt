@@ -1,6 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 7:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 8:00am PT.
 
-Kings Of Convenience – Rocky Trail | last aired Dec 11 | Folk / Singer-Songwriter
 Elliott Smith – Independence Day | last aired Dec 11 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 11 | Country / Americana
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
@@ -20,7 +19,6 @@ Bruce Springsteen – Born in the U.S.A. | last aired Dec 11 | Rock
 The Band – The Weight (Remastered 2000) | last aired Dec 11 | Country / Americana
 Dire Straits – Brothers in Arms | last aired Dec 11 | Folk / Singer-Songwriter
 Dire Straits – Money for Nothing | last aired Dec 11 | Rock
-Queen – Killer Queen (Remastered 2011) | last aired Dec 11 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 11 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 11 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Coldplay – Yellow | last aired Dec 12 | Alternative / Indie
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 12 | Alternative / Indie
 The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
+Fleetwood Mac – Tusk | last aired Dec 12 | Rock
+Pink Floyd – Wish You Were Here | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
