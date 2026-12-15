@@ -1,9 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1501-1600). Updated Dec 14, 7:30pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1501-1600). Updated Dec 14, 7:45pm PT.
 
-Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
-David Bowie – Rebel Rebel | last aired Dec 10 | Rock
-Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
-Black Sabbath – Paranoid | last aired Dec 10 | Metal
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 10 | Jazz
 The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
 Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ USA for Africa – We Are The World | last aired Dec 12 | Soul / R&B
 Aphex Twin – Avril 14th | last aired Dec 12 | Electronic
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 12 | Soul / R&B
 Eva Cassidy – At Last (Acoustic) | last aired Dec 12 | Folk / Singer-Songwriter
+James Brown – I Got You (I Feel Good) | last aired Dec 12 | Soul / R&B
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 12 | Soul / R&B
+Diana Ross – I'm Coming Out | last aired Dec 12 | Soul / R&B
+The Supremes – Automatically Sunshine | last aired Dec 12 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
