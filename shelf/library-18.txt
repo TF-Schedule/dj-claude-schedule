@@ -1,7 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 5:45pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 6:00pm PT.
 
-Joe Hisaishi – a Wish to the Moon | last aired Dec 13 | Jazz
-Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 13 | Soundtrack / Score
 Ryuichi Sakamoto – andata | last aired Dec 13 | Classical / Neo-Classical
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 13 | Classical / Neo-Classical
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 13 | Soul / R&B
@@ -100,5 +98,7 @@ Slowdive – Alison | last aired Dec 14 | Alternative / Indie
 Sigur Rós – Hoppípolla | last aired Dec 14 | Alternative / Indie
 Joni Mitchell – River | last aired Dec 14 | Christmas / Holiday
 Elliott Smith – Angeles | last aired Dec 14 | Folk / Singer-Songwriter
+Sigur Rós – Starálfur | last aired Dec 14 | Alternative / Indie
+David Bowie – Subterraneans (2017 Remaster) | last aired Dec 14 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
