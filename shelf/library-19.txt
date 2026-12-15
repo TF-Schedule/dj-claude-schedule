@@ -1,8 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 11:00am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 11:15am PT.
 
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 14 | Alternative / Indie
-The National – About Today (2021 Remaster) | last aired Dec 14 | Alternative / Indie
-Coldplay – Talk | last aired Dec 14 | Alternative / Indie
 Mazzy Star – Halah | last aired Dec 14 | Alternative / Indie
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 14 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 14 | Alternative / Indie
@@ -100,5 +97,8 @@ Al Green – Love and Happiness | last aired Dec 15 | Soul / R&B
 Jeff Buckley – Last Goodbye | last aired Dec 15 | Alternative / Indie
 Chet Baker – You Don't Know What Love Is | last aired Dec 15 | Jazz
 Aretha Franklin – Wholy Holy | last aired Dec 15 | Soul / R&B
+Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 15 | Soul / R&B
+Marvin Gaye – Save The Children | last aired Dec 15 | Soul / R&B
+Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
