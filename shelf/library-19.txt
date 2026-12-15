@@ -1,8 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 1:15am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 1:30am PT.
 
-Judy Collins – Bread and Roses | last aired Dec 14 | Folk / Singer-Songwriter
-Eagles – Desperado (Live On MTV, 1994) | last aired Dec 14 | Country / Americana
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 14 | Jazz
 Etta James – At Last | last aired Dec 14 | Blues
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 14 | Christmas / Holiday
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 14 | Christmas / Holiday
@@ -100,5 +97,8 @@ Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 14 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 14 | Soul / R&B
 Aretha Franklin – Wholy Holy | last aired Dec 14 | Soul / R&B
+The Temptations – At Last (Album Version) | last aired Dec 14 | Soul / R&B
+Luther Vandross – A House Is Not A Home | last aired Dec 14 | Soul / R&B
+Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 14 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
