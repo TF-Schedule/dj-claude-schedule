@@ -1,6 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 4:00pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 4:15pm PT.
 
-Kate Bush – Under The Ivy | last aired Dec 12 | Pop
 Glass Animals – Life Itself | last aired Dec 12 | Pop
 The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
 New Order – True Faith | last aired Dec 12 | Pop
@@ -12,7 +11,6 @@ USA for Africa – We Are The World | last aired Dec 12 | Soul / R&B
 Aphex Twin – Avril 14th | last aired Dec 12 | Electronic
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 12 | Soul / R&B
 Eva Cassidy – At Last (Acoustic) | last aired Dec 12 | Folk / Singer-Songwriter
-The Isley Brothers – Between the Sheets | last aired Dec 12 | Soul / R&B
 James Brown – I Got You (I Feel Good) | last aired Dec 12 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 12 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 12 | Soul / R&B
@@ -90,7 +88,6 @@ Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-
 Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
 Hammock – Tape Recorder | last aired Dec 13 | Electronic
 Paul Simon – Further to Fly | last aired Dec 13 | Country / Americana
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 13 | Soul / R&B
 Ben E. King – Stand By Me | last aired Dec 13 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 13 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 13 | Jazz
@@ -98,7 +95,10 @@ Chet Baker – Almost Blue | last aired Dec 13 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
 Donny Hathaway – A Song for You | last aired Dec 13 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 13 | Soul / R&B
-Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 13 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 13 | Soul / R&B
+Stevie Wonder – Summer Soft | last aired Dec 13 | Soul / R&B
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 13 | Soul / R&B
+Neil Young – Heart of Gold | last aired Dec 13 | Country / Americana
+Brandi Carlile – The Joke | last aired Dec 13 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 4:00pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 4:15pm PT.
 
-Stevie Wonder – Summer Soft | last aired Dec 13 | Soul / R&B
-Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 13 | Soul / R&B
-Neil Young – Heart of Gold | last aired Dec 13 | Country / Americana
-Brandi Carlile – The Joke | last aired Dec 13 | Country / Americana
 Antonio Carlos Jobim – Wave | last aired Dec 13 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 13 | Latin / Brasil
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 13 | Latin / Brasil
@@ -100,5 +96,9 @@ Nils Frahm – Familiar | last aired Dec 13 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 13 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 13 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 13 | Electronic
+Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 13 | Electronic
+Nils Frahm – All Melody | last aired Dec 13 | Classical / Neo-Classical
+Nils Frahm – Says | last aired Dec 13 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 13 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
