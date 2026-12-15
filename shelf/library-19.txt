@@ -1,7 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 7:30am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 7:45am PT.
 
-Gregory Alan Isakov – Big Black Car | last aired Dec 14 | Folk / Singer-Songwriter
-Mumford & Sons – Awake My Soul | last aired Dec 14 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 14 | Country / Americana
 Joni Mitchell – At Last (LP Version) | last aired Dec 14 | Jazz
 Nightmares On Wax – Les Nuits | last aired Dec 14 | Trip-Hop
@@ -19,7 +17,6 @@ Massive Attack – Protection | last aired Dec 14 | Trip-Hop
 Bruce Springsteen – Thunder Road | last aired Dec 14 | Country / Americana
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 14 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 14 | Country / Americana
-Tom Petty – Runnin' Down A Dream | last aired Dec 14 | Country / Americana
 Don McLean – Vincent | last aired Dec 14 | Folk / Singer-Songwriter
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 14 | Country / Americana
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 14 | Rock
@@ -100,5 +97,8 @@ Sigur Rós – Starálfur | last aired Dec 15 | Alternative / Indie
 Iron & Wine – Naked as We Came | last aired Dec 15 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 15 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 15 | Folk / Singer-Songwriter
+Sufjan Stevens – Mystery of Love | last aired Dec 15 | Folk / Singer-Songwriter
+Sigur Rós – Hoppípolla | last aired Dec 15 | Alternative / Indie
+Mazzy Star – Fade Into You | last aired Dec 15 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
