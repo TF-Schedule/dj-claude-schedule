@@ -1,9 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 5:00am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 5:15am PT.
 
-Leonard Cohen – Hallelujah | last aired Dec 14 | Folk / Singer-Songwriter
-Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
-Jeff Buckley – Hallelujah | last aired Dec 14 | Pop
-Santana – Samba Pa Ti | last aired Dec 14 | Latin / Brasil
 Santana – Oye Como Va | last aired Dec 14 | Latin / Brasil
 Santana – Maria Maria | last aired Dec 14 | Latin / Brasil
 Santana – Black Magic Woman | last aired Dec 14 | Latin / Brasil
@@ -100,5 +96,9 @@ Simon & Garfunkel – The Boxer | last aired Dec 14 | Folk / Singer-Songwriter
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 14 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 14 | Jazz
 Nina Simone – Wild Is The Wind | last aired Dec 14 | Jazz
+Groove Armada – At the River | last aired Dec 14 | Electronic
+Moloko – The Time Is Now | last aired Dec 14 | Trip-Hop
+Morcheeba – Trigger Hippie | last aired Dec 14 | Trip-Hop
+Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
