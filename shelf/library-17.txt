@@ -1,7 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 4:15pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1601-1700). Updated Dec 14, 4:30pm PT.
 
-Glass Animals – Life Itself | last aired Dec 12 | Pop
-The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
 New Order – True Faith | last aired Dec 12 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 12 | Blues
@@ -100,5 +98,7 @@ Stevie Wonder – Summer Soft | last aired Dec 13 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 13 | Soul / R&B
 Neil Young – Heart of Gold | last aired Dec 13 | Country / Americana
 Brandi Carlile – The Joke | last aired Dec 13 | Country / Americana
+Antonio Carlos Jobim – Wave | last aired Dec 13 | Latin / Brasil
+Elis Regina – Águas De Marco | last aired Dec 13 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
