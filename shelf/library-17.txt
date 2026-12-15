@@ -1,6 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1601-1700). Updated Dec 15, 9:30am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1601-1700). Updated Dec 15, 9:45am PT.
 
-Anita Baker – Angel (LP Version) | last aired Dec 12 | Soul / R&B
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 12 | Soul / R&B
 Julie London – Cry Me A River | last aired Dec 12 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | Jazz
@@ -23,7 +22,6 @@ Ben E. King – Stand By Me | last aired Dec 13 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 13 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 13 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
-Stevie Wonder – Summer Soft | last aired Dec 13 | Soul / R&B
 Neil Young – Heart of Gold | last aired Dec 13 | Country / Americana
 Elis Regina – Águas De Marco | last aired Dec 13 | Latin / Brasil
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 13 | Latin / Brasil
@@ -100,5 +98,7 @@ Sigur Rós – Sé Lest | last aired Dec 14 | Rock
 Bonobo – Kiara | last aired Dec 14 | Trip-Hop
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 14 | Electronic
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 14 | Jazz
+Brian Eno – Capsule | last aired Dec 14 | Electronic
+Floating Points – LesAlpx | last aired Dec 14 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
