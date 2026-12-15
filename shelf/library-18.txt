@@ -1,6 +1,5 @@
-Your whole library in one list – 1994 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 7:45pm PT.
+Your whole library in one list – 1994 titles, longest unplayed first (titles 1701-1800). Updated Dec 14, 8:00pm PT.
 
-Jeff Buckley – Grace | last aired Dec 13 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 13 | Alternative / Indie
 Sade – Kiss of Life (Remastered Version) | last aired Dec 13 | Jazz
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 13 | Folk / Singer-Songwriter
@@ -46,7 +45,6 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | Jazz
 Sade – Cherish the Day (Remastered Version) | last aired Dec 13 | Jazz
 John Coltrane – Lush Life | last aired Dec 13 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 13 | Jazz
-Miles Davis – Blue in Green | last aired Dec 13 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 13 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 13 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 13 | Jazz
@@ -100,5 +98,7 @@ Jon Hopkins – Small Memory | last aired Dec 14 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 14 | Classical / Neo-Classical
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 14 | Classical / Neo-Classical
 Chris Snelling – Le onde | last aired Dec 14 | Classical / Neo-Classical
+Ludovico Einaudi – Primavera | last aired Dec 14 | Classical / Neo-Classical
+Ólafur Arnalds – saman | last aired Dec 14 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
