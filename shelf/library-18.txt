@@ -1,6 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 2:30am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 2:45am PT.
 
-Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 13 | Electronic
 Boards of Canada – Roygbiv | last aired Dec 13 | Electronic
 Cat Power – The Greatest | last aired Dec 13 | Folk / Singer-Songwriter
 Boards of Canada – Olson | last aired Dec 13 | Electronic
@@ -33,7 +32,6 @@ Floating Points – Last Bloom | last aired Dec 14 | Electronic
 Tycho – A Walk | last aired Dec 14 | Electronic
 Cocteau Twins – Whales Tails | last aired Dec 14 | Electronic
 Slowdive – Alison | last aired Dec 14 | Alternative / Indie
-Joni Mitchell – River | last aired Dec 14 | Christmas / Holiday
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 14 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 14 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 14 | Rock
@@ -100,5 +98,7 @@ Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 14 | Jazz
 Nina Simone – Feeling Good | last aired Dec 14 | Jazz
 Fleetwood Mac – Albatross | last aired Dec 14 | Blues
+Eagles – Hotel California (2013 Remaster) | last aired Dec 14 | Country / Americana
+Henry Mancini – Moon River (Remastered) | last aired Dec 14 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
