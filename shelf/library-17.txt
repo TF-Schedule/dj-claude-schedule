@@ -1,8 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1601-1700). Updated Dec 15, 1:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1601-1700). Updated Dec 15, 2:00am PT.
 
-Tame Impala – The Less I Know The Better | last aired Dec 12 | Disco / Dance
-MGMT – Time to Pretend (Album Version) | last aired Dec 12 | Electronic
-Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
 Cunninlynguists – My Habit (I Haven't Changed) | last aired Dec 12 | Hip-Hop / Rap
 Tyler, The Creator – Ring Ring Ring | last aired Dec 12 | Hip-Hop / Rap
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 12 | Soul / R&B
@@ -57,7 +54,6 @@ Paul Simon – Further to Fly | last aired Dec 13 | Country / Americana
 Ben E. King – Stand By Me | last aired Dec 13 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 13 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 13 | Jazz
-Chet Baker – Almost Blue | last aired Dec 13 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
 Marvin Gaye – What's Going On | last aired Dec 13 | Soul / R&B
 Stevie Wonder – Summer Soft | last aired Dec 13 | Soul / R&B
@@ -100,5 +96,9 @@ Khruangbin – Time (You and I) | last aired Dec 13 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 13 | Jazz
 Khruangbin – August 10 | last aired Dec 13 | Soul / R&B
 Tom Misch – Disco Yes | last aired Dec 13 | Disco / Dance
+Khruangbin – People Everywhere ii | last aired Dec 13 | Soul / R&B
+Khruangbin – May Ninth | last aired Dec 13 | Soul / R&B
+Beatrice Rana – Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired Dec 13 | Classical / Neo-Classical
+The Cinematic Orchestra – To Build A Home | last aired Dec 13 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

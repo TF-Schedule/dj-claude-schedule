@@ -1,9 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 1:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 2:00am PT.
 
-Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 14 | Jazz
-Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
-Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 14 | Jazz
 Nina Simone – Feeling Good | last aired Dec 14 | Jazz
 Fleetwood Mac – Albatross | last aired Dec 14 | Blues
 Eagles – Hotel California (2013 Remaster) | last aired Dec 14 | Country / Americana
@@ -100,5 +96,9 @@ Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 14 | Jazz
 Donny Hathaway – A Song for You | last aired Dec 14 | Soul / R&B
 Bill Withers – Lovely Day | last aired Dec 14 | Soul / R&B
 Jill Scott – Golden | last aired Dec 14 | Soul / R&B
+D'Angelo – Untitled (How Does It Feel) | last aired Dec 14 | Soul / R&B
+Brandi Carlile – The Joke | last aired Dec 14 | Country / Americana
+Ben Howard – Only Love | last aired Dec 14 | Folk / Singer-Songwriter
+Norah Jones – Summertime Blue | last aired Dec 14 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

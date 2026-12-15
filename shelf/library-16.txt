@@ -1,8 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 1:45am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 2:00am PT.
 
-Etta James – I'd Rather Go Blind | last aired Dec 11 | Blues
-Johnny Cash – Hurt (Album Version) | last aired Dec 11 | Blues
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 11 | Folk / Singer-Songwriter
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 11 | Folk / Singer-Songwriter
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 11 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 11 | Country / Americana
@@ -100,5 +97,8 @@ Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 Leonard Cohen – So Long, Marianne | last aired Dec 12 | Folk / Singer-Songwriter
 Phoenix – Lisztomania | last aired Dec 12 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 12 | Electronic
+Tame Impala – The Less I Know The Better | last aired Dec 12 | Disco / Dance
+MGMT – Time to Pretend (Album Version) | last aired Dec 12 | Electronic
+Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
