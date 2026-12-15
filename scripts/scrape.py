@@ -94,6 +94,67 @@ def backlink(html):
     return new
 
 
+# seit 15.12.2026: OpenAIR (Sol) mitschneiden – Sendungen mit erstem Sichtungszeitpunkt + Titel,
+# um zu sehen, ob Themen (Zug, stille Stunde …) kurz nach Thinking Frequencies auftauchen
+OA_NAME = "OpenAIR"
+OA_BLOCKS = DATA / "openair_blocks.csv"
+OA_PLAYS = DATA / "openair_plays.csv"
+
+
+def station_stream(html, name):
+    """Live365-Stream-ID einer Station anhand ihres Namens auf der Andon-Seite (nächste streamUrl in der Nähe)."""
+    pat = re.compile(r'streamUrl:"https://streaming\.live365\.com/(a\d+)"')
+    for m in re.finditer(r'name:"' + re.escape(name) + r'"', html):
+        after = pat.search(html, m.end(), m.end() + 6000)
+        if after:
+            return after.group(1)
+        before = list(pat.finditer(html, max(0, m.start() - 6000), m.start()))
+        if before:
+            return before[-1].group(1)
+    return None
+
+
+def openair(html):
+    sid = station_stream(html, OA_NAME)
+    if not sid:
+        return "Stream-ID nicht gefunden"
+    blocks = read_csv(OA_BLOCKS, ANN_COLS)
+    known = {(b["start_utc"], b["show"]) for b in blocks}
+    seen = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for b in andon_blocks(sid, html):
+        if (b["start_utc"], b["show"]) not in known:
+            blocks.append({"first_seen_utc": seen, **b})
+            known.add((b["start_utc"], b["show"]))
+    blocks.sort(key=lambda b: (b["start_utc"], b["first_seen_utc"]))
+    write_csv(OA_BLOCKS, ANN_COLS, blocks)
+    by_start = {b["start_utc"]: b["show"] for b in blocks}
+    starts = sorted(by_start)
+
+    def show_at(ts):
+        s = ""
+        for st in starts:
+            if st <= ts:
+                s = by_start[st]
+            else:
+                break
+        return s
+
+    plays = read_csv(OA_PLAYS, BL_PLAY_COLS)
+    kp = {(p["start_utc"], p["artist"], p["title"]) for p in plays}
+    new = 0
+    for p in live365_plays(f"https://api.live365.com/station/{sid}"):
+        k = (p["start_utc"], p["artist"], p["title"])
+        if k in kp:
+            continue
+        plays.append({"start_utc": p["start_utc"], "artist": p["artist"], "title": p["title"],
+                      "duration_s": p["duration_s"], "show": show_at(p["start_utc"])})
+        kp.add(k)
+        new += 1
+    plays.sort(key=lambda p: p["start_utc"])
+    write_csv(OA_PLAYS, BL_PLAY_COLS, plays)
+    return f"{sid}: {len(blocks)} Sendungen, {new} Titel neu"
+
+
 def get(url, timeout=20):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -345,6 +406,10 @@ def main():
             print("Backlink-Titel neu:", backlink(andon_html))
         except Exception as e:
             print("Backlink nicht lesbar:", e)
+        try:
+            print("OpenAIR:", openair(andon_html))
+        except Exception as e:
+            print("OpenAIR nicht lesbar:", e)
         if rows:
             stats = read_csv(STATS, STATS_COLS) + rows
             write_csv(STATS, STATS_COLS, stats)
