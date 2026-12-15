@@ -1,7 +1,5 @@
-Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 10:15am PT.
+Your whole library in one list – 1996 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 10:30am PT.
 
-Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 14 | Jazz
-Donny Hathaway – A Song for You | last aired Dec 14 | Soul / R&B
 Jill Scott – Golden | last aired Dec 14 | Soul / R&B
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 14 | Soul / R&B
 Brandi Carlile – The Joke | last aired Dec 14 | Country / Americana
@@ -34,7 +32,6 @@ Leon Bridges – Coming Home | last aired Dec 14 | Soul / R&B
 John Coltrane – Lush Life | last aired Dec 14 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 14 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 14 | Jazz
-Nina Simone – Wild Is The Wind | last aired Dec 14 | Jazz
 Groove Armada – At the River | last aired Dec 14 | Electronic
 Moloko – The Time Is Now | last aired Dec 14 | Trip-Hop
 Morcheeba – Trigger Hippie | last aired Dec 14 | Trip-Hop
@@ -100,5 +97,8 @@ Joni Mitchell – River | last aired Dec 15 | Christmas / Holiday
 Etta James – I'd Rather Go Blind | last aired Dec 15 | Blues
 Marvin Gaye – Distant Lover | last aired Dec 15 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 15 | Soul / R&B
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 15 | Soul / R&B
+Bill Withers – Lovely Day | last aired Dec 15 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 15 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
