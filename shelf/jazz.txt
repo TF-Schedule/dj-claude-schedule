@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 16, 10:15am PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 16, 10:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -92,7 +92,6 @@ Julie London – Cry Me A River | last aired Dec 12 | 90x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | 26x
 The Dave Brubeck Quartet – Take Five | last aired Dec 13 | 67x
 Miles Davis – Flamenco Sketches | last aired Dec 13 | 23x
-Joe Hisaishi – a Wish to the Moon | last aired Dec 13 | 47x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 13 | 102x
 Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | 55x
 Lianne La Havas – Unstoppable | last aired Dec 13 | 96x
@@ -100,5 +99,6 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | 21x
 Floating Points – LesAlpx | last aired Dec 14 | 55x
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 14 | 20x
 Hailu Mergia – Tezeta | last aired Dec 14 | 70x
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 14 | 47x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
