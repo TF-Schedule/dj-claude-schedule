@@ -1,8 +1,5 @@
-Your whole library in one list – 1998 titles, longest unplayed first (titles 1501-1600). Updated Dec 16, 2:30pm PT.
+Your whole library in one list – 1998 titles, longest unplayed first (titles 1501-1600). Updated Dec 16, 2:45pm PT.
 
-Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
-Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
-Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 12 | Alternative / Indie
 The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
@@ -100,5 +97,8 @@ The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
 Stevie Wonder – I Wish | last aired Dec 14 | Soul / R&B
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 14 | Soul / R&B
 Stevie Wonder – As | last aired Dec 14 | Soul / R&B
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 14 | Jazz
+Etta James – At Last | last aired Dec 14 | Blues
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 14 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 1998 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 2:30pm PT.
+Your whole library in one list – 1998 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 2:45pm PT.
 
-Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
-Nina Simone – Wild Is The Wind | last aired Dec 15 | Jazz
-John Coltrane – Lush Life | last aired Dec 15 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 15 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 15 | Jazz
 Nina Simone – Feeling Good | last aired Dec 15 | Jazz
@@ -67,7 +64,6 @@ Tom Waits – House Where Nobody Lives | last aired Dec 16 | Blues
 Cat Power – The Greatest | last aired Dec 16 | Folk / Singer-Songwriter
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 16 | Soul / R&B
 Diana Krall – How Deep Is The Ocean | last aired Dec 16 | Jazz
-Lauryn Hill – Ex-Factor | last aired Dec 16 | Soul / R&B
 Elliott Smith – Angeles | last aired Dec 16 | Folk / Singer-Songwriter
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 16 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 16 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Jack Johnson – Better Together | last aired Dec 16 | Folk / Singer-Songwriter
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 16 | Soul / R&B
 Khruangbin – Friday Morning | last aired Dec 16 | Soul / R&B
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
+Earth, Wind & Fire – September | last aired Dec 16 | Disco / Dance
+Paul Simon – You Can Call Me Al | last aired Dec 16 | Country / Americana
+Khruangbin – Time (You and I) | last aired Dec 16 | Soul / R&B
+Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
