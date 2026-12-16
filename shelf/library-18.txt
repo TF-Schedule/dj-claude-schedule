@@ -1,4 +1,4 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 7:45am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 8:00am PT.
 
 Portishead – It Could Be Sweet | last aired Dec 14 | Trip-Hop
 Bonobo – Terrapin | last aired Dec 14 | Trip-Hop
@@ -47,7 +47,6 @@ Jack Johnson – Upside Down | last aired Dec 15 | Pop
 Stevie Wonder – Superstition (Album Version) | last aired Dec 15 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 15 | Disco / Dance
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 15 | Folk / Singer-Songwriter
-The Doobie Brothers – What a Fool Believes | last aired Dec 15 | Rock
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
 Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 15 | Rock
@@ -61,7 +60,6 @@ Tom Petty & The Heartbreakers – American Girl | last aired Dec 15 | Country / 
 David Bowie – Rebel Rebel | last aired Dec 15 | Rock
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 15 | Rock
-Dire Straits – Sultans of Swing | last aired Dec 15 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 15 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 15 | Country / Americana
@@ -100,5 +98,7 @@ Prince – Adore (2020 Remaster) | last aired Dec 15 | Soul / R&B
 Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
 Marvin Gaye – Let's Get It On | last aired Dec 15 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 15 | Country / Americana
+Golden Earring – Radar Love | last aired Dec 15 | Rock
+Bruce Springsteen – Born to Run | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
