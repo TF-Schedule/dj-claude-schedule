@@ -589,12 +589,10 @@ def main():
     # Sie werden als von Hand korrigierter Link übernommen (genre_cache.json: apple_url), das Cover wird neu geholt.
     # notes.csv bleibt unverändert; die Webseite zeigt einen Link im Filmfeld nicht als Film an.
     try:
-        boxnotes = [n for n in read_csv(NOTES, NOTE_COLS)
-                    if re.search(r"https://music\.apple\.com/\S+?\?i=\d+", n.get("film") or "")]   # auch hinter einem Filmtitel
-        boxget = note_lookup(boxnotes)
+        boxget = note_lookup(read_csv(NOTES, NOTE_COLS))   # alle Notizen, damit getrennte Fassungen erkannt werden
         for (ar, ti) in agg:
-            bn = boxget(ar, ti)
-            url = re.search(r"(https://music\.apple\.com/\S+?\?i=\d+)", bn.get("film") or "").group(1) if bn else None
+            m = re.search(r"(https://music\.apple\.com/\S+?\?i=\d+)", (boxget(ar, ti) or {}).get("film") or "")   # auch hinter einem Filmtitel
+            url = m.group(1) if m else None
             if url:
                 c = cache.setdefault(f"{ar}|{ti}", {"film_hint": ""})
                 if c.get("apple_url") != url:
