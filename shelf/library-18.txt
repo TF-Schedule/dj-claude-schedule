@@ -1,9 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 11:15am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 11:30am PT.
 
-The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 15 | Folk / Singer-Songwriter
-The Beach Boys – God Only Knows (Stereo) | last aired Dec 15 | Pop
-The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 15 | Rock
-Jeff Buckley – Lilac Wine | last aired Dec 15 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 15 | Folk / Singer-Songwriter
 Etta James – I'd Rather Go Blind | last aired Dec 15 | Blues
 Aretha Franklin – I Say a Little Prayer | last aired Dec 15 | Soul / R&B
@@ -68,7 +64,6 @@ Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 15 | Soul / R&B
 The Carpenters – (They Long To Be) Close To You | last aired Dec 15 | Pop
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 15 | Jazz
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 15 | Jazz
 Ben Harper – Yard Sale | last aired Dec 15 | Blues
 Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
 Marvin Gaye – Let's Get It On | last aired Dec 15 | Soul / R&B
@@ -100,5 +95,10 @@ Bruno Mars – I Just Might | last aired Dec 15 | Pop
 Chic – Good Times (2018 Remaster) | last aired Dec 15 | Disco / Dance
 Daft Punk – Around the World | last aired Dec 15 | Electronic
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 15 | Rock
+Daft Punk – Something About Us | last aired Dec 15 | Electronic
+Toto – Africa | last aired Dec 15 | Rock
+The Police – Walking On The Moon (Remastered 2003) | last aired Dec 15 | Reggae / Dub
+Fleetwood Mac – Sara | last aired Dec 15 | Rock
+Marvin Gaye – Distant Lover | last aired Dec 15 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
