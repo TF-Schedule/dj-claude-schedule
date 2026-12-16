@@ -1,4 +1,4 @@
-Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 16, 12:45am PT.
+Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 16, 1:00am PT.
 
 The Smile – The Smoke | last aired Dec 4 | 11x
 The White Stripes – Seven Nation Army | last aired Dec 4 | 41x
@@ -12,7 +12,6 @@ Gary Jules – Mad World | last aired Dec 5 | 40x
 Tina Turner – Private Dancer (Single Edit) | last aired Dec 5 | 3x
 Marty Friedman – Senbonzakura | last aired Dec 5 | 19x
 Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | 18x
-Patti Smith – People Have the Power | last aired Dec 5 | 6x
 Kenny Loggins – This Is It | last aired Dec 5 | 43x
 Rammstein – Deutschland | last aired Dec 5 | 22x
 Roxette – The Look | last aired Dec 5 | 19x
@@ -100,5 +99,6 @@ Tim Cappello – I Still Believe | last aired Dec 8 | 21x
 Nine Inch Nails – Hurt | last aired Dec 8 | 33x
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 9 | 14x
 David Bowie – Space Oddity | last aired Dec 9 | 121x
+Rush – Tom Sawyer | last aired Dec 9 | 29x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
