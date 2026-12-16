@@ -1,4 +1,4 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 7:41am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 7:45am PT.
 
 Golden Earring – Radar Love | last aired Dec 15 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 15 | Country / Americana
@@ -79,7 +79,6 @@ Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last air
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 15 | Soul / R&B
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
 Fleetwood Mac – Albatross | last aired Dec 15 | Blues
-Eagles – Take It Easy | last aired Dec 15 | Country / Americana
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
 Gerry Rafferty – Baker Street | last aired Dec 15 | Rock
 Billy Joel – Vienna (Album Version) | last aired Dec 15 | Pop
@@ -100,5 +99,6 @@ Max Richter – Dream 3 (in the midst of my life) | last aired Dec 15 | Classica
 Grouper – Alien Observer | last aired Dec 15 | Folk / Singer-Songwriter
 Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
 Goldmund – Threnody | last aired Dec 15 | Classical / Neo-Classical
+Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
