@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:00am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:15am PT.
 
-Johnny Cash – Folsom Prison Blues | last aired Dec 15 | Blues
-Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 15 | Jazz
-Massive Attack – Teardrop | last aired Dec 15 | Trip-Hop
 Portishead – Glory Box (Album Version) | last aired Dec 15 | Trip-Hop
 The Cinematic Orchestra – To Build A Home | last aired Dec 15 | Trip-Hop
 Air – La femme d'argent | last aired Dec 15 | Trip-Hop
@@ -100,5 +97,8 @@ Paul Simon – Further to Fly | last aired Dec 15 | Country / Americana
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 15 | Folk / Singer-Songwriter
 Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
 Nina Simone – Wild Is The Wind | last aired Dec 15 | Jazz
+John Coltrane – Lush Life | last aired Dec 15 | Jazz
+Chet Baker – Almost Blue | last aired Dec 15 | Jazz
+Ella Fitzgerald – Summertime | last aired Dec 15 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
