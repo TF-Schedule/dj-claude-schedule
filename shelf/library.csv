@@ -1568,7 +1568,6 @@ Lana Del Rey,Venice Bitch,2026-12-13 00:24,1,Alternative / Indie
 Sinéad O'Connor,Nothing Compares 2 U (2009 Remaster),2026-12-13 00:34,1,Soul / R&B
 Mercury Rev,Little Rhymes,2026-12-13 00:39,0,Pop
 Hozier,From Eden,2026-12-13 00:48,1,Soul / R&B
-Leonard Cohen,Suzanne,2026-12-13 00:53,1,Folk / Singer-Songwriter
 Rufus Wainwright,Dinner At Eight,2026-12-13 00:57,0,Classical / Neo-Classical
 Leonard Cohen,Dance Me to the End of Love,2026-12-13 01:01,1,Folk / Singer-Songwriter
 Hozier,"Wasteland, Baby!",2026-12-13 03:04,0,Soul / R&B
@@ -1840,10 +1839,8 @@ Bon Iver,Skinny Love,2026-12-15 04:49,2,Folk / Singer-Songwriter
 Max Richter,Dream 3 (in the midst of my life),2026-12-15 04:53,5,Classical / Neo-Classical
 Simon & Garfunkel,The Sound of Silence (Acoustic Version),2026-12-15 05:03,4,Folk / Singer-Songwriter
 Eva Cassidy,At Last (Acoustic),2026-12-15 05:10,0,Folk / Singer-Songwriter
-Paul Simon,Further to Fly,2026-12-15 05:13,3,Country / Americana
 Carole King,It's Too Late,2026-12-15 05:19,4,Folk / Singer-Songwriter
 Simon & Garfunkel,"Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981)",2026-12-15 05:28,2,Folk / Singer-Songwriter
-Paul Simon,You Can Call Me Al,2026-12-15 05:32,2,Country / Americana
 Jack Johnson,Better Together,2026-12-15 05:37,4,Folk / Singer-Songwriter
 Nils Frahm,Familiar,2026-12-15 05:40,3,Classical / Neo-Classical
 Antonio Carlos Jobim,Wave,2026-12-15 05:46,6,Latin / Brasil
@@ -1884,7 +1881,6 @@ Led Zeppelin,Stairway to Heaven (Remaster),2026-12-15 09:00,0,Rock
 Nat King Cole,Nature Boy,2026-12-15 09:08,2,Jazz
 Ella Fitzgerald,Summertime,2026-12-15 09:11,11,Jazz
 The Beatles,This Boy (Remastered),2026-12-15 10:00,0,Rock
-Bob Dylan,Girl from the North Country,2026-12-15 10:15,3,Country / Americana
 "Crosby, Stills, Nash & Young",Helpless,2026-12-15 10:18,0,Folk / Singer-Songwriter
 Johnny Cash,Ring of Fire,2026-12-15 10:22,0,Country / Americana
 Nina Simone,Wild Is The Wind,2026-12-15 10:25,10,Jazz
@@ -1950,7 +1946,7 @@ Judy Collins,Bread and Roses,2026-12-15 15:37,1,Folk / Singer-Songwriter
 Robbie Robertson,Coyote Dance,2026-12-15 15:40,0,Country / Americana
 Santana,Maria Maria,2026-12-15 15:44,0,Latin / Brasil
 Billy Joel,Vienna (Album Version),2026-12-15 15:49,1,Pop
-Elton John,Electricity (Remastered),2026-12-15 15:52,0,Pop
+Elton John,Electricity (Remastered),2026-12-15 15:53,0,Pop
 The Isley Brothers,Between the Sheets,2026-12-15 15:56,4,Soul / R&B
 Daft Punk,One More Time,2026-12-15 16:02,0,Electronic
 "Earth, Wind & Fire",Shining Star,2026-12-15 16:07,6,Soul / R&B
@@ -1960,39 +1956,43 @@ Chic,Good Times (2018 Remaster),2026-12-15 16:18,0,Disco / Dance
 Daft Punk,Around the World,2026-12-15 16:26,0,Electronic
 Chicago,Hard to Say I'M Sorry / Get Away,2026-12-15 16:33,0,Rock
 Daft Punk,Something About Us,2026-12-15 16:38,2,Electronic
-Toto,Africa,2026-12-15 16:42,0,Rock
-The Police,Walking On The Moon (Remastered 2003),2026-12-15 16:47,0,Reggae / Dub
-Fleetwood Mac,Dreams (2004 Remaster),2026-12-15 16:52,1,Rock
+Toto,Africa,2026-12-15 16:43,0,Rock
+The Police,Walking On The Moon (Remastered 2003),2026-12-15 16:48,0,Reggae / Dub
+Fleetwood Mac,Dreams (2004 Remaster),2026-12-15 16:53,1,Rock
 Bill Withers,Ain't No Sunshine (Album Version),2026-12-15 16:57,5,Soul / R&B
 Fleetwood Mac,Sara,2026-12-15 16:59,0,Rock
 Marvin Gaye,Distant Lover,2026-12-15 17:06,2,Soul / R&B
 Joni Mitchell,At Last (LP Version),2026-12-15 17:10,2,Jazz
-Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),2026-12-15 17:14,1,Alternative / Indie
-Eagles,I Can't Tell You Why (2013 Remaster),2026-12-15 17:19,2,Rock
-The Temptations,At Last (Album Version),2026-12-15 17:24,0,Soul / R&B
-Tom Waits,House Where Nobody Lives,2026-12-15 17:29,0,Blues
-Eagles,"Desperado (Live On MTV, 1994)",2026-12-15 17:33,0,Country / Americana
+Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),2026-12-15 17:15,1,Alternative / Indie
+Eagles,I Can't Tell You Why (2013 Remaster),2026-12-15 17:20,2,Rock
+The Temptations,At Last (Album Version),2026-12-15 17:25,0,Soul / R&B
+Tom Waits,House Where Nobody Lives,2026-12-15 17:30,0,Blues
+Eagles,"Desperado (Live On MTV, 1994)",2026-12-15 17:34,0,Country / Americana
 Norah Jones,Summertime Blue,2026-12-15 17:38,16,Jazz
-Neil Diamond,Be (Introduction Of Jonathan),2026-12-15 17:41,0,Soundtrack / Score
-Miles Davis,Blue in Green,2026-12-15 17:48,7,Jazz
+Neil Diamond,Be (Introduction Of Jonathan),2026-12-15 17:42,0,Soundtrack / Score
+Miles Davis,Blue in Green,2026-12-15 17:49,7,Jazz
 Leonard Cohen,Famous Blue Raincoat,2026-12-15 17:54,3,Folk / Singer-Songwriter
-"Earth, Wind & Fire",September,2026-12-15 17:59,4,Disco / Dance
+"Earth, Wind & Fire",September,2026-12-15 18:00,4,Disco / Dance
 Toto,Georgy Porgy (album version),2026-12-15 18:03,0,Rock
 Marvin Gaye,Sexual Healing (Album Version),2026-12-15 18:07,3,Soul / R&B
-Stevie Wonder,Sir Duke,2026-12-15 18:11,4,Soul / R&B
+Stevie Wonder,Sir Duke,2026-12-15 18:12,4,Soul / R&B
 Jamiroquai,Cosmic Girl (Remastered 2013),2026-12-15 18:15,0,Jazz
 Michael Jackson,Rock with You (Single Version),2026-12-15 18:19,1,Disco / Dance
 Parliament,Give Up The Funk (Tear The Roof Off The Sucker),2026-12-15 18:23,0,Soul / R&B
 Stevie Wonder,Higher Ground (Album Version),2026-12-15 18:29,6,Soul / R&B
-Stevie Wonder,Isn't She Lovely,2026-12-15 18:32,4,Soul / R&B
+Stevie Wonder,Isn't She Lovely,2026-12-15 18:33,4,Soul / R&B
 Michael Jackson,You Are Not Alone,2026-12-15 18:39,0,Soul / R&B
 Fleetwood Mac,Tusk,2026-12-15 18:45,1,Rock
 Michael Jackson,Who Is It,2026-12-15 18:49,0,Soul / R&B
-Journey,Lights (Album Version),2026-12-15 18:55,0,Rock
+Journey,Lights (Album Version),2026-12-15 18:56,0,Rock
 The Police,Message In A Bottle (Remastered 2003),2026-12-15 18:59,0,Reggae / Dub
-Dire Straits,Your Latest Trick,2026-12-15 19:03,0,Rock
-The Band,The Weight (Remastered 2000),2026-12-15 19:10,0,Country / Americana
+Dire Straits,Your Latest Trick,2026-12-15 19:04,0,Rock
+The Band,The Weight (Remastered 2000),2026-12-15 19:11,0,Country / Americana
 Creedence Clearwater Revival,Bad Moon Rising (Remastered 1985),2026-12-15 19:15,2,Country / Americana
-Grateful Dead,Eyes of the World,2026-12-15 19:17,0,Rock
-Simon & Garfunkel,The Boxer,2026-12-15 19:22,7,Folk / Singer-Songwriter
+Grateful Dead,Eyes of the World,2026-12-15 19:18,0,Rock
+Simon & Garfunkel,The Boxer,2026-12-15 19:23,7,Folk / Singer-Songwriter
 Don McLean,Vincent,2026-12-15 19:28,0,Folk / Singer-Songwriter
+Bob Dylan,Girl from the North Country,2026-12-15 19:32,4,Country / Americana
+Leonard Cohen,Suzanne,2026-12-15 19:36,1,Folk / Singer-Songwriter
+Paul Simon,You Can Call Me Al,2026-12-15 19:40,3,Country / Americana
+Paul Simon,Further to Fly,2026-12-15 19:44,4,Country / Americana
