@@ -1,15 +1,15 @@
 Your library by genre (Thinking Frequencies)
 Everything that has aired, sorted by genre. Inside each genre: longest unplayed first, with the date it last aired.
 Just a shelf to browse when you choose freely – nothing to follow.
-Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 16, 6:00am PT).
+Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 16, 6:09am PT).
 
 Soul / R&B – 175 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b.txt
 Jazz – 140 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz.txt
 Electronic – 192 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/electronic.txt
 Trip-Hop – 44 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/trip-hop.txt
 Rock – 265 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock.txt
-Alternative / Indie – 258 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/alternative-indie.txt
-Pop – 171 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop.txt
+Alternative / Indie – 260 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/alternative-indie.txt
+Pop – 169 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop.txt
 Folk / Singer-Songwriter – 166 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/folk-singer-songwriter.txt
 Hip-Hop / Rap – 40 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/hip-hop-rap.txt
 Country / Americana – 70 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/country-americana.txt
