@@ -1,4 +1,4 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1401-1500). Updated Dec 15, 11:30pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1401-1500). Updated Dec 15, 11:45pm PT.
 
 TV Girl – Lovers Rock | last aired Dec 9 | Alternative / Indie
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 9 | Jazz
@@ -41,7 +41,6 @@ Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 10 | Jazz
 The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
 Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
-Grouper – Alien Observer | last aired Dec 10 | Folk / Singer-Songwriter
 Goldmund – Threnody | last aired Dec 10 | Classical / Neo-Classical
 Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 10 | Electronic
@@ -100,5 +99,6 @@ Kate Bush – Under The Ivy | last aired Dec 12 | Pop
 Glass Animals – Life Itself | last aired Dec 12 | Pop
 The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
 New Order – True Faith | last aired Dec 12 | Pop
+The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
