@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 4:45pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 5:00pm PT.
 
-Fela Kuti – Water No Get Enemy | last aired Dec 14 | World / Global
-Tarkan – Şımarık | last aired Dec 14 | World / Global
 Astor Piazzolla – Adiós Nonino | last aired Dec 14 | Latin / Brasil
 Arvo Pärt – Spiegel im spiegel | last aired Dec 14 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 14 | Classical / Neo-Classical
@@ -86,7 +84,6 @@ Stevie Wonder – Superstition (Album Version) | last aired Dec 15 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 15 | Disco / Dance
 Stevie Wonder – Golden Lady | last aired Dec 15 | Soul / R&B
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 15 | Folk / Singer-Songwriter
-Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 15 | Rock
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 15 | Soul / R&B
 The Doobie Brothers – What a Fool Believes | last aired Dec 15 | Rock
 Steely Dan – Peg | last aired Dec 15 | Jazz
@@ -100,5 +97,8 @@ The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
 Michael Jackson – Rock with You (Single Version) | last aired Dec 15 | Disco / Dance
 Tom Petty – Runnin' Down A Dream | last aired Dec 15 | Country / Americana
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
+Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
+Queen – Killer Queen (Remastered 2011) | last aired Dec 15 | Rock
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

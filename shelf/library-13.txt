@@ -1,6 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1201-1300). Updated Dec 15, 4:45pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1201-1300). Updated Dec 15, 5:00pm PT.
 
-Lana Del Rey – Salvatore | last aired Dec 7 | Pop
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 7 | Soul / R&B
 Grace Jones – Slave To The Rhythm (Hot Blooded Version) | last aired Dec 7 | Disco / Dance
 Michael Jackson – Thriller | last aired Dec 7 | Disco / Dance
@@ -100,5 +99,6 @@ Cyndi Lauper – Time After Time | last aired Dec 8 | Folk / Singer-Songwriter
 Cyndi Lauper – At Last (Album Version) | last aired Dec 8 | Pop
 The Verve – The Drugs Don't Work (Remastered 2016) | last aired Dec 8 | Folk / Singer-Songwriter
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 8 | Folk / Singer-Songwriter
+David Bowie – Warszawa (2017 Remaster) | last aired Dec 8 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
