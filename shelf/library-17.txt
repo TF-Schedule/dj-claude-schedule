@@ -1,8 +1,5 @@
-Your whole library in one list – 1998 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 2:45pm PT.
+Your whole library in one list – 1998 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 3:00pm PT.
 
-Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
-Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
-Mariah Carey – All I Want for Christmas Is You | last aired Dec 14 | Christmas / Holiday
 Bing Crosby – White Christmas | last aired Dec 14 | Christmas / Holiday
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 14 | Christmas / Holiday
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 14 | Christmas / Holiday
@@ -100,5 +97,8 @@ Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 15 | Rock
 Steely Dan – Babylon Sisters | last aired Dec 15 | Jazz
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 15 | Rock
+The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
+David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
+Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

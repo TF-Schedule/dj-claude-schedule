@@ -1,8 +1,5 @@
-Your whole library in one list – 1998 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 2:45pm PT.
+Your whole library in one list – 1998 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 3:00pm PT.
 
-The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
-David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
-Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 15 | Rock
 David Bowie – Rebel Rebel | last aired Dec 15 | Rock
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | Rock
@@ -100,5 +97,8 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
 Nina Simone – Wild Is The Wind | last aired Dec 15 | Jazz
 John Coltrane – Lush Life | last aired Dec 15 | Jazz
+Ella Fitzgerald – Summertime | last aired Dec 15 | Jazz
+Duke Ellington – In A Sentimental Mood | last aired Dec 15 | Jazz
+Nina Simone – Feeling Good | last aired Dec 15 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
