@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1301-1400). Updated Dec 15, 4:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1301-1400). Updated Dec 15, 4:15pm PT.
 
-Cyndi Lauper – Time After Time | last aired Dec 8 | Folk / Singer-Songwriter
-Cyndi Lauper – At Last (Album Version) | last aired Dec 8 | Pop
 The Verve – The Drugs Don't Work (Remastered 2016) | last aired Dec 8 | Folk / Singer-Songwriter
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 8 | Folk / Singer-Songwriter
 David Bowie – Warszawa (2017 Remaster) | last aired Dec 8 | Electronic
@@ -100,5 +98,7 @@ Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
 Phoebe Bridgers – Smoke Signals | last aired Dec 9 | Folk / Singer-Songwriter
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 9 | Latin / Brasil
 Amadou & Mariam – M' Bife | last aired Dec 9 | World / Global
+David Bowie – Space Oddity | last aired Dec 9 | Rock
+Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1401-1500). Updated Dec 15, 4:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1401-1500). Updated Dec 15, 4:15pm PT.
 
-David Bowie – Space Oddity | last aired Dec 9 | Rock
-Eluvium – Indoor Swimming At The Space Station | last aired Dec 9 | Electronic
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 9 | Rock
@@ -100,5 +98,7 @@ Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" 
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 11 | Electronic
 Bill Callahan – Riding For The Feeling | last aired Dec 11 | Folk / Singer-Songwriter
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 11 | Soul / R&B
+Herbie Hancock – Court And Spark | last aired Dec 11 | Jazz
+Sleeping At Last – Saturn | last aired Dec 11 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
