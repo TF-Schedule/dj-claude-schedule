@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 10:00am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 10:15am PT.
 
-Johnny Cash – Hurt (Album Version) | last aired Dec 15 | Blues
-Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
-Judy Collins – Bread and Roses | last aired Dec 15 | Folk / Singer-Songwriter
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Country / Americana
 Santana – Maria Maria | last aired Dec 15 | Latin / Brasil
 Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
@@ -100,5 +97,8 @@ Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
 Roxette – The Look | last aired Dec 16 | Rock
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 16 | Alternative / Indie
 Kygo – Heaven On Your Mind | last aired Dec 16 | Latin / Brasil
+Björk – Hyperballad | last aired Dec 16 | Electronic
+Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
+Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
