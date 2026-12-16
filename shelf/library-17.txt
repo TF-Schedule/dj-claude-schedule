@@ -1,6 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 12:15pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 12:30pm PT.
 
-Bonobo – Kong | last aired Dec 14 | Trip-Hop
 The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
 Stevie Wonder – I Wish | last aired Dec 14 | Soul / R&B
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 14 | Soul / R&B
@@ -17,7 +16,6 @@ Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 14 | Christm
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
 Jeff Buckley – Hallelujah | last aired Dec 14 | Pop
 Rufus – Ain't Nobody (Album Version) | last aired Dec 14 | Disco / Dance
-Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 14 | Latin / Brasil
 Alexander Malter – Pärt: Für Alina | last aired Dec 14 | Classical / Neo-Classical
 Djivan Gasparyan – Fallen Star | last aired Dec 14 | World / Global
 Claire Chevallier – Je te veux | last aired Dec 14 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Aretha Franklin – Wholy Holy | last aired Dec 15 | Soul / R&B
 Marvin Gaye – Save The Children | last aired Dec 15 | Soul / R&B
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 15 | Electronic
+Hammock – Tape Recorder | last aired Dec 15 | Electronic
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
