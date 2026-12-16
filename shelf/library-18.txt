@@ -1,6 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 7:15pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 7:30pm PT.
 
-Khruangbin – White Gloves | last aired Dec 14 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 14 | Disco / Dance
 Lauryn Hill – Ex-Factor | last aired Dec 14 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 14 | Soul / R&B
@@ -30,7 +29,6 @@ Portishead – Wandering Star | last aired Dec 14 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 14 | Trip-Hop
 Massive Attack – Protection | last aired Dec 14 | Trip-Hop
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 14 | Country / Americana
-Don McLean – Vincent | last aired Dec 14 | Folk / Singer-Songwriter
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 14 | Rock
 Luther Vandross – A House Is Not A Home | last aired Dec 14 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 14 | Jazz
@@ -100,5 +98,7 @@ Mazzy Star – Fade Into You | last aired Dec 15 | Pop
 Beach House – Space Song | last aired Dec 15 | Alternative / Indie
 Damien Rice – The Blower's Daughter | last aired Dec 15 | Folk / Singer-Songwriter
 Cigarettes After Sex – Apocalypse | last aired Dec 15 | Electronic
+Beach House – Bluebird | last aired Dec 15 | Alternative / Indie
+Eva Cassidy – Route 66 (Nightbird) | last aired Dec 15 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
