@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 3:00am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 3:15am PT.
 
-Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
 Nat King Cole – Nature Boy | last aired Dec 15 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 15 | Folk / Singer-Songwriter
@@ -25,7 +23,6 @@ Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 
 John Coltrane – My Favorite Things | last aired Dec 15 | Jazz
 Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
-Sam Cooke – A Change Is Gonna Come | last aired Dec 15 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 15 | Soul / R&B
 Bill Withers – Lovely Day | last aired Dec 15 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 15 | Soul / R&B
@@ -82,7 +79,6 @@ Joni Mitchell – At Last (LP Version) | last aired Dec 15 | Jazz
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 15 | Alternative / Indie
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 The Temptations – At Last (Album Version) | last aired Dec 15 | Soul / R&B
-Tom Waits – House Where Nobody Lives | last aired Dec 15 | Blues
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 15 | Country / Americana
 Norah Jones – Summertime Blue | last aired Dec 15 | Jazz
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
@@ -100,5 +96,9 @@ Stevie Wonder – Isn't She Lovely | last aired Dec 15 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 15 | Soul / R&B
 Fleetwood Mac – Tusk | last aired Dec 15 | Rock
 Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
+Journey – Lights (Album Version) | last aired Dec 15 | Rock
+The Police – Message In A Bottle (Remastered 2003) | last aired Dec 15 | Reggae / Dub
+Dire Straits – Your Latest Trick | last aired Dec 15 | Rock
+The Band – The Weight (Remastered 2000) | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
