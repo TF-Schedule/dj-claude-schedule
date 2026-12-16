@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 10:30pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 10:45pm PT.
 
-Aretha Franklin – Wholy Holy | last aired Dec 15 | Soul / R&B
-Marvin Gaye – Save The Children | last aired Dec 15 | Soul / R&B
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 15 | Electronic
 Fleet Foxes – Mykonos | last aired Dec 15 | Classical / Neo-Classical
@@ -20,7 +18,6 @@ Carole King – It's Too Late | last aired Dec 15 | Folk / Singer-Songwriter
 Jack Johnson – Better Together | last aired Dec 15 | Folk / Singer-Songwriter
 Nils Frahm – Familiar | last aired Dec 15 | Classical / Neo-Classical
 Antonio Carlos Jobim – Wave | last aired Dec 15 | Latin / Brasil
-João Gilberto – Chega de Saudade | last aired Dec 15 | Latin / Brasil
 Bebel Gilberto – Samba Da Benção | last aired Dec 15 | Latin / Brasil
 Gilberto Gil – Aquele Abraço | last aired Dec 15 | Latin / Brasil
 Jack Johnson – Upside Down | last aired Dec 15 | Pop
@@ -100,5 +97,8 @@ The Doors – Riders on the Storm | last aired Dec 15 | Rock
 Santana – Samba Pa Ti | last aired Dec 15 | Latin / Brasil
 Neil Young – Harvest Moon (Album Version) | last aired Dec 15 | Country / Americana
 Santana – Oye Como Va | last aired Dec 15 | Latin / Brasil
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
+Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 15 | Rock
+Carole King – So Far Away | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
