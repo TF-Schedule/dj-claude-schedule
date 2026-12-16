@@ -1,4 +1,4 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 8:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 8:15pm PT.
 
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 14 | Soul / R&B
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 14 | Classical / Neo-Classical
@@ -57,7 +57,6 @@ Pixies – Ana | last aired Dec 14 | Alternative / Indie
 Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 14 | Jazz
 Leon Bridges – Coming Home | last aired Dec 14 | Soul / R&B
-John Coltrane – Lush Life | last aired Dec 14 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 14 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 14 | Jazz
 Groove Armada – At the River | last aired Dec 14 | Electronic
@@ -100,5 +99,6 @@ Beach House – Bluebird | last aired Dec 15 | Alternative / Indie
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 15 | Soul / R&B
 Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 15 | Blues
+Chuck Berry – Johnny B. Goode | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

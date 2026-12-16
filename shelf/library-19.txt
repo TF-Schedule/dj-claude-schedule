@@ -1,13 +1,11 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 8:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 8:15pm PT.
 
-Chuck Berry – Johnny B. Goode | last aired Dec 15 | Rock
 Miles Davis – So What | last aired Dec 15 | Jazz
 Norah Jones – The Christmas Waltz | last aired Dec 15 | Christmas / Holiday
 Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 15 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 15 | Pop
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 15 | Rock
-Chet Baker – Almost Blue | last aired Dec 15 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 15 | Jazz
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 15 | Electronic
 Jeff Buckley – Lilac Wine | last aired Dec 15 | Folk / Singer-Songwriter
@@ -78,7 +76,6 @@ Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Fo
 Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
 Nat King Cole – Nature Boy | last aired Dec 15 | Jazz
-Ella Fitzgerald – Summertime | last aired Dec 15 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 15 | Folk / Singer-Songwriter
 Johnny Cash – Ring of Fire | last aired Dec 15 | Country / Americana
@@ -100,5 +97,8 @@ Khruangbin – August 10 | last aired Dec 15 | Soul / R&B
 Tom Misch – Disco Yes | last aired Dec 15 | Disco / Dance
 Khruangbin – People Everywhere ii | last aired Dec 15 | Soul / R&B
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 15 | Classical / Neo-Classical
+John Coltrane – My Favorite Things | last aired Dec 15 | Jazz
+Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
+Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
