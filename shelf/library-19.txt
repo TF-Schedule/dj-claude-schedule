@@ -1,6 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:45am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 5:00am PT.
 
-Khruangbin – August 10 | last aired Dec 15 | Soul / R&B
 Tom Misch – Disco Yes | last aired Dec 15 | Disco / Dance
 Khruangbin – People Everywhere ii | last aired Dec 15 | Soul / R&B
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 15 | Classical / Neo-Classical
@@ -84,7 +83,6 @@ Grateful Dead – Eyes of the World | last aired Dec 15 | Rock
 Simon & Garfunkel – The Boxer | last aired Dec 15 | Folk / Singer-Songwriter
 Don McLean – Vincent | last aired Dec 15 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 15 | Country / Americana
-Leonard Cohen – Suzanne | last aired Dec 15 | Folk / Singer-Songwriter
 Paul Simon – You Can Call Me Al | last aired Dec 15 | Country / Americana
 Paul Simon – Further to Fly | last aired Dec 15 | Country / Americana
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 15 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Nina Simone – Feeling Good | last aired Dec 15 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 15 | Jazz
 Miles Davis – So What | last aired Dec 15 | Jazz
 Christopher Cross – Sailing | last aired Dec 15 | Rock
+Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 15 | Rock
+Steely Dan – Peg | last aired Dec 15 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
