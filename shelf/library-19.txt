@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 6:15pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 6:30pm PT.
 
-Sigur Rós – Starálfur | last aired Dec 15 | Alternative / Indie
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 15 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 15 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 15 | Folk / Singer-Songwriter
 Sigur Rós – Hoppípolla | last aired Dec 15 | Alternative / Indie
@@ -64,7 +62,6 @@ João Gilberto – Chega de Saudade | last aired Dec 15 | Latin / Brasil
 Bebel Gilberto – Samba Da Benção | last aired Dec 15 | Latin / Brasil
 Gilberto Gil – Aquele Abraço | last aired Dec 15 | Latin / Brasil
 Jack Johnson – Upside Down | last aired Dec 15 | Pop
-Stevie Wonder – Higher Ground (Album Version) | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Superstition (Album Version) | last aired Dec 15 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 15 | Disco / Dance
@@ -80,7 +77,6 @@ Steely Dan – Babylon Sisters | last aired Dec 15 | Jazz
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 15 | Rock
 Steely Dan – Home At Last | last aired Dec 15 | Jazz
 The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
-Michael Jackson – Rock with You (Single Version) | last aired Dec 15 | Disco / Dance
 Tom Petty – Runnin' Down A Dream | last aired Dec 15 | Country / Americana
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
 Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
@@ -100,5 +96,9 @@ Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
 Nat King Cole – Nature Boy | last aired Dec 15 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 15 | Jazz
+The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
+Bob Dylan – Girl from the North Country | last aired Dec 15 | Country / Americana
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 15 | Folk / Singer-Songwriter
+Johnny Cash – Ring of Fire | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
