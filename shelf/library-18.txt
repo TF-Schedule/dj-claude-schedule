@@ -1,6 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 3:15am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 3:30am PT.
 
-Tycho – Dive | last aired Dec 14 | Electronic
 The War On Drugs – Under The Pressure | last aired Dec 14 | Country / Americana
 The Cure – Pictures of You | last aired Dec 14 | Folk / Singer-Songwriter
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 14 | Rock
@@ -12,7 +11,6 @@ Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 14 | Jazz
 Leon Bridges – Coming Home | last aired Dec 14 | Soul / R&B
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 14 | Jazz
-Diana Krall – How Deep Is The Ocean | last aired Dec 14 | Jazz
 Groove Armada – At the River | last aired Dec 14 | Electronic
 Moloko – The Time Is Now | last aired Dec 14 | Trip-Hop
 Morcheeba – Trigger Hippie | last aired Dec 14 | Trip-Hop
@@ -48,7 +46,6 @@ The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 15 | Pop
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 15 | Rock
 Jeff Buckley – Lilac Wine | last aired Dec 15 | Folk / Singer-Songwriter
-Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 15 | Soul / R&B
 Leonard Cohen – So Long, Marianne | last aired Dec 15 | Folk / Singer-Songwriter
 Etta James – I'd Rather Go Blind | last aired Dec 15 | Blues
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 15 | Soul / R&B
@@ -100,5 +97,8 @@ Eagles – Hotel California (2013 Remaster) | last aired Dec 15 | Country / Amer
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
 Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
+Nat King Cole – Nature Boy | last aired Dec 15 | Jazz
+The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
