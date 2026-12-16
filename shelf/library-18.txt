@@ -1,4 +1,4 @@
-Your whole library in one list – 1998 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 3:30pm PT.
+Your whole library in one list – 1998 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 3:45pm PT.
 
 David Bowie – Rebel Rebel | last aired Dec 15 | Rock
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | Rock
@@ -43,7 +43,6 @@ Bruce Springsteen – Born to Run | last aired Dec 15 | Country / Americana
 John Denver – Take Me Home, Country Roads | last aired Dec 15 | Country / Americana
 Dire Straits – Money for Nothing | last aired Dec 15 | Rock
 Santana – Black Magic Woman | last aired Dec 15 | Latin / Brasil
-Neil Young – Heart of Gold | last aired Dec 15 | Country / Americana
 The Doors – Riders on the Storm | last aired Dec 15 | Rock
 Santana – Samba Pa Ti | last aired Dec 15 | Latin / Brasil
 Neil Young – Harvest Moon (Album Version) | last aired Dec 15 | Country / Americana
@@ -58,10 +57,8 @@ Judy Collins – Bread and Roses | last aired Dec 15 | Folk / Singer-Songwriter
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Country / Americana
 Santana – Maria Maria | last aired Dec 15 | Latin / Brasil
 Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
-Daft Punk – One More Time | last aired Dec 15 | Electronic
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 15 | Electronic
 Bruno Mars – I Just Might | last aired Dec 15 | Pop
-Daft Punk – Around the World | last aired Dec 15 | Electronic
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 15 | Rock
 Toto – Africa | last aired Dec 15 | Rock
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 15 | Reggae / Dub
@@ -100,5 +97,8 @@ Miles Davis – So What | last aired Dec 15 | Jazz
 Christopher Cross – Sailing | last aired Dec 15 | Rock
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 15 | Rock
 Steely Dan – Peg | last aired Dec 15 | Jazz
+Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
+Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
+Steely Dan – Home At Last | last aired Dec 15 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
