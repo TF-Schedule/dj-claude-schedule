@@ -1,13 +1,11 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 4:15pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1501-1600). Updated Dec 15, 4:30pm PT.
 
 Big Thief – Mary | last aired Dec 11 | Folk / Singer-Songwriter
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Latin / Brasil
-Chic – Good Times (2018 Remaster) | last aired Dec 11 | Disco / Dance
 Donna Summer – I Feel Love | last aired Dec 11 | Disco / Dance
 Justice – D.A.N.C.E. | last aired Dec 11 | Electronic
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 11 | Disco / Dance
 Kylie Minogue – Spinning Around | last aired Dec 11 | Disco / Dance
-Daft Punk – Around the World | last aired Dec 11 | Electronic
 Hans Zimmer – S.T.A.Y. | last aired Dec 11 | Soundtrack / Score
 Vangelis – Conquest of Paradise | last aired Dec 11 | Soundtrack / Score
 M83 – Wait | last aired Dec 11 | Electronic
@@ -100,5 +98,7 @@ The Dave Brubeck Quartet – Take Five | last aired Dec 13 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 13 | Latin / Brasil
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 13 | Latin / Brasil
+Milton Nascimento – Bridges (Travessia) | last aired Dec 13 | Latin / Brasil
+Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
