@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:15am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:30am PT.
 
-Portishead – Glory Box (Album Version) | last aired Dec 15 | Trip-Hop
-The Cinematic Orchestra – To Build A Home | last aired Dec 15 | Trip-Hop
-Air – La femme d'argent | last aired Dec 15 | Trip-Hop
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 15 | Christmas / Holiday
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
 Hiatus Kaiyote – By Fire | last aired Dec 15 | Jazz
@@ -40,7 +37,6 @@ Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 15 | Folk / Singer-S
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 15 | Rock
 Carole King – So Far Away | last aired Dec 15 | Folk / Singer-Songwriter
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 15 | Rock
-Joni Mitchell – A Case of You | last aired Dec 15 | Folk / Singer-Songwriter
 Neil Diamond – Sweet Caroline | last aired Dec 15 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 15 | Blues
 Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
@@ -100,5 +96,9 @@ Nina Simone – Wild Is The Wind | last aired Dec 15 | Jazz
 John Coltrane – Lush Life | last aired Dec 15 | Jazz
 Chet Baker – Almost Blue | last aired Dec 15 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 15 | Jazz
+Bill Evans – Peace Piece (Album Version) | last aired Dec 15 | Jazz
+Duke Ellington – In A Sentimental Mood | last aired Dec 15 | Jazz
+Chet Baker – You Don't Know What Love Is | last aired Dec 15 | Jazz
+Nina Simone – Feeling Good | last aired Dec 15 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
