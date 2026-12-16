@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 3:45am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:00am PT.
 
-Willie Nelson – On the Road Again | last aired Dec 15 | Country / Americana
-Tracy Chapman – Fast Car (LP Version) | last aired Dec 15 | Folk / Singer-Songwriter
-Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 15 | Reggae / Dub
 Johnny Cash – Folsom Prison Blues | last aired Dec 15 | Blues
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 15 | Jazz
 Massive Attack – Teardrop | last aired Dec 15 | Trip-Hop
@@ -76,7 +73,6 @@ The Temptations – At Last (Album Version) | last aired Dec 15 | Soul / R&B
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 15 | Country / Americana
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
 Miles Davis – Blue in Green | last aired Dec 15 | Jazz
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 15 | Folk / Singer-Songwriter
 Earth, Wind & Fire – September | last aired Dec 15 | Disco / Dance
 Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 15 | Soul / R&B
@@ -100,5 +96,9 @@ Don McLean – Vincent | last aired Dec 15 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 15 | Country / Americana
 Leonard Cohen – Suzanne | last aired Dec 15 | Folk / Singer-Songwriter
 Paul Simon – You Can Call Me Al | last aired Dec 15 | Country / Americana
+Paul Simon – Further to Fly | last aired Dec 15 | Country / Americana
+Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 15 | Folk / Singer-Songwriter
+Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
+Nina Simone – Wild Is The Wind | last aired Dec 15 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
