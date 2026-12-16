@@ -1,6 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 1:45am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 1:57am PT.
 
-The National – About Today (2021 Remaster) | last aired Dec 14 | Alternative / Indie
 Coldplay – Talk | last aired Dec 14 | Alternative / Indie
 Mazzy Star – Halah | last aired Dec 14 | Alternative / Indie
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 14 | Alternative / Indie
@@ -44,7 +43,6 @@ Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pa
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 14 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 14 | Rock
 Elliott Smith – Angeles | last aired Dec 14 | Folk / Singer-Songwriter
-Sigur Rós – Starálfur | last aired Dec 15 | Alternative / Indie
 José González – Heartbeats | last aired Dec 15 | Folk / Singer-Songwriter
 Beach House – Space Song | last aired Dec 15 | Alternative / Indie
 Damien Rice – The Blower's Daughter | last aired Dec 15 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Steely Dan – Babylon Sisters | last aired Dec 15 | Jazz
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 15 | Rock
 The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
 Tom Petty – Runnin' Down A Dream | last aired Dec 15 | Country / Americana
+David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
+Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
