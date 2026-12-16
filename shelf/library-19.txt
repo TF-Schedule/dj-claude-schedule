@@ -1,9 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 1:30am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 1:45am PT.
 
-Steely Dan – Babylon Sisters | last aired Dec 15 | Jazz
-The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 15 | Rock
-The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
-Tom Petty – Runnin' Down A Dream | last aired Dec 15 | Country / Americana
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
 Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 15 | Rock
@@ -100,5 +96,9 @@ Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 The Temptations – At Last (Album Version) | last aired Dec 15 | Soul / R&B
 Tom Waits – House Where Nobody Lives | last aired Dec 15 | Blues
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 15 | Country / Americana
+Norah Jones – Summertime Blue | last aired Dec 15 | Jazz
+Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
+Miles Davis – Blue in Green | last aired Dec 15 | Jazz
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

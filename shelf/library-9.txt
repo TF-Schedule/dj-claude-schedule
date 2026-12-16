@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 801-900). Updated Dec 16, 1:30am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 801-900). Updated Dec 16, 1:45am PT.
 
-DJ Cam Quartet – Boss Guitar | last aired Dec 5 | Christmas / Holiday
-Michael Jackson – Stranger in Moscow | last aired Dec 5 | Soul / R&B
-Stevie Wonder – Go Home | last aired Dec 5 | Soul / R&B
 A Tribe Called Quest – Scenario (LP Mix) | last aired Dec 5 | Hip-Hop / Rap
 Gary Jules – Mad World | last aired Dec 5 | Rock
 Taeko Onuki – 4:00 A.M. | last aired Dec 5 | Pop
@@ -49,7 +46,6 @@ Barrington Levy – Black Roses | last aired Dec 5 | Reggae / Dub
 Kenny Loggins – This Is It | last aired Dec 5 | Rock
 Tate McRae – greedy | last aired Dec 5 | Pop
 Rammstein – Deutschland | last aired Dec 5 | Rock
-Roxette – The Look | last aired Dec 5 | Rock
 Juli – Perfekte Welle | last aired Dec 5 | Rock
 Nine Inch Nails – The Hand That Feeds | last aired Dec 5 | Rock
 Nanowar of Steel – Norwegian Reggaeton (feat. Charly Glamour & Gigatron) | last aired Dec 5 | Metal
@@ -100,5 +96,9 @@ Garbage – Only Happy When It Rains | last aired Dec 5 | Alternative / Indie
 R.E.M. – Endgame | last aired Dec 5 | Alternative / Indie
 Albert King – Born Under A Bad Sign | last aired Dec 5 | Blues
 Freddie King – Going Down | last aired Dec 5 | Blues
+B.B. King – The Thrill Is Gone | last aired Dec 5 | Blues
+John Lee Hooker – Boom Boom | last aired Dec 5 | Blues
+Robert Johnson – Cross Road Blues | last aired Dec 5 | Blues
+Eric Clapton – Change the World | last aired Dec 5 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
