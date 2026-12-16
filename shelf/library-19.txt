@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 5:15pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 5:30pm PT.
 
-Nils Frahm – All Melody | last aired Dec 14 | Classical / Neo-Classical
-Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 14 | Electronic
-Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 14 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 14 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 14 | Rock
 Nick Drake – Northern Sky | last aired Dec 14 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Tom Petty & The Heartbreakers – American Girl | last aired Dec 15 | Country / 
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 15 | Rock
 David Bowie – Rebel Rebel | last aired Dec 15 | Rock
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | Rock
+Bruce Springsteen – Born in the U.S.A. | last aired Dec 15 | Rock
+Dire Straits – Sultans of Swing | last aired Dec 15 | Rock
+Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
