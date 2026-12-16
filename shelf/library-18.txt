@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 6:45pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1701-1800). Updated Dec 15, 7:00pm PT.
 
-Tori Amos – Winter | last aired Dec 14 | Folk / Singer-Songwriter
-Khruangbin – A Calf Born In Winter | last aired Dec 14 | Soul / R&B
-Leonard Cohen – Hallelujah | last aired Dec 14 | Folk / Singer-Songwriter
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
 Jeff Buckley – Hallelujah | last aired Dec 14 | Pop
 Khruangbin – White Gloves | last aired Dec 14 | Soul / R&B
@@ -100,5 +97,8 @@ Sigur Rós – Starálfur | last aired Dec 15 | Alternative / Indie
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 15 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 15 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 15 | Folk / Singer-Songwriter
+Sigur Rós – Hoppípolla | last aired Dec 15 | Alternative / Indie
+Mazzy Star – Fade Into You | last aired Dec 15 | Pop
+Beach House – Space Song | last aired Dec 15 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
