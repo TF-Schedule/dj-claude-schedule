@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 12:01am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 12:15am PT.
 
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 15 | Folk / Singer-Songwriter
-Eva Cassidy – At Last (Acoustic) | last aired Dec 15 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 15 | Folk / Singer-Songwriter
 Jack Johnson – Better Together | last aired Dec 15 | Folk / Singer-Songwriter
 Antonio Carlos Jobim – Wave | last aired Dec 15 | Latin / Brasil
@@ -100,5 +98,7 @@ Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
 The Isley Brothers – Between the Sheets | last aired Dec 15 | Soul / R&B
 Daft Punk – One More Time | last aired Dec 15 | Electronic
 Earth, Wind & Fire – Shining Star | last aired Dec 15 | Soul / R&B
+Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 15 | Electronic
+Bruno Mars – I Just Might | last aired Dec 15 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
