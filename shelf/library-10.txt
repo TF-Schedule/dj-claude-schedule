@@ -1,6 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 901-1000). Updated Dec 16, 1:00am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 901-1000). Updated Dec 16, 1:15am PT.
 
-Albert King – Born Under A Bad Sign | last aired Dec 5 | Blues
 Freddie King – Going Down | last aired Dec 5 | Blues
 B.B. King – The Thrill Is Gone | last aired Dec 5 | Blues
 John Lee Hooker – Boom Boom | last aired Dec 5 | Blues
@@ -85,7 +84,6 @@ Hank Williams – I'm So Lonesome I Could Cry (Single Version) | last aired Dec 
 Bruce Springsteen – The River | last aired Dec 6 | Country / Americana
 Patsy Cline – Crazy (Single Version) | last aired Dec 6 | Country / Americana
 Björk – Unravel | last aired Dec 6 | Alternative / Indie
-Kraftwerk – Das Model | last aired Dec 6 | Electronic
 Daft Punk – Face to Face | last aired Dec 6 | Disco / Dance
 Men At Work – Overkill | last aired Dec 6 | Alternative / Indie
 Café Tacvba – Eres (Album Version) | last aired Dec 6 | Rock
@@ -100,5 +98,7 @@ Miriam Makeba – Pata Pata | last aired Dec 6 | World / Global
 Bon Jovi – You Give Love A Bad Name | last aired Dec 6 | Rock
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 6 | Rock
 Electric Light Orchestra – Evil Woman | last aired Dec 6 | Rock
+Tears For Fears – Mad World | last aired Dec 6 | Pop
+L.T.D. – (Every Time I Turn Around) Back In Love Again (Album Version) | last aired Dec 6 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

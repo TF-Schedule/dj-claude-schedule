@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1201-1300). Updated Dec 16, 1:00am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1201-1300). Updated Dec 16, 1:15am PT.
 
-The Rolling Stones – Street Fighting Man | last aired Dec 7 | Rock
-Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | Rock
-Guns N' Roses – Sweet Child O' Mine | last aired Dec 7 | Folk / Singer-Songwriter
 Evanescence – Bring Me To Life | last aired Dec 7 | Metal
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | Jazz
 Shakatak – Night Birds | last aired Dec 7 | Jazz
@@ -100,5 +97,8 @@ George Michael Duet with Mary J. Blige – As (Album Version) | last aired Dec 8
 The Crystal Method – Busy Child | last aired Dec 8 | Electronic
 Deftones – Cherry Waves | last aired Dec 8 | Metal
 Fraunhofer Diffraction – Kvrt in Space | last aired Dec 8 | Electronic
+Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 8 | Folk / Singer-Songwriter
+Soundgarden – Fell On Black Days (Album Version) | last aired Dec 8 | Alternative / Indie
+Junkie XL – Brothers In Arms | last aired Dec 8 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
