@@ -1,8 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 12:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 12:15pm PT.
 
-Stevie Wonder – Sir Duke | last aired Dec 15 | Soul / R&B
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 15 | Jazz
-Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 15 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 15 | Soul / R&B
 Fleetwood Mac – Tusk | last aired Dec 15 | Rock
@@ -100,5 +97,8 @@ Leonard Cohen – Famous Blue Raincoat | last aired Dec 16 | Folk / Singer-Songw
 Fleet Foxes – Helplessness Blues | last aired Dec 16 | Folk / Singer-Songwriter
 Brian Eno – Capsule | last aired Dec 16 | Electronic
 Tycho – A Walk | last aired Dec 16 | Electronic
+Joni Mitchell – A Case of You | last aired Dec 16 | Folk / Singer-Songwriter
+Bonobo – Kiara | last aired Dec 16 | Trip-Hop
+Beach House – Bluebird | last aired Dec 16 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
