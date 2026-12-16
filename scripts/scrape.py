@@ -277,6 +277,26 @@ def exact_key(artist, title):
     return "=" + ws(nfd(artist)) + "|" + ws(nfd(title))
 
 
+def note_lookup(notes):
+    """Notizen den Titeln zuordnen (tolerant, wie auf der Webseite).
+    Seit 16.12.2026: Stehen zu einem Schlüssel zwei Notizen mit verschiedenem genauen Namen (a-ha „Take on Me
+    (2015 Remaster)“ / „Take On Me (MTV Unplugged)“), gilt dort jede Notiz nur für ihre eigene Fassung.
+    Findet sich keine genau passende, bleibt es bei der toleranten Zuordnung."""
+    by_norm, by_exact, seen, split = {}, {}, {}, set()
+    for n in notes:
+        k, e = norm_key(n["artist"], n["title"]), exact_key(n["artist"], n["title"])
+        by_norm[k], by_exact[e] = n, n
+        if seen.setdefault(k, e) != e:
+            split.add(k)
+
+    def get(artist, title, default=None):
+        k = norm_key(artist, title)
+        if k in split and exact_key(artist, title) in by_exact:
+            return by_exact[exact_key(artist, title)]
+        return by_norm.get(k, default)
+    return get
+
+
 def kurt_rows():
     """Kurts Liste holen (bei Fehler die zuletzt gespeicherte Kopie nehmen)."""
     try:
@@ -569,13 +589,12 @@ def main():
     # Sie werden als von Hand korrigierter Link übernommen (genre_cache.json: apple_url), das Cover wird neu geholt.
     # notes.csv bleibt unverändert; die Webseite zeigt einen Link im Filmfeld nicht als Film an.
     try:
-        box = {}
-        for n in read_csv(NOTES, NOTE_COLS):
-            m = re.search(r"(https://music\.apple\.com/\S+?\?i=\d+)", n.get("film") or "")   # auch hinter einem Filmtitel
-            if m:
-                box[norm_key(n["artist"], n["title"])] = m.group(1)
+        boxnotes = [n for n in read_csv(NOTES, NOTE_COLS)
+                    if re.search(r"https://music\.apple\.com/\S+?\?i=\d+", n.get("film") or "")]   # auch hinter einem Filmtitel
+        boxget = note_lookup(boxnotes)
         for (ar, ti) in agg:
-            url = box.get(norm_key(ar, ti))
+            bn = boxget(ar, ti)
+            url = re.search(r"(https://music\.apple\.com/\S+?\?i=\d+)", bn.get("film") or "").group(1) if bn else None
             if url:
                 c = cache.setdefault(f"{ar}|{ti}", {"film_hint": ""})
                 if c.get("apple_url") != url:

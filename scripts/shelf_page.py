@@ -17,7 +17,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from scrape import norm_key                                       # gleiche Titelzuordnung wie Regal
+from scrape import norm_key, note_lookup                                       # gleiche Titelzuordnung wie Regal
 
 PT = ZoneInfo("America/Los_Angeles")
 DATA = Path(os.environ.get("DATA_DIR", "pages/data"))
@@ -133,7 +133,7 @@ def main():
         print("Keine tracks.csv – Shelf übersprungen.")
         return
     all_notes = read(DATA / "notes.csv")
-    notes = {norm_key(n["artist"], n["title"]): n for n in all_notes}
+    note_of = note_lookup(all_notes)
     # Playlists „Fake“ (Karaoke, Sound-alikes, falsche Dateien) und „Defekt“ (kaputte Dateien, ggf.
     # reparierbar): nicht empfehlen. Nur exakt gleiche Senderdatei, damit eine echte Fassung mit
     # anderem Namen weiter erscheint.
@@ -143,7 +143,7 @@ def main():
     for t in tracks:
         if (t["artist"], t["title"]) in fakes:
             continue
-        g = main_of(t, notes.get(norm_key(t["artist"], t["title"]), {}))
+        g = main_of(t, note_of(t["artist"], t["title"], {}))
         by.setdefault(g, []).append(t)
     now = datetime.now(PT)
     stamp = f"{now:%b} {now.day}, {now.hour % 12 or 12}:{now.minute:02d}{'am' if now.hour < 12 else 'pm'} PT"

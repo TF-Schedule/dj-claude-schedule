@@ -234,9 +234,15 @@ let SHARED = new Set(), EXACT = new Set();
 const key = (a, t) => { const b = normA(a) + "|" + normT(t); return SHARED.has(b) ? normA2(a) + "|" + normT(t) : b; };
 // Verlauf und Cover (seit 22.11.2026): Gibt es zu einem Schlüssel mehrere verschieden benannte Titel im Mitschnitt
 // (Camouflage (Album Mix) / (Acoustic Mix), Fast Car (LP Version) / (2015 Remaster)), zählt dort der genaue Name.
-// Notizen bleiben tolerant zugeordnet (eine Notiz gilt für alle Fassungen).
+// Notizen bleiben tolerant zugeordnet (eine Notiz gilt für alle Fassungen), außer bei getrennten Notizen (siehe unten).
 const exactK = (a, t) => "=" + fold(a).replace(/\s+/g, " ").trim() + "|" + fold(t).replace(/\s+/g, " ").trim();
 const histKey = (a, t) => { const k = key(a, t); return EXACT.has(k) ? exactK(a, t) : k; };
+// Getrennte Notizen (seit 16.12.2026): Stehen im Regal zu einem Schlüssel zwei Notizen mit verschiedenem genauen Namen
+// (a-ha „Take on Me (2015 Remaster)“ / „Take On Me (MTV Unplugged)“), gilt dort jede Notiz nur für ihre eigene Fassung.
+let NSPLIT = new Set();
+const noteKey = (a, t) => { const k = key(a, t); return NSPLIT.has(k) ? exactK(a, t) : k; };
+function splitOf(list) { const s = new Set(), seen = new Map(); for (const r of list) { const k = key(r.artist, r.title), e = exactK(r.artist, r.title);
+  if (seen.has(k) && seen.get(k) !== e) s.add(k); else seen.set(k, e); } return s; }
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const fmt = iso => iso ? new Date(iso).toLocaleString("de-DE", { timeZone: "Europe/Berlin", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "";
 const hoursSince = iso => iso ? (Date.now() - new Date(iso).getTime()) / 36e5 : 1e9;
@@ -365,7 +371,7 @@ function loadPending() { try { pending = JSON.parse(localStorage.getItem(LS) || 
 function savePending() { try { localStorage.setItem(LS, JSON.stringify(pending)); } catch (e) {} }
 // Filmfeld als Cover-Briefkasten (seit 13.12.2026): ein Apple-Link dort ist kein Film und wird nicht als Film angezeigt
 const filmOf = n => (n.film || "").replace(/\s*https?:\/\/\S+/g, "").trim();   // Link raus, Filmtitel davor bleibt
-function noteFor(t) { const k = key(t.artist, t.title); return pending[k] || notes.get(k) || EMPTY; }
+function noteFor(t) { const k = noteKey(t.artist, t.title); return pending[k] || notes.get(k) || EMPTY; }
 // Anzeige: abweichender Künstlername aus den Notizen (z. B. „Sol Gabetta & Hélène Grimaud“), Zuordnung bleibt gleich
 const shownArtist = t => { const a = noteFor(t).artist; return a && a !== t.artist ? a : t.artist; };
 
@@ -379,10 +385,11 @@ async function load() {
   EXACT = new Set(); { const seenE = new Map(); for (const r of tracks) { const k = key(r.artist, r.title), e = exactK(r.artist, r.title);
     if (seenE.has(k) && seenE.get(k) !== e) EXACT.add(k); else seenE.set(k, e); } }
   plays = p.reverse();
-  notes = new Map(n.map(r => [key(r.artist, r.title), { ...EMPTY, ...r }]));
+  NSPLIT = splitOf(n);
+  notes = new Map(n.map(r => [noteKey(r.artist, r.title), { ...EMPTY, ...r }]));
   loadPending();
   for (const [k, m] of Object.entries(pending)) {    // alte Schlüssel (frühere Zuordnungsregeln) auf die aktuellen umstellen
-    const nk = m.artist && m.title ? key(m.artist, m.title) : k;
+    const nk = m.artist && m.title ? noteKey(m.artist, m.title) : k;
     if (nk !== k) { if (!pending[nk]) pending[nk] = m; delete pending[k]; }
   }
   for (const k of Object.keys(pending)) {           // schon auf GitHub angekommen? -> nicht mehr ausstehend
@@ -442,7 +449,7 @@ function buildRows() {
   playsBy = new Map();                                      // eigener Verlauf je Titel, neueste zuerst
   for (const p of plays) { const k = histKey(p.artist, p.title); if (!playsBy.has(k)) playsBy.set(k, []); playsBy.get(k).push(p); }
   const seen = new Set();
-  rows = tracks.map(t => { seen.add(key(t.artist, t.title)); t.p24 = runs24(playsBy.get(histKey(t.artist, t.title)) || []); return t; });
+  rows = tracks.map(t => { seen.add(key(t.artist, t.title)); seen.add(noteKey(t.artist, t.title)); t.p24 = runs24(playsBy.get(histKey(t.artist, t.title)) || []); return t; });
   for (const [k, n] of [...notes.entries(), ...Object.entries(pending)]) {
     if (seen.has(k)) continue; seen.add(k);
     rows.push({ artist: n.artist, title: n.title, plays: 0, p24: 0, last_played_utc: "", shows: "", genre: "", album: "", film_hint: "", unplayed: true });
@@ -475,7 +482,7 @@ function filtered() {
     if (li && !tagsOf(t).includes(li)) return false;
     if (st === "played" && t.unplayed) return false;
     if (st === "new" && !t.unplayed) return false;
-    if (st === "mine" && !pending[key(t.artist, t.title)]) return false;
+    if (st === "mine" && !pending[noteKey(t.artist, t.title)]) return false;
     if (free && hoursSince(t.last_played_utc) < free) return false;
     if (film && !(filmOf(n) || t.film_hint)) return false;
     if (q && !hit(fold([t.artist, t.title, mainOf(t), genreOf(t), t.genre, t.shows, t.album, n.fits_show, n.film, n.note, n.lists, n.style, countryOf(t)].join(" ")))) return false;
@@ -494,7 +501,7 @@ function render() {
   const tb = document.getElementById("tbody");
   if (!list.length) { tb.innerHTML = `<tr><td colspan="${MINE ? 8 : 7}" class="empty">Keine Titel für diese Auswahl.</td></tr>`; }
   else tb.innerHTML = list.slice(0, 2000).map(t => {
-    const n = noteFor(t), h = hoursSince(t.last_played_utc), k = key(t.artist, t.title);
+    const n = noteFor(t), h = hoursSince(t.last_played_utc), k = noteKey(t.artist, t.title);
     const film = filmOf(n) || t.film_hint, mine = playsBy.get(histKey(t.artist, t.title)) || [];
     const lastShow = (mine[0] && mine[0].show) || split(t.shows).slice(-1)[0] || "";
     const others = new Set(mine.map(p => p.show).filter(x => x && x !== lastShow)).size;
@@ -596,7 +603,7 @@ document.addEventListener("click", e => {
 dlgCancel.onclick = () => dlg.close();
 dlgSave.onclick = () => {
   const old = noteFor(editing);
-  const k = key(editing.artist, editing.title);
+  const k = noteKey(editing.artist, editing.title);
   const base = pending[k]?._base || { fits_show: old.fits_show || "", lists: old.lists || "", film: old.film || "", note: old.note || "", genre: old.genre || "", style: old.style || "", country: old.country || "" };   // Stand vor deiner Änderung
   pending[k] = { ...EMPTY, ...old, artist: old.artist || editing.artist, title: old.title || editing.title,
     // Playlists, die schon in „lists“ stehen, bleiben dort – auch wenn sie zugleich eine lebende Sendung sind (z. B. Art-House).
@@ -614,7 +621,7 @@ async function freshNotes() {
     () => fetch("https://raw.githubusercontent.com/TF-Schedule/dj-claude-schedule/gh-pages/data/notes.csv?t=" + Date.now(), { cache: "no-store" }),
   ];
   for (const t of tries) {
-    try { const r = await t(); if (r.ok) { const txt = await r.text(); if (txt.startsWith("artist,title")) return new Map(parseCSV(txt).map(x => [key(x.artist, x.title), { ...EMPTY, ...x }])); } } catch (e) {}
+    try { const r = await t(); if (r.ok) { const txt = await r.text(); if (txt.startsWith("artist,title")) return new Map(parseCSV(txt).map(x => [noteKey(x.artist, x.title), { ...EMPTY, ...x }])); } } catch (e) {}
   }
   return null;
 }
