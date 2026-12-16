@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 11:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 11:15pm PT.
 
-Max Richter – On the Nature of Daylight | last aired Dec 15 | Classical / Neo-Classical
-Hammock – Tape Recorder | last aired Dec 15 | Electronic
 Nils Frahm – Says | last aired Dec 15 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
 Nils Frahm – Ambre | last aired Dec 15 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Carole King – So Far Away | last aired Dec 15 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 15 | Christmas / Holiday
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 15 | Rock
 Joni Mitchell – A Case of You | last aired Dec 15 | Folk / Singer-Songwriter
+Neil Diamond – Sweet Caroline | last aired Dec 15 | Rock
+Johnny Cash – Hurt (Album Version) | last aired Dec 15 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
