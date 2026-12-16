@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 5:00pm PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 15, 5:15pm PT.
 
-Astor Piazzolla – Adiós Nonino | last aired Dec 14 | Latin / Brasil
-Arvo Pärt – Spiegel im spiegel | last aired Dec 14 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 14 | Classical / Neo-Classical
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 14 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 14 | Electronic
@@ -39,7 +37,6 @@ Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 15 | Soul / R
 Leonard Cohen – So Long, Marianne | last aired Dec 15 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 15 | Folk / Singer-Songwriter
 Etta James – I'd Rather Go Blind | last aired Dec 15 | Blues
-Marvin Gaye – Distant Lover | last aired Dec 15 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 15 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 15 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 15 | Soul / R&B
@@ -100,5 +97,8 @@ David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
 Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 15 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 15 | Country / Americana
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 15 | Rock
+David Bowie – Rebel Rebel | last aired Dec 15 | Rock
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
