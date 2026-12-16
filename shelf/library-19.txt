@@ -1,7 +1,5 @@
-Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 8:30am PT.
+Your whole library in one list – 1997 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 8:45am PT.
 
-Dire Straits – Money for Nothing | last aired Dec 15 | Rock
-Santana – Black Magic Woman | last aired Dec 15 | Latin / Brasil
 Neil Young – Heart of Gold | last aired Dec 15 | Country / Americana
 The Doors – Riders on the Storm | last aired Dec 15 | Rock
 Santana – Samba Pa Ti | last aired Dec 15 | Latin / Brasil
@@ -28,7 +26,6 @@ Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 15 | Rock
 Daft Punk – Something About Us | last aired Dec 15 | Electronic
 Toto – Africa | last aired Dec 15 | Rock
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 15 | Reggae / Dub
-Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 15 | Soul / R&B
 Fleetwood Mac – Sara | last aired Dec 15 | Rock
 Marvin Gaye – Distant Lover | last aired Dec 15 | Soul / R&B
 Joni Mitchell – At Last (LP Version) | last aired Dec 15 | Jazz
@@ -41,7 +38,6 @@ Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 15 | Soul / R&B
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 15 | Jazz
-Michael Jackson – Rock with You (Single Version) | last aired Dec 15 | Disco / Dance
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 15 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 15 | Soul / R&B
@@ -100,5 +96,9 @@ Bon Iver – Holocene | last aired Dec 16 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 16 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 16 | Folk / Singer-Songwriter
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 16 | Alternative / Indie
+Jeff Buckley – Calling You (Live) | last aired Dec 16 | Alternative / Indie
+Nick Drake – Pink Moon | last aired Dec 16 | Folk / Singer-Songwriter
+Sufjan Stevens – Mystery of Love | last aired Dec 16 | Folk / Singer-Songwriter
+Bon Iver – Skinny Love | last aired Dec 16 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
