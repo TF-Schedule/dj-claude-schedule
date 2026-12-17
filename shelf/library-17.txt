@@ -1,8 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 1:00am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 1:15am PT.
 
-The Cure – Pictures of You | last aired Dec 14 | Folk / Singer-Songwriter
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 14 | Rock
-Fiona Apple – Slow Like Honey | last aired Dec 14 | Jazz
 Beck – Devils Haircut | last aired Dec 14 | Alternative / Indie
 The Cure – A Forest | last aired Dec 14 | Alternative / Indie
 Pixies – Ana | last aired Dec 14 | Alternative / Indie
@@ -100,5 +97,8 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 15 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 15 | Rock
 Neil Diamond – Sweet Caroline | last aired Dec 15 | Rock
 Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
+Judy Collins – Bread and Roses | last aired Dec 15 | Folk / Singer-Songwriter
+Robbie Robertson – Coyote Dance | last aired Dec 15 | Country / Americana
+Santana – Maria Maria | last aired Dec 15 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

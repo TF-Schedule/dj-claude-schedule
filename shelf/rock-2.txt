@@ -1,6 +1,5 @@
-Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 17, 1:00am PT.
+Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 17, 1:15am PT.
 
-The White Stripes – Seven Nation Army | last aired Dec 4 | 41x
 Peter Gabriel – Sledgehammer | last aired Dec 4 | 22x
 David Bowie – Slow Burn | last aired Dec 4 | 10x
 Laibach – The Whistleblowers | last aired Dec 4 | 22x
@@ -21,7 +20,6 @@ Aerosmith – Dream On | last aired Dec 5 | 12x
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 5 | 5x
 Royal Blood – Boilermaker | last aired Dec 5 | 11x
 Simple Plan – Untitled (How Could This Happen to Me?) | last aired Dec 5 | 2x
-Crowded House – Don't Dream It's Over | last aired Dec 6 | 18x
 Fleetwood Mac – That's All for Everyone | last aired Dec 6 | 26x
 Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | 4x
 Richard O Brien – The Time Warp | last aired Dec 6 | 7x
@@ -100,5 +98,7 @@ David Bowie – Space Oddity | last aired Dec 9 | 121x
 Rush – Tom Sawyer | last aired Dec 9 | 29x
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 9 | 11x
 King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 | 24x
+King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
+Electric Light Orchestra – Mr. Blue Sky | last aired Dec 10 | 59x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
