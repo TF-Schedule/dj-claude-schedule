@@ -1,7 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 7:00pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 7:15pm PT.
 
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 16 | Rock
-Ideal – Blaue Augen | last aired Dec 16 | Rock
 Sigur Rós – Hoppípolla | last aired Dec 16 | Alternative / Indie
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
 Roxette – The Look | last aired Dec 16 | Rock
@@ -33,7 +31,6 @@ Elliott Smith – Independence Day | last aired Dec 16 | Folk / Singer-Songwrite
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 16 | Jazz
 Tycho – Dive | last aired Dec 16 | Electronic
 Diana Krall – A Case Of You (Live) | last aired Dec 16 | Jazz
-Leonard Cohen – Suzanne | last aired Dec 16 | Folk / Singer-Songwriter
 Nils Frahm – Ambre | last aired Dec 16 | Classical / Neo-Classical
 Nils Frahm – Familiar | last aired Dec 16 | Classical / Neo-Classical
 Petra Haden – Moon River | last aired Dec 16 | Pop
@@ -100,5 +97,8 @@ Earth, Wind & Fire – Shining Star | last aired Dec 16 | Soul / R&B
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 16 | Christmas / Holiday
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 16 | Christmas / Holiday
 Bobby Helms – Jingle Bell Rock | last aired Dec 16 | Christmas / Holiday
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 16 | Jazz
+Norah Jones – The Christmas Waltz | last aired Dec 16 | Christmas / Holiday
+Kate Bush – Coffee Homeground | last aired Dec 16 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
