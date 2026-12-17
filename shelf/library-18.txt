@@ -1,9 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 6:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:00am PT.
 
-Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 15 | Folk / Singer-Songwriter
-Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
-Chet Baker – My Funny Valentine | last aired Dec 15 | Jazz
-Christopher Cross – Sailing | last aired Dec 15 | Rock
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 15 | Rock
 Steely Dan – Peg | last aired Dec 15 | Jazz
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
@@ -100,5 +96,9 @@ Tori Amos – Winter | last aired Dec 16 | Folk / Singer-Songwriter
 Wham! – Last Christmas (Single Version) | last aired Dec 16 | Christmas / Holiday
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 16 | Trip-Hop
 Diana Krall – Christmas Time Is Here | last aired Dec 16 | Christmas / Holiday
+Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 16 | Classical / Neo-Classical
+Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 16 | Classical / Neo-Classical
+Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 16 | Latin / Brasil
+Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 16 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

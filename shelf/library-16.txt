@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 6:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 7:00am PT.
 
-Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 13 | Soundtrack / Score
-Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
-Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | Jazz
 Beatrice Rana – Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired Dec 13 | Classical / Neo-Classical
 Boards of Canada – Roygbiv | last aired Dec 13 | Electronic
 Sneaker Pimps – How Do | last aired Dec 13 | Trip-Hop
@@ -11,7 +8,6 @@ Moloko – Over & Over | last aired Dec 13 | Trip-Hop
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 13 | Latin / Brasil
 Gotan Project – Queremos paz | last aired Dec 13 | Latin / Brasil
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | Jazz
-Nat King Cole – L-O-V-E | last aired Dec 13 | Pop
 Thievery Corporation – Omid | last aired Dec 13 | Trip-Hop
 Tinariwen – Sastanàqqàm | last aired Dec 13 | Blues
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 13 | Latin / Brasil
@@ -100,5 +96,9 @@ Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pa
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 14 | Electronic
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 15 | Soul / R&B
 Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
+Howlin' Wolf – Smokestack Lightnin' | last aired Dec 15 | Blues
+Chuck Berry – Johnny B. Goode | last aired Dec 15 | Rock
+Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
+The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 6:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 7:00am PT.
 
-Howlin' Wolf – Smokestack Lightnin' | last aired Dec 15 | Blues
-Chuck Berry – Johnny B. Goode | last aired Dec 15 | Rock
-Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
-The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 15 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 15 | Pop
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 15 | Rock
 Jeff Buckley – Lilac Wine | last aired Dec 15 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ The Police – Message In A Bottle (Remastered 2003) | last aired Dec 15 | Regga
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 15 | Country / Americana
 Grateful Dead – Eyes of the World | last aired Dec 15 | Rock
 Bob Dylan – Girl from the North Country | last aired Dec 15 | Country / Americana
+Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 15 | Folk / Singer-Songwriter
+Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
+Chet Baker – My Funny Valentine | last aired Dec 15 | Jazz
+Christopher Cross – Sailing | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
