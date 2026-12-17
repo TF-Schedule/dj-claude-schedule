@@ -1,6 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 6:15pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 6:30pm PT.
 
-Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
 Nat King Cole – Nature Boy | last aired Dec 15 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
@@ -25,7 +24,6 @@ Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
 Marvin Gaye – What's Going On | last aired Dec 15 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 15 | Soul / R&B
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 15 | Soul / R&B
-Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 15 | Jazz
 Ben Harper – Yard Sale | last aired Dec 15 | Blues
 Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
 Marvin Gaye – Let's Get It On | last aired Dec 15 | Soul / R&B
@@ -100,5 +98,7 @@ Grouper – Alien Observer | last aired Dec 15 | Folk / Singer-Songwriter
 Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
 Goldmund – Threnody | last aired Dec 15 | Classical / Neo-Classical
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
+Nick Drake – Northern Sky | last aired Dec 16 | Folk / Singer-Songwriter
+Radiohead – Weird Fishes / Arpeggi | last aired Dec 16 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
