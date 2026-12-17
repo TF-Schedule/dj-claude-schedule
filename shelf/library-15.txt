@@ -1,4 +1,4 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1401-1500). Updated Dec 17, 3:04pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1401-1500). Updated Dec 17, 3:15pm PT.
 
 The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 12 | Blues
@@ -43,13 +43,11 @@ Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
 Anita Baker – Sweet Love | last aired Dec 12 | Jazz
-Julie London – Cry Me A River | last aired Dec 12 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | Jazz
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 13 | Country / Americana
 Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Mercury Rev – Little Rhymes | last aired Dec 13 | Pop
 Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
-Leonard Cohen – Dance Me to the End of Love | last aired Dec 13 | Folk / Singer-Songwriter
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-Songwriter
 Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 João Gilberto – Garota de Ipanema (Live) | last aired Dec 14 | Latin / Brasil
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
 The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
+Stevie Wonder – I Wish | last aired Dec 14 | Soul / R&B
+Stevie Wonder – Living For The City (Album Version) | last aired Dec 14 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
