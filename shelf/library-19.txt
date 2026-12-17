@@ -1,8 +1,5 @@
-Your whole library in one list – 2000 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 1:30am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 1:45am PT.
 
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 16 | Country / Americana
-Stevie Wonder – Happy Birthday | last aired Dec 16 | Soul / R&B
-Prince – Adore (2020 Remaster) | last aired Dec 16 | Soul / R&B
 Dire Straits – Your Latest Trick | last aired Dec 16 | Rock
 Mazzy Star – Halah | last aired Dec 16 | Alternative / Indie
 Sleeping At Last – Saturn | last aired Dec 16 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ The Dave Brubeck Quartet – Take Five | last aired Dec 16 | Jazz
 John Coltrane – Lush Life | last aired Dec 16 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 16 | Jazz
 Nina Simone – Wild Is The Wind | last aired Dec 16 | Jazz
+Miles Davis – So What | last aired Dec 16 | Jazz
+Nancy Wilson – Guess Who I Saw Today | last aired Dec 16 | Jazz
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 16 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

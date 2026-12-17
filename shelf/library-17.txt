@@ -1,8 +1,5 @@
-Your whole library in one list – 2000 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 1:30am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 1:45am PT.
 
-Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 14 | Jazz
-Groove Armada – At the River | last aired Dec 14 | Electronic
 Moloko – The Time Is Now | last aired Dec 14 | Trip-Hop
 Morcheeba – Trigger Hippie | last aired Dec 14 | Trip-Hop
 Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
@@ -100,5 +97,8 @@ Santana – Maria Maria | last aired Dec 15 | Latin / Brasil
 Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 15 | Electronic
 Bruno Mars – I Just Might | last aired Dec 15 | Pop
+Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 15 | Rock
+Toto – Africa | last aired Dec 15 | Rock
+The Police – Walking On The Moon (Remastered 2003) | last aired Dec 15 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
