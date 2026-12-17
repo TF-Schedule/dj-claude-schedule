@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 5:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 6:00am PT.
 
-Billie Eilish – when the party's over | last aired Dec 16 | Folk / Singer-Songwriter
-Nat King Cole – Autumn Leaves | last aired Dec 16 | Pop
-Claude Debussy – Clair de Lune: I | last aired Dec 16 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 16 | Classical / Neo-Classical
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 16 | Jazz
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 16 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 17 | Folk / Singe
 Paul Simon – You Can Call Me Al | last aired Dec 17 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 17 | Folk / Singer-Songwriter
 Nina Simone – Feeling Good | last aired Dec 17 | Jazz
+Mumford & Sons – Awake My Soul | last aired Dec 17 | Folk / Singer-Songwriter
+Fleet Foxes – Helplessness Blues | last aired Dec 17 | Folk / Singer-Songwriter
+Sufjan Stevens – Casimir Pulaski Day | last aired Dec 17 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

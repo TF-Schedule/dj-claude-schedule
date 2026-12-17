@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 5:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 6:00am PT.
 
-Norah Jones – The Christmas Waltz | last aired Dec 16 | Christmas / Holiday
-Kate Bush – Coffee Homeground | last aired Dec 16 | Alternative / Indie
 Ella Fitzgerald – Sleigh Ride | last aired Dec 16 | Christmas / Holiday
 Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 16 | Alternative / Indie
 Anita Baker – Angel (LP Version) | last aired Dec 16 | Soul / R&B
@@ -80,7 +78,6 @@ Iron & Wine – Naked as We Came | last aired Dec 16 | Folk / Singer-Songwriter
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 16 | Soul / R&B
 Nick Drake – Pink Moon | last aired Dec 16 | Folk / Singer-Songwriter
 Elliott Smith – Independence Day | last aired Dec 16 | Folk / Singer-Songwriter
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 16 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 16 | Classical / Neo-Classical
 Boards of Canada – Olson | last aired Dec 16 | Electronic
 Bonobo – Cirrus | last aired Dec 16 | Trip-Hop
@@ -100,5 +97,8 @@ Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 16 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
+Billie Eilish – when the party's over | last aired Dec 16 | Folk / Singer-Songwriter
+Nat King Cole – Autumn Leaves | last aired Dec 16 | Pop
+Claude Debussy – Clair de Lune: I | last aired Dec 16 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
