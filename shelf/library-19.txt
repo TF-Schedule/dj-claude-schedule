@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 12:00pm PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 12:15pm PT.
 
-Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 16 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 16 | Soul / R&B
 Leonard Cohen – Suzanne | last aired Dec 16 | Folk / Singer-Songwriter
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
@@ -21,7 +20,6 @@ Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 16 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
 Nat King Cole – Autumn Leaves | last aired Dec 16 | Pop
-Claude Debussy – Clair de Lune: I | last aired Dec 16 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 16 | Classical / Neo-Classical
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 16 | Jazz
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 16 | Christmas / Holiday
@@ -87,7 +85,6 @@ Ryuichi Sakamoto – andata | last aired Dec 17 | Classical / Neo-Classical
 Nils Frahm – Ambre | last aired Dec 17 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 17 | Classical / Neo-Classical
 Nils Frahm – Says | last aired Dec 17 | Classical / Neo-Classical
-Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 17 | Classical / Neo-Classical
 Joni Mitchell – River | last aired Dec 17 | Christmas / Holiday
 Damien Rice – The Blower's Daughter | last aired Dec 17 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 17 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Sam Cooke – A Change Is Gonna Come | last aired Dec 17 | Soul / R&B
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 17 | Folk / Singer-Songwriter
 Nina Simone – Wild Is The Wind | last aired Dec 17 | Jazz
 Bon Iver – Holocene | last aired Dec 17 | Folk / Singer-Songwriter
+Nick Drake – Northern Sky | last aired Dec 17 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 17 | Folk / Singer-Songwriter
+Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
