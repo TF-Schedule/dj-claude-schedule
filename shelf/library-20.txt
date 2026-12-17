@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 2:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 3:00am PT.
 
-Herbie Hancock – River | last aired Dec 16 | Christmas / Holiday
-Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 16 | Soul / R&B
-Donny Hathaway – A Song for You | last aired Dec 16 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 16 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 16 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 16 | Soul / R&B
@@ -100,5 +97,8 @@ Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 17 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 17 | Alternative / Indie
 Sigur Rós – Hoppípolla | last aired Dec 17 | Alternative / Indie
 Brian Eno – Capsule | last aired Dec 17 | Electronic
+Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 17 | Classical / Neo-Classical
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
