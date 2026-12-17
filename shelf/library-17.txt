@@ -1,6 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 8:00pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 8:15pm PT.
 
-Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 14 | Latin / Brasil
 Djivan Gasparyan – Together Forever | last aired Dec 14 | World / Global
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 14 | Jazz
 Nightmares On Wax – Les Nuits | last aired Dec 14 | Trip-Hop
@@ -100,5 +99,6 @@ Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
 Nat King Cole – Nature Boy | last aired Dec 15 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
