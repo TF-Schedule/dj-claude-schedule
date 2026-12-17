@@ -1,4 +1,4 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 9:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 10:00am PT.
 
 Sabrina Carpenter – Taste | last aired Dec 8 | Pop
 John Carpenter – Halloween Theme | last aired Dec 8 | Soundtrack / Score
@@ -84,7 +84,6 @@ Keola Beamer – E Ku'u Morning Dew | last aired Dec 11 | World / Global
 Moby – One of These Mornings | last aired Dec 11 | Electronic
 Mavis Staples – We're Gonna Make It | last aired Dec 11 | Soul / R&B
 Glass Animals – Heat Waves (Stripped Back) | last aired Dec 11 | Alternative / Indie
-Beck – Loser | last aired Dec 11 | Hip-Hop / Rap
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 11 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 11 | Soul / R&B
 Jeff Beck – Where Were You (Live) | last aired Dec 11 | Electronic
@@ -100,5 +99,6 @@ Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 11 | Lati
 Donna Summer – I Feel Love | last aired Dec 11 | Disco / Dance
 Justice – D.A.N.C.E. | last aired Dec 11 | Electronic
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 11 | Disco / Dance
+Hans Zimmer – S.T.A.Y. | last aired Dec 11 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
