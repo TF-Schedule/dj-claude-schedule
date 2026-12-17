@@ -1,4 +1,4 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1501-1600). Updated Dec 16, 6:00pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1501-1600). Updated Dec 16, 6:15pm PT.
 
 Pink Floyd – Money | last aired Dec 12 | Rock
 Pink Floyd – Coming Back to Life | last aired Dec 12 | Rock
@@ -23,7 +23,6 @@ Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-Songwriter
 Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
 Miles Davis – Flamenco Sketches | last aired Dec 13 | Jazz
-Elis Regina – Águas De Marco | last aired Dec 13 | Latin / Brasil
 Milton Nascimento – Bridges (Travessia) | last aired Dec 13 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 13 | Soundtrack / Score
@@ -91,7 +90,6 @@ The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
 Stevie Wonder – I Wish | last aired Dec 14 | Soul / R&B
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 14 | Soul / R&B
 Stevie Wonder – As | last aired Dec 14 | Soul / R&B
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 14 | Jazz
 Etta James – At Last | last aired Dec 14 | Blues
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 14 | Christmas / Holiday
 Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
@@ -100,5 +98,7 @@ Mariah Carey – All I Want for Christmas Is You | last aired Dec 14 | Christmas
 Bing Crosby – White Christmas | last aired Dec 14 | Christmas / Holiday
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 14 | Christmas / Holiday
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 14 | Christmas / Holiday
+Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
+Rufus – Ain't Nobody (Album Version) | last aired Dec 14 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
