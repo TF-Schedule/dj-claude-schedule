@@ -1,9 +1,6 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 1:45pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 2:00pm PT.
 
-Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
-Hozier – From Eden | last aired Dec 17 | Soul / R&B
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 17 | Jazz
-Earth, Wind & Fire – September | last aired Dec 17 | Disco / Dance
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 17 | Soul / R&B
 Hozier – Take Me To Church | last aired Dec 17 | Blues
 Nat King Cole – L-O-V-E | last aired Dec 17 | Pop
@@ -100,5 +97,8 @@ The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 17 | World / Globa
 The Supremes – Automatically Sunshine | last aired Dec 17 | Soul / R&B
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 17 | Reggae / Dub
 Steely Dan – Peg | last aired Dec 17 | Jazz
+Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 17 | Soul / R&B
+The Doobie Brothers – What a Fool Believes | last aired Dec 17 | Rock
+Earth, Wind & Fire – September | last aired Dec 17 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
