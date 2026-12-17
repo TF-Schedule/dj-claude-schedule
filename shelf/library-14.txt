@@ -1,4 +1,4 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 3:30pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 3:45pm PT.
 
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
@@ -58,7 +58,6 @@ Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
-The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
 Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 11 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Glass Animals – Life Itself | last aired Dec 12 | Pop
 The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
 New Order – True Faith | last aired Dec 12 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
+Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 12 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
