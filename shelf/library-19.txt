@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 2:30am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 2:45am PT.
 
-Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
-Kings Of Convenience – Rocky Trail | last aired Dec 16 | Folk / Singer-Songwriter
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 16 | Christmas / Holiday
 Lamb – Bonfire | last aired Dec 16 | Trip-Hop
 Henry Mancini – Moon River (Remastered) | last aired Dec 16 | Soundtrack / Score
@@ -100,5 +98,7 @@ Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 16 | Lati
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 16 | Jazz
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
 Paul Simon – You Can Call Me Al | last aired Dec 16 | Country / Americana
+Michael Jackson – Rock with You (Single Version) | last aired Dec 16 | Disco / Dance
+Nina Simone – Feeling Good | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
