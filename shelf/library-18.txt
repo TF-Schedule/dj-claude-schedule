@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:30am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:45am PT.
 
-Fleetwood Mac – Albatross | last aired Dec 15 | Blues
-Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
 Gerry Rafferty – Baker Street | last aired Dec 15 | Rock
 Billy Joel – Vienna (Album Version) | last aired Dec 15 | Pop
 Clannad – Theme From Harry's Game | last aired Dec 15 | Pop
@@ -22,7 +20,6 @@ Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
 Roxette – The Look | last aired Dec 16 | Rock
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 16 | Alternative / Indie
-Kygo – Heaven On Your Mind | last aired Dec 16 | Latin / Brasil
 Björk – Hyperballad | last aired Dec 16 | Electronic
 Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
@@ -100,5 +97,8 @@ Antonio Carlos Jobim – Wave | last aired Dec 16 | Latin / Brasil
 Al Green – Simply Beautiful | last aired Dec 16 | Soul / R&B
 Ben E. King – Stand By Me | last aired Dec 16 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 16 | Soul / R&B
+Gilberto Gil – Aquele Abraço | last aired Dec 16 | Latin / Brasil
+The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 16 | Alternative / Indie
+Leon Bridges – Coming Home | last aired Dec 16 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
