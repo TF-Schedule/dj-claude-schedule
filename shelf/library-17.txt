@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 11:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 12:00pm PT.
 
-The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 15 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 15 | Country / Americana
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Björk – Hyperballad | last aired Dec 16 | Electronic
 Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
 Loscil – Estuarine | last aired Dec 16 | Electronic
+Tom Waits – House Where Nobody Lives | last aired Dec 16 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
