@@ -1,9 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 12:45am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 1:00am PT.
 
-Radiohead – Paranoid Android | last aired Dec 14 | Alternative / Indie
-Lamb – Gorecki | last aired Dec 14 | Trip-Hop
-Röyksopp – Eple | last aired Dec 14 | Trip-Hop
-The War On Drugs – Under The Pressure | last aired Dec 14 | Country / Americana
 The Cure – Pictures of You | last aired Dec 14 | Folk / Singer-Songwriter
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 14 | Rock
 Fiona Apple – Slow Like Honey | last aired Dec 14 | Jazz
@@ -100,5 +96,9 @@ Santana – Black Magic Woman | last aired Dec 15 | Latin / Brasil
 The Doors – Riders on the Storm | last aired Dec 15 | Rock
 Santana – Samba Pa Ti | last aired Dec 15 | Latin / Brasil
 Santana – Oye Como Va | last aired Dec 15 | Latin / Brasil
+Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 15 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 15 | Rock
+Neil Diamond – Sweet Caroline | last aired Dec 15 | Rock
+Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

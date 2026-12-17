@@ -1,9 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 12:45am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 1:00am PT.
 
-The Good, The Bad & The Queen – History Song | last aired Dec 8 | Alternative / Indie
-Iggy Pop – Mass Production | last aired Dec 8 | Rock
-BABYMETAL – Megitsune | last aired Dec 8 | Rock
-Jerry Cantrell – Rooster (2022 Remaster) | last aired Dec 8 | Alternative / Indie
 Big Data – Put Me to Work | last aired Dec 8 | Alternative / Indie
 Gonzales – Gogol | last aired Dec 8 | Classical / Neo-Classical
 Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 8 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
 Dolly Parton – Coat of Many Colors | last aired Dec 10 | Country / Americana
 Erykah Badu – Window Seat | last aired Dec 10 | Soul / R&B
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | Rock
+Steve Miller Band – The Joker | last aired Dec 10 | Blues
+Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
+Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
+Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

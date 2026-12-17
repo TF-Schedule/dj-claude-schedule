@@ -1,9 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 12:45am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 1:00am PT.
 
-Khruangbin – White Gloves | last aired Dec 16 | Soul / R&B
-Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | Jazz
-Stevie Wonder – Summer Soft | last aired Dec 16 | Soul / R&B
-Khruangbin – August 10 | last aired Dec 16 | Soul / R&B
 Khruangbin – May Ninth | last aired Dec 16 | Soul / R&B
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 16 | Soul / R&B
 Tom Petty – Runnin' Down A Dream | last aired Dec 16 | Country / Americana
@@ -100,5 +96,9 @@ John Denver – Take Me Home, Country Roads | last aired Dec 16 | Country / Amer
 The Carpenters – (They Long To Be) Close To You | last aired Dec 16 | Pop
 Simon & Garfunkel – The Boxer | last aired Dec 16 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 16 | Folk / Singer-Songwriter
+Mumford & Sons – Awake My Soul | last aired Dec 16 | Folk / Singer-Songwriter
+Johnny Cash – Hurt (Album Version) | last aired Dec 16 | Blues
+Fleet Foxes – Mykonos | last aired Dec 16 | Classical / Neo-Classical
+Damien Rice – The Blower's Daughter | last aired Dec 16 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

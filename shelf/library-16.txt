@@ -1,9 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 12:45am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 1:00am PT.
 
-Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
-Leonard Cohen – Dance Me to the End of Love | last aired Dec 13 | Folk / Singer-Songwriter
-Hozier – Wasteland, Baby! | last aired Dec 13 | Soul / R&B
-Lana Del Rey – Young And Beautiful | last aired Dec 13 | Pop
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-Songwriter
 Hozier – Cherry Wine (Live) | last aired Dec 13 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ D'Angelo – Untitled (How Does It Feel) | last aired Dec 14 | Soul / R&B
 The National – About Today (2021 Remaster) | last aired Dec 14 | Alternative / Indie
 Coldplay – Talk | last aired Dec 14 | Alternative / Indie
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 14 | Alternative / Indie
+Radiohead – Paranoid Android | last aired Dec 14 | Alternative / Indie
+Lamb – Gorecki | last aired Dec 14 | Trip-Hop
+Röyksopp – Eple | last aired Dec 14 | Trip-Hop
+The War On Drugs – Under The Pressure | last aired Dec 14 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

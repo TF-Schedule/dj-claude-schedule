@@ -1,8 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 901-1000). Updated Dec 17, 12:45am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 901-1000). Updated Dec 17, 1:00am PT.
 
-The Weeknd – Blinding Lights | last aired Dec 5 | Soul / R&B
-Depeche Mode – Precious | last aired Dec 5 | Electronic
-M83 – Midnight City | last aired Dec 5 | Alternative / Indie
 Peter Broderick – A Little Lost | last aired Dec 5 | Reggae / Dub
 Cults – Gilded Lily | last aired Dec 5 | Alternative / Indie
 DIIV – Doused | last aired Dec 5 | Alternative / Indie
@@ -100,5 +97,8 @@ Sarah McLachlan – Building a Mystery | last aired Dec 6 | Folk / Singer-Songwr
 Billie Eilish – Lo Vas A Olvidar | last aired Dec 6 | Alternative / Indie
 Sting – Desert Rose (Album Version) | last aired Dec 6 | World / Global
 Zero 7 – In The Waiting Line | last aired Dec 6 | Trip-Hop
+Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 6 | Classical / Neo-Classical
+David Bowie – Slip Away | last aired Dec 6 | Alternative / Indie
+The Moody Blues – A Simple Game | last aired Dec 6 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

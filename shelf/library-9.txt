@@ -1,8 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 801-900). Updated Dec 17, 12:45am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 801-900). Updated Dec 17, 1:00am PT.
 
-Giant Squid – Versus the Siren (2023 Remaster) | last aired Dec 5 | Metal
-Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Dec 5 | Jazz
-Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired Dec 5 | Alternative / Indie
 The Psychedelic Furs – The Ghost In You | last aired Dec 5 | Alternative / Indie
 Bauhaus – Ziggy Stardust | last aired Dec 5 | Alternative / Indie
 Marty Friedman – Senbonzakura | last aired Dec 5 | Rock
@@ -100,5 +97,8 @@ Stevie Ray Vaughan & Double Trouble – Pride and Joy | last aired Dec 5 | Blues
 Paul Rodgers – Muddy Water Blues | last aired Dec 5 | Blues
 SZA – Kill Bill | last aired Dec 5 | Soul / R&B
 Kavinsky – Nightcall | last aired Dec 5 | Electronic
+The Weeknd – Blinding Lights | last aired Dec 5 | Soul / R&B
+Depeche Mode – Precious | last aired Dec 5 | Electronic
+M83 – Midnight City | last aired Dec 5 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

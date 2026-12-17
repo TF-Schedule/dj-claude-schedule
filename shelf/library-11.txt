@@ -1,8 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1001-1100). Updated Dec 17, 12:45am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1001-1100). Updated Dec 17, 1:00am PT.
 
-Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 6 | Classical / Neo-Classical
-David Bowie – Slip Away | last aired Dec 6 | Alternative / Indie
-The Moody Blues – A Simple Game | last aired Dec 6 | Rock
 Angélique Kidjo – Agolo | last aired Dec 6 | World / Global
 Pulp – Common People (Full Length Version; Album Version) | last aired Dec 6 | Alternative / Indie
 Edith Piaf – La Vie en rose | last aired Dec 6 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 7 | R
 William Fitzsimmons – Passion Play (Live in Paris) | last aired Dec 7 | Folk / Singer-Songwriter
 A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 7 | Electronic
 Ulrich Schnauss – I Take Comfort in Your Ignorance (2019 Version) | last aired Dec 7 | Electronic
+Depeche Mode – Policy of Truth | last aired Dec 7 | Pop
+Los Enanitos Verdes – Lamento Boliviano | last aired Dec 7 | Rock
+Whitesnake – Still Of The Night (2018 Remaster) | last aired Dec 7 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
