@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 12:30pm PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 12:45pm PT.
 
-Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 14 | Jazz
 Manal – MORAK | last aired Dec 14 | Hip-Hop / Rap
 Hailu Mergia – Tezeta | last aired Dec 14 | Jazz
@@ -100,5 +99,6 @@ Bruce Springsteen – Born in the U.S.A. | last aired Dec 15 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 15 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 15 | Country / Americana
+Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
