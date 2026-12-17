@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 8:30am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 8:45am PT.
 
-Chic – Good Times (2018 Remaster) | last aired Dec 16 | Disco / Dance
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 16 | Disco / Dance
-The Isley Brothers – Between the Sheets | last aired Dec 16 | Soul / R&B
 Daft Punk – Something About Us | last aired Dec 16 | Electronic
 Daft Punk – One More Time | last aired Dec 16 | Electronic
 Daft Punk – Around the World | last aired Dec 16 | Electronic
@@ -41,7 +38,6 @@ Elliott Smith – Angeles | last aired Dec 16 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 16 | Folk / Singer-Songwriter
 Big Thief – Mary | last aired Dec 16 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 16 | Folk / Singer-Songwriter
-Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 16 | Soul / R&B
 Nick Drake – Pink Moon | last aired Dec 16 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 16 | Classical / Neo-Classical
 Boards of Canada – Olson | last aired Dec 16 | Electronic
@@ -100,5 +96,9 @@ Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired D
 Joe Hisaishi – Symphonic Suite “Princess Mononoke”2021 : V. Mononoke Hime (Live) | last aired Dec 17 | Soundtrack / Score
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 17 | Soundtrack / Score
 Geowulf – Saltwater | last aired Dec 17 | Alternative / Indie
+Crowded House – Don't Dream It's Over | last aired Dec 17 | Rock
+Split Enz – I Got You | last aired Dec 17 | Alternative / Indie
+Little River Band – Cool Change | last aired Dec 17 | Rock
+Olivia Foa'i – Aulelei | last aired Dec 17 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
