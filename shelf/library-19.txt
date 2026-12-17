@@ -1,10 +1,8 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 8:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 9:00am PT.
 
-Daft Punk – Something About Us | last aired Dec 16 | Electronic
 Daft Punk – One More Time | last aired Dec 16 | Electronic
 Daft Punk – Around the World | last aired Dec 16 | Electronic
 Neil Young – Heart of Gold | last aired Dec 16 | Country / Americana
-Brandi Carlile – The Joke | last aired Dec 16 | Country / Americana
 The Band – The Weight (Remastered 2000) | last aired Dec 16 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 16 | Country / Americana
 Don McLean – Vincent | last aired Dec 16 | Folk / Singer-Songwriter
@@ -84,7 +82,6 @@ Nils Frahm – Familiar | last aired Dec 16 | Classical / Neo-Classical
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 16 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 16 | Electronic
 Grouper – Alien Observer | last aired Dec 16 | Folk / Singer-Songwriter
-Mazzy Star – Fade Into You | last aired Dec 17 | Pop
 Beach House – Space Song | last aired Dec 17 | Alternative / Indie
 Cigarettes After Sex – Apocalypse | last aired Dec 17 | Electronic
 Bill Callahan – Riding For The Feeling | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Crowded House – Don't Dream It's Over | last aired Dec 17 | Rock
 Split Enz – I Got You | last aired Dec 17 | Alternative / Indie
 Little River Band – Cool Change | last aired Dec 17 | Rock
 Olivia Foa'i – Aulelei | last aired Dec 17 | World / Global
+Apo Hiking Society – When I Met You | last aired Dec 17 | Pop
+Ledward Kaapana – Salomila (Live) | last aired Dec 17 | World / Global
+Iration – Fly with Me | last aired Dec 17 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
