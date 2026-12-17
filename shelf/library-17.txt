@@ -1,7 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 10:45pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 11:00pm PT.
 
-Massive Attack – Protection | last aired Dec 14 | Trip-Hop
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 14 | Country / Americana
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 14 | Rock
 Luther Vandross – A House Is Not A Home | last aired Dec 14 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 14 | Jazz
@@ -31,7 +29,6 @@ Portishead – It Could Be Sweet | last aired Dec 14 | Trip-Hop
 Bonobo – Terrapin | last aired Dec 14 | Trip-Hop
 Thievery Corporation – Le Coeur | last aired Dec 14 | Latin / Brasil
 Moloko – Being Is Bewildering | last aired Dec 14 | Trip-Hop
-Astor Piazzolla – Milonga Del Angel | last aired Dec 14 | Latin / Brasil
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 14 | Latin / Brasil
 Tarkan – Şımarık | last aired Dec 14 | World / Global
 Astor Piazzolla – Adiós Nonino | last aired Dec 14 | Latin / Brasil
@@ -100,5 +97,8 @@ Khruangbin – People Everywhere ii | last aired Dec 15 | Soul / R&B
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 15 | Classical / Neo-Classical
 John Coltrane – My Favorite Things | last aired Dec 15 | Jazz
 Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
+Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
+Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 15 | Soul / R&B
+Ben Harper – Yard Sale | last aired Dec 15 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
