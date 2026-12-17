@@ -1,4 +1,4 @@
-Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 17, 3:15pm PT.
+Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 17, 3:30pm PT.
 
 Peter Gabriel – Sledgehammer | last aired Dec 4 | 22x
 David Bowie – Slow Burn | last aired Dec 4 | 10x
@@ -14,7 +14,6 @@ Kenny Loggins – This Is It | last aired Dec 5 | 43x
 Rammstein – Deutschland | last aired Dec 5 | 22x
 Juli – Perfekte Welle | last aired Dec 5 | 18x
 Nine Inch Nails – The Hand That Feeds | last aired Dec 5 | 14x
-Roy Orbison – Oh, Pretty Woman | last aired Dec 5 | 32x
 Aerosmith – Dream On | last aired Dec 5 | 12x
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 5 | 5x
 Royal Blood – Boilermaker | last aired Dec 5 | 11x
@@ -100,5 +99,6 @@ King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 10 | 59x
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 10 | 31x
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | 105x
+Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
