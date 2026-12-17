@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 801-900). Updated Dec 17, 8:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 801-900). Updated Dec 17, 8:15am PT.
 
-Vengaboys – We Like To Party! (The Vengabus) | last aired Dec 5 | Disco / Dance
 Tabu – Dobra Vila | last aired Dec 5 | Pop
 Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | Rock
 The Weeknd – Starboy | last aired Dec 5 | Soul / R&B
@@ -65,7 +64,6 @@ Daniel Pemberton – Amaze Amaze Amaze (Life on Erid) (from "Project Hail Mary")
 Pete Seeger – Which Side are You On? | last aired Dec 5 | Folk / Singer-Songwriter
 Bring Me The Horizon – Blessed with a Curse | last aired Dec 5 | Metal
 Avril Lavigne – Sk8er Boi | last aired Dec 5 | Alternative / Indie
-Tate McRae – TIT FOR TAT | last aired Dec 5 | Disco / Dance
 Queen – Flash (Remastered 2011) | last aired Dec 5 | Soundtrack / Score
 Powerwolf – Demons Are a Girl's Best Friend | last aired Dec 5 | Metal
 Jimmy Eat World – The Middle | last aired Dec 5 | Alternative / Indie
@@ -100,5 +98,7 @@ Seatbelts – Space Lion | last aired Dec 6 | Soundtrack / Score
 Nusantara Beat – Sifat Manusia | last aired Dec 6 | Pop
 Voyager – Promise | last aired Dec 6 | Metal
 Fleetwood Mac – That's All for Everyone | last aired Dec 6 | Rock
+Hozier – Angel Of Small Death & The Codeine Scene | last aired Dec 6 | Blues
+Aphex Twin – Flim | last aired Dec 6 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

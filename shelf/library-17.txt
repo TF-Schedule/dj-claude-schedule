@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 8:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 8:15am PT.
 
-Marvin Gaye – Save The Children | last aired Dec 15 | Soul / R&B
-Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 15 | Electronic
 Eva Cassidy – At Last (Acoustic) | last aired Dec 15 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 15 | Pop
@@ -100,5 +98,7 @@ George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
 Fleetwood Mac – Albatross | last aired Dec 15 | Blues
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
 Gerry Rafferty – Baker Street | last aired Dec 15 | Rock
+Billy Joel – Vienna (Album Version) | last aired Dec 15 | Pop
+Clannad – Theme From Harry's Game | last aired Dec 15 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 8:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 8:15am PT.
 
-Erykah Badu – On & On | last aired Dec 16 | Jazz
-Lauryn Hill – Ex-Factor | last aired Dec 16 | Soul / R&B
 Frank Ocean – Pink + White | last aired Dec 16 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 16 | Jazz
 Amy Winehouse – Rehab | last aired Dec 16 | Soul / R&B
@@ -15,11 +13,9 @@ Daft Punk – Around the World | last aired Dec 16 | Electronic
 Neil Young – Heart of Gold | last aired Dec 16 | Country / Americana
 Brandi Carlile – The Joke | last aired Dec 16 | Country / Americana
 The Band – The Weight (Remastered 2000) | last aired Dec 16 | Country / Americana
-Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 16 | Rock
 Neil Young – Harvest Moon (Album Version) | last aired Dec 16 | Country / Americana
 Don McLean – Vincent | last aired Dec 16 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 16 | Country / Americana
-The Carpenters – (They Long To Be) Close To You | last aired Dec 16 | Pop
 Johnny Cash – Hurt (Album Version) | last aired Dec 16 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 16 | Pop
 Miles Davis – Blue in Green | last aired Dec 16 | Jazz
@@ -100,5 +96,9 @@ Mazzy Star – Fade Into You | last aired Dec 17 | Pop
 Beach House – Space Song | last aired Dec 17 | Alternative / Indie
 Cigarettes After Sex – Apocalypse | last aired Dec 17 | Electronic
 Bill Callahan – Riding For The Feeling | last aired Dec 17 | Folk / Singer-Songwriter
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 17 | Folk / Singer-Songwriter
+Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 17 | Soundtrack / Score
+Joe Hisaishi – Departures (from 'Departures') | last aired Dec 17 | Soundtrack / Score
+Joe Hisaishi – Asian Dream Song | last aired Dec 17 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
