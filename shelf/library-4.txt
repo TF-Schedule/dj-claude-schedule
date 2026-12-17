@@ -1,4 +1,4 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 301-400). Updated Dec 17, 9:15am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 301-400). Updated Dec 17, 9:30am PT.
 
 Dot Allison – Bleached By The Sun | last aired Nov 29 | Alternative / Indie
 Alabama 3 – Thank you | last aired Nov 29 | Alternative / Indie
@@ -28,7 +28,6 @@ Elvis Presley – Can't Help Falling in Love | last aired Nov 30 | Folk / Singer
 Sigur Rós – Untitled #3 (Samskeyti) | last aired Nov 30 | Electronic
 Oasis – Live Forever | last aired Nov 30 | Alternative / Indie
 Moby – Natural Blues | last aired Nov 30 | Electronic
-Johnny Mathis – Wonderful! Wonderful! | last aired Nov 30 | Pop
 John Lee Hooker – I Cover the Waterfront | last aired Nov 30 | Blues
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Nov 30 | Latin / Brasil
 Caterina Barbieri – Fantas | last aired Nov 30 | Electronic
@@ -100,5 +99,6 @@ Side-A – Only You (There Will Never Be Another) | last aired Dec 1 | Folk / Si
 Brainstory – Mnemophobia | last aired Dec 1 | Soul / R&B
 The Beatles – Girl (Remastered) | last aired Dec 1 | World / Global
 BETWEEN FRIENDS – affection | last aired Dec 1 | Rock
+Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 1 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-5.txt
