@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 4:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 4:15am PT.
 
-Vangelis – La petite fille de la mer | last aired Dec 16 | Soundtrack / Score
-Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 16 | Electronic
 Boards of Canada – Dayvan Cowboy | last aired Dec 16 | Electronic
 Maccabeats – Candlelight | last aired Dec 16 | Pop
 Earth, Wind & Fire – Shining Star | last aired Dec 16 | Soul / R&B
@@ -29,7 +27,6 @@ João Gilberto – Chega de Saudade | last aired Dec 16 | Latin / Brasil
 Antonio Carlos Jobim – Wave | last aired Dec 16 | Latin / Brasil
 Bill Withers – Lovely Day | last aired Dec 16 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 16 | Soul / R&B
-Joni Mitchell – A Case of You | last aired Dec 16 | Folk / Singer-Songwriter
 Sam Cooke – A Change Is Gonna Come | last aired Dec 16 | Soul / R&B
 Ben E. King – Stand By Me | last aired Dec 16 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 16 | Soul / R&B
@@ -100,5 +97,8 @@ Big Thief – Mary | last aired Dec 16 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 16 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 16 | Folk / Singer-Songwriter
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 16 | Soul / R&B
+Sufjan Stevens – Mystery of Love | last aired Dec 16 | Folk / Singer-Songwriter
+Nick Drake – Pink Moon | last aired Dec 16 | Folk / Singer-Songwriter
+Elliott Smith – Independence Day | last aired Dec 16 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
