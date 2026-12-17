@@ -1,4 +1,4 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 11:19am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 11:30am PT.
 
 Jon Hopkins – Small Memory | last aired Dec 14 | Electronic
 Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
@@ -45,7 +45,6 @@ D'Angelo – Untitled (How Does It Feel) | last aired Dec 14 | Soul / R&B
 The National – About Today (2021 Remaster) | last aired Dec 14 | Alternative / Indie
 Coldplay – Talk | last aired Dec 14 | Alternative / Indie
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 14 | Alternative / Indie
-Radiohead – Paranoid Android | last aired Dec 14 | Alternative / Indie
 Lamb – Gorecki | last aired Dec 14 | Trip-Hop
 Röyksopp – Eple | last aired Dec 14 | Trip-Hop
 The War On Drugs – Under The Pressure | last aired Dec 14 | Country / Americana
@@ -100,5 +99,6 @@ David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
 Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 15 | Rock
 David Bowie – Rebel Rebel | last aired Dec 15 | Rock
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

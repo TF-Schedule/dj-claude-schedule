@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 11:19am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 11:30am PT.
 
-Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
 Loscil – Estuarine | last aired Dec 16 | Electronic
 Tom Waits – House Where Nobody Lives | last aired Dec 16 | Blues
 Cat Power – The Greatest | last aired Dec 16 | Folk / Singer-Songwriter
@@ -61,7 +60,6 @@ Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 16 |
 Diana Krall – Christmas Time Is Here | last aired Dec 16 | Christmas / Holiday
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 16 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 16 | Classical / Neo-Classical
-Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 16 | Latin / Brasil
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 16 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 16 | Classical / Neo-Classical
 Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
@@ -100,5 +98,7 @@ Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 16 | Latin / Bra
 Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 16 | Latin / Brasil
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
