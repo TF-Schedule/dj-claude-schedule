@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 11:30am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 11:45am PT.
 
-Michael Jackson – Rock with You (Single Version) | last aired Dec 16 | Disco / Dance
-Herbie Hancock – River | last aired Dec 16 | Christmas / Holiday
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 16 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 16 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 16 | Soul / R&B
@@ -100,5 +98,7 @@ Fleet Foxes – Mykonos | last aired Dec 17 | Classical / Neo-Classical
 Joni Mitchell – A Case of You | last aired Dec 17 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 17 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 17 | Folk / Singer-Songwriter
+Bill Evans – Peace Piece (Album Version) | last aired Dec 17 | Jazz
+Fleet Foxes – White Winter Hymnal | last aired Dec 17 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
