@@ -1,7 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 11:45pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 12:00am PT.
 
-Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 14 | Jazz
-Jill Scott – Golden | last aired Dec 14 | Soul / R&B
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 14 | Soul / R&B
 The National – About Today (2021 Remaster) | last aired Dec 14 | Alternative / Indie
 Coldplay – Talk | last aired Dec 14 | Alternative / Indie
@@ -100,5 +98,7 @@ Ben Harper – Yard Sale | last aired Dec 15 | Blues
 Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
 Marvin Gaye – Let's Get It On | last aired Dec 15 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 15 | Country / Americana
+Golden Earring – Radar Love | last aired Dec 15 | Rock
+Bruce Springsteen – Born to Run | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
