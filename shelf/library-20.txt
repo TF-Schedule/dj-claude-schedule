@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 2:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 2:15am PT.
 
-Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 16 | Latin / Brasil
-Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 16 | Jazz
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
 Paul Simon – You Can Call Me Al | last aired Dec 16 | Country / Americana
 Michael Jackson – Rock with You (Single Version) | last aired Dec 16 | Disco / Dance
@@ -100,5 +97,8 @@ Kylie Minogue – Spinning Around | last aired Dec 17 | Disco / Dance
 Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Cocteau Twins – Whales Tails | last aired Dec 17 | Electronic
 Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
+Slowdive – Erik's Song (Album Version) | last aired Dec 17 | Electronic
+Explosions In The Sky – Your Hand in Mine | last aired Dec 17 | Rock
+Ryuichi Sakamoto – energy flow | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 2:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 2:15am PT.
 
-José González – Heartbeats | last aired Dec 16 | Folk / Singer-Songwriter
-Lord Huron – Life Is Strange | last aired Dec 16 | Folk / Singer-Songwriter
-Prince – Sometimes It Snows in April (LP Version) | last aired Dec 16 | Soul / R&B
 Khruangbin – A Calf Born In Winter | last aired Dec 16 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 16 | Soul / R&B
 Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
@@ -100,5 +97,8 @@ Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 16 | Latin / Bra
 Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 16 | Jazz
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | Jazz
+Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 16 | Latin / Brasil
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 2:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 2:15am PT.
 
-Joni Mitchell – At Last (LP Version) | last aired Dec 15 | Jazz
-Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 The Temptations – At Last (Album Version) | last aired Dec 15 | Soul / R&B
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 15 | Country / Americana
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
@@ -59,7 +57,6 @@ Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City |
 Hania Rani – Glass | last aired Dec 16 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 16 | Classical / Neo-Classical
 Loscil – Estuarine | last aired Dec 16 | Electronic
-Explosions In The Sky – Your Hand in Mine | last aired Dec 16 | Rock
 Tom Waits – House Where Nobody Lives | last aired Dec 16 | Blues
 Cat Power – The Greatest | last aired Dec 16 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 16 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Prince – Adore (2020 Remaster) | last aired Dec 16 | Soul / R&B
 Dire Straits – Your Latest Trick | last aired Dec 16 | Rock
 Mazzy Star – Halah | last aired Dec 16 | Alternative / Indie
 Sleeping At Last – Saturn | last aired Dec 16 | Folk / Singer-Songwriter
+José González – Heartbeats | last aired Dec 16 | Folk / Singer-Songwriter
+Lord Huron – Life Is Strange | last aired Dec 16 | Folk / Singer-Songwriter
+Prince – Sometimes It Snows in April (LP Version) | last aired Dec 16 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
