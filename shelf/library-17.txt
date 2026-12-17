@@ -1,4 +1,4 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 5:15am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 5:30am PT.
 
 Astor Piazzolla – Adiós Nonino | last aired Dec 14 | Latin / Brasil
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 14 | Electronic
@@ -25,7 +25,6 @@ Eva Cassidy – At Last (Acoustic) | last aired Dec 15 | Folk / Singer-Songwrite
 Jack Johnson – Upside Down | last aired Dec 15 | Pop
 Stevie Wonder – Superstition (Album Version) | last aired Dec 15 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 15 | Disco / Dance
-The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 15 | Folk / Singer-Songwriter
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
 Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 15 | Rock
@@ -100,5 +99,6 @@ Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 15 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 15 | Soul / R&B
+Michael Jackson – You Are Not Alone | last aired Dec 15 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
