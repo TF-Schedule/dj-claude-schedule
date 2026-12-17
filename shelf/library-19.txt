@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 10:45am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 11:00am PT.
 
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 16 | Latin / Brasil
 Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
@@ -16,7 +15,6 @@ Marvin Gaye – What's Going On | last aired Dec 16 | Soul / R&B
 Leonard Cohen – Suzanne | last aired Dec 16 | Folk / Singer-Songwriter
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
 Elliott Smith – Angeles | last aired Dec 16 | Folk / Singer-Songwriter
-Phoebe Bridgers – Moon Song | last aired Dec 16 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 16 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 16 | Classical / Neo-Classical
 Boards of Canada – Olson | last aired Dec 16 | Electronic
@@ -100,5 +98,7 @@ Hania Rani – Glass | last aired Dec 17 | Classical / Neo-Classical
 Goldmund – Threnody | last aired Dec 17 | Classical / Neo-Classical
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 17 | Classical / Neo-Classical
 Ryuichi Sakamoto – andata | last aired Dec 17 | Classical / Neo-Classical
+Nils Frahm – Ambre | last aired Dec 17 | Classical / Neo-Classical
+Hania Rani – Eden | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
