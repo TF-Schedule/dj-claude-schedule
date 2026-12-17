@@ -1,9 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 9:30pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 9:45pm PT.
 
-Portishead – Glory Box (Album Version) | last aired Dec 15 | Trip-Hop
-The Cinematic Orchestra – To Build A Home | last aired Dec 15 | Trip-Hop
-Frizzy P & Mr Cole – Christmas Time | last aired Dec 15 | Christmas / Holiday
-Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
 Hiatus Kaiyote – By Fire | last aired Dec 15 | Jazz
 Tom Misch – Disco Yes | last aired Dec 15 | Disco / Dance
 Khruangbin – People Everywhere ii | last aired Dec 15 | Soul / R&B
@@ -79,7 +75,6 @@ Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 15 | Soul / R&B
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 15 | Electronic
 Suzanne Ciani – Oceanium | last aired Dec 15 | Electronic
-Max Richter – Dream 3 (in the midst of my life) | last aired Dec 15 | Classical / Neo-Classical
 Grouper – Alien Observer | last aired Dec 15 | Folk / Singer-Songwriter
 Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
 Goldmund – Threnody | last aired Dec 15 | Classical / Neo-Classical
@@ -100,5 +95,10 @@ Björk – Hyperballad | last aired Dec 16 | Electronic
 Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
 Hania Rani – Glass | last aired Dec 16 | Classical / Neo-Classical
+Hania Rani – Eden | last aired Dec 16 | Classical / Neo-Classical
+Beach House – Space Song | last aired Dec 16 | Alternative / Indie
+Loscil – Estuarine | last aired Dec 16 | Electronic
+Explosions In The Sky – Your Hand in Mine | last aired Dec 16 | Rock
+Tom Waits – House Where Nobody Lives | last aired Dec 16 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
