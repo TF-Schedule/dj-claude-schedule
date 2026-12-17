@@ -1,9 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 1:00pm PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 1:15pm PT.
 
-Paul Simon – You Can Call Me Al | last aired Dec 17 | Country / Americana
-Simon & Garfunkel – The Boxer | last aired Dec 17 | Folk / Singer-Songwriter
-Nina Simone – Feeling Good | last aired Dec 17 | Jazz
-Mumford & Sons – Awake My Soul | last aired Dec 17 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 17 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 17 | Folk / Singer-Songwriter
 Joni Mitchell – At Last (LP Version) | last aired Dec 17 | Jazz
@@ -100,5 +96,9 @@ Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classi
 Air – La femme d'argent | last aired Dec 17 | Trip-Hop
 Tycho – Awake | last aired Dec 17 | Electronic
 Khruangbin – Friday Morning | last aired Dec 17 | Soul / R&B
+Bonobo – Terrapin | last aired Dec 17 | Trip-Hop
+Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 17 | Jazz
+Minnie Riperton – Lovin' You | last aired Dec 17 | Soul / R&B
+The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 17 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

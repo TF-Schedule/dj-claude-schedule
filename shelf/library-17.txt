@@ -1,12 +1,9 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 1:00pm PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 1:15pm PT.
 
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
-The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 15 | Folk / Singer-Songwriter
 Johnny Cash – Ring of Fire | last aired Dec 15 | Country / Americana
 Willie Nelson – On the Road Again | last aired Dec 15 | Country / Americana
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 15 | Folk / Singer-Songwriter
-Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 15 | Reggae / Dub
 Johnny Cash – Folsom Prison Blues | last aired Dec 15 | Blues
 Portishead – Glory Box (Album Version) | last aired Dec 15 | Trip-Hop
 The Cinematic Orchestra – To Build A Home | last aired Dec 15 | Trip-Hop
@@ -100,5 +97,8 @@ Cat Power – The Greatest | last aired Dec 16 | Folk / Singer-Songwriter
 Tycho – A Walk | last aired Dec 16 | Electronic
 Bonobo – Kiara | last aired Dec 16 | Trip-Hop
 Tycho – Dive | last aired Dec 16 | Electronic
+Diana Krall – A Case Of You (Live) | last aired Dec 16 | Jazz
+Petra Haden – Moon River | last aired Dec 16 | Pop
+Stevie Wonder – Golden Lady | last aired Dec 16 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
