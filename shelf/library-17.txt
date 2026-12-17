@@ -1,6 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 11:00pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1601-1700). Updated Dec 16, 11:13pm PT.
 
-Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 14 | Rock
 Luther Vandross – A House Is Not A Home | last aired Dec 14 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 14 | Jazz
 Jill Scott – Golden | last aired Dec 14 | Soul / R&B
@@ -100,5 +99,6 @@ Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 15 | Soul / R&B
 Ben Harper – Yard Sale | last aired Dec 15 | Blues
+Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

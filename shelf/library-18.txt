@@ -1,6 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 11:00pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1701-1800). Updated Dec 16, 11:13pm PT.
 
-Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
 Marvin Gaye – Let's Get It On | last aired Dec 15 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 15 | Country / Americana
 Golden Earring – Radar Love | last aired Dec 15 | Rock
@@ -62,7 +61,6 @@ Clannad – Theme From Harry's Game | last aired Dec 15 | Pop
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 15 | Jazz
 Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 15 | Soul / R&B
-Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 15 | Electronic
 Suzanne Ciani – Oceanium | last aired Dec 15 | Electronic
 Grouper – Alien Observer | last aired Dec 15 | Folk / Singer-Songwriter
 Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Diana Krall – A Case Of You (Live) | last aired Dec 16 | Jazz
 Nils Frahm – Ambre | last aired Dec 16 | Classical / Neo-Classical
 Nils Frahm – Familiar | last aired Dec 16 | Classical / Neo-Classical
 Petra Haden – Moon River | last aired Dec 16 | Pop
+Nils Frahm – Says | last aired Dec 16 | Classical / Neo-Classical
+Mazzy Star – Fade Into You | last aired Dec 16 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
