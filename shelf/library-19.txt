@@ -1,4 +1,4 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 5:30am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 5:45am PT.
 
 Norah Jones – The Christmas Waltz | last aired Dec 16 | Christmas / Holiday
 Kate Bush – Coffee Homeground | last aired Dec 16 | Alternative / Indie
@@ -48,8 +48,6 @@ Neil Young – Harvest Moon (Album Version) | last aired Dec 16 | Country / Amer
 Don McLean – Vincent | last aired Dec 16 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 16 | Country / Americana
 The Carpenters – (They Long To Be) Close To You | last aired Dec 16 | Pop
-Simon & Garfunkel – The Boxer | last aired Dec 16 | Folk / Singer-Songwriter
-Mumford & Sons – Awake My Soul | last aired Dec 16 | Folk / Singer-Songwriter
 Johnny Cash – Hurt (Album Version) | last aired Dec 16 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 16 | Pop
 Miles Davis – Blue in Green | last aired Dec 16 | Jazz
@@ -66,9 +64,7 @@ Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 16 | Latin / Brasil
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 16 | Jazz
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
-Paul Simon – You Can Call Me Al | last aired Dec 16 | Country / Americana
 Michael Jackson – Rock with You (Single Version) | last aired Dec 16 | Disco / Dance
-Nina Simone – Feeling Good | last aired Dec 16 | Jazz
 Herbie Hancock – River | last aired Dec 16 | Christmas / Holiday
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 16 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 16 | Soul / R&B
@@ -100,5 +96,9 @@ Chet Baker – Almost Blue | last aired Dec 16 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 16 | Jazz
 Norah Jones – Summertime Blue | last aired Dec 16 | Jazz
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 16 | Jazz
+Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
+Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
+Nat King Cole – Nature Boy | last aired Dec 16 | Jazz
+Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
