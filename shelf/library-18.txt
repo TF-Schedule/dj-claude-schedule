@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 9:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 9:15am PT.
 
-Jeff Buckley – Calling You (Live) | last aired Dec 16 | Alternative / Indie
-Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
 Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 16 | Pop
 Kraftwerk – Das Model | last aired Dec 16 | Electronic
@@ -70,7 +68,6 @@ Kate Bush – Coffee Homeground | last aired Dec 16 | Alternative / Indie
 Ella Fitzgerald – Sleigh Ride | last aired Dec 16 | Christmas / Holiday
 Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 16 | Alternative / Indie
 Anita Baker – Angel (LP Version) | last aired Dec 16 | Soul / R&B
-Tori Amos – Winter | last aired Dec 16 | Folk / Singer-Songwriter
 Wham! – Last Christmas (Single Version) | last aired Dec 16 | Christmas / Holiday
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 16 | Trip-Hop
 Diana Krall – Christmas Time Is Here | last aired Dec 16 | Christmas / Holiday
@@ -100,5 +97,8 @@ Chic – Good Times (2018 Remaster) | last aired Dec 16 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 16 | Disco / Dance
 The Isley Brothers – Between the Sheets | last aired Dec 16 | Soul / R&B
 Daft Punk – Something About Us | last aired Dec 16 | Electronic
+Daft Punk – One More Time | last aired Dec 16 | Electronic
+Daft Punk – Around the World | last aired Dec 16 | Electronic
+Neil Young – Heart of Gold | last aired Dec 16 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

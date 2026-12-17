@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 9:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 9:15am PT.
 
-Daft Punk – One More Time | last aired Dec 16 | Electronic
-Daft Punk – Around the World | last aired Dec 16 | Electronic
-Neil Young – Heart of Gold | last aired Dec 16 | Country / Americana
 The Band – The Weight (Remastered 2000) | last aired Dec 16 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 16 | Country / Americana
 Don McLean – Vincent | last aired Dec 16 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Olivia Foa'i – Aulelei | last aired Dec 17 | World / Global
 Apo Hiking Society – When I Met You | last aired Dec 17 | Pop
 Ledward Kaapana – Salomila (Live) | last aired Dec 17 | World / Global
 Iration – Fly with Me | last aired Dec 17 | Reggae / Dub
+Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 17 | Alternative / Indie
+Chicane – Saltwater | last aired Dec 17 | Electronic
+Kylie Minogue – Spinning Around | last aired Dec 17 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
