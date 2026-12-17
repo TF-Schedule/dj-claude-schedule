@@ -1,7 +1,5 @@
-Your whole library in one list – 1998 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:15pm PT.
+Your whole library in one list – 1998 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 4:30pm PT.
 
-Billy Joel – Vienna (Album Version) | last aired Dec 15 | Pop
-Buena Vista Social Club – Chan Chan | last aired Dec 15 | World / Global
 Clannad – Theme From Harry's Game | last aired Dec 15 | Pop
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 15 | Latin / Brasil
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 15 | Jazz
@@ -71,7 +69,6 @@ Ben Howard – Only Love | last aired Dec 16 | Folk / Singer-Songwriter
 Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
 Carole King – So Far Away | last aired Dec 16 | Folk / Singer-Songwriter
 Stevie Wonder – Golden Lady | last aired Dec 16 | Soul / R&B
-Simon & Garfunkel – The Boxer | last aired Dec 16 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 16 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 16 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 16 | Country / Americana
@@ -100,5 +97,8 @@ Prince – Adore (2020 Remaster) | last aired Dec 16 | Soul / R&B
 Dire Straits – Your Latest Trick | last aired Dec 16 | Rock
 Mazzy Star – Halah | last aired Dec 16 | Alternative / Indie
 Sleeping At Last – Saturn | last aired Dec 16 | Folk / Singer-Songwriter
+José González – Heartbeats | last aired Dec 16 | Folk / Singer-Songwriter
+Lord Huron – Life Is Strange | last aired Dec 16 | Folk / Singer-Songwriter
+Prince – Sometimes It Snows in April (LP Version) | last aired Dec 16 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
