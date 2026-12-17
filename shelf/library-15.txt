@@ -1,4 +1,4 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1401-1500). Updated Dec 16, 9:15pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1401-1500). Updated Dec 16, 9:30pm PT.
 
 The Replacements – Left of the Dial (Ed Stasium Mix) | last aired Dec 10 | Alternative / Indie
 Siouxsie & The Banshees – Spellbound | last aired Dec 10 | Alternative / Indie
@@ -12,7 +12,6 @@ Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
-Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 10 | Jazz
 The Civil Wars – Poison & Wine | last aired Dec 10 | Folk / Singer-Songwriter
 Grouper – Holding | last aired Dec 10 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 10 | Electronic
@@ -100,5 +99,6 @@ The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 Pink Floyd – Breathe (In the Air) | last aired Dec 12 | Rock
 Pink Floyd – Money | last aired Dec 12 | Rock
 Pink Floyd – Coming Back to Life | last aired Dec 12 | Rock
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
