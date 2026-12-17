@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 17, 6:30am PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 17, 6:36am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -76,7 +76,6 @@ Melody Gardot – If You Love Me | last aired Dec 8 | 10x
 Melody Gardot – La chanson des vieux amants | last aired Dec 8 | 16x
 Melody Gardot – If I Tell You I Love You | last aired Dec 8 | 13x
 Bobby McFerrin – Common Threads | last aired Dec 8 | 26x
-Bobby McFerrin – Don't Worry Be Happy | last aired Dec 8 | 11x
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | 3x
 Milt Jackson – Bag's New Groove | last aired Dec 9 | 23x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 10 | 87x
@@ -100,5 +99,6 @@ Steely Dan – Kid Charlemagne | last aired Dec 15 | 28x
 Steely Dan – Babylon Sisters | last aired Dec 15 | 64x
 Hiatus Kaiyote – By Fire | last aired Dec 15 | 136x
 John Coltrane – My Favorite Things | last aired Dec 15 | 60x
+Herbie Hancock – Chameleon | last aired Dec 15 | 38x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
