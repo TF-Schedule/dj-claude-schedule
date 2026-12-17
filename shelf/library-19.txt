@@ -1,8 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 12:30am PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 12:45am PT.
 
-Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
-Khruangbin – Time (You and I) | last aired Dec 16 | Soul / R&B
-Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 16 | Jazz
 Khruangbin – White Gloves | last aired Dec 16 | Soul / R&B
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | Jazz
 Stevie Wonder – Summer Soft | last aired Dec 16 | Soul / R&B
@@ -100,5 +97,8 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 16 | Rock
 Neil Young – Harvest Moon (Album Version) | last aired Dec 16 | Country / Americana
 Don McLean – Vincent | last aired Dec 16 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 16 | Country / Americana
+The Carpenters – (They Long To Be) Close To You | last aired Dec 16 | Pop
+Simon & Garfunkel – The Boxer | last aired Dec 16 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 16 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
