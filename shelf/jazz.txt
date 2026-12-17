@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 17, 7:15am PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 17, 7:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -53,7 +53,6 @@ Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 6 | 29x
 Baby Face Willette – At Last | last aired Dec 6 | 15x
 DJ Cam Quartet – Everybody Loves the Sunshine | last aired Dec 6 | 35x
 Blossom Dearie – It Amazes Me | last aired Dec 6 | 31x
-Betty Carter – Moonlight in Vermont | last aired Dec 6 | 34x
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | 43x
 GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
@@ -100,5 +99,6 @@ Steely Dan – Babylon Sisters | last aired Dec 15 | 64x
 Hiatus Kaiyote – By Fire | last aired Dec 15 | 136x
 John Coltrane – My Favorite Things | last aired Dec 15 | 60x
 Herbie Hancock – Chameleon | last aired Dec 15 | 38x
+Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | 103x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
