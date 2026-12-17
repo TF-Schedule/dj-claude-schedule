@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 11:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 11:15am PT.
 
-Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | Jazz
-Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 16 | Latin / Brasil
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 16 | Jazz
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
@@ -31,12 +28,10 @@ Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 16 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
-Billie Eilish – when the party's over | last aired Dec 16 | Folk / Singer-Songwriter
 Nat King Cole – Autumn Leaves | last aired Dec 16 | Pop
 Claude Debussy – Clair de Lune: I | last aired Dec 16 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 16 | Classical / Neo-Classical
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 16 | Jazz
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 16 | Folk / Singer-Songwriter
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 16 | Christmas / Holiday
 Buena Vista Social Club – Chan Chan | last aired Dec 16 | World / Global
 Ali Farka Touré – Soukora | last aired Dec 16 | Blues
@@ -100,5 +95,10 @@ Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E
 Ryuichi Sakamoto – andata | last aired Dec 17 | Classical / Neo-Classical
 Nils Frahm – Ambre | last aired Dec 17 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 17 | Classical / Neo-Classical
+Nils Frahm – Says | last aired Dec 17 | Classical / Neo-Classical
+Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 17 | Classical / Neo-Classical
+Joni Mitchell – River | last aired Dec 17 | Christmas / Holiday
+Damien Rice – The Blower's Daughter | last aired Dec 17 | Folk / Singer-Songwriter
+Fleet Foxes – Mykonos | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

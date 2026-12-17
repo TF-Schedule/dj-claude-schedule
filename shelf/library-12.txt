@@ -1,11 +1,10 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1101-1200). Updated Dec 17, 11:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1101-1200). Updated Dec 17, 11:15am PT.
 
 Arctic Monkeys – No. 1 Party Anthem | last aired Dec 7 | Alternative / Indie
 Monster Magnet – Nod Scene | last aired Dec 7 | Rock
 Shellac – The End of Radio | last aired Dec 7 | Alternative / Indie
 Fat Bard – The Tendraam | last aired Dec 7 | World / Global
 Lana Del Rey – Diet Mountain Dew | last aired Dec 7 | Pop
-Adrianne Lenker – anything | last aired Dec 7 | Folk / Singer-Songwriter
 Six13 – Chanukah (Shake It Off) | last aired Dec 7 | Pop
 Huey Lewis And The News – Hip To Be Square | last aired Dec 7 | Rock
 Fall Out Boy – Uma Thurman | last aired Dec 7 | Alternative / Indie
@@ -100,5 +99,6 @@ Kali Uchis – telepatía | last aired Dec 8 | Latin / Brasil
 Gipsy Kings – Bamboleo | last aired Dec 8 | Latin / Brasil
 Billie Eilish – BIRDS OF A FEATHER | last aired Dec 8 | Alternative / Indie
 Ed Sheeran – Perfect | last aired Dec 8 | World / Global
+Al Green – The Lord Will Make a Way | last aired Dec 8 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

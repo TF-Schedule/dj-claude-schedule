@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 11:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 11:15am PT.
 
-Floating Points – Birth4000 | last aired Dec 14 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 14 | Electronic
 Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 14 | Jazz
@@ -100,5 +99,6 @@ The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 15 | Rock
 Bruce Springsteen – Thunder Road | last aired Dec 15 | Country / Americana
 Queen – Killer Queen (Remastered 2011) | last aired Dec 15 | Rock
+David Bowie – Rebel Rebel | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
