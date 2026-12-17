@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:15am PT.
 
-Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 15 | Rock
-Steely Dan – Peg | last aired Dec 15 | Jazz
-Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 Steely Dan – Home At Last | last aired Dec 15 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 15 | Soul / R&B
@@ -100,5 +97,8 @@ Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | las
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 16 | Classical / Neo-Classical
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 16 | Latin / Brasil
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 16 | Classical / Neo-Classical
+Claire Chevallier – Je te veux | last aired Dec 16 | Classical / Neo-Classical
+Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
+João Gilberto – Chega de Saudade | last aired Dec 16 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
