@@ -1,7 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 10:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 10:15am PT.
 
-Miles Davis – Blue in Green | last aired Dec 16 | Jazz
-John Coltrane – Lush Life | last aired Dec 16 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 16 | Jazz
 Miles Davis – So What | last aired Dec 16 | Jazz
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 16 | Jazz
@@ -25,7 +23,6 @@ Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
 Elliott Smith – Angeles | last aired Dec 16 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 16 | Folk / Singer-Songwriter
 Big Thief – Mary | last aired Dec 16 | Folk / Singer-Songwriter
-Iron & Wine – Naked as We Came | last aired Dec 16 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 16 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 16 | Classical / Neo-Classical
 Boards of Canada – Olson | last aired Dec 16 | Electronic
@@ -39,7 +36,6 @@ Four Tet – Two Thousand and Seventeen | last aired Dec 16 | Electronic
 Etta James – I'd Rather Go Blind | last aired Dec 16 | Blues
 Chet Baker – Almost Blue | last aired Dec 16 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 16 | Jazz
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 16 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
 Nat King Cole – Nature Boy | last aired Dec 16 | Jazz
@@ -100,5 +96,9 @@ Lana Del Rey – Young And Beautiful | last aired Dec 17 | Pop
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 17 | Electronic
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 17 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 17 | Alternative / Indie
+Sigur Rós – Hoppípolla | last aired Dec 17 | Alternative / Indie
+Brian Eno – Capsule | last aired Dec 17 | Electronic
+Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
