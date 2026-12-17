@@ -1,6 +1,5 @@
-Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 11:15pm PT.
+Your whole library in one list – 1999 titles, longest unplayed first (titles 1801-1900). Updated Dec 16, 11:30pm PT.
 
-Gregory Alan Isakov – Big Black Car | last aired Dec 16 | Folk / Singer-Songwriter
 Ben Howard – Only Love | last aired Dec 16 | Folk / Singer-Songwriter
 Carole King – So Far Away | last aired Dec 16 | Folk / Singer-Songwriter
 Stevie Wonder – Golden Lady | last aired Dec 16 | Soul / R&B
@@ -34,7 +33,6 @@ José González – Heartbeats | last aired Dec 16 | Folk / Singer-Songwriter
 Lord Huron – Life Is Strange | last aired Dec 16 | Folk / Singer-Songwriter
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 16 | Soul / R&B
 Khruangbin – A Calf Born In Winter | last aired Dec 16 | Soul / R&B
-Nils Frahm – All Melody | last aired Dec 16 | Classical / Neo-Classical
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 16 | Soul / R&B
 Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
 Kings Of Convenience – Rocky Trail | last aired Dec 16 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Chic – Good Times (2018 Remaster) | last aired Dec 16 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 16 | Disco / Dance
 The Isley Brothers – Between the Sheets | last aired Dec 16 | Soul / R&B
 Bruno Mars – Gorilla | last aired Dec 16 | Soul / R&B
+Daft Punk – Something About Us | last aired Dec 16 | Electronic
+Earth, Wind & Fire – September | last aired Dec 16 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
