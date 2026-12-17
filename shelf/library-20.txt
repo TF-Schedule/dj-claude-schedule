@@ -1,9 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 4:15am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 4:30am PT.
 
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 16 | Folk / Singer-Songwriter
-Max Richter – On the Nature of Daylight | last aired Dec 16 | Classical / Neo-Classical
-Boards of Canada – Olson | last aired Dec 16 | Electronic
-Bonobo – Cirrus | last aired Dec 16 | Trip-Hop
 Tycho – Awake | last aired Dec 16 | Electronic
 Air – La femme d'argent | last aired Dec 16 | Trip-Hop
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 16 | Electronic
@@ -100,5 +96,9 @@ Fleet Foxes – Mykonos | last aired Dec 17 | Classical / Neo-Classical
 Joni Mitchell – A Case of You | last aired Dec 17 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 17 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 17 | Folk / Singer-Songwriter
+Bill Evans – Peace Piece (Album Version) | last aired Dec 17 | Jazz
+Fleet Foxes – White Winter Hymnal | last aired Dec 17 | Country / Americana
+Sam Cooke – A Change Is Gonna Come | last aired Dec 17 | Soul / R&B
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 17 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
