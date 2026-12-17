@@ -1,8 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 3:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 3:15am PT.
 
-Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 16 | Soul / R&B
-Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 16 | Soul / R&B
-Marvin Gaye – What's Going On | last aired Dec 16 | Soul / R&B
 Leonard Cohen – Suzanne | last aired Dec 16 | Folk / Singer-Songwriter
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
 Nick Drake – Northern Sky | last aired Dec 16 | Folk / Singer-Songwriter
@@ -77,7 +74,7 @@ Geowulf – Saltwater | last aired Dec 17 | Alternative / Indie
 Crowded House – Don't Dream It's Over | last aired Dec 17 | Rock
 Split Enz – I Got You | last aired Dec 17 | Alternative / Indie
 Little River Band – Cool Change | last aired Dec 17 | Rock
-Olivia Foa'i – Aulelei | last aired Dec 17 | Pop
+Olivia Foa'i – Aulelei | last aired Dec 17 | World / Global
 Apo Hiking Society – When I Met You | last aired Dec 17 | Pop
 Ledward Kaapana – Salomila (Live) | last aired Dec 17 | World / Global
 Jack Johnson – Better Together | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Brian Eno – Capsule | last aired Dec 17 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 17 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 17 | Classical / Neo-Classical
+Chris Snelling – Le onde | last aired Dec 17 | Classical / Neo-Classical
+Ludovico Einaudi – Primavera | last aired Dec 17 | Classical / Neo-Classical
+Hania Rani – Glass | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

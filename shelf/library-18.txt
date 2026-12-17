@@ -1,6 +1,5 @@
-Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 3:00am PT.
+Your whole library in one list – 2001 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 3:15am PT.
 
-Stevie Wonder – Sir Duke | last aired Dec 15 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 15 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 15 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 15 | Soul / R&B
@@ -32,7 +31,6 @@ Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 15 | Soul / R&B
 Suzanne Ciani – Oceanium | last aired Dec 15 | Electronic
 Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
-Goldmund – Threnody | last aired Dec 15 | Classical / Neo-Classical
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 16 | Alternative / Indie
 Jeff Buckley – Calling You (Live) | last aired Dec 16 | Alternative / Indie
 Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
@@ -49,7 +47,6 @@ Kygo – Heaven On Your Mind | last aired Dec 16 | Latin / Brasil
 Björk – Hyperballad | last aired Dec 16 | Electronic
 Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
-Hania Rani – Glass | last aired Dec 16 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 16 | Classical / Neo-Classical
 Loscil – Estuarine | last aired Dec 16 | Electronic
 Tom Waits – House Where Nobody Lives | last aired Dec 16 | Blues
@@ -100,5 +97,8 @@ Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
 Kings Of Convenience – Rocky Trail | last aired Dec 16 | Folk / Singer-Songwriter
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 16 | Christmas / Holiday
 Lamb – Bonfire | last aired Dec 16 | Trip-Hop
+Henry Mancini – Moon River (Remastered) | last aired Dec 16 | Soundtrack / Score
+Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 16 | Alternative / Indie
+Coldplay – Yellow | last aired Dec 16 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
