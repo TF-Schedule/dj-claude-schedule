@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 2:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 3:00pm PT.
 
-Marvin Gaye – Let's Get It On | last aired Dec 18 | Soul / R&B
-Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 18 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 18 | Disco / Dance
@@ -46,7 +44,6 @@ Joni Mitchell – A Case of You | last aired Dec 18 | Folk / Singer-Songwriter
 Fleet Foxes – White Winter Hymnal | last aired Dec 18 | Country / Americana
 Bon Iver – Skinny Love | last aired Dec 18 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 18 | Folk / Singer-Songwriter
-Joni Mitchell – River | last aired Dec 18 | Christmas / Holiday
 Iron & Wine – Naked as We Came | last aired Dec 18 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 18 | Classical / Neo-Classical
 Nick Drake – Pink Moon | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ José González – Heartbeats | last aired Dec 18 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 18 | Folk / Singer-Songwriter
 Beach House – Space Song | last aired Dec 18 | Alternative / Indie
 Phoebe Bridgers – Moon Song | last aired Dec 18 | Folk / Singer-Songwriter
+Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
+Elliott Smith – Angeles | last aired Dec 18 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
