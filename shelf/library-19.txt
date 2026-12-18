@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 11:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 11:30am PT.
 
-Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 17 | Soul / R&B
-The Impressions – People Get Ready (Single Version) | last aired Dec 17 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 17 | Disco / Dance
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 17 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 17 | Soul / R&B
@@ -100,5 +97,8 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 18 | Soul / R&
 Duke Ellington – In A Sentimental Mood | last aired Dec 18 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 18 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 18 | Jazz
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 18 | Folk / Singer-Songwriter
+Cat Power – The Greatest | last aired Dec 18 | Folk / Singer-Songwriter
+Leonard Cohen – Suzanne | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
