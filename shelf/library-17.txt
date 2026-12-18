@@ -1,4 +1,4 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 4:00pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 4:15pm PT.
 
 John Coltrane – My Favorite Things | last aired Dec 15 | Jazz
 Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
@@ -19,7 +19,6 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 15 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 15 | Rock
 Neil Diamond – Sweet Caroline | last aired Dec 15 | Rock
 Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
-Judy Collins – Bread and Roses | last aired Dec 15 | Folk / Singer-Songwriter
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Country / Americana
 Santana – Maria Maria | last aired Dec 15 | Latin / Brasil
 Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
@@ -70,7 +69,6 @@ Tangerine Dream – Love On A Real Train | last aired Dec 16 | Soundtrack / Scor
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 16 | Rock
 Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 16 | Alternative / Indie
 Björk – Hyperballad | last aired Dec 16 | Electronic
 Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
@@ -81,7 +79,6 @@ Bonobo – Kiara | last aired Dec 16 | Trip-Hop
 Tycho – Dive | last aired Dec 16 | Electronic
 Diana Krall – A Case Of You (Live) | last aired Dec 16 | Jazz
 Petra Haden – Moon River | last aired Dec 16 | Pop
-Stevie Wonder – Golden Lady | last aired Dec 16 | Soul / R&B
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
 Khruangbin – Time (You and I) | last aired Dec 16 | Soul / R&B
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | Jazz
@@ -100,5 +97,8 @@ Prince – Sometimes It Snows in April (LP Version) | last aired Dec 16 | Soul /
 Khruangbin – A Calf Born In Winter | last aired Dec 16 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 16 | Soul / R&B
 Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
+Kings Of Convenience – Rocky Trail | last aired Dec 16 | Folk / Singer-Songwriter
+Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 16 | Christmas / Holiday
+Lamb – Bonfire | last aired Dec 16 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 4:00pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 4:15pm PT.
 
-ABBA – Dancing Queen | last aired Dec 17 | Disco / Dance
-Toto – Africa | last aired Dec 17 | Rock
-Stevie Wonder – Higher Ground (Album Version) | last aired Dec 17 | Soul / R&B
-The Killers – Mr. Brightside | last aired Dec 17 | Alternative / Indie
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 17 | Jazz
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 17 | Soul / R&B
 Moloko – The Time Is Now | last aired Dec 17 | Trip-Hop
@@ -100,5 +96,9 @@ The Civil Wars – Poison & Wine | last aired Dec 17 | Folk / Singer-Songwriter
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
 Damien Rice – The Blower's Daughter | last aired Dec 17 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 17 | Pop
+Khruangbin – White Gloves | last aired Dec 17 | Soul / R&B
+Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 17 | Blues
+Stevie Wonder – Golden Lady | last aired Dec 17 | Soul / R&B
+A-Ha – Take on Me (2015 Remaster) | last aired Dec 17 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
