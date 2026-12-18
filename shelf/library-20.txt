@@ -1,9 +1,6 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 5:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 5:15am PT.
 
-Beach House – Space Song | last aired Dec 17 | Alternative / Indie
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
 Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
-Bon Iver – Skinny Love | last aired Dec 17 | Folk / Singer-Songwriter
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Nick Drake – Northern Sky | last aired Dec 17 | Folk / Singer-Songwriter
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
@@ -100,5 +97,8 @@ Nils Frahm – All Melody | last aired Dec 18 | Classical / Neo-Classical
 Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 18 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 18 | Folk / Singer-Songwriter
+Sigur Rós – Hoppípolla | last aired Dec 18 | Alternative / Indie
+Elliott Smith – Angeles | last aired Dec 18 | Folk / Singer-Songwriter
+Ryuichi Sakamoto – energy flow | last aired Dec 18 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

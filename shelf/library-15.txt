@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 18, 5:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 18, 5:15am PT.
 
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 12 | Rock
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
@@ -43,7 +43,6 @@ Cesária Evora – Sodade | last aired Dec 13 | World / Global
 Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 13 | Electronic
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 13 | Electronic
 Floating Points – Last Bloom | last aired Dec 14 | Electronic
-Sigur Rós – Sé Lest | last aired Dec 14 | Rock
 Floating Points – LesAlpx | last aired Dec 14 | Jazz
 Floating Points – Birth4000 | last aired Dec 14 | Electronic
 Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Moloko – Being Is Bewildering | last aired Dec 14 | Trip-Hop
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 14 | Latin / Brasil
 Tarkan – Şımarık | last aired Dec 14 | World / Global
 Astor Piazzolla – Adiós Nonino | last aired Dec 14 | Latin / Brasil
+Eva Cassidy – Route 66 (Nightbird) | last aired Dec 15 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
