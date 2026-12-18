@@ -1,9 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 10:00pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 10:15pm PT.
 
-Nina Simone – Feeling Good | last aired Dec 17 | Jazz
-Mumford & Sons – Awake My Soul | last aired Dec 17 | Folk / Singer-Songwriter
-Fleet Foxes – Helplessness Blues | last aired Dec 17 | Folk / Singer-Songwriter
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 17 | Folk / Singer-Songwriter
 Joni Mitchell – At Last (LP Version) | last aired Dec 17 | Jazz
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 17 | Soul / R&B
 Sufjan Stevens – Fourth of July | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Gerry Rafferty – Baker Street | last aired Dec 17 | Rock
 Mac DeMarco – My Kind of Woman | last aired Dec 17 | Pop
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Electronic
 Lana Del Rey – Young And Beautiful | last aired Dec 17 | Pop
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 17 | Country / Americana
+Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
+Federico Aubele – Postales | last aired Dec 17 | Trip-Hop
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 17 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

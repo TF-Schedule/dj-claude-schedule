@@ -1,9 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 10:00pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 10:15pm PT.
 
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 17 | Country / Americana
-Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
-Federico Aubele – Postales | last aired Dec 17 | Trip-Hop
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 17 | Folk / Singer-Songwriter
 Neil Young – Heart of Gold | last aired Dec 17 | Country / Americana
 Nina Simone – Wild Is The Wind | last aired Dec 17 | Jazz
 Simon & Garfunkel – The Boxer | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Portishead – Roads | last aired Dec 17 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 17 | Jazz
 Massive Attack – Teardrop | last aired Dec 17 | Trip-Hop
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
+Portishead – Glory Box (Album Version) | last aired Dec 17 | Trip-Hop
+Elliott Smith – Independence Day | last aired Dec 17 | Folk / Singer-Songwriter
+Buena Vista Social Club – Chan Chan | last aired Dec 17 | World / Global
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 17 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
