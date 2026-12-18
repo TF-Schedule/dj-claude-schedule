@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 8:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 8:30am PT.
 
-The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Electronic
-Lana Del Rey – Young And Beautiful | last aired Dec 17 | Pop
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 17 | Country / Americana
-Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
 Neil Young – Heart of Gold | last aired Dec 17 | Country / Americana
 Nina Simone – Wild Is The Wind | last aired Dec 17 | Jazz
 Simon & Garfunkel – The Boxer | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Tycho – A Walk | last aired Dec 18 | Electronic
 Mazzy Star – Halah | last aired Dec 18 | Alternative / Indie
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 18 | Latin / Brasil
+Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
+Federico Aubele – Postales | last aired Dec 18 | Trip-Hop
+Ólafur Arnalds – saman | last aired Dec 18 | Classical / Neo-Classical
+Lena – Satellite | last aired Dec 18 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
