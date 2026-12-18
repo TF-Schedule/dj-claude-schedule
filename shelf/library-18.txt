@@ -1,6 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 11:15pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 11:30pm PT.
 
-Miles Davis – So What | last aired Dec 16 | Jazz
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 16 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 16 | Latin / Brasil
 Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
@@ -30,7 +29,6 @@ Astor Piazzolla – Milonga Del Angel | last aired Dec 16 | Latin / Brasil
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 16 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 16 | Electronic
 Nils Frahm – All Melody | last aired Dec 16 | Classical / Neo-Classical
-Hammock – Tape Recorder | last aired Dec 16 | Electronic
 Grouper – Holding | last aired Dec 16 | Folk / Singer-Songwriter
 Nils Frahm – Familiar | last aired Dec 16 | Classical / Neo-Classical
 Tim Hecker – In the Fog I | last aired Dec 16 | Electronic
@@ -67,7 +65,6 @@ Chris Snelling – Le onde | last aired Dec 17 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 17 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 17 | Classical / Neo-Classical
 Goldmund – Threnody | last aired Dec 17 | Classical / Neo-Classical
-Ryuichi Sakamoto – andata | last aired Dec 17 | Classical / Neo-Classical
 Nils Frahm – Ambre | last aired Dec 17 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 17 | Classical / Neo-Classical
 Nils Frahm – Says | last aired Dec 17 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Bobby McFerrin – Don't Worry Be Happy | last aired Dec 17 | Jazz
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 17 | Soul / R&B
 Hozier – Take Me To Church | last aired Dec 17 | Blues
 Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
+Dolly Parton – Jolene | last aired Dec 17 | Country / Americana
+Katy Perry – Roar | last aired Dec 17 | Rock
+Fred again.. – Victory Lap | last aired Dec 17 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
