@@ -1,11 +1,8 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 11:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 11:15am PT.
 
-Chet Baker – My Funny Valentine | last aired Dec 18 | Jazz
-Bill Evans – Peace Piece (Album Version) | last aired Dec 18 | Jazz
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 18 | Folk / Singer-Songwriter
 Cat Power – The Greatest | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 18 | Folk / Singer-Songwriter
-Max Richter – On the Nature of Daylight | last aired Dec 18 | Classical / Neo-Classical
 Nils Frahm – Familiar | last aired Dec 18 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 18 | Electronic
 Nils Frahm – Says | last aired Dec 18 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Nick Drake – Pink Moon | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 18 | Folk / Singer-Songwriter
 Norah Jones – Summertime Blue | last aired Dec 18 | Jazz
+Bill Withers – Lovely Day | last aired Dec 18 | Soul / R&B
+Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
+Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
