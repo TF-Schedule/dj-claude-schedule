@@ -1,7 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 9:45pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 10:00pm PT.
 
-Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 15 | Soul / R&B
-Michael Jackson – You Are Not Alone | last aired Dec 15 | Soul / R&B
 Fleetwood Mac – Tusk | last aired Dec 15 | Rock
 Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Journey – Lights (Album Version) | last aired Dec 15 | Rock
@@ -100,5 +98,7 @@ Chic – Good Times (2018 Remaster) | last aired Dec 16 | Disco / Dance
 Daft Punk – Something About Us | last aired Dec 16 | Electronic
 Daft Punk – One More Time | last aired Dec 16 | Electronic
 Daft Punk – Around the World | last aired Dec 16 | Electronic
+The Band – The Weight (Remastered 2000) | last aired Dec 16 | Country / Americana
+Neil Young – Harvest Moon (Album Version) | last aired Dec 16 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
