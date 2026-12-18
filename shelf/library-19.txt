@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 10:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 10:15am PT.
 
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 17 | Rock
 The Staple Singers – I'll Take You There | last aired Dec 17 | Soul / R&B
@@ -39,7 +39,6 @@ Beach House – Space Song | last aired Dec 17 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
 Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
-Nick Drake – Northern Sky | last aired Dec 17 | Folk / Singer-Songwriter
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Portishead – Roads | last aired Dec 17 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 17 | Jazz
@@ -100,5 +99,6 @@ Brian Eno – Capsule | last aired Dec 18 | Electronic
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 18 | Trip-Hop
 Tycho – Awake | last aired Dec 18 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
+Chet Baker – Almost Blue | last aired Dec 18 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
