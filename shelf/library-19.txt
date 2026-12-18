@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 2:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 3:00am PT.
 
-Ella Fitzgerald – Summertime | last aired Dec 17 | Jazz
-Big Thief – Mary | last aired Dec 17 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 17 | Folk / Singer-Songwriter
 Lucy Dacus – Night Shift | last aired Dec 17 | Alternative / Indie
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 17 | Folk / Singer-Songwriter
@@ -44,7 +42,6 @@ The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Ele
 Lana Del Rey – Young And Beautiful | last aired Dec 17 | Pop
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 17 | Country / Americana
 Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 17 | Folk / Singer-Songwriter
 Neil Young – Heart of Gold | last aired Dec 17 | Country / Americana
 Nina Simone – Wild Is The Wind | last aired Dec 17 | Jazz
 Simon & Garfunkel – The Boxer | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Etta James – I'd Rather Go Blind | last aired Dec 17 | Blues
 Nat King Cole – Nature Boy | last aired Dec 17 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 17 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 17 | Jazz
+Nat King Cole – L-O-V-E | last aired Dec 17 | Pop
+Etta James – At Last | last aired Dec 17 | Blues
+Nat King Cole – Autumn Leaves | last aired Dec 17 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
