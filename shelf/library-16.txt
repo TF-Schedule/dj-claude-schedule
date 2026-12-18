@@ -1,13 +1,11 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 8:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 8:15am PT.
 
-The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 15 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 15 | Pop
 Aretha Franklin – I Say a Little Prayer | last aired Dec 15 | Soul / R&B
 Aretha Franklin – Wholy Holy | last aired Dec 15 | Soul / R&B
 Marvin Gaye – Save The Children | last aired Dec 15 | Soul / R&B
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Eva Cassidy – At Last (Acoustic) | last aired Dec 15 | Folk / Singer-Songwriter
-Jack Johnson – Upside Down | last aired Dec 15 | Pop
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
 Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 15 | Rock
@@ -100,5 +98,7 @@ Tangerine Dream – Love On A Real Train | last aired Dec 16 | Soundtrack / Scor
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 16 | Rock
 Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
+Björk – Hyperballad | last aired Dec 16 | Electronic
+Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

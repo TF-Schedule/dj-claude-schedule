@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 8:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 8:15am PT.
 
-Tycho – A Walk | last aired Dec 18 | Electronic
-Mazzy Star – Halah | last aired Dec 18 | Alternative / Indie
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 18 | Latin / Brasil
 Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
 Federico Aubele – Postales | last aired Dec 18 | Trip-Hop
 Ólafur Arnalds – saman | last aired Dec 18 | Classical / Neo-Classical
@@ -76,7 +73,6 @@ Gilberto Gil – Aquele Abraço | last aired Dec 18 | Latin / Brasil
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 18 | Rock
 Leonard Cohen – So Long, Marianne | last aired Dec 18 | Folk / Singer-Songwriter
-Jack Johnson – Better Together | last aired Dec 18 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 18 | Folk / Singer-Songwriter
 Stevie Wonder – Golden Lady | last aired Dec 18 | Soul / R&B
 Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
@@ -100,5 +96,9 @@ Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Distant Lover | last aired Dec 18 | Soul / R&B
 Al Green – The Lord Will Make a Way | last aired Dec 18 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 18 | Soul / R&B
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 18 | Soul / R&B
+Stevie Wonder – Master Blaster (Jammin') | last aired Dec 18 | Reggae / Dub
+The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 | Rock
+The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
