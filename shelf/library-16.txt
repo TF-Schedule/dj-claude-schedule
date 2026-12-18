@@ -1,7 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 5:45pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 6:00pm PT.
 
-Portishead – Roads | last aired Dec 14 | Trip-Hop
-Thievery Corporation – Facing East | last aired Dec 14 | Trip-Hop
 Portishead – Sour Times | last aired Dec 14 | Trip-Hop
 Massive Attack – Angel | last aired Dec 14 | Trip-Hop
 Portishead – Wandering Star | last aired Dec 14 | Trip-Hop
@@ -100,5 +98,7 @@ Bruce Springsteen – Born to Run | last aired Dec 15 | Country / Americana
 Dire Straits – Money for Nothing | last aired Dec 15 | Rock
 Santana – Black Magic Woman | last aired Dec 15 | Latin / Brasil
 The Doors – Riders on the Storm | last aired Dec 15 | Rock
+Santana – Samba Pa Ti | last aired Dec 15 | Latin / Brasil
+Santana – Oye Como Va | last aired Dec 15 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
