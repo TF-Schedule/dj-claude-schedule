@@ -1,7 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 9:15pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1901-2000). Updated Dec 17, 9:30pm PT.
 
-Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 17 | Soul / R&B
-The Doobie Brothers – What a Fool Believes | last aired Dec 17 | Rock
 Earth, Wind & Fire – September | last aired Dec 17 | Disco / Dance
 Jungle – Keep Moving | last aired Dec 17 | Electronic
 Gerry Rafferty – Baker Street | last aired Dec 17 | Rock
@@ -25,8 +23,6 @@ Roy Orbison – Oh, Pretty Woman | last aired Dec 17 | Rock
 Lianne La Havas – Unstoppable | last aired Dec 17 | Jazz
 The Civil Wars – Poison & Wine | last aired Dec 17 | Folk / Singer-Songwriter
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
-Damien Rice – The Blower's Daughter | last aired Dec 17 | Folk / Singer-Songwriter
-Mazzy Star – Fade Into You | last aired Dec 17 | Pop
 Khruangbin – White Gloves | last aired Dec 17 | Soul / R&B
 Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 17 | Blues
 Stevie Wonder – Golden Lady | last aired Dec 17 | Soul / R&B
@@ -40,7 +36,7 @@ Jon Hopkins – Small Memory | last aired Dec 17 | Electronic
 Norah Jones – The Christmas Waltz | last aired Dec 17 | Christmas / Holiday
 Moby – Natural Blues | last aired Dec 17 | Electronic
 Ella Fitzgerald – Sleigh Ride | last aired Dec 17 | Christmas / Holiday
-Shida Shahabi – Futō | last aired Dec 17 | Electronic
+Shida Shahabi – Futō | last aired Dec 17 | Classical / Neo-Classical
 Khruangbin – August 10 | last aired Dec 17 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 17 | Electronic
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 17 | Rock
@@ -84,7 +80,7 @@ Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 17 | So
 Steely Dan – Babylon Sisters | last aired Dec 17 | Jazz
 Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
-Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Alternative / Indie
+Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Electronic
 Khruangbin – A Calf Born In Winter | last aired Dec 17 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 17 | Soul / R&B
 Al Green – The Lord Will Make a Way | last aired Dec 17 | Soul / R&B
@@ -100,5 +96,9 @@ Sigur Rós – Hoppípolla | last aired Dec 17 | Alternative / Indie
 Fleet Foxes – Mykonos | last aired Dec 17 | Classical / Neo-Classical
 Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
 Bon Iver – Skinny Love | last aired Dec 17 | Folk / Singer-Songwriter
+Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
+Nick Drake – Northern Sky | last aired Dec 17 | Folk / Singer-Songwriter
+Mazzy Star – Fade Into You | last aired Dec 17 | Pop
+Elliott Smith – Angeles | last aired Dec 17 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
