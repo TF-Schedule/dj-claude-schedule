@@ -1,6 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 301-400). Updated Dec 17, 4:30pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 301-400). Updated Dec 17, 4:45pm PT.
 
-Alabama 3 – Thank you | last aired Nov 29 | Alternative / Indie
 James Brown – Sunny | last aired Nov 29 | Soul / R&B
 Sun's Signature – Golden Air | last aired Nov 29 | Alternative / Indie
 Suzanne Ciani – Improvisation On Four Sequences Pt.1 | last aired Nov 29 | Electronic
@@ -26,7 +25,6 @@ Sun's Signature – Underwater | last aired Nov 29 | Alternative / Indie
 Elvis Presley – Can't Help Falling in Love | last aired Nov 30 | Folk / Singer-Songwriter
 Sigur Rós – Untitled #3 (Samskeyti) | last aired Nov 30 | Electronic
 Oasis – Live Forever | last aired Nov 30 | Alternative / Indie
-Moby – Natural Blues | last aired Nov 30 | Electronic
 John Lee Hooker – I Cover the Waterfront | last aired Nov 30 | Blues
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Nov 30 | Latin / Brasil
 Caterina Barbieri – Fantas | last aired Nov 30 | Electronic
@@ -100,5 +98,7 @@ The Beatles – Girl (Remastered) | last aired Dec 1 | World / Global
 BETWEEN FRIENDS – affection | last aired Dec 1 | Rock
 Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 1 | Rock
 Silverchair – Anthem for the Year 2000 (Album Version) | last aired Dec 1 | Alternative / Indie
+Aaliyah – Rock The Boat | last aired Dec 1 | Soul / R&B
+Synergy – Chateau | last aired Dec 1 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-5.txt
