@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 8:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 8:45am PT.
 
 Aretha Franklin – I Say a Little Prayer | last aired Dec 15 | Soul / R&B
 Aretha Franklin – Wholy Holy | last aired Dec 15 | Soul / R&B
@@ -38,7 +38,6 @@ Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
 Ben Harper – Yard Sale | last aired Dec 15 | Blues
 Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
-Tom Petty – I Won't Back Down | last aired Dec 15 | Country / Americana
 Golden Earring – Radar Love | last aired Dec 15 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 15 | Country / Americana
 Dire Straits – Money for Nothing | last aired Dec 15 | Rock
@@ -100,5 +99,6 @@ Björk – Hyperballad | last aired Dec 16 | Electronic
 Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 16 | Electronic
 Loscil – Estuarine | last aired Dec 16 | Electronic
+Bonobo – Kiara | last aired Dec 16 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
