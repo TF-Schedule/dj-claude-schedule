@@ -146,7 +146,7 @@ Guns N' Roses,Civil War,2026-11-21 12:45,0,Rock
 The Jetzons,You,2026-11-21 14:32,0,Alternative / Indie
 Marilyn Manson,The Love Song,2026-11-21 14:35,0,Metal
 Vylet Pony,ANTONYMPH,2026-11-21 14:38,0,Electronic
-TV Girl,Hate Yourself,2026-11-21 14:47,0,Pop
+TV Girl,Hate Yourself,2026-11-21 14:47,0,Electronic
 Olivia Rodrigo,the cure,2026-11-21 15:05,0,Alternative / Indie
 Alex Andre,"thanks, my day is ruined",2026-11-21 15:56,0,Electronic
 Gene Watson,At Last,2026-11-21 18:07,0,Country / Americana
@@ -759,7 +759,7 @@ Martha And The Muffins,Echo Beach,2026-12-05 01:03,0,Alternative / Indie
 Bobby Caldwell,What You Won't Do for Love,2026-12-05 01:29,0,Soul / R&B
 ANNIE,Heartbeat,2026-12-05 01:34,0,Electronic
 Glen Hansard and Marketa Irglova,Falling Slowly (Album Version),2026-12-05 01:49,0,Folk / Singer-Songwriter
-TV Girl,Loving Machine,2026-12-05 01:57,0,Alternative / Indie
+TV Girl,Loving Machine,2026-12-05 01:57,0,Electronic
 "10,000 Maniacs",Can't Ignore the Train (LP Version),2026-12-05 02:20,0,Rock
 Kate Bush,Delius (2018 Remaster),2026-12-05 02:22,0,Electronic
 The Beatles,A Day In The Life (2017 Mix),2026-12-05 02:26,0,Rock
@@ -1220,7 +1220,7 @@ The Velvet Underground,Sweet Jane (Full Length Version; 2015 Remaster),2026-12-0
 The Beatles,Get Back (2021 Mix),2026-12-08 17:03,0,Country / Americana
 Lyres,Help You Ann,2026-12-08 17:06,0,Rock
 Alice In Chains,Man in the Box,2026-12-08 17:08,0,Alternative / Indie
-Tubeway Army,Are 'Friends' Electric? (1998 Remaster),2026-12-08 17:13,0,Alternative / Indie
+Tubeway Army,Are 'Friends' Electric? (1998 Remaster),2026-12-08 17:13,0,Electronic
 Al Di Meola,Libertango,2026-12-08 17:18,0,Latin / Brasil
 Limp Bizkit,Rollin' (Air Raid Vehicle),2026-12-08 17:24,0,Hip-Hop / Rap
 Burial,Etched Headplate,2026-12-08 17:27,0,Electronic
@@ -1614,7 +1614,6 @@ Gorillaz,"Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar)",202
 Anita Baker,Angel (LP Version),2026-12-16 11:32,0,Soul / R&B
 Wham!,Last Christmas (Single Version),2026-12-16 11:46,0,Christmas / Holiday
 Diana Krall,Christmas Time Is Here,2026-12-16 11:53,2,Christmas / Holiday
-Igor Levit,"Piano Sonata No. 17 in D minor, Op. 31, No. 2, ""Tempest"" - III. Allegretto",2026-12-16 12:32,0,Classical / Neo-Classical
 Claire Chevallier,Je te veux,2026-12-16 12:38,1,Classical / Neo-Classical
 Iron Maiden,Dance Of Death,2026-12-16 12:43,0,Metal
 Antonio Carlos Jobim,Wave,2026-12-16 12:54,6,Latin / Brasil
@@ -1741,10 +1740,8 @@ Ella Fitzgerald,"Bewitched, Bothered And Bewildered",2026-12-17 11:27,9,Jazz
 Jamiroquai,Cosmic Girl (Remastered 2013),2026-12-17 11:36,2,Disco / Dance
 Jeff Buckley,Lilac Wine,2026-12-17 11:41,0,Folk / Singer-Songwriter
 Daniel Barenboim,"Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2",2026-12-17 11:50,3,Classical / Neo-Classical
-Herbert Waltl,"Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro",2026-12-17 12:00,0,Electronic
 Peter Jablonski,"Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth.",2026-12-17 12:12,2,Classical / Neo-Classical
 Claude Debussy,Clair de Lune: I,2026-12-17 12:14,1,Classical / Neo-Classical
-Nelson Freire,"Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento",2026-12-17 12:16,0,Latin / Brasil
 Camille Thomas,"Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra )",2026-12-17 12:19,0,Classical / Neo-Classical
 Joe Hisaishi,Summer (from 'Kikujiro'),2026-12-17 12:25,1,Soundtrack / Score
 Air,La femme d'argent,2026-12-17 12:37,8,Trip-Hop
@@ -1912,7 +1909,6 @@ Elliott Smith,Angeles,2026-12-18 04:54,8,Folk / Singer-Songwriter
 Ryuichi Sakamoto,energy flow,2026-12-18 04:57,3,Classical / Neo-Classical
 Joni Mitchell,At Last (LP Version),2026-12-18 05:06,3,Jazz
 Sigur Rós,Sé Lest,2026-12-18 05:11,0,Rock
-Max Richter,Dream 3 (in the midst of my life),2026-12-18 05:19,7,Classical / Neo-Classical
 David Bowie,Subterraneans (2017 Remaster),2026-12-18 05:30,2,Electronic
 The Civil Wars,Poison & Wine,2026-12-18 05:35,1,Folk / Singer-Songwriter
 Coldplay,Yellow,2026-12-18 05:39,3,Alternative / Indie
@@ -2002,3 +1998,7 @@ Chris Snelling,Le onde,2026-12-18 11:37,1,Classical / Neo-Classical
 Yo-Yo Ma,Libertango,2026-12-18 11:42,0,Latin / Brasil
 Beatrice Rana,"Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro",2026-12-18 11:46,2,Classical / Neo-Classical
 Ludovico Einaudi,Primavera,2026-12-18 11:53,0,Classical / Neo-Classical
+Igor Levit,"Piano Sonata No. 17 in D minor, Op. 31, No. 2, ""Tempest"" - III. Allegretto",2026-12-18 12:00,0,Classical / Neo-Classical
+Herbert Waltl,"Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro",2026-12-18 12:06,0,Electronic
+Nelson Freire,"Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento",2026-12-18 12:11,1,Latin / Brasil
+Max Richter,Dream 3 (in the midst of my life),2026-12-18 12:15,8,Classical / Neo-Classical

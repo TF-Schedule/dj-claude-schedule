@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 12:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 12:15pm PT.
 
-Etta James – I'd Rather Go Blind | last aired Dec 17 | Blues
-Nat King Cole – Nature Boy | last aired Dec 17 | Jazz
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 17 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 17 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 17 | Pop
 Etta James – At Last | last aired Dec 17 | Blues
@@ -100,5 +97,8 @@ Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 18 | Elec
 Nils Frahm – Says | last aired Dec 18 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 18 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 18 | Electronic
+Nils Frahm – Ambre | last aired Dec 18 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 18 | Electronic
+Sufjan Stevens – Casimir Pulaski Day | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
