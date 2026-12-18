@@ -1,4 +1,4 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 11:45pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 12:00am PT.
 
 Grateful Dead – Eyes of the World | last aired Dec 15 | Rock
 Bob Dylan – Girl from the North Country | last aired Dec 15 | Country / Americana
@@ -49,7 +49,6 @@ Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Vers
 Stevie Wonder – Happy Birthday | last aired Dec 16 | Soul / R&B
 Prince – Adore (2020 Remaster) | last aired Dec 16 | Soul / R&B
 Dire Straits – Your Latest Trick | last aired Dec 16 | Rock
-Sleeping At Last – Saturn | last aired Dec 16 | Folk / Singer-Songwriter
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 16 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 16 | Soul / R&B
 Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
@@ -100,5 +99,6 @@ John Coltrane – Lush Life | last aired Dec 16 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 16 | Jazz
 Miles Davis – So What | last aired Dec 16 | Jazz
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 16 | Jazz
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 16 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
