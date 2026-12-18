@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 9:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 9:30am PT.
 
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 17 | Alternative / Indie
-Judy Collins – Bread and Roses | last aired Dec 17 | Folk / Singer-Songwriter
-Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
 Johnny Cash – Hurt (Album Version) | last aired Dec 17 | Blues
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 17 | Christmas / Holiday
@@ -100,5 +97,8 @@ Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
 Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
+Grethe & Jørgen Ingmann – Dansevise | last aired Dec 18 | Jazz
+Henry Mancini – Moon River (Remastered) | last aired Dec 18 | Soundtrack / Score
+Petra Haden – Moon River | last aired Dec 18 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
