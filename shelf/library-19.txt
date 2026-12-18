@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 3:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 3:15am PT.
 
-Phoebe Bridgers – Moon Song | last aired Dec 17 | Folk / Singer-Songwriter
-Lucy Dacus – Night Shift | last aired Dec 17 | Alternative / Indie
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 17 | Folk / Singer-Songwriter
 Adrianne Lenker – anything | last aired Dec 17 | Folk / Singer-Songwriter
 Billie Eilish – when the party's over | last aired Dec 17 | Folk / Singer-Songwriter
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 17 | Alternative / Indie
@@ -100,5 +97,8 @@ Diana Krall – How Deep Is The Ocean | last aired Dec 17 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 17 | Pop
 Etta James – At Last | last aired Dec 17 | Blues
 Nat King Cole – Autumn Leaves | last aired Dec 17 | Pop
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 17 | Jazz
+Tears For Fears – Mad World | last aired Dec 17 | Pop
+The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 17 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
