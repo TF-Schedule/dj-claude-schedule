@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 7:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 7:43am PT.
 
-Tycho – Dive | last aired Dec 17 | Electronic
-Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
-Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 17 | Electronic
 Sleeping At Last – Saturn | last aired Dec 18 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 18 | Pop
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
@@ -100,5 +97,8 @@ Earth, Wind & Fire – September | last aired Dec 18 | Disco / Dance
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 18 | Soul / R&B
 Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
+Stevie Wonder – Living For The City (Album Version) | last aired Dec 18 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 18 | Soul / R&B
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 18 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
