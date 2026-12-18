@@ -1,8 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 7:30pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 17, 7:45pm PT.
 
-Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
-Bruno Mars – I Just Might | last aired Dec 15 | Pop
-Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 15 | Rock
 Fleetwood Mac – Sara | last aired Dec 15 | Rock
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 The Temptations – At Last (Album Version) | last aired Dec 15 | Soul / R&B
@@ -100,5 +97,8 @@ Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. A
 Claire Chevallier – Je te veux | last aired Dec 16 | Classical / Neo-Classical
 Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
 João Gilberto – Chega de Saudade | last aired Dec 16 | Latin / Brasil
+Antonio Carlos Jobim – Wave | last aired Dec 16 | Latin / Brasil
+Ben E. King – Stand By Me | last aired Dec 16 | Soul / R&B
+Gilberto Gil – Aquele Abraço | last aired Dec 16 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
