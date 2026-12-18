@@ -1,7 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 8:30pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1801-1900). Updated Dec 17, 8:45pm PT.
 
-Nick Drake – Northern Sky | last aired Dec 17 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 17 | Folk / Singer-Songwriter
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 17 | Folk / Singer-Songwriter
 Jack Johnson – Better Together | last aired Dec 17 | Folk / Singer-Songwriter
@@ -67,7 +65,6 @@ Tate McRae – Miss possessive | last aired Dec 17 | Disco / Dance
 Leon Bridges – Coming Home | last aired Dec 17 | Soul / R&B
 Iron & Wine – Naked as We Came | last aired Dec 17 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 17 | Alternative / Indie
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Hallelujah | last aired Dec 17 | Pop
 Ella Fitzgerald – Summertime | last aired Dec 17 | Jazz
 Big Thief – Mary | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Tycho – Awake | last aired Dec 17 | Electronic
 Khruangbin – Friday Morning | last aired Dec 17 | Soul / R&B
 Bonobo – Terrapin | last aired Dec 17 | Trip-Hop
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 17 | Jazz
+Minnie Riperton – Lovin' You | last aired Dec 17 | Soul / R&B
+The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 17 | Rock
+Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 17 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
