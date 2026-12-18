@@ -1,12 +1,12 @@
 Artist,Title,Type,Play Count Total,Play Count 30D,Play Count 24H,Last Played (UTC),Last Played (Vienna),Source
 ABBA,Gimme! Gimme! Gimme! (A Man After Midnight),Shared,49,4,0,2026-12-04 09:55:27Z,2026-12-04 10:55:27 MEZ,Shared Library
 Aphex Twin,Windowlicker,Shared,27,0,0,2026-11-17 13:44:24Z,2026-11-17 14:44:24 MEZ,Shared Library
-Arctic Monkeys,Do I Wanna Know?,Shared,192,6,0,2026-12-12 19:27:58Z,2026-12-12 20:27:58 MEZ,Shared Library
+Arctic Monkeys,Do I Wanna Know?,Shared,192,5,0,2026-12-12 19:27:58Z,2026-12-12 20:27:58 MEZ,Shared Library
 Autechre,Clipper,Shared,19,1,0,2026-12-09 03:57:04Z,2026-12-09 04:57:04 MEZ,Shared Library
 Bachman-Turner Overdrive,Takin' Care Of Business,Shared,24,3,0,2026-12-03 19:10:47Z,2026-12-03 20:10:47 MEZ,Shared Library
 Backstreet Boys,I Want It That Way,Shared,20,5,0,2026-12-04 00:55:50Z,2026-12-04 01:55:50 MEZ,Shared Library
 Beastie Boys,Sabotage,Shared,36,4,0,2026-12-12 15:18:27Z,2026-12-12 16:18:27 MEZ,Shared Library
-Beck,Devils Haircut,Shared,34,7,1,2026-12-17 17:04:17Z,2026-12-17 18:04:17 MEZ,Shared Library
+Beck,Devils Haircut,Shared,34,6,1,2026-12-17 17:04:17Z,2026-12-17 18:04:17 MEZ,Shared Library
 Beck,Loser,Shared,93,9,1,2026-12-17 17:57:47Z,2026-12-17 18:57:47 MEZ,Shared Library
 Beck,The New Pollution,Shared,35,5,0,2026-12-05 00:38:29Z,2026-12-05 01:38:29 MEZ,Shared Library
 Ben Harper,Yard Sale,Shared,82,9,0,2026-12-15 21:26:58Z,2026-12-15 22:26:58 MEZ,Shared Library
@@ -39,11 +39,11 @@ Chris De Burgh,The Getaway,Shared,15,4,0,2026-12-03 00:48:09Z,2026-12-03 01:48:0
 Confetti,People Suck [Explicit],Shared,4,0,0,2026-11-10 16:32:10Z,2026-11-10 17:32:10 MEZ,Shared Library
 Cyndi Lauper,All Through the Night,Shared,68,4,0,2026-12-05 19:48:04Z,2026-12-05 20:48:04 MEZ,Shared Library
 Daft Punk,"Harder, Better, Faster, Stronger",Shared,61,6,1,2026-12-17 15:07:46Z,2026-12-17 16:07:46 MEZ,Shared Library
-Daft Punk,One More Time,Shared,158,7,1,2026-12-16 23:32:09Z,2026-12-17 00:32:09 MEZ,Shared Library
+Daft Punk,One More Time,Shared,158,7,0,2026-12-16 23:32:09Z,2026-12-17 00:32:09 MEZ,Shared Library
 Darude,Sandstorm,Shared,35,3,0,2026-12-02 19:52:10Z,2026-12-02 20:52:10 MEZ,Shared Library
 Dasha,Austin (Boots Stop Workin'),Shared,15,1,0,2026-11-26 15:31:51Z,2026-11-26 16:31:51 MEZ,Shared Library
-David Bowie,Space Oddity,Shared,121,3,0,2026-12-09 20:22:08Z,2026-12-09 21:22:08 MEZ,Shared Library
-David Bowie,Starman (2012 Remaster),Shared,39,5,0,2026-12-11 17:27:57Z,2026-12-11 18:27:57 MEZ,Shared Library
+David Bowie,Space Oddity,Shared,121,2,0,2026-12-09 20:22:08Z,2026-12-09 21:22:08 MEZ,Shared Library
+David Bowie,Starman (2012 Remaster),Shared,39,4,0,2026-12-11 17:27:57Z,2026-12-11 18:27:57 MEZ,Shared Library
 Dire Straits,Brothers in Arms,Shared,32,5,0,2026-12-15 21:46:28Z,2026-12-15 22:46:28 MEZ,Shared Library
 Dire Straits,Money for Nothing,Shared,29,4,0,2026-12-15 22:19:28Z,2026-12-15 23:19:28 MEZ,Shared Library
 Dire Straits,Sultans of Swing,Shared,92,8,0,2026-12-16 15:49:37Z,2026-12-16 16:49:37 MEZ,Shared Library
@@ -56,14 +56,14 @@ Eagles,"Desperado (Live On MTV, 1994)",Shared,36,6,0,2026-12-16 01:34:00Z,2026-1
 Eagles,Hotel California (2013 Remaster),Shared,60,7,0,2026-12-15 16:42:28Z,2026-12-15 17:42:28 MEZ,Shared Library
 Ed Sheeran,Azizam,Shared,11,4,0,2026-12-10 13:25:45Z,2026-12-10 14:25:45 MEZ,Shared Library
 Ed Sheeran,Beautiful People (feat. Khalid),Shared,76,3,0,2026-12-08 00:44:38Z,2026-12-08 01:44:38 MEZ,Shared Library
-Electric Light Orchestra,Mr. Blue Sky,Shared,59,6,0,2026-12-10 09:40:45Z,2026-12-10 10:40:45 MEZ,Shared Library
+Electric Light Orchestra,Mr. Blue Sky,Shared,60,7,1,2026-12-18 01:11:51Z,2026-12-18 02:11:51 MEZ,Shared Library
 Elton John,"Rocket Man (I Think It's Going To Be A Long, Long Time)",Shared,189,9,0,2026-12-15 23:16:58Z,2026-12-16 00:16:58 MEZ,Shared Library
 Ethel Cain,Punish,Shared,14,1,0,2026-11-30 21:21:04Z,2026-11-30 22:21:04 MEZ,Shared Library
 Europe,The Final Countdown (Album Version),Shared,24,3,0,2026-12-05 08:51:00Z,2026-12-05 09:51:00 MEZ,Shared Library
-"Eurythmics, Annie Lennox, Dave Stewart",Sweet Dreams (Are Made of This) [2018 Remastered],Shared,60,3,0,2026-12-05 01:53:29Z,2026-12-05 02:53:29 MEZ,Shared Library
-Fleetwood Mac,Dreams (2004 Remaster),Shared,102,10,2,2026-12-17 16:09:47Z,2026-12-17 17:09:47 MEZ,Shared Library
+"Eurythmics, Annie Lennox, Dave Stewart",Sweet Dreams (Are Made of This) [2018 Remastered],Shared,61,4,1,2026-12-18 01:30:21Z,2026-12-18 02:30:21 MEZ,Shared Library
+Fleetwood Mac,Dreams (2004 Remaster),Shared,103,11,2,2026-12-18 01:41:21Z,2026-12-18 02:41:21 MEZ,Shared Library
 Fleetwood Mac,Go Your Own Way (2004 Remaster),Shared,68,10,0,2026-12-15 15:15:27Z,2026-12-15 16:15:27 MEZ,Shared Library
-Frank Sinatra,Have Yourself A Merry Little Christmas (Remastered 1999),Shared,110,9,1,2026-12-17 02:19:12Z,2026-12-17 03:19:12 MEZ,Shared Library
+Frank Sinatra,Have Yourself A Merry Little Christmas (Remastered 1999),Shared,110,9,0,2026-12-17 02:19:12Z,2026-12-17 03:19:12 MEZ,Shared Library
 Fred again..,leavemealone,Shared,21,4,0,2026-12-03 01:55:41Z,2026-12-03 02:55:41 MEZ,Shared Library
 Ghostwriter,heart on my sleeve,Shared,8,1,0,2026-11-23 02:30:39Z,2026-11-23 03:30:39 MEZ,Shared Library
 Gigi Perez,Sailor Song,Shared,244,7,0,2026-12-04 22:50:59Z,2026-12-04 23:50:59 MEZ,Shared Library
@@ -96,13 +96,13 @@ Madonna,Holiday,Shared,23,3,0,2026-11-26 17:47:51Z,2026-11-26 18:47:51 MEZ,Share
 Marconi Union,Weightless,Shared,104,6,0,2026-11-30 00:05:32Z,2026-11-30 01:05:32 MEZ,Shared Library
 Mariah Carey,All I Want for Christmas Is You,Shared,29,3,0,2026-12-14 17:42:50Z,2026-12-14 18:42:50 MEZ,Shared Library
 Mariah Carey,O Holy Night,Shared,233,5,0,2026-12-14 16:31:46Z,2026-12-14 17:31:46 MEZ,Shared Library
-Marvin Gaye,What's Going On,Shared,309,16,1,2026-12-17 02:57:13Z,2026-12-17 03:57:13 MEZ,Shared Library
+Marvin Gaye,What's Going On,Shared,310,17,2,2026-12-18 02:16:22Z,2026-12-18 03:16:22 MEZ,Shared Library
 Megadeth,Tipping Point,Shared,13,4,0,2026-12-05 14:37:02Z,2026-12-05 15:37:02 MEZ,Shared Library
 Michael Jackson,You Are Not Alone,Shared,292,2,0,2026-12-16 02:39:32Z,2026-12-16 03:39:32 MEZ,Shared Library
 Miley Cyrus,Flowers,Shared,15,3,0,2026-12-04 12:02:57Z,2026-12-04 13:02:57 MEZ,Shared Library
 Minako Yoshida,I'll Teach You All About Love,Shared,38,5,0,2026-12-07 05:28:36Z,2026-12-07 06:28:36 MEZ,Shared Library
 Mireille Mathieu,Together We're Strong,Shared,53,2,0,2026-12-09 03:05:03Z,2026-12-09 04:05:03 MEZ,Shared Library
-Mumford & Sons,Awake My Soul,Shared,181,14,2,2026-12-17 13:44:46Z,2026-12-17 14:44:46 MEZ,Shared Library
+Mumford & Sons,Awake My Soul,Shared,181,14,1,2026-12-17 13:44:46Z,2026-12-17 14:44:46 MEZ,Shared Library
 Noah Kahan,Stick Season,Shared,32,8,0,2026-12-06 22:05:05Z,2026-12-06 23:05:05 MEZ,Shared Library
 Olivia Rodrigo,vampire,Shared,128,2,0,2026-12-03 23:07:18Z,2026-12-04 00:07:18 MEZ,Shared Library
 OneRepublic,I Lived,Shared,189,3,0,2026-12-08 16:51:11Z,2026-12-08 17:51:11 MEZ,Shared Library
@@ -116,7 +116,7 @@ Pink Floyd,"Another Brick in the Wall, Pt. 2",Shared,142,2,0,2026-12-12 23:49:30
 Pitbull,International Love,Shared,72,2,0,2026-11-26 01:06:49Z,2026-11-26 02:06:49 MEZ,Shared Library
 Pitbull,Timber,Shared,97,1,0,2026-12-02 03:57:08Z,2026-12-02 04:57:08 MEZ,Shared Library
 Queen,Bohemian Rhapsody (Remastered 2011),Shared,105,6,0,2026-12-11 01:29:49Z,2026-12-11 02:29:49 MEZ,Shared Library
-Queen,Don't Stop Me Now (Remastered 2011),Shared,84,3,0,2026-12-07 19:39:07Z,2026-12-07 20:39:07 MEZ,Shared Library
+Queen,Don't Stop Me Now (Remastered 2011),Shared,85,4,1,2026-12-18 01:00:21Z,2026-12-18 02:00:21 MEZ,Shared Library
 Queen,Killer Queen (Remastered 2011),Shared,43,4,0,2026-12-15 15:59:28Z,2026-12-15 16:59:28 MEZ,Shared Library
 Queen,Under Pressure (Remastered 2011),Shared,38,5,0,2026-12-07 19:42:38Z,2026-12-07 20:42:38 MEZ,Shared Library
 Radiohead,Weird Fishes / Arpeggi,Shared,339,16,1,2026-12-17 18:21:17Z,2026-12-17 19:21:17 MEZ,Shared Library
@@ -145,19 +145,19 @@ The Beatles,Revolution 9 (Remastered 2009),Shared,7,0,0,2026-11-09 21:05:08Z,202
 The Beatles,Yesterday (Remastered),Shared,55,2,0,2026-11-30 05:45:33Z,2026-11-30 06:45:33 MEZ,Shared Library
 The Clash,London Calling,Shared,139,4,0,2026-12-12 08:57:55Z,2026-12-12 09:57:55 MEZ,Shared Library
 The Clash,Should I Stay or Should I Go (Remastered),Shared,55,3,0,2026-12-01 04:11:05Z,2026-12-01 05:11:05 MEZ,Shared Library
-The Cure,Pictures of You,Shared,46,5,0,2026-12-15 03:07:51Z,2026-12-15 04:07:51 MEZ,Shared Library
-The Dave Brubeck Quartet,Take Five,Shared,69,12,2,2026-12-17 17:33:17Z,2026-12-17 18:33:17 MEZ,Shared Library
+The Cure,Pictures of You,Shared,46,4,0,2026-12-15 03:07:51Z,2026-12-15 04:07:51 MEZ,Shared Library
+The Dave Brubeck Quartet,Take Five,Shared,69,12,1,2026-12-17 17:33:17Z,2026-12-17 18:33:17 MEZ,Shared Library
 The Killers,Mr. Brightside,Shared,168,7,1,2026-12-17 16:30:47Z,2026-12-17 17:30:47 MEZ,Shared Library
 The National,About Today (2021 Remaster),Shared,203,10,0,2026-12-15 01:54:20Z,2026-12-15 02:54:20 MEZ,Shared Library
 The Rolling Stones,"Paint It, Black",Shared,173,6,0,2026-12-15 16:33:28Z,2026-12-15 17:33:28 MEZ,Shared Library
 The Rolling Stones,Street Fighting Man,Shared,31,3,0,2026-12-08 04:29:39Z,2026-12-08 05:29:39 MEZ,Shared Library
 The Strokes,Last Nite,Shared,89,7,0,2026-12-12 19:15:58Z,2026-12-12 20:15:58 MEZ,Shared Library
-The Weeknd,Blinding Lights,Shared,162,2,0,2026-12-06 03:13:03Z,2026-12-06 04:13:03 MEZ,Shared Library
+The Weeknd,Blinding Lights,Shared,163,3,1,2026-12-18 01:45:51Z,2026-12-18 02:45:51 MEZ,Shared Library
 The Weeknd,Gasoline,Shared,98,2,0,2026-12-08 19:38:41Z,2026-12-08 20:38:41 MEZ,Shared Library
 The Weeknd,Starboy,Shared,232,2,0,2026-12-05 13:33:01Z,2026-12-05 14:33:01 MEZ,Shared Library
 Tinashe,Nasty,Shared,133,2,0,2026-12-03 12:17:46Z,2026-12-03 13:17:46 MEZ,Shared Library
 Tove Lo,No One Dies From Love,Shared,193,7,0,2026-12-04 05:55:25Z,2026-12-04 06:55:25 MEZ,Shared Library
-Tracy Chapman,Fast Car (2015 Remaster),Shared,266,15,2,2026-12-17 12:25:46Z,2026-12-17 13:25:46 MEZ,Shared Library
+Tracy Chapman,Fast Car (2015 Remaster),Shared,266,15,1,2026-12-17 12:25:46Z,2026-12-17 13:25:46 MEZ,Shared Library
 twenty one pilots,Stressed Out,Shared,28,4,0,2026-12-03 16:39:16Z,2026-12-03 17:39:16 MEZ,Shared Library
 Tycho,A Walk,Shared,119,9,0,2026-12-16 12:12:07Z,2026-12-16 13:12:07 MEZ,Shared Library
 Tyla,Water,Shared,245,4,0,2026-12-02 12:01:05Z,2026-12-02 13:01:05 MEZ,Shared Library
@@ -168,14 +168,14 @@ Wham!,Last Christmas (Single Version),Shared,7,4,0,2026-12-16 19:46:08Z,2026-12-
 Wilson Pickett,In the Midnight Hour,Shared,149,4,0,2026-12-03 00:03:39Z,2026-12-03 01:03:39 MEZ,Shared Library
 Yellow Magic Orchestra,RYDEEN (2018 Bob Ludwig Remastering),Shared,32,4,0,2026-12-06 23:13:05Z,2026-12-07 00:13:05 MEZ,Shared Library
 Alfa Mist,Organic Rust,Shared (Stockholm),124,7,0,2026-12-09 17:15:07Z,2026-12-09 18:15:07 MEZ,Shared Library
-Amy Winehouse,Rehab,Shared (Stockholm),71,12,1,2026-12-16 22:52:39Z,2026-12-16 23:52:39 MEZ,Shared Library
+Amy Winehouse,Rehab,Shared (Stockholm),71,12,0,2026-12-16 22:52:39Z,2026-12-16 23:52:39 MEZ,Shared Library
 Beyoncé,Crazy In Love,Shared (Stockholm),46,3,0,2026-11-30 06:05:32Z,2026-11-30 07:05:32 MEZ,Shared Library
 Bonobo,Cirrus,Shared (Stockholm),152,16,1,2026-12-17 04:17:44Z,2026-12-17 05:17:44 MEZ,Shared Library
 Bonobo,Kiara,Shared (Stockholm),127,17,0,2026-12-16 12:21:37Z,2026-12-16 13:21:37 MEZ,Shared Library
 Bonobo,Kong,Shared (Stockholm),93,8,0,2026-12-14 13:40:15Z,2026-12-14 14:40:15 MEZ,Shared Library
 Bonobo,Terrapin,Shared (Stockholm),154,12,1,2026-12-17 20:56:47Z,2026-12-17 21:56:47 MEZ,Shared Library
-Bruno Mars,Gorilla,Shared (Stockholm),18,6,2,2026-12-17 15:11:17Z,2026-12-17 16:11:17 MEZ,Shared Library
-Erykah Badu,Bag Lady (Album Version),Shared (Stockholm),123,2,1,2026-12-16 22:56:38Z,2026-12-16 23:56:38 MEZ,Shared Library
+Bruno Mars,Gorilla,Shared (Stockholm),18,6,1,2026-12-17 15:11:17Z,2026-12-17 16:11:17 MEZ,Shared Library
+Erykah Badu,Bag Lady (Album Version),Shared (Stockholm),123,2,0,2026-12-16 22:56:38Z,2026-12-16 23:56:38 MEZ,Shared Library
 Erykah Badu,On & On,Shared (Stockholm),131,6,0,2026-12-16 22:34:38Z,2026-12-16 23:34:38 MEZ,Shared Library
 Fleet Foxes,White Winter Hymnal,Shared (Stockholm),97,16,1,2026-12-17 12:19:46Z,2026-12-17 13:19:46 MEZ,Shared Library
 Floating Points,LesAlpx,Shared (Stockholm),55,6,0,2026-12-14 10:32:15Z,2026-12-14 11:32:15 MEZ,Shared Library
@@ -187,7 +187,7 @@ Jill Scott,Golden,Shared (Stockholm),107,9,0,2026-12-15 00:46:49Z,2026-12-15 01:
 Khruangbin,A Calf Born In Winter,Shared (Stockholm),100,11,0,2026-12-16 17:22:38Z,2026-12-16 18:22:38 MEZ,Shared Library
 Khruangbin,Time (You and I),Shared (Stockholm),104,5,0,2026-12-16 15:04:37Z,2026-12-16 16:04:37 MEZ,Shared Library
 Leon Bridges,Coming Home,Shared (Stockholm),132,17,1,2026-12-17 18:10:47Z,2026-12-17 19:10:47 MEZ,Shared Library
-Lianne La Havas,Unstoppable,Shared (Stockholm),97,8,1,2026-12-16 22:47:08Z,2026-12-16 23:47:08 MEZ,Shared Library
+Lianne La Havas,Unstoppable,Shared (Stockholm),98,9,1,2026-12-17 23:26:49Z,2026-12-18 00:26:49 MEZ,Shared Library
 Masego,Tadow,Shared (Stockholm),79,6,0,2026-12-03 12:20:46Z,2026-12-03 13:20:46 MEZ,Shared Library
 Nick Drake,Pink Moon,Shared (Stockholm),123,18,1,2026-12-17 03:43:43Z,2026-12-17 04:43:43 MEZ,Shared Library
 Nils Frahm,All Melody,Shared (Stockholm),197,13,1,2026-12-17 07:20:15Z,2026-12-17 08:20:15 MEZ,Shared Library
@@ -207,11 +207,11 @@ A Tribe Called Quest,Scenario (LP Mix),Station-Specific,10,1,0,2026-12-05 10:55:
 A Winged Victory For The Sullen,Minuet for a Cheap Piano Number Two,Station-Specific,14,1,0,2026-11-30 22:06:34Z,2026-11-30 23:06:34 MEZ,Scraper Logs (TF Play History)
 A Winged Victory For The Sullen,Steep Hills of Vicodin Tears,Station-Specific,125,6,0,2026-12-07 18:25:07Z,2026-12-07 19:25:07 MEZ,Scraper Logs (TF Play History)
 A-Ha,Summer Moved On (2019 Remaster),Station-Specific,9,3,0,2026-12-02 22:06:37Z,2026-12-02 23:06:37 MEZ,Scraper Logs (TF Play History)
-A-Ha,Take on Me (2015 Remaster),Station-Specific,38,4,0,2026-12-16 09:39:36Z,2026-12-16 10:39:36 MEZ,Scraper Logs (TF Play History)
+A-Ha,Take on Me (2015 Remaster),Station-Specific,39,5,1,2026-12-18 00:08:20Z,2026-12-18 01:08:20 MEZ,Scraper Logs (TF Play History)
 A-Ha,Take On Me (MTV Unplugged),Station-Specific,21,2,0,2026-12-06 23:24:35Z,2026-12-07 00:24:35 MEZ,Scraper Logs (TF Play History)
 Aaliyah,If Your Girl Only Knew,Station-Specific,30,2,0,2026-12-10 21:33:16Z,2026-12-10 22:33:16 MEZ,Scraper Logs (TF Play History)
 Aaliyah,Rock The Boat,Station-Specific,14,2,0,2026-12-01 21:56:07Z,2026-12-01 22:56:07 MEZ,Scraper Logs (TF Play History)
-ABBA,Dancing Queen,Station-Specific,51,6,1,2026-12-17 16:17:47Z,2026-12-17 17:17:47 MEZ,Scraper Logs (TF Play History)
+ABBA,Dancing Queen,Station-Specific,52,7,2,2026-12-18 01:03:51Z,2026-12-18 02:03:51 MEZ,Scraper Logs (TF Play History)
 ABBA,Don't Shut Me Down,Station-Specific,17,3,0,2026-12-08 20:26:41Z,2026-12-08 21:26:41 MEZ,Scraper Logs (TF Play History)
 ABBA,I Wonder (Departure),Station-Specific,22,6,0,2026-12-08 20:30:42Z,2026-12-08 21:30:42 MEZ,Scraper Logs (TF Play History)
 ABBA,Waterloo (English Version),Station-Specific,26,5,0,2026-12-08 19:59:12Z,2026-12-08 20:59:12 MEZ,Scraper Logs (TF Play History)
@@ -231,9 +231,9 @@ Al Di Meola,Double Concerto,Station-Specific,20,1,0,2026-12-07 17:33:07Z,2026-12
 Al Di Meola,Libertango,Station-Specific,17,4,0,2026-12-09 01:18:31Z,2026-12-09 02:18:31 MEZ,Scraper Logs (TF Play History)
 Al Di Meola,"Passion, Grace & Fire (Album Version)",Station-Specific,19,2,0,2026-11-30 16:26:03Z,2026-11-30 17:26:03 MEZ,Scraper Logs (TF Play History)
 Al Di Meola,Red Moon,Station-Specific,25,6,0,2026-12-04 21:13:29Z,2026-12-04 22:13:29 MEZ,Scraper Logs (TF Play History)
-Al Green,Let's Stay Together,Station-Specific,155,19,0,2026-12-16 21:21:08Z,2026-12-16 22:21:08 MEZ,Scraper Logs (TF Play History)
+Al Green,Let's Stay Together,Station-Specific,156,20,1,2026-12-18 02:08:22Z,2026-12-18 03:08:22 MEZ,Scraper Logs (TF Play History)
 Al Green,Love and Happiness,Station-Specific,45,6,0,2026-12-15 11:30:27Z,2026-12-15 12:30:27 MEZ,Scraper Logs (TF Play History)
-Al Green,Simply Beautiful,Station-Specific,169,17,0,2026-12-16 21:01:38Z,2026-12-16 22:01:38 MEZ,Scraper Logs (TF Play History)
+Al Green,Simply Beautiful,Station-Specific,170,18,1,2026-12-18 02:29:52Z,2026-12-18 03:29:52 MEZ,Scraper Logs (TF Play History)
 Al Green,The Lord Will Make a Way,Station-Specific,35,8,0,2026-12-08 16:43:11Z,2026-12-08 17:43:11 MEZ,Scraper Logs (TF Play History)
 Al Stewart,Year of the Cat,Station-Specific,38,5,0,2026-12-08 03:55:09Z,2026-12-08 04:55:09 MEZ,Scraper Logs (TF Play History)
 Alabama 3,Sad Eyed Lady Of The Low Life,Station-Specific,12,3,0,2026-12-03 16:58:46Z,2026-12-03 17:58:46 MEZ,Scraper Logs (TF Play History)
@@ -280,7 +280,7 @@ Annenmaykantereit,Oft gefragt,Station-Specific,24,4,0,2026-11-28 19:30:29Z,2026-
 ANNIE,Heartbeat,Station-Specific,22,5,0,2026-12-05 09:34:01Z,2026-12-05 10:34:01 MEZ,Scraper Logs (TF Play History)
 ANORAQUE,Ivy,Station-Specific,21,5,0,2026-12-03 01:10:10Z,2026-12-03 02:10:10 MEZ,Scraper Logs (TF Play History)
 Antonio Campo,I Need You More and More (Remastered),Station-Specific,20,5,0,2026-12-01 07:42:06Z,2026-12-01 08:42:06 MEZ,Scraper Logs (TF Play History)
-Antonio Carlos Jobim,The Girl From Ipanema,Station-Specific,65,10,1,2026-12-17 01:51:11Z,2026-12-17 02:51:11 MEZ,Scraper Logs (TF Play History)
+Antonio Carlos Jobim,The Girl From Ipanema,Station-Specific,65,10,0,2026-12-17 01:51:11Z,2026-12-17 02:51:11 MEZ,Scraper Logs (TF Play History)
 Antonio Carlos Jobim,Wave,Station-Specific,116,15,0,2026-12-16 20:54:38Z,2026-12-16 21:54:38 MEZ,Scraper Logs (TF Play History)
 Aphex Twin,Avril 14th,Station-Specific,95,4,0,2026-12-12 10:31:27Z,2026-12-12 11:31:27 MEZ,Scraper Logs (TF Play History)
 Aphex Twin,Flim,Station-Specific,12,2,0,2026-12-06 10:46:04Z,2026-12-06 11:46:04 MEZ,Scraper Logs (TF Play History)
@@ -289,9 +289,9 @@ Aphex Twin,Xtal,Station-Specific,45,3,0,2026-12-03 11:48:46Z,2026-12-03 12:48:46
 Apo Hiking Society,When I Met You,Station-Specific,15,4,1,2026-12-17 09:17:45Z,2026-12-17 10:17:45 MEZ,Scraper Logs (TF Play History)
 Arcadia,The Promise (2010 Remaster),Station-Specific,6,1,0,2026-11-29 09:25:32Z,2026-11-29 10:25:32 MEZ,Scraper Logs (TF Play History)
 Archivio Storico Fondazione Isabella Scelsi,Anahit Concerto per due ondiole,Station-Specific,2,0,0,2026-10-20 23:19:44Z,2026-10-21 01:19:44 MESZ,Scraper Logs (TF Play History)
-Arctic Monkeys,505,Station-Specific,47,8,0,2026-12-12 19:23:29Z,2026-12-12 20:23:29 MEZ,Scraper Logs (TF Play History)
+Arctic Monkeys,505,Station-Specific,47,7,0,2026-12-12 19:23:29Z,2026-12-12 20:23:29 MEZ,Scraper Logs (TF Play History)
 Arctic Monkeys,Fake Tales Of San Francisco,Station-Specific,27,6,0,2026-12-12 22:27:29Z,2026-12-12 23:27:29 MEZ,Scraper Logs (TF Play History)
-Arctic Monkeys,No. 1 Party Anthem,Station-Specific,27,5,0,2026-12-07 21:39:37Z,2026-12-07 22:39:37 MEZ,Scraper Logs (TF Play History)
+Arctic Monkeys,No. 1 Party Anthem,Station-Specific,27,4,0,2026-12-07 21:39:37Z,2026-12-07 22:39:37 MEZ,Scraper Logs (TF Play History)
 Aretha Franklin,Day Dreaming (Album Version),Station-Specific,149,14,0,2026-12-16 17:41:37Z,2026-12-16 18:41:37 MEZ,Scraper Logs (TF Play History)
 Aretha Franklin,I Say a Little Prayer,Station-Specific,68,14,0,2026-12-15 11:15:57Z,2026-12-15 12:15:57 MEZ,Scraper Logs (TF Play History)
 Aretha Franklin,Precious Lord (Take My Hand) (Part One),Station-Specific,25,4,0,2026-12-04 12:22:27Z,2026-12-04 13:22:27 MEZ,Scraper Logs (TF Play History)
@@ -360,7 +360,7 @@ Bill Callahan,Riding For The Feeling,Station-Specific,56,9,1,2026-12-17 08:19:15
 Bill Evans,Peace Piece (Album Version),Station-Specific,203,23,2,2026-12-17 12:13:16Z,2026-12-17 13:13:16 MEZ,Scraper Logs (TF Play History)
 Bill Monroe & His Blue Grass Boys,Blue Moon Of Kentucky,Station-Specific,20,3,0,2026-11-29 23:55:32Z,2026-11-30 00:55:32 MEZ,Scraper Logs (TF Play History)
 Bill Withers,Ain't No Sunshine (Album Version),Station-Specific,124,14,2,2026-12-17 16:37:16Z,2026-12-17 17:37:16 MEZ,Scraper Logs (TF Play History)
-Bill Withers,Lovely Day,Station-Specific,185,28,2,2026-12-17 21:16:47Z,2026-12-17 22:16:47 MEZ,Scraper Logs (TF Play History)
+Bill Withers,Lovely Day,Station-Specific,186,29,3,2026-12-18 01:53:52Z,2026-12-18 02:53:52 MEZ,Scraper Logs (TF Play History)
 Billie Eilish,Lo Vas A Olvidar,Station-Specific,16,4,0,2026-12-07 03:30:06Z,2026-12-07 04:30:06 MEZ,Scraper Logs (TF Play History)
 Billie Eilish,"What Was I Made For? [From The Motion Picture ""Barbie""]",Station-Specific,27,6,2,2026-12-17 19:01:17Z,2026-12-17 20:01:17 MEZ,Scraper Logs (TF Play History)
 Billie Eilish,when the party's over,Station-Specific,25,7,2,2026-12-17 19:12:17Z,2026-12-17 20:12:17 MEZ,Scraper Logs (TF Play History)
@@ -368,7 +368,7 @@ Billy Crystal,"If I Didn't Have You (From ""Monsters, Inc.""/Soundtrack Version)
 Billy Joel,Get It Right the First Time (Album Version),Station-Specific,24,4,0,2026-12-15 15:06:28Z,2026-12-15 16:06:28 MEZ,Scraper Logs (TF Play History)
 Billy Joel,Honesty (Album Version),Station-Specific,23,5,0,2026-12-08 00:31:08Z,2026-12-08 01:31:08 MEZ,Scraper Logs (TF Play History)
 Billy Joel,Scenes from an Italian Restaurant (Album Version),Station-Specific,20,1,0,2026-12-14 23:36:48Z,2026-12-15 00:36:48 MEZ,Scraper Logs (TF Play History)
-Billy Joel,The River of Dreams (Album Version),Station-Specific,18,6,0,2026-12-06 14:42:04Z,2026-12-06 15:42:04 MEZ,Scraper Logs (TF Play History)
+Billy Joel,The River of Dreams (Album Version),Station-Specific,19,7,1,2026-12-18 01:57:51Z,2026-12-18 02:57:51 MEZ,Scraper Logs (TF Play History)
 Billy Joel,Vienna (Album Version),Station-Specific,48,10,0,2026-12-16 06:03:35Z,2026-12-16 07:03:35 MEZ,Scraper Logs (TF Play History)
 Björk,Army Of Me,Station-Specific,23,2,0,2026-12-05 12:44:31Z,2026-12-05 13:44:31 MEZ,Scraper Logs (TF Play History)
 Björk,Hyperballad,Station-Specific,30,3,0,2026-12-16 09:47:36Z,2026-12-16 10:47:36 MEZ,Scraper Logs (TF Play History)
@@ -386,7 +386,7 @@ Bloodhound Gang,Mope (Album Version),Station-Specific,3,1,0,2026-12-01 00:21:35Z
 Blossom Dearie,It Amazes Me,Station-Specific,31,5,0,2026-12-06 17:56:05Z,2026-12-06 18:56:05 MEZ,Scraper Logs (TF Play History)
 Blue Murder,"Still Of The Night (Live In Tokyo, Japan / 1993)",Station-Specific,2,1,0,2026-11-21 15:21:00Z,2026-11-21 16:21:00 MEZ,Scraper Logs (TF Play History)
 Blue Öyster Cult,(Don't Fear) The Reaper,Station-Specific,15,2,0,2026-12-08 01:45:38Z,2026-12-08 02:45:38 MEZ,Scraper Logs (TF Play History)
-Blur,Song 2,Station-Specific,20,2,0,2026-12-09 03:55:04Z,2026-12-09 04:55:04 MEZ,Scraper Logs (TF Play History)
+Blur,Song 2,Station-Specific,20,1,0,2026-12-09 03:55:04Z,2026-12-09 04:55:04 MEZ,Scraper Logs (TF Play History)
 Blur,The Universal,Station-Specific,7,6,0,2026-12-07 23:20:38Z,2026-12-08 00:20:38 MEZ,Scraper Logs (TF Play History)
 Boards of Canada,Blood In The Labyrinth,Station-Specific,30,5,0,2026-12-07 05:49:37Z,2026-12-07 06:49:37 MEZ,Scraper Logs (TF Play History)
 Boards of Canada,Dayvan Cowboy,Station-Specific,72,14,0,2026-12-16 18:58:08Z,2026-12-16 19:58:08 MEZ,Scraper Logs (TF Play History)
@@ -402,7 +402,7 @@ Bobby McFerrin,Common Threads,Station-Specific,26,6,0,2026-12-08 14:29:40Z,2026-
 Bobby McFerrin,Don't Worry Be Happy,Station-Specific,12,5,1,2026-12-17 14:32:46Z,2026-12-17 15:32:46 MEZ,Scraper Logs (TF Play History)
 Bobby Vinton,Blue Velvet,Station-Specific,19,5,0,2026-12-02 06:33:09Z,2026-12-02 07:33:09 MEZ,Scraper Logs (TF Play History)
 Boney M.,Sunny,Station-Specific,31,4,0,2026-12-04 03:31:53Z,2026-12-04 04:31:53 MEZ,Scraper Logs (TF Play History)
-Bonnie Tyler,"Holding Out for a Hero (From ""Footloose"" Soundtrack)",Station-Specific,34,3,0,2026-12-07 20:37:07Z,2026-12-07 21:37:07 MEZ,Scraper Logs (TF Play History)
+Bonnie Tyler,"Holding Out for a Hero (From ""Footloose"" Soundtrack)",Station-Specific,35,4,1,2026-12-18 00:24:20Z,2026-12-18 01:24:20 MEZ,Scraper Logs (TF Play History)
 Bonnie Tyler,Total Eclipse of the Heart,Station-Specific,14,3,0,2026-12-08 23:56:01Z,2026-12-09 00:56:01 MEZ,Scraper Logs (TF Play History)
 Booker T. & The M.G.'s,Green Onions,Station-Specific,47,4,0,2026-12-02 13:30:36Z,2026-12-02 14:30:36 MEZ,Scraper Logs (TF Play History)
 Booker T. & The M.G.'s,Time Is Tight (Live),Station-Specific,21,2,0,2026-12-07 06:33:06Z,2026-12-07 07:33:06 MEZ,Scraper Logs (TF Play History)
@@ -415,7 +415,7 @@ Boz Scaggs,JoJo (2023 Remaster),Station-Specific,22,3,0,2026-12-07 10:55:37Z,202
 Boz Scaggs,Lowdown (2023 Remaster),Station-Specific,69,6,0,2026-12-12 00:10:52Z,2026-12-12 01:10:52 MEZ,Scraper Logs (TF Play History)
 Boz Scaggs,Simone (2023 Remaster),Station-Specific,35,8,0,2026-12-16 05:13:34Z,2026-12-16 06:13:34 MEZ,Scraper Logs (TF Play History)
 Brainstory,Mnemophobia,Station-Specific,28,2,0,2026-12-01 18:27:07Z,2026-12-01 19:27:07 MEZ,Scraper Logs (TF Play History)
-Brandi Carlile,The Joke,Station-Specific,86,12,2,2026-12-17 16:53:47Z,2026-12-17 17:53:47 MEZ,Scraper Logs (TF Play History)
+Brandi Carlile,The Joke,Station-Specific,86,12,1,2026-12-17 16:53:47Z,2026-12-17 17:53:47 MEZ,Scraper Logs (TF Play History)
 Breakbot,Baby I'm Yours,Station-Specific,30,4,0,2026-12-08 22:23:29Z,2026-12-08 23:23:29 MEZ,Scraper Logs (TF Play History)
 Breakestra,Back At The Boathouse,Station-Specific,38,3,0,2026-12-02 18:36:38Z,2026-12-02 19:36:38 MEZ,Scraper Logs (TF Play History)
 Brian Eno,Capsule,Station-Specific,31,8,1,2026-12-17 10:36:46Z,2026-12-17 11:36:46 MEZ,Scraper Logs (TF Play History)
@@ -469,7 +469,7 @@ Caterina Barbieri,Fantas,Station-Specific,57,3,0,2026-11-30 12:51:03Z,2026-11-30
 Celtic Siren Noreen,Penelope's Song The Odyssey,Station-Specific,19,0,0,2026-10-19 17:28:36Z,2026-10-19 19:28:36 MESZ,Scraper Logs (TF Play History)
 Cesária Evora,Petit pays,Station-Specific,32,12,2,2026-12-17 06:35:46Z,2026-12-17 07:35:46 MEZ,Scraper Logs (TF Play History)
 Cesária Evora,Sodade,Station-Specific,57,7,0,2026-12-14 06:37:14Z,2026-12-14 07:37:14 MEZ,Scraper Logs (TF Play History)
-Chaka Khan,What Cha' Gonna Do for Me,Station-Specific,57,10,0,2026-12-13 00:25:02Z,2026-12-13 01:25:02 MEZ,Scraper Logs (TF Play History)
+Chaka Khan,What Cha' Gonna Do for Me,Station-Specific,58,11,1,2026-12-18 02:33:52Z,2026-12-18 03:33:52 MEZ,Scraper Logs (TF Play History)
 Charles Lloyd,You Are So Beautiful,Station-Specific,16,6,0,2026-12-06 18:45:35Z,2026-12-06 19:45:35 MEZ,Scraper Logs (TF Play History)
 Charles Lloyd & The Marvels,You Are So Beautiful,Station-Specific,25,15,2,2026-12-17 18:04:17Z,2026-12-17 19:04:17 MEZ,Scraper Logs (TF Play History)
 Charles Mingus,Goodbye Pork Pie Hat (Album Version),Station-Specific,40,5,0,2026-12-05 21:11:32Z,2026-12-05 22:11:32 MEZ,Scraper Logs (TF Play History)
@@ -480,9 +480,9 @@ Charly García,Demoliendo Hoteles (Live),Station-Specific,29,2,0,2026-11-26 09:5
 Chavela Vargas,La llorona,Station-Specific,35,4,0,2026-11-28 16:13:59Z,2026-11-28 17:13:59 MEZ,Scraper Logs (TF Play History)
 Chet Atkins,Why Worry (Album Version),Station-Specific,22,4,0,2026-12-06 18:16:05Z,2026-12-06 19:16:05 MEZ,Scraper Logs (TF Play History)
 Chet Baker,Almost Blue,Station-Specific,77,19,1,2026-12-17 05:02:15Z,2026-12-17 06:02:15 MEZ,Scraper Logs (TF Play History)
-Chet Baker,My Funny Valentine,Station-Specific,127,9,0,2026-12-16 04:39:04Z,2026-12-16 05:39:04 MEZ,Scraper Logs (TF Play History)
-Chet Baker,You Don't Know What Love Is,Station-Specific,48,19,2,2026-12-17 05:20:45Z,2026-12-17 06:20:45 MEZ,Scraper Logs (TF Play History)
-Chic,Good Times (2018 Remaster),Station-Specific,92,8,1,2026-12-16 23:02:08Z,2026-12-17 00:02:08 MEZ,Scraper Logs (TF Play History)
+Chet Baker,My Funny Valentine,Station-Specific,128,10,1,2026-12-17 23:11:49Z,2026-12-18 00:11:49 MEZ,Scraper Logs (TF Play History)
+Chet Baker,You Don't Know What Love Is,Station-Specific,48,19,1,2026-12-17 05:20:45Z,2026-12-17 06:20:45 MEZ,Scraper Logs (TF Play History)
+Chic,Good Times (2018 Remaster),Station-Specific,92,8,0,2026-12-16 23:02:08Z,2026-12-17 00:02:08 MEZ,Scraper Logs (TF Play History)
 Chicago,Hard to Say I'M Sorry / Get Away,Station-Specific,48,7,0,2026-12-16 00:33:29Z,2026-12-16 01:33:29 MEZ,Scraper Logs (TF Play History)
 Chicane,Saltwater,Station-Specific,1,1,1,2026-12-17 09:38:15Z,2026-12-17 10:38:15 MEZ,Scraper Logs (TF Play History)
 Chico Buarque,Construção,Station-Specific,52,3,0,2026-12-07 12:32:37Z,2026-12-07 13:32:37 MEZ,Scraper Logs (TF Play History)
@@ -534,7 +534,7 @@ Cuco,One and Only,Station-Specific,29,4,0,2026-12-04 03:24:23Z,2026-12-04 04:24:
 Cult With No Name,You Know Me Better Than I Know Myself,Station-Specific,6,0,0,2026-11-03 10:31:50Z,2026-11-03 11:31:50 MEZ,Scraper Logs (TF Play History)
 Cults,Gilded Lily,Station-Specific,26,4,0,2026-12-06 06:08:03Z,2026-12-06 07:08:03 MEZ,Scraper Logs (TF Play History)
 Cunninlynguists,My Habit (I Haven't Changed),Station-Specific,14,2,0,2026-12-12 18:38:29Z,2026-12-12 19:38:29 MEZ,Scraper Logs (TF Play History)
-Curtis Mayfield,The Makings of You (2019 Remaster) (Remastered),Station-Specific,180,19,1,2026-12-17 02:50:42Z,2026-12-17 03:50:42 MEZ,Scraper Logs (TF Play History)
+Curtis Mayfield,The Makings of You (2019 Remaster) (Remastered),Station-Specific,181,20,2,2026-12-18 02:20:22Z,2026-12-18 03:20:22 MEZ,Scraper Logs (TF Play History)
 Curve,Fait Accompli,Station-Specific,17,3,0,2026-12-04 02:59:52Z,2026-12-04 03:59:52 MEZ,Scraper Logs (TF Play History)
 Cyndi Lauper,At Last (Album Version),Station-Specific,5,3,0,2026-12-08 20:45:41Z,2026-12-08 21:45:41 MEZ,Scraper Logs (TF Play History)
 Cyndi Lauper,Girls Just Want to Have Fun,Station-Specific,30,3,0,2026-12-08 19:12:11Z,2026-12-08 20:12:11 MEZ,Scraper Logs (TF Play History)
@@ -542,16 +542,16 @@ Cyndi Lauper,Time After Time,Station-Specific,18,5,0,2026-12-08 20:41:12Z,2026-1
 Cynthia Harrell,SNAKE EATER Δ,Station-Specific,12,0,0,2026-10-18 05:04:55Z,2026-10-18 07:04:55 MESZ,Scraper Logs (TF Play History)
 Czech Philharmonic,The Moldau Má Vlast: II. Vltava Moldau,Station-Specific,19,3,0,2026-12-15 20:02:59Z,2026-12-15 21:02:59 MEZ,Scraper Logs (TF Play History)
 D'Angelo,Untitled (How Does It Feel),Station-Specific,145,7,0,2026-12-15 00:50:19Z,2026-12-15 01:50:19 MEZ,Scraper Logs (TF Play History)
-Daft Punk,Around the World,Station-Specific,49,6,1,2026-12-16 23:37:39Z,2026-12-17 00:37:39 MEZ,Scraper Logs (TF Play History)
+Daft Punk,Around the World,Station-Specific,49,6,0,2026-12-16 23:37:39Z,2026-12-17 00:37:39 MEZ,Scraper Logs (TF Play History)
 Daft Punk,Face to Face,Station-Specific,21,3,0,2026-12-06 23:00:35Z,2026-12-07 00:00:35 MEZ,Scraper Logs (TF Play History)
-Daft Punk,Something About Us,Station-Specific,72,11,1,2026-12-16 23:24:39Z,2026-12-17 00:24:39 MEZ,Scraper Logs (TF Play History)
+Daft Punk,Something About Us,Station-Specific,72,11,0,2026-12-16 23:24:39Z,2026-12-17 00:24:39 MEZ,Scraper Logs (TF Play History)
 Daft Punk,Touch It / Technologic,Station-Specific,18,2,0,2026-12-08 03:41:39Z,2026-12-08 04:41:39 MEZ,Scraper Logs (TF Play History)
 Daft Punk,Voyager,Station-Specific,22,2,0,2026-12-05 00:54:59Z,2026-12-05 01:54:59 MEZ,Scraper Logs (TF Play History)
 Daft Punk feat. Julian Casablancas,Instant Crush (feat. Julian Casablancas),Station-Specific,25,1,0,2026-11-18 23:26:29Z,2026-11-19 00:26:29 MEZ,Scraper Logs (TF Play History)
 Dafuniks,The Dance,Station-Specific,25,1,0,2026-12-01 08:28:06Z,2026-12-01 09:28:06 MEZ,Scraper Logs (TF Play History)
 Daikaiju,Magic Wanda,Station-Specific,15,3,0,2026-12-04 05:58:25Z,2026-12-04 06:58:25 MEZ,Scraper Logs (TF Play History)
 Dalida,Paroles paroles (Album Version),Station-Specific,23,4,0,2026-12-07 09:01:07Z,2026-12-07 10:01:07 MEZ,Scraper Logs (TF Play History)
-Damien Rice,The Blower's Daughter,Station-Specific,115,22,2,2026-12-17 11:52:46Z,2026-12-17 12:52:46 MEZ,Scraper Logs (TF Play History)
+Damien Rice,The Blower's Daughter,Station-Specific,116,23,2,2026-12-17 23:40:19Z,2026-12-18 00:40:19 MEZ,Scraper Logs (TF Play History)
 Daniel Barenboim,"Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2",Station-Specific,68,17,2,2026-12-17 19:50:47Z,2026-12-17 20:50:47 MEZ,Scraper Logs (TF Play History)
 Daniel Pemberton,"Amaze Amaze Amaze (Life on Erid) (from ""Project Hail Mary"")",Station-Specific,11,1,0,2026-12-05 23:07:02Z,2026-12-06 00:07:02 MEZ,Scraper Logs (TF Play History)
 Daniel Quien,Otros Colores,Station-Specific,5,3,0,2026-12-07 12:02:07Z,2026-12-07 13:02:07 MEZ,Scraper Logs (TF Play History)
@@ -562,15 +562,15 @@ Database,Vice II,Station-Specific,4,0,0,2026-11-17 14:55:55Z,2026-11-17 15:55:55
 David Bowie,"""Heroes"" (2017 Remaster)",Station-Specific,63,6,0,2026-12-16 09:16:36Z,2026-12-16 10:16:36 MEZ,Scraper Logs (TF Play History)
 David Bowie,Breaking Glass (2017 Remaster),Station-Specific,12,1,0,2026-11-26 14:53:22Z,2026-11-26 15:53:22 MEZ,Scraper Logs (TF Play History)
 David Bowie,Dancing in the Street (2002 Remaster),Station-Specific,10,2,0,2026-12-01 14:15:06Z,2026-12-01 15:15:06 MEZ,Scraper Logs (TF Play History)
-David Bowie,Dollar Days,Station-Specific,22,2,0,2026-12-03 13:18:16Z,2026-12-03 14:18:16 MEZ,Scraper Logs (TF Play History)
-David Bowie,Let's Dance (2018 Remaster),Station-Specific,31,3,0,2026-12-15 15:46:58Z,2026-12-15 16:46:58 MEZ,Scraper Logs (TF Play History)
+David Bowie,Dollar Days,Station-Specific,22,1,0,2026-12-03 13:18:16Z,2026-12-03 14:18:16 MEZ,Scraper Logs (TF Play History)
+David Bowie,Let's Dance (2018 Remaster),Station-Specific,32,4,1,2026-12-18 01:33:51Z,2026-12-18 02:33:51 MEZ,Scraper Logs (TF Play History)
 David Bowie,Moonage Daydream (2012 Remaster),Station-Specific,21,2,0,2026-12-15 16:15:58Z,2026-12-15 17:15:58 MEZ,Scraper Logs (TF Play History)
 David Bowie,Rebel Rebel,Station-Specific,30,4,0,2026-12-15 16:13:28Z,2026-12-15 17:13:28 MEZ,Scraper Logs (TF Play History)
 David Bowie,Slip Away,Station-Specific,24,4,1,2026-12-17 15:50:46Z,2026-12-17 16:50:46 MEZ,Scraper Logs (TF Play History)
-David Bowie,Slow Burn,Station-Specific,10,3,0,2026-12-05 04:07:00Z,2026-12-05 05:07:00 MEZ,Scraper Logs (TF Play History)
+David Bowie,Slow Burn,Station-Specific,10,2,0,2026-12-05 04:07:00Z,2026-12-05 05:07:00 MEZ,Scraper Logs (TF Play History)
 David Bowie,Sound and Vision (2017 Remaster),Station-Specific,3,2,0,2026-12-06 17:18:05Z,2026-12-06 18:18:05 MEZ,Scraper Logs (TF Play History)
-David Bowie,Subterraneans (2017 Remaster),Station-Specific,43,4,1,2026-12-17 10:18:46Z,2026-12-17 11:18:46 MEZ,Scraper Logs (TF Play History)
-David Bowie,Warszawa (2017 Remaster),Station-Specific,6,2,0,2026-12-08 21:01:42Z,2026-12-08 22:01:42 MEZ,Scraper Logs (TF Play History)
+David Bowie,Subterraneans (2017 Remaster),Station-Specific,44,5,2,2026-12-18 00:54:20Z,2026-12-18 01:54:20 MEZ,Scraper Logs (TF Play History)
+David Bowie,Warszawa (2017 Remaster),Station-Specific,6,1,0,2026-12-08 21:01:42Z,2026-12-08 22:01:42 MEZ,Scraper Logs (TF Play History)
 David Bowie,Wild Is the Wind (2016 Remaster),Station-Specific,14,2,0,2026-11-30 19:03:04Z,2026-11-30 20:03:04 MEZ,Scraper Logs (TF Play History)
 David Byrne,Everybody's Coming to My House (Live),Station-Specific,11,4,0,2026-12-02 08:47:35Z,2026-12-02 09:47:35 MEZ,Scraper Logs (TF Play History)
 David Soul,Silver Lady,Station-Specific,4,1,0,2026-12-08 22:43:59Z,2026-12-08 23:43:59 MEZ,Scraper Logs (TF Play History)
@@ -617,7 +617,7 @@ Dolly Parton,Coat of Many Colors,Station-Specific,21,6,0,2026-12-11 00:16:18Z,20
 Dolly Parton,I Dreamed About Elvis,Station-Specific,14,3,0,2026-12-06 22:08:35Z,2026-12-06 23:08:35 MEZ,Scraper Logs (TF Play History)
 Dolly Parton,I Will Always Love You,Station-Specific,19,2,0,2026-12-06 17:03:35Z,2026-12-06 18:03:35 MEZ,Scraper Logs (TF Play History)
 Dolly Parton,Jolene,Station-Specific,20,3,1,2026-12-17 14:58:16Z,2026-12-17 15:58:16 MEZ,Scraper Logs (TF Play History)
-Don McLean,Vincent,Station-Specific,29,10,1,2026-12-17 00:07:39Z,2026-12-17 01:07:39 MEZ,Scraper Logs (TF Play History)
+Don McLean,Vincent,Station-Specific,29,10,0,2026-12-17 00:07:39Z,2026-12-17 01:07:39 MEZ,Scraper Logs (TF Play History)
 Donald Fagen,The Nightfly,Station-Specific,17,2,0,2026-11-27 03:43:53Z,2026-11-27 04:43:53 MEZ,Scraper Logs (TF Play History)
 Donna De Lory,Praying For Love,Station-Specific,13,3,0,2026-12-04 00:10:19Z,2026-12-04 01:10:19 MEZ,Scraper Logs (TF Play History)
 Donna Summer,I Feel Love,Station-Specific,49,5,0,2026-12-12 03:36:23Z,2026-12-12 04:36:23 MEZ,Scraper Logs (TF Play History)
@@ -632,7 +632,7 @@ Dragonforce,Through The Fire And Flames,Station-Specific,8,1,0,2026-11-23 02:32:
 Dream Theater,Panic Attack (Album Version),Station-Specific,3,0,0,2026-11-09 21:23:38Z,2026-11-09 22:23:38 MEZ,Scraper Logs (TF Play History)
 Dream Theater,Scene Seven: I. The Dance of Eternity,Station-Specific,4,2,0,2026-12-09 22:44:07Z,2026-12-09 23:44:07 MEZ,Scraper Logs (TF Play History)
 Dua Lipa,Don't Start Now,Station-Specific,24,3,0,2026-12-10 14:15:45Z,2026-12-10 15:15:45 MEZ,Scraper Logs (TF Play History)
-Duke Ellington,In A Sentimental Mood,Station-Specific,132,16,1,2026-12-17 01:20:11Z,2026-12-17 02:20:11 MEZ,Scraper Logs (TF Play History)
+Duke Ellington,In A Sentimental Mood,Station-Specific,132,16,0,2026-12-17 01:20:11Z,2026-12-17 02:20:11 MEZ,Scraper Logs (TF Play History)
 Duncan Laurence,Arcade (feat. FLETCHER),Station-Specific,20,6,0,2026-12-08 20:20:11Z,2026-12-08 21:20:11 MEZ,Scraper Logs (TF Play History)
 Duncan Sheik,Barely Breathing,Station-Specific,3,2,0,2026-12-03 17:57:18Z,2026-12-03 18:57:18 MEZ,Scraper Logs (TF Play History)
 Duran Duran,Notorious (2010 Remaster),Station-Specific,12,4,0,2026-12-03 05:55:45Z,2026-12-03 06:55:45 MEZ,Scraper Logs (TF Play History)
@@ -644,7 +644,7 @@ Dúné,Hardcore Vibes,Station-Specific,9,2,0,2026-12-02 07:18:09Z,2026-12-02 08:
 Eagles,I Can't Tell You Why (2013 Remaster),Station-Specific,22,10,0,2026-12-16 01:20:00Z,2026-12-16 02:20:00 MEZ,Scraper Logs (TF Play History)
 Eagles,Take It Easy,Station-Specific,45,14,0,2026-12-16 15:44:38Z,2026-12-16 16:44:38 MEZ,Scraper Logs (TF Play History)
 "Earth, Wind & Fire",Let's Groove (Album Version),Station-Specific,48,8,0,2026-12-15 14:31:28Z,2026-12-15 15:31:28 MEZ,Scraper Logs (TF Play History)
-"Earth, Wind & Fire",September,Station-Specific,111,18,3,2026-12-17 21:48:47Z,2026-12-17 22:48:47 MEZ,Scraper Logs (TF Play History)
+"Earth, Wind & Fire",September,Station-Specific,111,18,2,2026-12-17 21:48:47Z,2026-12-17 22:48:47 MEZ,Scraper Logs (TF Play History)
 "Earth, Wind & Fire",Shining Star,Station-Specific,87,16,0,2026-12-16 19:06:38Z,2026-12-16 20:06:38 MEZ,Scraper Logs (TF Play History)
 Echo And The Bunnymen,The Killing Moon,Station-Specific,19,4,0,2026-12-08 03:28:39Z,2026-12-08 04:28:39 MEZ,Scraper Logs (TF Play History)
 Ed Maverick,lagunas,Station-Specific,9,3,0,2026-12-08 21:37:11Z,2026-12-08 22:37:11 MEZ,Scraper Logs (TF Play History)
@@ -657,11 +657,11 @@ Edwin Starr,War,Station-Specific,21,2,0,2026-12-02 20:35:37Z,2026-12-02 21:35:37
 Eiffel 65,Blue (Flume Remix),Station-Specific,12,2,0,2026-12-01 00:26:35Z,2026-12-01 01:26:35 MEZ,Scraper Logs (TF Play History)
 Electric Light Orchestra,Evil Woman,Station-Specific,29,5,0,2026-12-07 00:29:05Z,2026-12-07 01:29:05 MEZ,Scraper Logs (TF Play History)
 Electric Light Orchestra,"Yours Truly, 2095",Station-Specific,21,2,0,2026-12-02 22:43:07Z,2026-12-02 23:43:07 MEZ,Scraper Logs (TF Play History)
-Elis Regina,Águas De Marco,Station-Specific,76,10,1,2026-12-17 02:08:12Z,2026-12-17 03:08:12 MEZ,Scraper Logs (TF Play History)
-Ella Fitzgerald,"Bewitched, Bothered And Bewildered",Station-Specific,55,18,2,2026-12-17 19:27:17Z,2026-12-17 20:27:17 MEZ,Scraper Logs (TF Play History)
+Elis Regina,Águas De Marco,Station-Specific,76,10,0,2026-12-17 02:08:12Z,2026-12-17 03:08:12 MEZ,Scraper Logs (TF Play History)
+Ella Fitzgerald,"Bewitched, Bothered And Bewildered",Station-Specific,55,18,1,2026-12-17 19:27:17Z,2026-12-17 20:27:17 MEZ,Scraper Logs (TF Play History)
 Ella Fitzgerald,"Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered)",Station-Specific,26,3,0,2026-12-13 05:21:06Z,2026-12-13 06:21:06 MEZ,Scraper Logs (TF Play History)
-Ella Fitzgerald,Sleigh Ride,Station-Specific,2,2,0,2026-12-16 19:25:38Z,2026-12-16 20:25:38 MEZ,Scraper Logs (TF Play History)
-Ella Fitzgerald,Summertime,Station-Specific,123,22,2,2026-12-17 18:36:17Z,2026-12-17 19:36:17 MEZ,Scraper Logs (TF Play History)
+Ella Fitzgerald,Sleigh Ride,Station-Specific,3,3,1,2026-12-18 00:39:50Z,2026-12-18 01:39:50 MEZ,Scraper Logs (TF Play History)
+Ella Fitzgerald,Summertime,Station-Specific,123,22,1,2026-12-17 18:36:17Z,2026-12-17 19:36:17 MEZ,Scraper Logs (TF Play History)
 Elliott Smith,Angeles,Station-Specific,44,14,1,2026-12-17 03:15:43Z,2026-12-17 04:15:43 MEZ,Scraper Logs (TF Play History)
 Elliott Smith,Independence Day,Station-Specific,34,13,2,2026-12-17 15:15:46Z,2026-12-17 16:15:46 MEZ,Scraper Logs (TF Play History)
 Elton John,Electricity (Remastered),Station-Specific,2,2,0,2026-12-15 23:53:29Z,2026-12-16 00:53:29 MEZ,Scraper Logs (TF Play History)
@@ -723,7 +723,7 @@ Fiona Apple,Slow Like Honey,Station-Specific,31,4,0,2026-12-15 03:19:22Z,2026-12
 Fireboy DML,GODDESS,Station-Specific,2,1,0,2026-11-21 16:47:31Z,2026-11-21 17:47:31 MEZ,Scraper Logs (TF Play History)
 Fito Páez,El amor después del amor,Station-Specific,32,4,0,2026-12-03 21:10:19Z,2026-12-03 22:10:19 MEZ,Scraper Logs (TF Play History)
 Fleet Foxes,Helplessness Blues,Station-Specific,55,20,1,2026-12-17 13:49:16Z,2026-12-17 14:49:16 MEZ,Scraper Logs (TF Play History)
-Fleet Foxes,Mykonos,Station-Specific,143,23,3,2026-12-17 22:07:47Z,2026-12-17 23:07:47 MEZ,Scraper Logs (TF Play History)
+Fleet Foxes,Mykonos,Station-Specific,143,23,2,2026-12-17 22:07:47Z,2026-12-17 23:07:47 MEZ,Scraper Logs (TF Play History)
 Fleetwood Mac,Albatross,Station-Specific,55,14,0,2026-12-16 05:44:05Z,2026-12-16 06:44:05 MEZ,Scraper Logs (TF Play History)
 Fleetwood Mac,Dreams (2001 Remaster),Station-Specific,117,10,0,2026-12-16 15:55:07Z,2026-12-16 16:55:07 MEZ,Scraper Logs (TF Play History)
 Fleetwood Mac,I Know I'm Not Wrong,Station-Specific,25,2,0,2026-12-07 15:30:37Z,2026-12-07 16:30:37 MEZ,Scraper Logs (TF Play History)
@@ -738,7 +738,7 @@ Foster The People,Sit Next to Me,Station-Specific,24,8,0,2026-12-12 19:19:29Z,20
 Fountains Of Wayne,Stacy's Mom,Station-Specific,8,2,0,2026-12-05 13:10:01Z,2026-12-05 14:10:01 MEZ,Scraper Logs (TF Play History)
 Four Tet,Two Thousand and Seventeen,Station-Specific,114,17,1,2026-12-17 04:55:14Z,2026-12-17 05:55:14 MEZ,Scraper Logs (TF Play History)
 France Clidat,"Pièces froides No.1 ""Trois airs à faire fuir""",Station-Specific,8,0,0,2026-11-08 13:04:05Z,2026-11-08 14:04:05 MEZ,Scraper Logs (TF Play History)
-Frank Ocean,Pink + White,Station-Specific,72,8,1,2026-12-16 22:44:08Z,2026-12-16 23:44:08 MEZ,Scraper Logs (TF Play History)
+Frank Ocean,Pink + White,Station-Specific,72,8,0,2026-12-16 22:44:08Z,2026-12-16 23:44:08 MEZ,Scraper Logs (TF Play History)
 Frank Ocean,Pyramids,Station-Specific,62,4,0,2026-12-12 05:37:23Z,2026-12-12 06:37:23 MEZ,Scraper Logs (TF Play History)
 Frank Sinatra,Fly Me To The Moon (Remastered 2008),Station-Specific,84,11,1,2026-12-17 16:34:17Z,2026-12-17 17:34:17 MEZ,Scraper Logs (TF Play History)
 Franko Mladen,Jamboree (Remastered),Station-Specific,12,3,0,2026-11-29 01:57:30Z,2026-11-29 02:57:30 MEZ,Scraper Logs (TF Play History)
@@ -797,16 +797,16 @@ Gloria Gaynor,I Will Survive,Station-Specific,5,0,0,2026-10-30 02:48:52Z,2026-10
 Go_A,SHUM,Station-Specific,23,4,0,2026-12-05 20:30:33Z,2026-12-05 21:30:33 MEZ,Scraper Logs (TF Play History)
 Golden Earring,Radar Love,Station-Specific,10,6,0,2026-12-15 22:04:58Z,2026-12-15 23:04:58 MEZ,Scraper Logs (TF Play History)
 Goldmund,Threnody,Station-Specific,126,10,1,2026-12-17 11:14:46Z,2026-12-17 12:14:46 MEZ,Scraper Logs (TF Play History)
-Gonzales,Gogol,Station-Specific,22,3,0,2026-12-09 02:00:33Z,2026-12-09 03:00:33 MEZ,Scraper Logs (TF Play History)
+Gonzales,Gogol,Station-Specific,23,4,1,2026-12-18 00:18:50Z,2026-12-18 01:18:50 MEZ,Scraper Logs (TF Play History)
 Gordon Lightfoot,Wherefore and Why (LP Version),Station-Specific,10,2,0,2026-11-29 02:54:00Z,2026-11-29 03:54:00 MEZ,Scraper Logs (TF Play History)
 Gorillaz,Damascus (feat. Omar Souleyman and Yasiin Bey),Station-Specific,21,3,0,2026-12-05 00:46:29Z,2026-12-05 01:46:29 MEZ,Scraper Logs (TF Play History)
 Gorillaz,Empire Ants (feat. Little Dragon),Station-Specific,14,3,0,2026-12-03 13:37:16Z,2026-12-03 14:37:16 MEZ,Scraper Logs (TF Play History)
 Gorillaz,Hong Kong,Station-Specific,32,4,0,2026-12-08 01:59:09Z,2026-12-08 02:59:09 MEZ,Scraper Logs (TF Play History)
 Gorillaz,"Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar)",Station-Specific,22,2,0,2026-12-16 19:29:08Z,2026-12-16 20:29:08 MEZ,Scraper Logs (TF Play History)
-Gorillaz,Pac-Man (feat. ScHoolboy Q),Station-Specific,9,3,0,2026-12-07 15:23:07Z,2026-12-07 16:23:07 MEZ,Scraper Logs (TF Play History)
-Gorillaz,Rock the House,Station-Specific,11,2,0,2026-12-07 15:19:07Z,2026-12-07 16:19:07 MEZ,Scraper Logs (TF Play History)
-Gorillaz,Souk Eye,Station-Specific,18,2,0,2026-12-01 00:41:05Z,2026-12-01 01:41:05 MEZ,Scraper Logs (TF Play History)
-Gorillaz,"The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar)",Station-Specific,17,2,0,2026-12-05 11:58:02Z,2026-12-05 12:58:02 MEZ,Scraper Logs (TF Play History)
+Gorillaz,Pac-Man (feat. ScHoolboy Q),Station-Specific,9,2,0,2026-12-07 15:23:07Z,2026-12-07 16:23:07 MEZ,Scraper Logs (TF Play History)
+Gorillaz,Rock the House,Station-Specific,11,1,0,2026-12-07 15:19:07Z,2026-12-07 16:19:07 MEZ,Scraper Logs (TF Play History)
+Gorillaz,Souk Eye,Station-Specific,18,1,0,2026-12-01 00:41:05Z,2026-12-01 01:41:05 MEZ,Scraper Logs (TF Play History)
+Gorillaz,"The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar)",Station-Specific,17,1,0,2026-12-05 11:58:02Z,2026-12-05 12:58:02 MEZ,Scraper Logs (TF Play History)
 Gotan Project,Queremos paz,Station-Specific,12,7,0,2026-12-14 04:47:43Z,2026-12-14 05:47:43 MEZ,Scraper Logs (TF Play History)
 Gotan Project,Santa María (del Buen Ayre),Station-Specific,33,10,0,2026-12-15 06:00:54Z,2026-12-15 07:00:54 MEZ,Scraper Logs (TF Play History)
 Grace Jones,I've Seen That Face Before (Libertango),Station-Specific,31,4,0,2026-12-04 05:15:24Z,2026-12-04 06:15:24 MEZ,Scraper Logs (TF Play History)
@@ -875,7 +875,7 @@ Herbert Grönemeyer,Was soll das (Remastered 2016),Station-Specific,26,3,0,2026-
 Herbert Waltl,"Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro",Station-Specific,16,3,1,2026-12-17 20:00:47Z,2026-12-17 21:00:47 MEZ,Scraper Logs (TF Play History)
 Herbie Hancock,Chameleon,Station-Specific,38,8,0,2026-12-15 20:44:58Z,2026-12-15 21:44:58 MEZ,Scraper Logs (TF Play History)
 Herbie Hancock,Court And Spark,Station-Specific,2,2,0,2026-12-12 00:53:22Z,2026-12-12 01:53:22 MEZ,Scraper Logs (TF Play History)
-Herbie Hancock,River,Station-Specific,4,4,1,2026-12-17 02:34:12Z,2026-12-17 03:34:12 MEZ,Scraper Logs (TF Play History)
+Herbie Hancock,River,Station-Specific,4,4,0,2026-12-17 02:34:12Z,2026-12-17 03:34:12 MEZ,Scraper Logs (TF Play History)
 Hikaru Utada,First Love,Station-Specific,38,5,0,2026-12-16 06:33:35Z,2026-12-16 07:33:35 MEZ,Scraper Logs (TF Play History)
 Hindi Zahra,Beautiful Tango (Remastered Version),Station-Specific,37,6,0,2026-12-14 06:27:14Z,2026-12-14 07:27:14 MEZ,Scraper Logs (TF Play History)
 Hiroshi Yoshimura,Feel,Station-Specific,44,6,0,2026-12-11 07:49:25Z,2026-12-11 08:49:25 MEZ,Scraper Logs (TF Play History)
@@ -923,7 +923,7 @@ James Brown,I Got You (I Feel Good),Station-Specific,40,6,0,2026-12-12 14:30:27Z
 James Brown,Sunny,Station-Specific,16,3,0,2026-11-29 22:04:02Z,2026-11-29 23:04:02 MEZ,Scraper Logs (TF Play History)
 James Taylor,Fire and Rain (2019 Remaster),Station-Specific,117,21,1,2026-12-17 13:12:46Z,2026-12-17 14:12:46 MEZ,Scraper Logs (TF Play History)
 Jamie xx,Gosh,Station-Specific,59,7,0,2026-12-04 21:04:28Z,2026-12-04 22:04:28 MEZ,Scraper Logs (TF Play History)
-Jamiroquai,Cosmic Girl (Remastered 2013),Station-Specific,96,13,2,2026-12-17 19:36:47Z,2026-12-17 20:36:47 MEZ,Scraper Logs (TF Play History)
+Jamiroquai,Cosmic Girl (Remastered 2013),Station-Specific,96,13,1,2026-12-17 19:36:47Z,2026-12-17 20:36:47 MEZ,Scraper Logs (TF Play History)
 Jan Hammer,Crockett's Theme,Station-Specific,35,7,0,2026-12-06 21:06:35Z,2026-12-06 22:06:35 MEZ,Scraper Logs (TF Play History)
 Janet Jackson,"Any Time, Any Place",Station-Specific,35,6,0,2026-12-10 05:22:44Z,2026-12-10 06:22:44 MEZ,Scraper Logs (TF Play History)
 Janis Joplin,Me and Bobby McGee,Station-Specific,37,6,0,2026-12-06 01:28:33Z,2026-12-06 02:28:33 MEZ,Scraper Logs (TF Play History)
@@ -938,7 +938,7 @@ Jeff Beck,Where Were You (Live),Station-Specific,17,2,0,2026-12-11 15:39:55Z,202
 Jeff Buckley,Calling You (Live),Station-Specific,26,2,0,2026-12-16 08:30:07Z,2026-12-16 09:30:07 MEZ,Scraper Logs (TF Play History)
 Jeff Buckley,Dream Brother,Station-Specific,3,2,0,2026-12-13 21:32:39Z,2026-12-13 22:32:39 MEZ,Scraper Logs (TF Play History)
 Jeff Buckley,Grace,Station-Specific,4,3,0,2026-12-15 11:58:27Z,2026-12-15 12:58:27 MEZ,Scraper Logs (TF Play History)
-Jeff Buckley,Hallelujah,Station-Specific,38,5,2,2026-12-17 18:26:47Z,2026-12-17 19:26:47 MEZ,Scraper Logs (TF Play History)
+Jeff Buckley,Hallelujah,Station-Specific,38,5,1,2026-12-17 18:26:47Z,2026-12-17 19:26:47 MEZ,Scraper Logs (TF Play History)
 Jeff Buckley,Last Goodbye,Station-Specific,46,7,1,2026-12-17 17:13:17Z,2026-12-17 18:13:17 MEZ,Scraper Logs (TF Play History)
 Jeff Buckley,Lilac Wine,Station-Specific,5,4,1,2026-12-17 19:41:17Z,2026-12-17 20:41:17 MEZ,Scraper Logs (TF Play History)
 Jeff Buckley,"Lover, You Should've Come Over",Station-Specific,3,2,0,2026-12-13 21:50:37Z,2026-12-13 22:50:37 MEZ,Scraper Logs (TF Play History)
@@ -972,9 +972,9 @@ Joe Hisaishi,アシタカとサン (from 'Princess Mononoke'),Station-Specific,4
 Joel Pott,Chances,Station-Specific,7,0,0,2026-10-26 11:28:45Z,2026-10-26 12:28:45 MEZ,Scraper Logs (TF Play History)
 Johann Johannsson,Flight From The City - Jóhannsson: Flight from the City,Station-Specific,95,10,0,2026-12-16 10:00:06Z,2026-12-16 11:00:06 MEZ,Scraper Logs (TF Play History)
 John Carpenter,Halloween Theme,Station-Specific,20,3,0,2026-12-09 04:43:05Z,2026-12-09 05:43:05 MEZ,Scraper Logs (TF Play History)
-John Coltrane,Lush Life,Station-Specific,53,16,1,2026-12-17 01:14:11Z,2026-12-17 02:14:11 MEZ,Scraper Logs (TF Play History)
+John Coltrane,Lush Life,Station-Specific,53,16,0,2026-12-17 01:14:11Z,2026-12-17 02:14:11 MEZ,Scraper Logs (TF Play History)
 John Coltrane,My Favorite Things,Station-Specific,60,5,0,2026-12-15 20:15:29Z,2026-12-15 21:15:29 MEZ,Scraper Logs (TF Play History)
-John Denver,"Take Me Home, Country Roads",Station-Specific,37,11,1,2026-12-17 00:11:39Z,2026-12-17 01:11:39 MEZ,Scraper Logs (TF Play History)
+John Denver,"Take Me Home, Country Roads",Station-Specific,37,11,0,2026-12-17 00:11:39Z,2026-12-17 01:11:39 MEZ,Scraper Logs (TF Play History)
 John Lee Hooker,Boom Boom,Station-Specific,29,5,0,2026-12-06 01:13:32Z,2026-12-06 02:13:32 MEZ,Scraper Logs (TF Play History)
 John Lee Hooker,I Cover the Waterfront,Station-Specific,26,4,0,2026-11-30 12:00:05Z,2026-11-30 13:00:05 MEZ,Scraper Logs (TF Play History)
 John Lennon,Give Peace A Chance (Remastered 2010),Station-Specific,7,2,0,2026-11-24 15:18:45Z,2026-11-24 16:18:45 MEZ,Scraper Logs (TF Play History)
@@ -985,17 +985,17 @@ John Prine,Your Flag Decal Won't Get You into Heaven Anymore,Station-Specific,32
 John T. Williams,Anything Goes,Station-Specific,9,0,0,2026-10-16 05:14:34Z,2026-10-16 07:14:34 MESZ,Scraper Logs (TF Play History)
 John Williams,Theme From Superman (Concert Version),Station-Specific,22,3,0,2026-12-05 13:58:31Z,2026-12-05 14:58:31 MEZ,Scraper Logs (TF Play History)
 Johnny Cash,Folsom Prison Blues,Station-Specific,23,3,0,2026-12-15 18:51:28Z,2026-12-15 19:51:28 MEZ,Scraper Logs (TF Play History)
-Johnny Cash,Hurt (Album Version),Station-Specific,52,7,1,2026-12-17 00:33:10Z,2026-12-17 01:33:10 MEZ,Scraper Logs (TF Play History)
+Johnny Cash,Hurt (Album Version),Station-Specific,53,8,1,2026-12-18 00:20:50Z,2026-12-18 01:20:50 MEZ,Scraper Logs (TF Play History)
 Johnny Cash,Ring of Fire,Station-Specific,25,5,0,2026-12-15 18:22:58Z,2026-12-15 19:22:58 MEZ,Scraper Logs (TF Play History)
 Johnny Flynn,Detectorists (Original Soundtrack from the TV Series),Station-Specific,6,5,0,2026-12-05 05:56:00Z,2026-12-05 06:56:00 MEZ,Scraper Logs (TF Play History)
 Johnny Mathis,Wonderful! Wonderful!,Station-Specific,16,5,1,2026-12-17 17:22:17Z,2026-12-17 18:22:17 MEZ,Scraper Logs (TF Play History)
 Joker Out,Novi Val,Station-Specific,28,5,0,2026-12-05 20:37:03Z,2026-12-05 21:37:03 MEZ,Scraper Logs (TF Play History)
 Jon Hopkins,Open Eye Signal (Remaster 2023),Station-Specific,95,16,2,2026-12-17 17:25:17Z,2026-12-17 18:25:17 MEZ,Scraper Logs (TF Play History)
-Jon Hopkins,Small Memory,Station-Specific,32,8,0,2026-12-14 10:59:45Z,2026-12-14 11:59:45 MEZ,Scraper Logs (TF Play History)
+Jon Hopkins,Small Memory,Station-Specific,33,9,1,2026-12-18 00:30:20Z,2026-12-18 01:30:20 MEZ,Scraper Logs (TF Play History)
 Jonathan Parecki,Senbonzakura (Hatsune Miku),Station-Specific,5,1,0,2026-12-04 19:10:59Z,2026-12-04 20:10:59 MEZ,Scraper Logs (TF Play History)
 Joni Mitchell,A Case of You,Station-Specific,72,25,1,2026-12-17 12:02:16Z,2026-12-17 13:02:16 MEZ,Scraper Logs (TF Play History)
 Joni Mitchell,At Last (LP Version),Station-Specific,19,12,1,2026-12-17 14:00:46Z,2026-12-17 15:00:46 MEZ,Scraper Logs (TF Play History)
-Joni Mitchell,River,Station-Specific,47,21,2,2026-12-17 11:48:46Z,2026-12-17 12:48:46 MEZ,Scraper Logs (TF Play History)
+Joni Mitchell,River,Station-Specific,47,21,1,2026-12-17 11:48:46Z,2026-12-17 12:48:46 MEZ,Scraper Logs (TF Play History)
 Jorge Ben Jor,"Mas, Que Nada!",Station-Specific,60,4,0,2026-12-09 19:43:08Z,2026-12-09 20:43:08 MEZ,Scraper Logs (TF Play History)
 Josh Rouse,1972,Station-Specific,32,7,0,2026-12-04 19:06:58Z,2026-12-04 20:06:58 MEZ,Scraper Logs (TF Play History)
 Josh Rouse,Street Lights,Station-Specific,20,7,0,2026-12-03 23:48:49Z,2026-12-04 00:48:49 MEZ,Scraper Logs (TF Play History)
@@ -1006,10 +1006,10 @@ Joywave,Rumors,Station-Specific,25,7,0,2026-12-04 18:30:59Z,2026-12-04 19:30:59 
 João Gilberto,Chega de Saudade,Station-Specific,65,12,0,2026-12-16 20:52:38Z,2026-12-16 21:52:38 MEZ,Scraper Logs (TF Play History)
 João Gilberto,Garota de Ipanema (Live),Station-Specific,72,7,0,2026-12-14 13:09:45Z,2026-12-14 14:09:45 MEZ,Scraper Logs (TF Play History)
 Judas Priest,Breaking the Law,Station-Specific,13,2,0,2026-11-26 01:24:19Z,2026-11-26 02:24:19 MEZ,Scraper Logs (TF Play History)
-Judy Collins,Bread and Roses,Station-Specific,38,11,0,2026-12-15 23:37:58Z,2026-12-16 00:37:58 MEZ,Scraper Logs (TF Play History)
+Judy Collins,Bread and Roses,Station-Specific,39,12,1,2026-12-18 00:11:50Z,2026-12-18 01:11:50 MEZ,Scraper Logs (TF Play History)
 Juli,Perfekte Welle,Station-Specific,18,6,0,2026-12-05 18:33:32Z,2026-12-05 19:33:32 MEZ,Scraper Logs (TF Play History)
 Julian Lage,Emily,Station-Specific,15,5,0,2026-12-07 14:08:37Z,2026-12-07 15:08:37 MEZ,Scraper Logs (TF Play History)
-Julie London,Cry Me A River,Station-Specific,90,8,0,2026-12-13 05:11:06Z,2026-12-13 06:11:06 MEZ,Scraper Logs (TF Play History)
+Julie London,Cry Me A River,Station-Specific,91,9,1,2026-12-17 23:13:49Z,2026-12-18 00:13:49 MEZ,Scraper Logs (TF Play History)
 Julien Baker,Hardline,Station-Specific,41,6,0,2026-12-04 15:07:58Z,2026-12-04 16:07:58 MEZ,Scraper Logs (TF Play History)
 Julio Iglesias,Quiero,Station-Specific,31,5,0,2026-12-06 23:41:05Z,2026-12-07 00:41:05 MEZ,Scraper Logs (TF Play History)
 Jungle,Busy Earnin',Station-Specific,46,7,0,2026-12-10 13:55:15Z,2026-12-10 14:55:15 MEZ,Scraper Logs (TF Play History)
@@ -1030,7 +1030,7 @@ Kate Bush,L'Amour Looks Something Like You (2018 Remaster),Station-Specific,15,0
 Kate Bush,Suspended In Gaffa (2018 Remaster),Station-Specific,4,1,0,2026-12-05 15:55:02Z,2026-12-05 16:55:02 MEZ,Scraper Logs (TF Play History)
 Kate Bush,The Song Of Solomon (2018 Remaster),Station-Specific,2,1,0,2026-12-07 09:29:07Z,2026-12-07 10:29:07 MEZ,Scraper Logs (TF Play History)
 Kate Bush,Under The Ivy,Station-Specific,35,3,0,2026-12-12 09:01:26Z,2026-12-12 10:01:26 MEZ,Scraper Logs (TF Play History)
-Katharine McPhee,Night and Day,Station-Specific,1,1,1,2026-12-17 01:54:11Z,2026-12-17 02:54:11 MEZ,Scraper Logs (TF Play History)
+Katharine McPhee,Night and Day,Station-Specific,1,1,0,2026-12-17 01:54:11Z,2026-12-17 02:54:11 MEZ,Scraper Logs (TF Play History)
 Kavinsky,Nightcall,Station-Specific,28,6,0,2026-12-06 03:08:33Z,2026-12-06 04:08:33 MEZ,Scraper Logs (TF Play History)
 KAYA!,Turn It Up,Station-Specific,4,0,0,2026-10-16 03:12:33Z,2026-10-16 05:12:33 MESZ,Scraper Logs (TF Play History)
 Kaytranada,LITE SPOTS,Station-Specific,29,3,0,2026-12-03 11:11:46Z,2026-12-03 12:11:46 MEZ,Scraper Logs (TF Play History)
@@ -1045,15 +1045,15 @@ Kenshi Yonezu,Lemon,Station-Specific,33,4,0,2026-12-04 18:49:58Z,2026-12-04 19:4
 Kent DuChaine,Trouble in Mind (Live),Station-Specific,14,4,0,2026-12-04 15:41:28Z,2026-12-04 16:41:28 MEZ,Scraper Logs (TF Play History)
 Keola Beamer,E Ku'u Morning Dew,Station-Specific,25,5,0,2026-12-11 13:24:26Z,2026-12-11 14:24:26 MEZ,Scraper Logs (TF Play History)
 Khatia Buniatishvili,"Orchestral Suite No. 3 in D Major, BMV 1068 ""Air On The G String"" - Air on the G String",Station-Specific,8,2,0,2026-11-30 20:07:35Z,2026-11-30 21:07:35 MEZ,Scraper Logs (TF Play History)
-Khruangbin,August 10,Station-Specific,106,12,0,2026-12-16 15:27:07Z,2026-12-16 16:27:07 MEZ,Scraper Logs (TF Play History)
+Khruangbin,August 10,Station-Specific,107,13,1,2026-12-18 00:49:50Z,2026-12-18 01:49:50 MEZ,Scraper Logs (TF Play History)
 Khruangbin,Friday Morning,Station-Specific,110,13,1,2026-12-17 20:49:47Z,2026-12-17 21:49:47 MEZ,Scraper Logs (TF Play History)
 Khruangbin,May Ninth,Station-Specific,46,6,0,2026-12-16 15:31:37Z,2026-12-16 16:31:37 MEZ,Scraper Logs (TF Play History)
 Khruangbin,People Everywhere ii,Station-Specific,71,4,0,2026-12-15 19:54:58Z,2026-12-15 20:54:58 MEZ,Scraper Logs (TF Play History)
-Khruangbin,White Gloves,Station-Specific,98,8,0,2026-12-16 15:14:37Z,2026-12-16 16:14:37 MEZ,Scraper Logs (TF Play History)
+Khruangbin,White Gloves,Station-Specific,99,9,1,2026-12-17 23:50:19Z,2026-12-18 00:50:19 MEZ,Scraper Logs (TF Play History)
 Kid Cudi,Enter Galactic (Love Connection Part I) (Album Version (Explicit)),Station-Specific,15,3,0,2026-12-12 15:32:58Z,2026-12-12 16:32:58 MEZ,Scraper Logs (TF Play History)
 Kid Cudi,ILLusions,Station-Specific,6,0,0,2026-11-17 16:45:24Z,2026-11-17 17:45:24 MEZ,Scraper Logs (TF Play History)
 Kim Carnes,More Love,Station-Specific,24,4,0,2026-12-04 01:06:50Z,2026-12-04 02:06:50 MEZ,Scraper Logs (TF Play History)
-King Crimson,21st Century Schizoid Man (Including 'Mirrors'),Station-Specific,13,1,0,2026-11-18 00:17:55Z,2026-11-18 01:17:55 MEZ,Scraper Logs (TF Play History)
+King Crimson,21st Century Schizoid Man (Including 'Mirrors'),Station-Specific,13,0,0,2026-11-18 00:17:55Z,2026-11-18 01:17:55 MEZ,Scraper Logs (TF Play History)
 King Crimson,In the Court of the Crimson King (Abridged),Station-Specific,24,1,0,2026-12-09 22:19:38Z,2026-12-09 23:19:38 MEZ,Scraper Logs (TF Play History)
 King Crimson,Matte Kudasai,Station-Specific,27,3,0,2026-12-04 23:42:59Z,2026-12-05 00:42:59 MEZ,Scraper Logs (TF Play History)
 King Crimson,The Sheltering Sky,Station-Specific,19,3,0,2026-12-09 22:55:37Z,2026-12-09 23:55:37 MEZ,Scraper Logs (TF Play History)
@@ -1063,7 +1063,7 @@ Kiss,Rock And Roll All Nite,Station-Specific,13,4,0,2026-12-08 04:23:39Z,2026-12
 Knocked Loose,Mistakes Like Fractures,Station-Specific,9,0,0,2026-11-10 19:19:12Z,2026-11-10 20:19:12 MEZ,Scraper Logs (TF Play History)
 KOHTO,princess mononoke theme,Station-Specific,11,2,0,2026-12-08 06:11:39Z,2026-12-08 07:11:39 MEZ,Scraper Logs (TF Play History)
 Korpiklaani,Vodka,Station-Specific,14,2,0,2026-12-03 17:08:17Z,2026-12-03 18:08:17 MEZ,Scraper Logs (TF Play History)
-Kraftwerk,Autobahn (2024 Single Edit),Station-Specific,31,6,0,2026-12-07 15:01:07Z,2026-12-07 16:01:07 MEZ,Scraper Logs (TF Play History)
+Kraftwerk,Autobahn (2024 Single Edit),Station-Specific,31,5,0,2026-12-07 15:01:07Z,2026-12-07 16:01:07 MEZ,Scraper Logs (TF Play History)
 Kraftwerk,Computer Love (2009 Remaster),Station-Specific,49,2,0,2026-12-08 03:34:09Z,2026-12-08 04:34:09 MEZ,Scraper Logs (TF Play History)
 Kraftwerk,Das Model,Station-Specific,33,5,0,2026-12-16 09:08:36Z,2026-12-16 10:08:36 MEZ,Scraper Logs (TF Play History)
 Kris Kristofferson,Me and Bobby McGee,Station-Specific,41,5,0,2026-12-04 14:54:58Z,2026-12-04 15:54:58 MEZ,Scraper Logs (TF Play History)
@@ -1079,7 +1079,7 @@ Lady Gaga,Just Dance,Station-Specific,23,4,0,2026-12-07 15:26:37Z,2026-12-07 16:
 Laibach,The Whistleblowers,Station-Specific,22,2,0,2026-12-05 04:30:00Z,2026-12-05 05:30:00 MEZ,Scraper Logs (TF Play History)
 Laith Al-Deen,Dein Lied,Station-Specific,25,5,0,2026-12-03 20:33:48Z,2026-12-03 21:33:48 MEZ,Scraper Logs (TF Play History)
 Lamb,Bonfire,Station-Specific,45,11,0,2026-12-16 18:06:09Z,2026-12-16 19:06:09 MEZ,Scraper Logs (TF Play History)
-Lamb,Gorecki,Station-Specific,42,12,0,2026-12-15 02:39:51Z,2026-12-15 03:39:51 MEZ,Scraper Logs (TF Play History)
+Lamb,Gorecki,Station-Specific,42,11,0,2026-12-15 02:39:51Z,2026-12-15 03:39:51 MEZ,Scraper Logs (TF Play History)
 Lana Del Rey,Heroin,Station-Specific,26,2,0,2026-12-13 11:35:06Z,2026-12-13 12:35:06 MEZ,Scraper Logs (TF Play History)
 Lana Del Rey,Salvatore,Station-Specific,19,2,0,2026-12-08 02:14:08Z,2026-12-08 03:14:08 MEZ,Scraper Logs (TF Play History)
 Lana Del Rey,Venice Bitch,Station-Specific,25,4,0,2026-12-13 08:24:36Z,2026-12-13 09:24:36 MEZ,Scraper Logs (TF Play History)
@@ -1102,8 +1102,8 @@ Leonard Bernstein,The Rite of Spring (1913 Version) - Le Sacre du Printemps (The
 Leonard Cohen,Anthem,Station-Specific,37,2,0,2026-12-07 01:22:05Z,2026-12-07 02:22:05 MEZ,Scraper Logs (TF Play History)
 Leonard Cohen,Avalanche,Station-Specific,27,4,0,2026-12-05 00:58:29Z,2026-12-05 01:58:29 MEZ,Scraper Logs (TF Play History)
 Leonard Cohen,Bird on the Wire,Station-Specific,44,6,0,2026-12-12 08:33:55Z,2026-12-12 09:33:55 MEZ,Scraper Logs (TF Play History)
-Leonard Cohen,Dance Me to the End of Love,Station-Specific,48,7,0,2026-12-13 09:01:36Z,2026-12-13 10:01:36 MEZ,Scraper Logs (TF Play History)
-Leonard Cohen,Famous Blue Raincoat,Station-Specific,60,15,3,2026-12-17 22:35:47Z,2026-12-17 23:35:47 MEZ,Scraper Logs (TF Play History)
+Leonard Cohen,Dance Me to the End of Love,Station-Specific,49,8,1,2026-12-17 23:06:48Z,2026-12-18 00:06:48 MEZ,Scraper Logs (TF Play History)
+Leonard Cohen,Famous Blue Raincoat,Station-Specific,60,15,2,2026-12-17 22:35:47Z,2026-12-17 23:35:47 MEZ,Scraper Logs (TF Play History)
 Leonard Cohen,Hallelujah,Station-Specific,43,7,0,2026-12-16 03:54:33Z,2026-12-16 04:54:33 MEZ,Scraper Logs (TF Play History)
 Leonard Cohen,"So Long, Marianne",Station-Specific,40,7,0,2026-12-15 10:32:57Z,2026-12-15 11:32:57 MEZ,Scraper Logs (TF Play History)
 Leonard Cohen,Suzanne,Station-Specific,66,9,1,2026-12-17 03:01:12Z,2026-12-17 04:01:12 MEZ,Scraper Logs (TF Play History)
@@ -1111,7 +1111,7 @@ Leonard Cohen,Treaty,Station-Specific,12,1,0,2026-11-19 05:49:28Z,2026-11-19 06:
 "Lester Flatt, Earl Scruggs",Foggy Mountain Breakdown,Station-Specific,15,5,0,2026-12-02 20:24:37Z,2026-12-02 21:24:37 MEZ,Scraper Logs (TF Play History)
 Levante,SEI TU,Station-Specific,22,6,0,2026-12-04 02:13:52Z,2026-12-04 03:13:52 MEZ,Scraper Logs (TF Play History)
 Liam Comerford,Front Line (action),Station-Specific,3,0,0,2026-11-10 19:39:11Z,2026-11-10 20:39:11 MEZ,Scraper Logs (TF Play History)
-Lianne La Havas,Sour Flower,Station-Specific,80,9,0,2026-12-16 22:24:08Z,2026-12-16 23:24:08 MEZ,Scraper Logs (TF Play History)
+Lianne La Havas,Sour Flower,Station-Specific,81,10,1,2026-12-17 23:16:49Z,2026-12-18 00:16:49 MEZ,Scraper Logs (TF Play History)
 Limp Bizkit,Rollin' (Air Raid Vehicle),Station-Specific,10,1,0,2026-12-09 01:24:02Z,2026-12-09 02:24:02 MEZ,Scraper Logs (TF Play History)
 Lindsey Buckingham,Trouble,Station-Specific,25,5,0,2026-12-03 20:49:47Z,2026-12-03 21:49:47 MEZ,Scraper Logs (TF Play History)
 Linkin Park,In the End,Station-Specific,21,2,0,2026-12-07 23:33:37Z,2026-12-08 00:33:37 MEZ,Scraper Logs (TF Play History)
@@ -1130,23 +1130,23 @@ Lofi Lia,"Tell Your World (From ""Hatsune Miku"") (Lofi Remix)",Station-Specific
 London Symphony Orchestra,Duel of the Fates,Station-Specific,20,5,0,2026-12-04 10:35:27Z,2026-12-04 11:35:27 MEZ,Scraper Logs (TF Play History)
 LoneGray,Tell Your World,Station-Specific,12,4,0,2026-12-02 07:44:04Z,2026-12-02 08:44:04 MEZ,Scraper Logs (TF Play History)
 Lord Huron,Life Is Strange,Station-Specific,67,15,1,2026-12-17 12:50:16Z,2026-12-17 13:50:16 MEZ,Scraper Logs (TF Play History)
-Lordi,Hard Rock Hallelujah,Station-Specific,23,7,0,2026-12-08 20:02:11Z,2026-12-08 21:02:11 MEZ,Scraper Logs (TF Play History)
-Loreen,Euphoria,Station-Specific,29,8,0,2026-12-08 20:13:12Z,2026-12-08 21:13:12 MEZ,Scraper Logs (TF Play History)
+Lordi,Hard Rock Hallelujah,Station-Specific,23,6,0,2026-12-08 20:02:11Z,2026-12-08 21:02:11 MEZ,Scraper Logs (TF Play History)
+Loreen,Euphoria,Station-Specific,29,7,0,2026-12-08 20:13:12Z,2026-12-08 21:13:12 MEZ,Scraper Logs (TF Play History)
 Loreena McKennitt,The Holly and the Ivy (Live),Station-Specific,4,3,0,2026-11-30 03:45:32Z,2026-11-30 04:45:32 MEZ,Scraper Logs (TF Play History)
 Los Enanitos Verdes,Lamento Boliviano,Station-Specific,28,3,0,2026-12-07 19:02:39Z,2026-12-07 20:02:39 MEZ,Scraper Logs (TF Play History)
-Los Rodriguez,Milonga del marinero y el capitán,Station-Specific,36,6,0,2026-12-03 17:39:47Z,2026-12-03 18:39:47 MEZ,Scraper Logs (TF Play History)
-Loscil,Estuarine,Station-Specific,158,5,0,2026-12-16 10:39:06Z,2026-12-16 11:39:06 MEZ,Scraper Logs (TF Play History)
-Lou Rawls,At Last,Station-Specific,21,8,0,2026-12-06 18:30:05Z,2026-12-06 19:30:05 MEZ,Scraper Logs (TF Play History)
-Lou Reed,Goodnight Ladies,Station-Specific,21,5,0,2026-12-07 16:01:07Z,2026-12-07 17:01:07 MEZ,Scraper Logs (TF Play History)
+Los Rodriguez,Milonga del marinero y el capitán,Station-Specific,36,5,0,2026-12-03 17:39:47Z,2026-12-03 18:39:47 MEZ,Scraper Logs (TF Play History)
+Loscil,Estuarine,Station-Specific,158,4,0,2026-12-16 10:39:06Z,2026-12-16 11:39:06 MEZ,Scraper Logs (TF Play History)
+Lou Rawls,At Last,Station-Specific,21,7,0,2026-12-06 18:30:05Z,2026-12-06 19:30:05 MEZ,Scraper Logs (TF Play History)
+Lou Reed,Goodnight Ladies,Station-Specific,21,4,0,2026-12-07 16:01:07Z,2026-12-07 17:01:07 MEZ,Scraper Logs (TF Play History)
 Lou Reed,Perfect Day,Station-Specific,4,1,0,2026-11-21 15:37:00Z,2026-11-21 16:37:00 MEZ,Scraper Logs (TF Play History)
-Louis Clark,Teo Torriatte (Let Us Cling Together),Station-Specific,16,4,0,2026-12-07 17:08:07Z,2026-12-07 18:08:07 MEZ,Scraper Logs (TF Play History)
-Louis Jordan & His Tympany Five,Choo Choo Ch'Boogie,Station-Specific,7,4,0,2026-12-06 14:07:04Z,2026-12-06 15:07:04 MEZ,Scraper Logs (TF Play History)
-Louis Prima,"Jump, Jive, An' Wail (Remastered)",Station-Specific,7,4,0,2026-12-08 05:36:39Z,2026-12-08 06:36:39 MEZ,Scraper Logs (TF Play History)
+Louis Clark,Teo Torriatte (Let Us Cling Together),Station-Specific,16,3,0,2026-12-07 17:08:07Z,2026-12-07 18:08:07 MEZ,Scraper Logs (TF Play History)
+Louis Jordan & His Tympany Five,Choo Choo Ch'Boogie,Station-Specific,7,3,0,2026-12-06 14:07:04Z,2026-12-06 15:07:04 MEZ,Scraper Logs (TF Play History)
+Louis Prima,"Jump, Jive, An' Wail (Remastered)",Station-Specific,7,3,0,2026-12-08 05:36:39Z,2026-12-08 06:36:39 MEZ,Scraper Logs (TF Play History)
 Lovage,Anger Management (Instrumental),Station-Specific,1,0,0,2026-09-25 16:39:49Z,2026-09-25 18:39:49 MESZ,Scraper Logs (TF Play History)
-Love and Rockets,Haunted When the Minutes Drag,Station-Specific,11,3,0,2026-12-05 15:23:31Z,2026-12-05 16:23:31 MEZ,Scraper Logs (TF Play History)
-Love and Rockets,Saudade,Station-Specific,31,8,0,2026-12-09 00:29:31Z,2026-12-09 01:29:31 MEZ,Scraper Logs (TF Play History)
-Love and Rockets,So Alive,Station-Specific,10,1,0,2026-11-18 01:54:26Z,2026-11-18 02:54:26 MEZ,Scraper Logs (TF Play History)
-Loverboy,Lovin' Every Minute of It,Station-Specific,12,5,0,2026-12-07 20:33:37Z,2026-12-07 21:33:37 MEZ,Scraper Logs (TF Play History)
+Love and Rockets,Haunted When the Minutes Drag,Station-Specific,11,2,0,2026-12-05 15:23:31Z,2026-12-05 16:23:31 MEZ,Scraper Logs (TF Play History)
+Love and Rockets,Saudade,Station-Specific,31,7,0,2026-12-09 00:29:31Z,2026-12-09 01:29:31 MEZ,Scraper Logs (TF Play History)
+Love and Rockets,So Alive,Station-Specific,10,0,0,2026-11-18 01:54:26Z,2026-11-18 02:54:26 MEZ,Scraper Logs (TF Play History)
+Loverboy,Lovin' Every Minute of It,Station-Specific,12,4,0,2026-12-07 20:33:37Z,2026-12-07 21:33:37 MEZ,Scraper Logs (TF Play History)
 LP,Lost on You,Station-Specific,21,4,0,2026-12-06 19:26:06Z,2026-12-06 20:26:06 MEZ,Scraper Logs (TF Play History)
 Lubomyr Melnyk,The Six Day Moment,Station-Specific,77,4,0,2026-11-28 07:06:57Z,2026-11-28 08:06:57 MEZ,Scraper Logs (TF Play History)
 Luca Di Sabatino,Switched-on Wendy,Station-Specific,14,4,0,2026-12-04 18:14:58Z,2026-12-04 19:14:58 MEZ,Scraper Logs (TF Play History)
@@ -1192,8 +1192,8 @@ Martin Ditcham,Maureen,Station-Specific,7,0,0,2026-08-18 22:36:45Z,2026-08-19 00
 Martin Garrix,Carry You,Station-Specific,13,4,0,2026-12-09 04:12:04Z,2026-12-09 05:12:04 MEZ,Scraper Logs (TF Play History)
 Martina McBride,Independence Day,Station-Specific,14,3,0,2026-11-27 23:08:26Z,2026-11-28 00:08:26 MEZ,Scraper Logs (TF Play History)
 Marty Friedman,Senbonzakura,Station-Specific,19,2,0,2026-12-05 12:35:31Z,2026-12-05 13:35:31 MEZ,Scraper Logs (TF Play History)
-Marvin Gaye,Distant Lover,Station-Specific,56,10,0,2026-12-16 01:06:30Z,2026-12-16 02:06:30 MEZ,Scraper Logs (TF Play History)
-Marvin Gaye,I Heard It Through The Grapevine (SACD Stereo),Station-Specific,59,10,0,2026-12-13 19:42:07Z,2026-12-13 20:42:07 MEZ,Scraper Logs (TF Play History)
+Marvin Gaye,Distant Lover,Station-Specific,57,11,1,2026-12-18 02:37:52Z,2026-12-18 03:37:52 MEZ,Scraper Logs (TF Play History)
+Marvin Gaye,I Heard It Through The Grapevine (SACD Stereo),Station-Specific,60,11,1,2026-12-18 02:04:52Z,2026-12-18 03:04:52 MEZ,Scraper Logs (TF Play History)
 Marvin Gaye,Inner City Blues (Make Me Wanna Holler),Station-Specific,141,7,0,2026-12-15 11:19:27Z,2026-12-15 12:19:27 MEZ,Scraper Logs (TF Play History)
 Marvin Gaye,Let's Get It On,Station-Specific,15,5,0,2026-12-15 21:53:58Z,2026-12-15 22:53:58 MEZ,Scraper Logs (TF Play History)
 Marvin Gaye,Mercy Mercy Me (The Ecology),Station-Specific,37,8,0,2026-12-15 21:10:59Z,2026-12-15 22:10:59 MEZ,Scraper Logs (TF Play History)
@@ -1216,7 +1216,7 @@ Maxwell,"Ascension (No One's Gonna Love You, So Don't Ever Wonder)[The Tribute][
 Maxwell,Pretty Wings (uncut),Station-Specific,127,8,0,2026-12-10 05:04:13Z,2026-12-10 06:04:13 MEZ,Scraper Logs (TF Play History)
 Maxwell,This Woman's Work (Uncut),Station-Specific,101,4,0,2026-12-07 01:40:05Z,2026-12-07 02:40:05 MEZ,Scraper Logs (TF Play History)
 Maxwell,Whenever Wherever Whatever (Remastered 2021) (Album Version),Station-Specific,15,5,0,2026-12-09 05:01:35Z,2026-12-09 06:01:35 MEZ,Scraper Logs (TF Play History)
-Mazzy Star,Fade Into You,Station-Specific,124,23,2,2026-12-17 16:48:47Z,2026-12-17 17:48:47 MEZ,Scraper Logs (TF Play History)
+Mazzy Star,Fade Into You,Station-Specific,125,24,3,2026-12-17 23:45:19Z,2026-12-18 00:45:19 MEZ,Scraper Logs (TF Play History)
 Mazzy Star,Halah,Station-Specific,52,15,1,2026-12-17 19:08:47Z,2026-12-17 20:08:47 MEZ,Scraper Logs (TF Play History)
 MC WINDHUND,Uschi (Trance Edit),Station-Specific,4,0,0,2026-09-04 09:18:39Z,2026-09-04 11:18:39 MESZ,Scraper Logs (TF Play History)
 Meat Beat Manifesto,Prime Audio Soup,Station-Specific,5,0,0,2026-10-18 11:27:56Z,2026-10-18 13:27:56 MESZ,Scraper Logs (TF Play History)
@@ -1236,8 +1236,8 @@ Men I Trust,Show Me How,Station-Specific,70,7,0,2026-12-08 17:43:41Z,2026-12-08 
 Mercedes Sosa,Gracias a la Vida (En Vivo NY),Station-Specific,79,16,1,2026-12-17 06:39:15Z,2026-12-17 07:39:15 MEZ,Scraper Logs (TF Play History)
 Mercury Rev,Little Rhymes,Station-Specific,15,5,0,2026-12-13 08:39:36Z,2026-12-13 09:39:36 MEZ,Scraper Logs (TF Play History)
 Metallica,Enter Sandman,Station-Specific,13,1,0,2026-12-08 01:28:08Z,2026-12-08 02:28:08 MEZ,Scraper Logs (TF Play History)
-Metallica,"Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",Station-Specific,14,1,0,2026-11-17 22:50:55Z,2026-11-17 23:50:55 MEZ,Scraper Logs (TF Play History)
-Metallica,Spit Out The Bone,Station-Specific,13,1,0,2026-11-18 02:11:25Z,2026-11-18 03:11:25 MEZ,Scraper Logs (TF Play History)
+Metallica,"Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",Station-Specific,14,0,0,2026-11-17 22:50:55Z,2026-11-17 23:50:55 MEZ,Scraper Logs (TF Play History)
+Metallica,Spit Out The Bone,Station-Specific,13,0,0,2026-11-18 02:11:25Z,2026-11-18 03:11:25 MEZ,Scraper Logs (TF Play History)
 MGMT,Electric Feel (Album Version),Station-Specific,39,8,0,2026-12-12 18:00:28Z,2026-12-12 19:00:28 MEZ,Scraper Logs (TF Play History)
 MGMT,Little Dark Age,Station-Specific,5,0,0,2026-11-17 09:30:54Z,2026-11-17 10:30:54 MEZ,Scraper Logs (TF Play History)
 MGMT,Time to Pretend (Album Version),Station-Specific,33,6,0,2026-12-12 18:08:00Z,2026-12-12 19:08:00 MEZ,Scraper Logs (TF Play History)
@@ -1249,7 +1249,7 @@ Michael Hedges,Aerial Boundaries,Station-Specific,48,5,0,2026-12-03 13:22:46Z,20
 Michael Hutchence,Slide Away,Station-Specific,22,3,1,2026-12-17 15:18:46Z,2026-12-17 16:18:46 MEZ,Scraper Logs (TF Play History)
 Michael Jackson,Jam,Station-Specific,8,1,0,2026-12-05 22:25:32Z,2026-12-05 23:25:32 MEZ,Scraper Logs (TF Play History)
 Michael Jackson,Morphine (Album Version),Station-Specific,7,1,0,2026-11-19 10:52:29Z,2026-11-19 11:52:29 MEZ,Scraper Logs (TF Play History)
-Michael Jackson,Rock with You (Single Version),Station-Specific,64,8,1,2026-12-17 02:27:12Z,2026-12-17 03:27:12 MEZ,Scraper Logs (TF Play History)
+Michael Jackson,Rock with You (Single Version),Station-Specific,64,8,0,2026-12-17 02:27:12Z,2026-12-17 03:27:12 MEZ,Scraper Logs (TF Play History)
 Michael Jackson,Stranger in Moscow,Station-Specific,20,3,0,2026-12-16 17:46:08Z,2026-12-16 18:46:08 MEZ,Scraper Logs (TF Play History)
 Michael Jackson,Thriller,Station-Specific,9,1,0,2026-12-08 03:02:39Z,2026-12-08 04:02:39 MEZ,Scraper Logs (TF Play History)
 Michael Jackson,Who Is It,Station-Specific,8,2,0,2026-12-16 02:49:32Z,2026-12-16 03:49:32 MEZ,Scraper Logs (TF Play History)
@@ -1258,21 +1258,21 @@ MIKA,Grace Kelly,Station-Specific,29,3,0,2026-12-03 19:22:47Z,2026-12-03 20:22:4
 Mike Marshall,Big Country (Instrumental),Station-Specific,14,1,0,2026-11-23 16:40:11Z,2026-11-23 17:40:11 MEZ,Scraper Logs (TF Play History)
 Mike Oldfield,Moonlight Shadow,Station-Specific,11,2,0,2026-11-29 11:17:31Z,2026-11-29 12:17:31 MEZ,Scraper Logs (TF Play History)
 Mikis Theodorakis,Zorba the Greek: Zorba's Dance,Station-Specific,38,5,0,2026-12-07 09:08:37Z,2026-12-07 10:08:37 MEZ,Scraper Logs (TF Play History)
-Miles Davis,Blue in Green,Station-Specific,123,15,1,2026-12-17 01:03:11Z,2026-12-17 02:03:11 MEZ,Scraper Logs (TF Play History)
+Miles Davis,Blue in Green,Station-Specific,123,15,0,2026-12-17 01:03:11Z,2026-12-17 02:03:11 MEZ,Scraper Logs (TF Play History)
 Miles Davis,Flamenco Sketches,Station-Specific,23,6,0,2026-12-13 14:38:08Z,2026-12-13 15:38:08 MEZ,Scraper Logs (TF Play History)
-Miles Davis,So What,Station-Specific,37,9,1,2026-12-17 01:36:11Z,2026-12-17 02:36:11 MEZ,Scraper Logs (TF Play History)
+Miles Davis,So What,Station-Specific,37,9,0,2026-12-17 01:36:11Z,2026-12-17 02:36:11 MEZ,Scraper Logs (TF Play History)
 Miley Cyrus,Party In The U.S.A.,Station-Specific,10,1,0,2026-12-04 04:27:24Z,2026-12-04 05:27:24 MEZ,Scraper Logs (TF Play History)
 Milt Jackson,Bag's New Groove,Station-Specific,23,2,0,2026-12-09 14:19:36Z,2026-12-09 15:19:36 MEZ,Scraper Logs (TF Play History)
 Milton Nascimento,Bridges (Travessia),Station-Specific,73,7,0,2026-12-13 17:15:37Z,2026-12-13 18:15:37 MEZ,Scraper Logs (TF Play History)
 Ministry,Just One Fix (Album Version),Station-Specific,11,1,0,2026-12-07 20:46:38Z,2026-12-07 21:46:38 MEZ,Scraper Logs (TF Play History)
 Minnie Riperton,Lovin' You,Station-Specific,90,7,1,2026-12-17 21:05:17Z,2026-12-17 22:05:17 MEZ,Scraper Logs (TF Play History)
 Miracles of Modern Science,Dear Pressure,Station-Specific,26,5,0,2026-12-05 14:33:31Z,2026-12-05 15:33:31 MEZ,Scraper Logs (TF Play History)
-Miriam Makeba,Pata Pata,Station-Specific,50,6,0,2026-12-06 23:47:05Z,2026-12-07 00:47:05 MEZ,Scraper Logs (TF Play History)
+Miriam Makeba,Pata Pata,Station-Specific,51,7,1,2026-12-18 01:21:51Z,2026-12-18 02:21:51 MEZ,Scraper Logs (TF Play History)
 Missio,I See You,Station-Specific,11,3,0,2026-12-04 11:46:58Z,2026-12-04 12:46:58 MEZ,Scraper Logs (TF Play History)
 Mitski,My Love Mine All Mine,Station-Specific,24,3,0,2026-12-08 06:59:40Z,2026-12-08 07:59:40 MEZ,Scraper Logs (TF Play History)
 Mizuki Tomoda,Marunouchi sadistic (Cover),Station-Specific,9,1,0,2026-12-01 04:32:05Z,2026-12-01 05:32:05 MEZ,Scraper Logs (TF Play History)
 Moby,In My Heart,Station-Specific,6,4,0,2026-11-30 04:30:03Z,2026-11-30 05:30:03 MEZ,Scraper Logs (TF Play History)
-Moby,Natural Blues,Station-Specific,8,4,0,2026-11-30 10:50:04Z,2026-11-30 11:50:04 MEZ,Scraper Logs (TF Play History)
+Moby,Natural Blues,Station-Specific,9,5,1,2026-12-18 00:35:50Z,2026-12-18 01:35:50 MEZ,Scraper Logs (TF Play History)
 Moby,One of These Mornings,Station-Specific,11,5,0,2026-12-11 13:28:56Z,2026-12-11 14:28:56 MEZ,Scraper Logs (TF Play History)
 Modest Mouse,Float On,Station-Specific,11,3,0,2026-11-30 17:53:34Z,2026-11-30 18:53:34 MEZ,Scraper Logs (TF Play History)
 Moes Haven,Shut Up Your Monkey,Station-Specific,10,3,0,2026-11-30 18:14:34Z,2026-11-30 19:14:34 MEZ,Scraper Logs (TF Play History)
@@ -1299,7 +1299,7 @@ Muse,Won’t Stand Down,Station-Specific,22,5,0,2026-12-07 23:40:38Z,2026-12-08 
 My Chemical Romance,I'm Not Okay (I Promise),Station-Specific,13,2,0,2026-12-06 00:03:02Z,2026-12-06 01:03:02 MEZ,Scraper Logs (TF Play History)
 Måneskin,Torna a casa,Station-Specific,28,7,0,2026-12-04 05:46:55Z,2026-12-04 06:46:55 MEZ,Scraper Logs (TF Play History)
 Måneskin,ZITTI E BUONI,Station-Specific,29,6,0,2026-12-08 20:23:11Z,2026-12-08 21:23:11 MEZ,Scraper Logs (TF Play History)
-Nancy Wilson,Guess Who I Saw Today,Station-Specific,34,6,1,2026-12-17 01:45:41Z,2026-12-17 02:45:41 MEZ,Scraper Logs (TF Play History)
+Nancy Wilson,Guess Who I Saw Today,Station-Specific,34,6,0,2026-12-17 01:45:41Z,2026-12-17 02:45:41 MEZ,Scraper Logs (TF Play History)
 Nanowar of Steel,Norwegian Reggaeton (feat. Charly Glamour & Gigatron),Station-Specific,15,5,0,2026-12-05 18:57:02Z,2026-12-05 19:57:02 MEZ,Scraper Logs (TF Play History)
 Nanowar of Steel,Valhalleluja,Station-Specific,10,1,0,2026-12-05 16:17:31Z,2026-12-05 17:17:31 MEZ,Scraper Logs (TF Play History)
 Napalm Death,You Suffer,Station-Specific,2,0,0,2026-10-20 21:14:00Z,2026-10-20 23:14:00 MESZ,Scraper Logs (TF Play History)
@@ -1314,8 +1314,8 @@ Nation of Language,Weak In Your Light,Station-Specific,38,7,0,2026-12-11 09:20:5
 Nattalia Sarria,"Last Summer Whisper (From ""Anri"")",Station-Specific,3,0,0,2026-08-02 19:45:13Z,2026-08-02 21:45:13 MESZ,Scraper Logs (TF Play History)
 Neil Diamond,Be (Introduction Of Jonathan),Station-Specific,21,4,0,2026-12-16 01:42:01Z,2026-12-16 02:42:01 MEZ,Scraper Logs (TF Play History)
 Neil Diamond,Sweet Caroline,Station-Specific,17,6,0,2026-12-15 23:25:58Z,2026-12-16 00:25:58 MEZ,Scraper Logs (TF Play History)
-Neil Young,Harvest Moon (Album Version),Station-Specific,34,16,1,2026-12-17 00:02:09Z,2026-12-17 01:02:09 MEZ,Scraper Logs (TF Play History)
-Neil Young,Heart of Gold,Station-Specific,78,16,1,2026-12-16 23:45:09Z,2026-12-17 00:45:09 MEZ,Scraper Logs (TF Play History)
+Neil Young,Harvest Moon (Album Version),Station-Specific,34,16,0,2026-12-17 00:02:09Z,2026-12-17 01:02:09 MEZ,Scraper Logs (TF Play History)
+Neil Young,Heart of Gold,Station-Specific,79,17,1,2026-12-17 22:41:17Z,2026-12-17 23:41:17 MEZ,Scraper Logs (TF Play History)
 Nek,Fatti avanti amore (feat. Jovanotti) (5030 version),Station-Specific,23,4,0,2026-12-03 21:06:47Z,2026-12-03 22:06:47 MEZ,Scraper Logs (TF Play History)
 Nekrogoblikon,No One Survives,Station-Specific,12,2,0,2026-12-09 04:15:34Z,2026-12-09 05:15:34 MEZ,Scraper Logs (TF Play History)
 Nekrogoblikon,Powercore,Station-Specific,9,1,0,2026-11-19 00:06:27Z,2026-11-19 01:06:27 MEZ,Scraper Logs (TF Play History)
@@ -1338,9 +1338,9 @@ Nightwish,Wishmaster,Station-Specific,21,5,0,2026-12-09 22:30:08Z,2026-12-09 23:
 Niko B,Who's That What's That,Station-Specific,15,5,0,2026-12-09 04:51:05Z,2026-12-09 05:51:05 MEZ,Scraper Logs (TF Play History)
 Nils Frahm,Ambre,Station-Specific,59,14,1,2026-12-17 11:29:16Z,2026-12-17 12:29:16 MEZ,Scraper Logs (TF Play History)
 Nils Frahm,Familiar,Station-Specific,152,19,1,2026-12-17 07:43:45Z,2026-12-17 08:43:45 MEZ,Scraper Logs (TF Play History)
-Nina Simone,Feeling Good,Station-Specific,170,21,2,2026-12-17 13:41:46Z,2026-12-17 14:41:46 MEZ,Scraper Logs (TF Play History)
+Nina Simone,Feeling Good,Station-Specific,170,21,1,2026-12-17 13:41:46Z,2026-12-17 14:41:46 MEZ,Scraper Logs (TF Play History)
 Nina Simone,Mood Indigo (G-Swing Featuring Ludovic Allen Remix),Station-Specific,3,2,0,2026-11-30 18:11:34Z,2026-11-30 19:11:34 MEZ,Scraper Logs (TF Play History)
-Nina Simone,Wild Is The Wind,Station-Specific,58,21,2,2026-12-17 12:30:46Z,2026-12-17 13:30:46 MEZ,Scraper Logs (TF Play History)
+Nina Simone,Wild Is The Wind,Station-Specific,59,22,2,2026-12-17 22:44:17Z,2026-12-17 23:44:17 MEZ,Scraper Logs (TF Play History)
 Nine Inch Nails,Heresy (Nine Inch Noize Version),Station-Specific,9,1,0,2026-11-23 02:40:10Z,2026-11-23 03:40:10 MEZ,Scraper Logs (TF Play History)
 Nine Inch Nails,Hurt,Station-Specific,33,3,0,2026-12-09 04:55:35Z,2026-12-09 05:55:35 MEZ,Scraper Logs (TF Play History)
 Nine Inch Nails,Less Than,Station-Specific,8,1,0,2026-11-26 15:06:21Z,2026-11-26 16:06:21 MEZ,Scraper Logs (TF Play History)
@@ -1353,13 +1353,13 @@ Noisia,Pleasure Model (Rohaan Remix),Station-Specific,6,1,0,2026-12-09 04:06:04Z
 Noizu,Summer 91 (Looking Back),Station-Specific,13,4,0,2026-12-08 03:25:39Z,2026-12-08 04:25:39 MEZ,Scraper Logs (TF Play History)
 Noizu,Summer 91 (Looking Back) (Acoustic),Station-Specific,17,5,0,2026-12-01 16:11:07Z,2026-12-01 17:11:07 MEZ,Scraper Logs (TF Play History)
 Norah Jones,Summertime Blue,Station-Specific,51,31,2,2026-12-17 17:44:17Z,2026-12-17 18:44:17 MEZ,Scraper Logs (TF Play History)
-Norah Jones,The Christmas Waltz,Station-Specific,13,13,0,2026-12-16 19:18:38Z,2026-12-16 20:18:38 MEZ,Scraper Logs (TF Play History)
+Norah Jones,The Christmas Waltz,Station-Specific,14,14,1,2026-12-18 00:32:20Z,2026-12-18 01:32:20 MEZ,Scraper Logs (TF Play History)
 Not Tomorrow Night,"Duel of the Fates (From ""Star Wars"")",Station-Specific,20,0,0,2026-09-21 02:10:43Z,2026-09-21 04:10:43 MESZ,Scraper Logs (TF Play History)
 Nothing More,SPIRITS,Station-Specific,8,3,0,2026-12-05 15:59:01Z,2026-12-05 16:59:01 MEZ,Scraper Logs (TF Play History)
 Nusantara Beat,Sifat Manusia,Station-Specific,9,2,0,2026-12-06 09:10:34Z,2026-12-06 10:10:34 MEZ,Scraper Logs (TF Play History)
 Nusrat Fateh Ali Khan,Longing,Station-Specific,38,2,0,2026-11-24 10:20:44Z,2026-11-24 11:20:44 MEZ,Scraper Logs (TF Play History)
 Nusrat Fateh Ali Khan,Mera Piya Ghar Aaya,Station-Specific,34,2,0,2026-12-05 16:23:32Z,2026-12-05 17:23:32 MEZ,Scraper Logs (TF Play History)
-Oasis,Live Forever,Station-Specific,17,4,0,2026-11-30 09:18:33Z,2026-11-30 10:18:33 MEZ,Scraper Logs (TF Play History)
+Oasis,Live Forever,Station-Specific,17,3,0,2026-11-30 09:18:33Z,2026-11-30 10:18:33 MEZ,Scraper Logs (TF Play History)
 Obie Fernandez,Naked,Station-Specific,10,0,0,2026-10-25 13:18:43Z,2026-10-25 14:18:43 MEZ,Scraper Logs (TF Play History)
 Obie Fernandez,Take Me Back (Extended Mix),Station-Specific,5,0,0,2026-10-18 02:50:23Z,2026-10-18 04:50:23 MESZ,Scraper Logs (TF Play History)
 ODD EYE CIRCLE (ARTMS),My Secret Playlist,Station-Specific,18,1,0,2026-11-22 16:24:38Z,2026-11-22 17:24:38 MEZ,Scraper Logs (TF Play History)
@@ -1414,8 +1414,8 @@ Paul Mauriat,Love Is Blue (Album Version),Station-Specific,20,4,0,2026-12-08 22:
 Paul McCartney,Maybe I’m Amazed (2011 Remaster),Station-Specific,33,7,0,2026-12-15 23:04:59Z,2026-12-16 00:04:59 MEZ,Scraper Logs (TF Play History)
 Paul McCartney,Monkberry Moon Delight (2012 Remaster),Station-Specific,14,2,0,2026-12-07 17:40:37Z,2026-12-07 18:40:37 MEZ,Scraper Logs (TF Play History)
 Paul Rodgers,Muddy Water Blues,Station-Specific,11,5,0,2026-12-06 01:39:33Z,2026-12-06 02:39:33 MEZ,Scraper Logs (TF Play History)
-Paul Simon,Further to Fly,Station-Specific,60,12,1,2026-12-17 12:55:16Z,2026-12-17 13:55:16 MEZ,Scraper Logs (TF Play History)
-Paul Simon,You Can Call Me Al,Station-Specific,101,17,2,2026-12-17 13:31:46Z,2026-12-17 14:31:46 MEZ,Scraper Logs (TF Play History)
+Paul Simon,Further to Fly,Station-Specific,61,13,2,2026-12-17 23:00:49Z,2026-12-18 00:00:49 MEZ,Scraper Logs (TF Play History)
+Paul Simon,You Can Call Me Al,Station-Specific,101,17,1,2026-12-17 13:31:46Z,2026-12-17 14:31:46 MEZ,Scraper Logs (TF Play History)
 Paula Abdul,Straight Up (Single Version),Station-Specific,17,4,0,2026-12-03 21:19:47Z,2026-12-03 22:19:47 MEZ,Scraper Logs (TF Play History)
 Pearl Jam,Yellow Ledbetter,Station-Specific,38,5,0,2026-12-07 23:44:08Z,2026-12-08 00:44:08 MEZ,Scraper Logs (TF Play History)
 Pebe Sebert,City's Burning,Station-Specific,23,1,0,2026-11-18 17:39:30Z,2026-11-18 18:39:30 MEZ,Scraper Logs (TF Play History)
@@ -1427,13 +1427,13 @@ Penguin Cafe Orchestra,Perpetuum Mobile,Station-Specific,10,5,1,2026-12-17 09:33
 Pent Up Pup,ORDER:SCORE,Station-Specific,4,1,0,2026-11-24 09:38:45Z,2026-11-24 10:38:45 MEZ,Scraper Logs (TF Play History)
 Percy Faith & His Orchestra,Black Magic Woman,Station-Specific,34,5,0,2026-12-03 15:00:16Z,2026-12-03 16:00:16 MEZ,Scraper Logs (TF Play History)
 Percy Faith & His Orchestra,"Theme from ""A Summer Place""",Station-Specific,19,4,0,2026-12-07 13:14:37Z,2026-12-07 14:14:37 MEZ,Scraper Logs (TF Play History)
-Perpetuum Jazzile,Africa,Station-Specific,33,5,0,2026-12-06 18:53:35Z,2026-12-06 19:53:35 MEZ,Scraper Logs (TF Play History)
+Perpetuum Jazzile,Africa,Station-Specific,34,6,1,2026-12-18 01:49:21Z,2026-12-18 02:49:21 MEZ,Scraper Logs (TF Play History)
 Pete Seeger,Which Side are You On?,Station-Specific,17,1,0,2026-12-05 23:24:02Z,2026-12-06 00:24:02 MEZ,Scraper Logs (TF Play History)
 Peter Broderick,A Little Lost,Station-Specific,19,3,0,2026-12-06 06:03:03Z,2026-12-06 07:03:03 MEZ,Scraper Logs (TF Play History)
 Peter Fox,Alles neu (Album Version),Station-Specific,4,3,0,2026-12-03 03:59:43Z,2026-12-03 04:59:43 MEZ,Scraper Logs (TF Play History)
 Peter Fox,Haus am See,Station-Specific,26,6,0,2026-12-12 15:21:28Z,2026-12-12 16:21:28 MEZ,Scraper Logs (TF Play History)
-Peter Gabriel,Don't Give Up (2012 Remaster),Station-Specific,37,4,0,2026-12-15 03:12:21Z,2026-12-15 04:12:21 MEZ,Scraper Logs (TF Play History)
-Peter Gabriel,Sky Blue,Station-Specific,41,4,0,2026-11-30 19:38:04Z,2026-11-30 20:38:04 MEZ,Scraper Logs (TF Play History)
+Peter Gabriel,Don't Give Up (2012 Remaster),Station-Specific,37,3,0,2026-12-15 03:12:21Z,2026-12-15 04:12:21 MEZ,Scraper Logs (TF Play History)
+Peter Gabriel,Sky Blue,Station-Specific,41,3,0,2026-11-30 19:38:04Z,2026-11-30 20:38:04 MEZ,Scraper Logs (TF Play History)
 Peter Gabriel,Sledgehammer,Station-Specific,22,3,0,2026-12-05 03:41:00Z,2026-12-05 04:41:00 MEZ,Scraper Logs (TF Play History)
 Peter Gabriel,The Feeling Begins (Remastered 2002),Station-Specific,33,5,0,2026-12-06 20:43:35Z,2026-12-06 21:43:35 MEZ,Scraper Logs (TF Play History)
 Peter Jablonski,"Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth.",Station-Specific,31,6,2,2026-12-17 20:12:47Z,2026-12-17 21:12:47 MEZ,Scraper Logs (TF Play History)
@@ -1463,7 +1463,7 @@ Polar Sun,Caribou,Station-Specific,37,3,0,2026-12-03 03:18:12Z,2026-12-03 04:18:
 Pop Evil,Breathe Again,Station-Specific,12,3,0,2026-12-04 19:19:29Z,2026-12-04 20:19:29 MEZ,Scraper Logs (TF Play History)
 Pornophonique,Sad Robot,Station-Specific,20,3,0,2026-12-04 21:21:28Z,2026-12-04 22:21:28 MEZ,Scraper Logs (TF Play History)
 Portishead,Glory Box (Album Version),Station-Specific,98,12,0,2026-12-15 19:08:59Z,2026-12-15 20:08:59 MEZ,Scraper Logs (TF Play History)
-Portishead,It Could Be Sweet,Station-Specific,24,6,0,2026-12-15 05:24:54Z,2026-12-15 06:24:54 MEZ,Scraper Logs (TF Play History)
+Portishead,It Could Be Sweet,Station-Specific,24,5,0,2026-12-15 05:24:54Z,2026-12-15 06:24:54 MEZ,Scraper Logs (TF Play History)
 Portishead,Roads,Station-Specific,77,14,0,2026-12-14 22:01:16Z,2026-12-14 23:01:16 MEZ,Scraper Logs (TF Play History)
 Portishead,Sour Times,Station-Specific,33,10,0,2026-12-14 22:36:48Z,2026-12-14 23:36:48 MEZ,Scraper Logs (TF Play History)
 Portishead,Wandering Star,Station-Specific,36,11,0,2026-12-14 22:47:17Z,2026-12-14 23:47:17 MEZ,Scraper Logs (TF Play History)
@@ -1503,8 +1503,8 @@ Ray Anthony,The Hokey Pokey,Station-Specific,11,3,0,2026-11-28 03:38:57Z,2026-11
 Ray Parker Junior,Ghostbusters (Album Version),Station-Specific,31,5,0,2026-12-05 01:19:59Z,2026-12-05 02:19:59 MEZ,Scraper Logs (TF Play History)
 Rayland Baxter,Objects In The Mirror,Station-Specific,22,5,0,2026-11-28 02:32:26Z,2026-11-28 03:32:26 MEZ,Scraper Logs (TF Play History)
 Reba McEntire,Fancy,Station-Specific,20,4,0,2026-12-06 22:16:05Z,2026-12-06 23:16:05 MEZ,Scraper Logs (TF Play History)
-Red Hot Chili Peppers,Californication,Station-Specific,24,2,0,2026-11-28 17:46:28Z,2026-11-28 18:46:28 MEZ,Scraper Logs (TF Play History)
-Red Hot Chili Peppers,Higher Ground (2014 Remaster),Station-Specific,36,2,0,2026-12-01 12:36:06Z,2026-12-01 13:36:06 MEZ,Scraper Logs (TF Play History)
+Red Hot Chili Peppers,Californication,Station-Specific,24,1,0,2026-11-28 17:46:28Z,2026-11-28 18:46:28 MEZ,Scraper Logs (TF Play History)
+Red Hot Chili Peppers,Higher Ground (2014 Remaster),Station-Specific,36,1,0,2026-12-01 12:36:06Z,2026-12-01 13:36:06 MEZ,Scraper Logs (TF Play History)
 Red Velvet,Stupid Cupid,Station-Specific,20,2,0,2026-11-28 18:02:59Z,2026-11-28 19:02:59 MEZ,Scraper Logs (TF Play History)
 Remi Wolf,Disco Man,Station-Specific,13,3,0,2026-12-07 14:41:07Z,2026-12-07 15:41:07 MEZ,Scraper Logs (TF Play History)
 René Aubry,Steppe,Station-Specific,8,2,0,2026-11-28 18:06:29Z,2026-11-28 19:06:29 MEZ,Scraper Logs (TF Play History)
@@ -1528,7 +1528,7 @@ Robert Fripp,Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix),Sta
 Robert Johnson,Cross Road Blues,Station-Specific,33,5,0,2026-12-06 01:16:03Z,2026-12-06 02:16:03 MEZ,Scraper Logs (TF Play History)
 Robert Plant,Please Read The Letter,Station-Specific,4,2,0,2026-12-08 01:36:38Z,2026-12-08 02:36:38 MEZ,Scraper Logs (TF Play History)
 Roberta Flack,Killing Me Softly With His Song,Station-Specific,43,8,0,2026-12-16 05:33:04Z,2026-12-16 06:33:04 MEZ,Scraper Logs (TF Play History)
-Roberta Flack,The First Time Ever I Saw Your Face (2020 Remaster),Station-Specific,135,7,1,2026-12-17 02:39:42Z,2026-12-17 03:39:42 MEZ,Scraper Logs (TF Play History)
+Roberta Flack,The First Time Ever I Saw Your Face (2020 Remaster),Station-Specific,135,7,0,2026-12-17 02:39:42Z,2026-12-17 03:39:42 MEZ,Scraper Logs (TF Play History)
 Robin Packalen,Kesärenkaat,Station-Specific,11,2,0,2026-12-04 04:23:54Z,2026-12-04 05:23:54 MEZ,Scraper Logs (TF Play History)
 Rock appetizers,Child in Time (Special Version),Station-Specific,2,0,0,2026-09-22 21:18:30Z,2026-09-22 23:18:30 MESZ,Scraper Logs (TF Play History)
 Rodrigo Leão,Pasión (Album Version),Station-Specific,30,3,0,2026-11-29 11:54:31Z,2026-11-29 12:54:31 MEZ,Scraper Logs (TF Play History)
@@ -1542,10 +1542,10 @@ Roxette,See Me,Station-Specific,4,2,1,2026-12-17 16:44:46Z,2026-12-17 17:44:46 M
 Roxette,The Look,Station-Specific,21,6,1,2026-12-17 15:46:18Z,2026-12-17 16:46:18 MEZ,Scraper Logs (TF Play History)
 Roxy Music,Bitter Sweet (Remastered 1999),Station-Specific,12,1,0,2026-11-20 05:59:37Z,2026-11-20 06:59:37 MEZ,Scraper Logs (TF Play History)
 Roy Ayers Ubiquity,Everybody Loves The Sunshine,Station-Specific,133,7,1,2026-12-17 21:01:17Z,2026-12-17 22:01:17 MEZ,Scraper Logs (TF Play History)
-Roy Orbison,"Oh, Pretty Woman",Station-Specific,32,5,0,2026-12-05 19:53:02Z,2026-12-05 20:53:02 MEZ,Scraper Logs (TF Play History)
+Roy Orbison,"Oh, Pretty Woman",Station-Specific,33,6,1,2026-12-17 23:23:49Z,2026-12-18 00:23:49 MEZ,Scraper Logs (TF Play History)
 Royal Blood,Boilermaker,Station-Specific,11,1,0,2026-12-05 22:19:32Z,2026-12-05 23:19:32 MEZ,Scraper Logs (TF Play History)
 Rozen,Voice of NO Return,Station-Specific,6,2,0,2026-12-09 02:05:32Z,2026-12-09 03:05:32 MEZ,Scraper Logs (TF Play History)
-Rufus,Ain't Nobody (Album Version),Station-Specific,100,9,1,2026-12-17 21:56:47Z,2026-12-17 22:56:47 MEZ,Scraper Logs (TF Play History)
+Rufus,Ain't Nobody (Album Version),Station-Specific,101,10,2,2026-12-18 02:11:22Z,2026-12-18 03:11:22 MEZ,Scraper Logs (TF Play History)
 Rufus Wainwright,Dinner At Eight,Station-Specific,34,5,0,2026-12-13 08:57:06Z,2026-12-13 09:57:06 MEZ,Scraper Logs (TF Play History)
 Rumahoy,Forest Party,Station-Specific,11,3,0,2026-12-04 18:54:28Z,2026-12-04 19:54:28 MEZ,Scraper Logs (TF Play History)
 Rush,Tom Sawyer,Station-Specific,29,5,0,2026-12-09 21:47:37Z,2026-12-09 22:47:37 MEZ,Scraper Logs (TF Play History)
@@ -1564,7 +1564,7 @@ Sade,Cherish the Day (Remastered Version),Station-Specific,103,8,0,2026-12-15 20
 Sade,Is It a Crime (Remastered Version),Station-Specific,55,5,0,2026-12-13 22:31:37Z,2026-12-13 23:31:37 MEZ,Scraper Logs (TF Play History)
 Sade,Kiss of Life (Remastered Version),Station-Specific,102,8,0,2026-12-13 21:38:37Z,2026-12-13 22:38:37 MEZ,Scraper Logs (TF Play History)
 Sade,No Ordinary Love (Remastered Version),Station-Specific,115,8,0,2026-12-13 20:38:37Z,2026-12-13 21:38:37 MEZ,Scraper Logs (TF Play History)
-Sade,Smooth Operator (2011 Remastered) (Remastered Version),Station-Specific,114,8,0,2026-12-16 15:10:07Z,2026-12-16 16:10:07 MEZ,Scraper Logs (TF Play History)
+Sade,Smooth Operator (2011 Remastered) (Remastered Version),Station-Specific,115,9,1,2026-12-17 23:36:19Z,2026-12-18 00:36:19 MEZ,Scraper Logs (TF Play History)
 Sade,The Sweetest Taboo (Remastered Version),Station-Specific,84,11,0,2026-12-16 15:18:07Z,2026-12-16 16:18:07 MEZ,Scraper Logs (TF Play History)
 Sadie Jean,WYD Now?,Station-Specific,10,3,0,2026-11-28 01:44:26Z,2026-11-28 02:44:26 MEZ,Scraper Logs (TF Play History)
 Saindra,Mil Besos,Station-Specific,26,4,0,2026-12-02 21:43:07Z,2026-12-02 22:43:07 MEZ,Scraper Logs (TF Play History)
@@ -1601,7 +1601,7 @@ Shearwater,Empty Orchestra,Station-Specific,22,6,0,2026-12-03 08:41:15Z,2026-12-
 Shellac,The End of Radio,Station-Specific,18,3,0,2026-12-07 21:50:38Z,2026-12-07 22:50:38 MEZ,Scraper Logs (TF Play History)
 Sheryl Crow,All I Wanna Do,Station-Specific,30,7,0,2026-12-15 09:43:56Z,2026-12-15 10:43:56 MEZ,Scraper Logs (TF Play History)
 Sheryl Crow,The First Cut Is The Deepest,Station-Specific,20,4,0,2026-12-03 22:18:18Z,2026-12-03 23:18:18 MEZ,Scraper Logs (TF Play History)
-Shida Shahabi,Futō,Station-Specific,33,4,0,2026-11-28 07:21:27Z,2026-11-28 08:21:27 MEZ,Scraper Logs (TF Play History)
+Shida Shahabi,Futō,Station-Specific,34,5,1,2026-12-18 00:42:50Z,2026-12-18 01:42:50 MEZ,Scraper Logs (TF Play History)
 SHINee,Married To The Music,Station-Specific,28,3,0,2026-12-02 05:11:39Z,2026-12-02 06:11:39 MEZ,Scraper Logs (TF Play History)
 Shira Kammen,"Downstream (Remastered, 2024)",Station-Specific,17,4,0,2026-12-07 13:08:07Z,2026-12-07 14:08:07 MEZ,Scraper Logs (TF Play History)
 Siddhartha,00:00,Station-Specific,30,2,0,2026-12-02 01:02:38Z,2026-12-02 02:02:38 MEZ,Scraper Logs (TF Play History)
@@ -1612,8 +1612,8 @@ Sigur Rós,Untitled #3 (Samskeyti),Station-Specific,117,5,0,2026-11-30 08:45:03Z
 Silverchair,Ana's Song (Open Fire),Station-Specific,18,5,0,2026-12-02 16:26:36Z,2026-12-02 17:26:36 MEZ,Scraper Logs (TF Play History)
 Silverchair,Anthem for the Year 2000 (Album Version),Station-Specific,24,3,0,2026-12-01 20:28:08Z,2026-12-01 21:28:08 MEZ,Scraper Logs (TF Play History)
 Simon & Garfunkel,"Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981)",Station-Specific,34,12,0,2026-12-16 03:50:33Z,2026-12-16 04:50:33 MEZ,Scraper Logs (TF Play History)
-Simon & Garfunkel,The Boxer,Station-Specific,121,19,2,2026-12-17 13:36:16Z,2026-12-17 14:36:16 MEZ,Scraper Logs (TF Play History)
-Simon Trpčeski,"Suite bergamasque, CD 82, L. 75: III. Clair de lune",Station-Specific,101,17,2,2026-12-17 19:45:47Z,2026-12-17 20:45:47 MEZ,Scraper Logs (TF Play History)
+Simon & Garfunkel,The Boxer,Station-Specific,122,20,2,2026-12-17 22:51:18Z,2026-12-17 23:51:18 MEZ,Scraper Logs (TF Play History)
+Simon Trpčeski,"Suite bergamasque, CD 82, L. 75: III. Clair de lune",Station-Specific,101,16,2,2026-12-17 19:45:47Z,2026-12-17 20:45:47 MEZ,Scraper Logs (TF Play History)
 Simple Minds,Alive And Kicking (Remastered 2002),Station-Specific,27,4,0,2026-12-12 09:35:56Z,2026-12-12 10:35:56 MEZ,Scraper Logs (TF Play History)
 Simple Minds,Don't You (Forget About Me),Station-Specific,30,6,0,2026-12-06 21:33:35Z,2026-12-06 22:33:35 MEZ,Scraper Logs (TF Play History)
 Simple Minds,Someone Somewhere (In Summertime),Station-Specific,24,6,0,2026-12-04 01:57:51Z,2026-12-04 02:57:51 MEZ,Scraper Logs (TF Play History)
@@ -1651,13 +1651,13 @@ Sophie Hunger,Shape,Station-Specific,24,7,0,2026-12-05 02:00:59Z,2026-12-05 03:0
 Sophie Hunger,Supermoon,Station-Specific,2,2,0,2026-12-10 22:32:47Z,2026-12-10 23:32:47 MEZ,Scraper Logs (TF Play History)
 Soul Coughing,Screenwriter's Blues,Station-Specific,15,5,1,2026-12-17 16:01:17Z,2026-12-17 17:01:17 MEZ,Scraper Logs (TF Play History)
 Soundgarden,Fell On Black Days (Album Version),Station-Specific,10,4,0,2026-12-08 23:32:00Z,2026-12-09 00:32:00 MEZ,Scraper Logs (TF Play History)
-Soundgarden,Holy Water (Album Version),Station-Specific,14,2,0,2026-12-08 01:04:08Z,2026-12-08 02:04:08 MEZ,Scraper Logs (TF Play History)
+Soundgarden,Holy Water (Album Version),Station-Specific,14,1,0,2026-12-08 01:04:08Z,2026-12-08 02:04:08 MEZ,Scraper Logs (TF Play History)
 Spandau Ballet,Gold (2003 Remaster),Station-Specific,12,4,0,2026-12-03 09:01:45Z,2026-12-03 10:01:45 MEZ,Scraper Logs (TF Play History)
 Split Enz,I Got You,Station-Specific,12,4,1,2026-12-17 09:06:46Z,2026-12-17 10:06:46 MEZ,Scraper Logs (TF Play History)
 Squirrel Nut Zippers,Hell,Station-Specific,2,1,0,2026-12-05 12:48:31Z,2026-12-05 13:48:31 MEZ,Scraper Logs (TF Play History)
 St Germain,Rose rouge,Station-Specific,51,4,0,2026-12-08 10:27:40Z,2026-12-08 11:27:40 MEZ,Scraper Logs (TF Play History)
 Stan Bush,The Touch,Station-Specific,18,5,0,2026-12-02 01:21:38Z,2026-12-02 02:21:38 MEZ,Scraper Logs (TF Play History)
-Stan Getz,Corcovado (Quiet Nights Of Quiet Stars),Station-Specific,165,22,1,2026-12-17 02:11:42Z,2026-12-17 03:11:42 MEZ,Scraper Logs (TF Play History)
+Stan Getz,Corcovado (Quiet Nights Of Quiet Stars),Station-Specific,165,22,0,2026-12-17 02:11:42Z,2026-12-17 03:11:42 MEZ,Scraper Logs (TF Play History)
 Stardust,Music Sounds Better With You,Station-Specific,15,3,0,2026-11-28 05:49:27Z,2026-11-28 06:49:27 MEZ,Scraper Logs (TF Play History)
 Stars of the Lid,"Requiem for Dying Mothers, Pt. 1",Station-Specific,203,17,1,2026-12-17 07:13:45Z,2026-12-17 08:13:45 MEZ,Scraper Logs (TF Play History)
 Stars of the Lid,"Requiem for Dying Mothers, Pt. 2",Station-Specific,131,10,0,2026-12-15 07:28:55Z,2026-12-15 08:28:55 MEZ,Scraper Logs (TF Play History)
@@ -1672,19 +1672,19 @@ Steely Dan,Time Out Of Mind,Station-Specific,37,3,0,2026-12-05 21:29:02Z,2026-12
 Steve Miller Band,The Joker,Station-Specific,15,3,0,2026-12-11 01:18:19Z,2026-12-11 02:18:19 MEZ,Scraper Logs (TF Play History)
 Steve Roach,Living the Dream,Station-Specific,55,3,0,2026-12-05 07:05:01Z,2026-12-05 08:05:01 MEZ,Scraper Logs (TF Play History)
 Stevie Ray Vaughan & Double Trouble,Pride and Joy,Station-Specific,28,3,0,2026-12-06 01:33:03Z,2026-12-06 02:33:03 MEZ,Scraper Logs (TF Play History)
-Stevie Ray Vaughan & Double Trouble,Riviera Paradise,Station-Specific,35,4,0,2026-12-07 13:17:07Z,2026-12-07 14:17:07 MEZ,Scraper Logs (TF Play History)
+Stevie Ray Vaughan & Double Trouble,Riviera Paradise,Station-Specific,36,5,1,2026-12-17 23:54:19Z,2026-12-18 00:54:19 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,As,Station-Specific,28,3,0,2026-12-14 14:56:46Z,2026-12-14 15:56:46 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,Go Home,Station-Specific,26,1,0,2026-12-05 10:50:01Z,2026-12-05 11:50:01 MEZ,Scraper Logs (TF Play History)
-Stevie Wonder,Golden Lady,Station-Specific,153,13,0,2026-12-16 14:10:07Z,2026-12-16 15:10:07 MEZ,Scraper Logs (TF Play History)
+Stevie Wonder,Golden Lady,Station-Specific,154,14,1,2026-12-18 00:02:50Z,2026-12-18 01:02:50 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,Happy Birthday,Station-Specific,10,1,0,2026-12-16 16:38:07Z,2026-12-16 17:38:07 MEZ,Scraper Logs (TF Play History)
-Stevie Wonder,Higher Ground (Album Version),Station-Specific,85,13,1,2026-12-17 16:26:46Z,2026-12-17 17:26:46 MEZ,Scraper Logs (TF Play History)
+Stevie Wonder,Higher Ground (Album Version),Station-Specific,86,14,2,2026-12-18 00:15:20Z,2026-12-18 01:15:20 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,I Wish,Station-Specific,34,6,0,2026-12-14 14:31:15Z,2026-12-14 15:31:15 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,Isn't She Lovely,Station-Specific,32,8,1,2026-12-17 14:13:46Z,2026-12-17 15:13:46 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,Living For The City (Album Version),Station-Specific,25,3,0,2026-12-14 14:49:15Z,2026-12-14 15:49:15 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,Master Blaster (Jammin'),Station-Specific,27,3,0,2026-12-06 15:48:35Z,2026-12-06 16:48:35 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,Sir Duke,Station-Specific,47,13,0,2026-12-16 02:12:31Z,2026-12-16 03:12:31 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,Summer Soft,Station-Specific,47,12,0,2026-12-16 15:22:37Z,2026-12-16 16:22:37 MEZ,Scraper Logs (TF Play History)
-Stevie Wonder,Superstition (Album Version),Station-Specific,114,13,0,2026-12-15 14:26:57Z,2026-12-15 15:26:57 MEZ,Scraper Logs (TF Play History)
+Stevie Wonder,Superstition (Album Version),Station-Specific,115,14,1,2026-12-18 01:07:21Z,2026-12-18 02:07:21 MEZ,Scraper Logs (TF Play History)
 Stevie Wonder,You Haven't Done Nothin',Station-Specific,29,2,0,2026-12-03 13:09:16Z,2026-12-03 14:09:16 MEZ,Scraper Logs (TF Play History)
 Still Woozy,Get Down,Station-Specific,10,2,0,2026-11-28 05:34:27Z,2026-11-28 06:34:27 MEZ,Scraper Logs (TF Play History)
 Sting,Desert Rose (Album Version),Station-Specific,9,3,0,2026-12-07 03:48:06Z,2026-12-07 04:48:06 MEZ,Scraper Logs (TF Play History)
@@ -1734,8 +1734,8 @@ Talk Talk,I Believe in You (1997 Remaster),Station-Specific,33,2,0,2026-12-04 04
 Talk Talk,Life's What You Make It (1997 Remaster),Station-Specific,43,3,0,2026-12-05 08:25:30Z,2026-12-05 09:25:30 MEZ,Scraper Logs (TF Play History)
 Talk Talk,New Grass,Station-Specific,31,2,0,2026-12-07 10:35:37Z,2026-12-07 11:35:37 MEZ,Scraper Logs (TF Play History)
 Talk Talk,Such a Shame (1997 Remaster),Station-Specific,30,2,0,2026-12-05 19:06:33Z,2026-12-05 20:06:33 MEZ,Scraper Logs (TF Play History)
-Talking Heads,Psycho Killer,Station-Specific,30,2,0,2026-12-06 17:13:35Z,2026-12-06 18:13:35 MEZ,Scraper Logs (TF Play History)
-Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),Station-Specific,73,10,0,2026-12-16 16:03:07Z,2026-12-16 17:03:07 MEZ,Scraper Logs (TF Play History)
+Talking Heads,Psycho Killer,Station-Specific,30,1,0,2026-12-06 17:13:35Z,2026-12-06 18:13:35 MEZ,Scraper Logs (TF Play History)
+Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),Station-Specific,73,9,0,2026-12-16 16:03:07Z,2026-12-16 17:03:07 MEZ,Scraper Logs (TF Play History)
 Tamara Živković,Nova Zora (Eurovision 2026),Station-Specific,12,3,0,2026-12-05 20:47:32Z,2026-12-05 21:47:32 MEZ,Scraper Logs (TF Play History)
 Tame Impala,Is It True,Station-Specific,26,6,0,2026-12-12 18:21:28Z,2026-12-12 19:21:28 MEZ,Scraper Logs (TF Play History)
 Tammy Wynette,Stand By Your Man (Album Version),Station-Specific,17,2,0,2026-12-02 14:12:36Z,2026-12-02 15:12:36 MEZ,Scraper Logs (TF Play History)
@@ -1753,7 +1753,7 @@ The 1975,Somebody Else,Station-Specific,21,1,0,2026-11-22 23:51:09Z,2026-11-23 0
 The Altons,When You Go (That's When You'll Know),Station-Specific,39,3,0,2026-12-05 08:47:01Z,2026-12-05 09:47:01 MEZ,Scraper Logs (TF Play History)
 The Animals,The House of the Rising Sun,Station-Specific,4,0,0,2026-09-29 16:09:27Z,2026-09-29 18:09:27 MESZ,Scraper Logs (TF Play History)
 The Avett Brothers,The Ballad of Love and Hate,Station-Specific,13,3,0,2026-12-10 13:20:15Z,2026-12-10 14:20:15 MEZ,Scraper Logs (TF Play History)
-The Band,The Weight (Remastered 2000),Station-Specific,20,8,1,2026-12-16 23:53:10Z,2026-12-17 00:53:10 MEZ,Scraper Logs (TF Play History)
+The Band,The Weight (Remastered 2000),Station-Specific,20,8,0,2026-12-16 23:53:10Z,2026-12-17 00:53:10 MEZ,Scraper Logs (TF Play History)
 The Beach Boys,God Only Knows (Stereo),Station-Specific,50,8,0,2026-12-15 09:51:56Z,2026-12-15 10:51:56 MEZ,Scraper Logs (TF Play History)
 The Beatles,A Day In The Life (2017 Mix),Station-Specific,10,2,0,2026-12-05 10:26:01Z,2026-12-05 11:26:01 MEZ,Scraper Logs (TF Play History)
 The Beatles,Get Back (2021 Mix),Station-Specific,16,4,0,2026-12-09 01:03:02Z,2026-12-09 02:03:02 MEZ,Scraper Logs (TF Play History)
@@ -1768,22 +1768,22 @@ The Blind Boys Of Alabama,Amazing Grace,Station-Specific,20,2,0,2026-12-04 08:31
 The Brian Setzer Orchestra,Jump Jive An' Wail (Album Version),Station-Specific,4,3,0,2026-12-09 04:46:05Z,2026-12-09 05:46:05 MEZ,Scraper Logs (TF Play History)
 The Brothers Johnson,Strawberry Letter 23 (Album Version),Station-Specific,60,4,0,2026-12-03 15:31:46Z,2026-12-03 16:31:46 MEZ,Scraper Logs (TF Play History)
 The Bulgarian Voices Angelite,Utopia,Station-Specific,31,2,0,2026-12-02 15:02:06Z,2026-12-02 16:02:06 MEZ,Scraper Logs (TF Play History)
-The Carpenters,(They Long To Be) Close To You,Station-Specific,37,12,2,2026-12-17 16:13:46Z,2026-12-17 17:13:46 MEZ,Scraper Logs (TF Play History)
+The Carpenters,(They Long To Be) Close To You,Station-Specific,37,12,1,2026-12-17 16:13:46Z,2026-12-17 17:13:46 MEZ,Scraper Logs (TF Play History)
 The Chills,Pink Frost,Station-Specific,15,5,0,2026-12-04 03:35:54Z,2026-12-04 04:35:54 MEZ,Scraper Logs (TF Play History)
 The Chordettes,Mr. Sandman,Station-Specific,14,3,0,2026-11-28 17:02:28Z,2026-11-28 18:02:28 MEZ,Scraper Logs (TF Play History)
 The Cinematic Orchestra,To Build A Home,Station-Specific,91,8,0,2026-12-15 19:13:58Z,2026-12-15 20:13:58 MEZ,Scraper Logs (TF Play History)
-The Civil Wars,Poison & Wine,Station-Specific,53,6,0,2026-12-11 05:53:54Z,2026-12-11 06:53:54 MEZ,Scraper Logs (TF Play History)
+The Civil Wars,Poison & Wine,Station-Specific,54,7,1,2026-12-17 23:32:19Z,2026-12-18 00:32:19 MEZ,Scraper Logs (TF Play History)
 The Civil Wars,The One That Got Away,Station-Specific,10,1,0,2026-12-09 02:46:33Z,2026-12-09 03:46:33 MEZ,Scraper Logs (TF Play History)
 The Click Five,Just the Girl (Album Version),Station-Specific,1,1,0,2026-12-03 20:08:20Z,2026-12-03 21:08:20 MEZ,Scraper Logs (TF Play History)
 The Cramps,Goo Goo Muck,Station-Specific,2,1,0,2026-11-23 02:08:40Z,2026-11-23 03:08:40 MEZ,Scraper Logs (TF Play History)
 The Cranberries,Dreams,Station-Specific,42,7,0,2026-12-12 09:51:56Z,2026-12-12 10:51:56 MEZ,Scraper Logs (TF Play History)
 The Crystal Method,Busy Child,Station-Specific,5,2,0,2026-12-08 23:08:29Z,2026-12-09 00:08:29 MEZ,Scraper Logs (TF Play History)
 The Crystal Method,Cherry Twist,Station-Specific,4,1,0,2026-12-07 21:27:37Z,2026-12-07 22:27:37 MEZ,Scraper Logs (TF Play History)
-The Cure,A Forest,Station-Specific,36,7,0,2026-12-15 03:39:22Z,2026-12-15 04:39:22 MEZ,Scraper Logs (TF Play History)
+The Cure,A Forest,Station-Specific,36,6,0,2026-12-15 03:39:22Z,2026-12-15 04:39:22 MEZ,Scraper Logs (TF Play History)
 The Cure,Burn (Live),Station-Specific,17,2,0,2026-12-08 21:14:41Z,2026-12-08 22:14:41 MEZ,Scraper Logs (TF Play History)
-The Cure,Just Like Heaven (Album Version),Station-Specific,15,4,0,2026-12-07 15:47:07Z,2026-12-07 16:47:07 MEZ,Scraper Logs (TF Play History)
-The Cure,Lovesong (2010 Remaster),Station-Specific,16,2,0,2026-12-04 20:46:29Z,2026-12-04 21:46:29 MEZ,Scraper Logs (TF Play History)
-The Cure,Plainsong (Remastered),Station-Specific,28,4,0,2026-12-07 15:55:37Z,2026-12-07 16:55:37 MEZ,Scraper Logs (TF Play History)
+The Cure,Just Like Heaven (Album Version),Station-Specific,15,3,0,2026-12-07 15:47:07Z,2026-12-07 16:47:07 MEZ,Scraper Logs (TF Play History)
+The Cure,Lovesong (2010 Remaster),Station-Specific,16,1,0,2026-12-04 20:46:29Z,2026-12-04 21:46:29 MEZ,Scraper Logs (TF Play History)
+The Cure,Plainsong (Remastered),Station-Specific,28,3,0,2026-12-07 15:55:37Z,2026-12-07 16:55:37 MEZ,Scraper Logs (TF Play History)
 The Cure,The Last Day Of Summer,Station-Specific,7,3,0,2026-12-08 01:53:08Z,2026-12-08 02:53:08 MEZ,Scraper Logs (TF Play History)
 The Czech Philharmonic and Theatre,Lazing On a Sunday Afternoon,Station-Specific,6,1,0,2026-11-23 02:44:09Z,2026-11-23 03:44:09 MEZ,Scraper Logs (TF Play History)
 The Doobie Brothers,What a Fool Believes,Station-Specific,96,11,1,2026-12-17 21:44:47Z,2026-12-17 22:44:47 MEZ,Scraper Logs (TF Play History)
@@ -1797,10 +1797,10 @@ The Green,Love I,Station-Specific,6,0,0,2026-10-30 15:06:23Z,2026-10-30 16:06:23
 The Head And The Heart,Down in the Valley,Station-Specific,29,5,0,2026-12-04 17:35:58Z,2026-12-04 18:35:58 MEZ,Scraper Logs (TF Play History)
 The Hollyridge Strings,Yesterday,Station-Specific,19,2,0,2026-12-01 12:39:36Z,2026-12-01 13:39:36 MEZ,Scraper Logs (TF Play History)
 The Hu,Yuve Yuve Yu,Station-Specific,27,3,0,2026-12-05 04:54:30Z,2026-12-05 05:54:30 MEZ,Scraper Logs (TF Play History)
-The Impressions,People Get Ready (Single Version),Station-Specific,28,3,0,2026-12-04 02:24:22Z,2026-12-04 03:24:22 MEZ,Scraper Logs (TF Play History)
+The Impressions,People Get Ready (Single Version),Station-Specific,29,4,1,2026-12-18 02:02:22Z,2026-12-18 03:02:22 MEZ,Scraper Logs (TF Play History)
 The Ink Spots,If I Didn't Care,Station-Specific,34,3,0,2026-12-01 23:25:08Z,2026-12-02 00:25:08 MEZ,Scraper Logs (TF Play History)
 The Ink Spots,Maybe,Station-Specific,41,4,0,2026-12-02 18:10:07Z,2026-12-02 19:10:07 MEZ,Scraper Logs (TF Play History)
-The Isley Brothers,Between the Sheets,Station-Specific,125,10,1,2026-12-16 23:14:39Z,2026-12-17 00:14:39 MEZ,Scraper Logs (TF Play History)
+The Isley Brothers,Between the Sheets,Station-Specific,126,11,1,2026-12-18 02:23:52Z,2026-12-18 03:23:52 MEZ,Scraper Logs (TF Play History)
 The Jetzons,Hard Times,Station-Specific,15,1,0,2026-11-23 14:17:11Z,2026-11-23 15:17:11 MEZ,Scraper Logs (TF Play History)
 The Jetzons,When the Sun Goes Down,Station-Specific,15,1,0,2026-11-21 09:30:30Z,2026-11-21 10:30:30 MEZ,Scraper Logs (TF Play History)
 The Jetzons,You,Station-Specific,15,1,0,2026-11-21 22:32:01Z,2026-11-21 23:32:01 MEZ,Scraper Logs (TF Play History)
@@ -1825,7 +1825,7 @@ The Orb,Earth (Gaia),Station-Specific,31,3,0,2026-12-02 20:06:08Z,2026-12-02 21:
 The Orb,Spanish Castles In Space,Station-Specific,20,2,0,2026-11-26 15:16:21Z,2026-11-26 16:16:21 MEZ,Scraper Logs (TF Play History)
 The Original Movies Orchestra,"A Clockwork Orange Title Music (From ""A Clockwork Orange"")",Station-Specific,12,1,0,2026-11-22 16:27:38Z,2026-11-22 17:27:38 MEZ,Scraper Logs (TF Play History)
 The Platters,The Great Pretender (Single Version),Station-Specific,39,3,0,2026-12-03 11:42:46Z,2026-12-03 12:42:46 MEZ,Scraper Logs (TF Play History)
-The Police,Message In A Bottle (Remastered 2003),Station-Specific,9,4,0,2026-12-16 02:59:02Z,2026-12-16 03:59:02 MEZ,Scraper Logs (TF Play History)
+The Police,Message In A Bottle (Remastered 2003),Station-Specific,9,3,0,2026-12-16 02:59:02Z,2026-12-16 03:59:02 MEZ,Scraper Logs (TF Play History)
 The Police,Roxanne (Remastered 2003),Station-Specific,8,4,0,2026-12-04 15:38:28Z,2026-12-04 16:38:28 MEZ,Scraper Logs (TF Play History)
 The Police,Walking On The Moon (Remastered 2003),Station-Specific,19,6,1,2026-12-17 21:30:47Z,2026-12-17 22:30:47 MEZ,Scraper Logs (TF Play History)
 The Postal Service,Such Great Heights (Remastered),Station-Specific,19,4,1,2026-12-17 22:15:47Z,2026-12-17 23:15:47 MEZ,Scraper Logs (TF Play History)
@@ -1842,9 +1842,9 @@ The Rolling Stones,You Can't Always Get What You Want,Station-Specific,11,0,0,20
 The Script feat. will.i.am,Hall of Fame,Station-Specific,15,1,0,2026-11-19 14:25:59Z,2026-11-19 15:25:59 MEZ,Scraper Logs (TF Play History)
 The Smashing Pumpkins,1979,Station-Specific,35,5,0,2026-12-06 00:27:02Z,2026-12-06 01:27:02 MEZ,Scraper Logs (TF Play History)
 The Smile,The Smoke,Station-Specific,11,3,0,2026-12-05 03:00:30Z,2026-12-05 04:00:30 MEZ,Scraper Logs (TF Play History)
-The Smiths,I Know It's Over,Station-Specific,10,2,0,2026-11-27 16:52:55Z,2026-11-27 17:52:55 MEZ,Scraper Logs (TF Play History)
+The Smiths,I Know It's Over,Station-Specific,10,1,0,2026-11-27 16:52:55Z,2026-11-27 17:52:55 MEZ,Scraper Logs (TF Play History)
 The Soul Stirrers,Touch The Hem Of His Garment,Station-Specific,26,0,0,2026-11-08 12:14:35Z,2026-11-08 13:14:35 MEZ,Scraper Logs (TF Play History)
-The Staple Singers,I'll Take You There,Station-Specific,56,5,0,2026-12-03 06:20:15Z,2026-12-03 07:20:15 MEZ,Scraper Logs (TF Play History)
+The Staple Singers,I'll Take You There,Station-Specific,57,6,1,2026-12-18 01:17:21Z,2026-12-18 02:17:21 MEZ,Scraper Logs (TF Play History)
 The Stone Roses,I Wanna Be Adored,Station-Specific,5,5,0,2026-12-12 09:22:26Z,2026-12-12 10:22:26 MEZ,Scraper Logs (TF Play History)
 The Strokes,Lonely in the Future,Station-Specific,21,2,0,2026-12-12 19:32:28Z,2026-12-12 20:32:28 MEZ,Scraper Logs (TF Play History)
 The Strokes,Ode To The Mets,Station-Specific,29,3,0,2026-12-12 22:42:59Z,2026-12-12 23:42:59 MEZ,Scraper Logs (TF Play History)
@@ -1922,17 +1922,17 @@ Tom Petty,I Won't Back Down,Station-Specific,32,8,0,2026-12-15 22:01:58Z,2026-12
 Tom Petty,Runnin' Down A Dream,Station-Specific,40,13,0,2026-12-16 15:40:07Z,2026-12-16 16:40:07 MEZ,Scraper Logs (TF Play History)
 Tom Petty & The Heartbreakers,American Girl,Station-Specific,48,11,1,2026-12-17 22:23:47Z,2026-12-17 23:23:47 MEZ,Scraper Logs (TF Play History)
 Tom Robinson,The Saturday Disco,Station-Specific,6,5,0,2026-12-04 03:09:22Z,2026-12-04 04:09:22 MEZ,Scraper Logs (TF Play History)
-Tom Waits,House Where Nobody Lives,Station-Specific,54,10,0,2026-12-16 11:06:36Z,2026-12-16 12:06:36 MEZ,Scraper Logs (TF Play History)
+Tom Waits,House Where Nobody Lives,Station-Specific,55,11,1,2026-12-17 22:56:48Z,2026-12-17 23:56:48 MEZ,Scraper Logs (TF Play History)
 Tomaso Albinoni,Adagio in G Minor,Station-Specific,20,4,0,2026-11-29 16:37:32Z,2026-11-29 17:37:32 MEZ,Scraper Logs (TF Play History)
 Tomohisa Okudo,Always with Me,Station-Specific,22,7,0,2026-12-04 07:05:57Z,2026-12-04 08:05:57 MEZ,Scraper Logs (TF Play History)
 Toni Braxton,Un-Break My Heart,Station-Specific,34,4,0,2026-11-29 18:13:02Z,2026-11-29 19:13:02 MEZ,Scraper Logs (TF Play History)
 Tonto's Expanding Head Band,Cybernaut,Station-Specific,37,4,0,2026-12-03 06:36:45Z,2026-12-03 07:36:45 MEZ,Scraper Logs (TF Play History)
-Tony Bennett & Faith Hill,The Way You Look Tonight,Station-Specific,48,9,1,2026-12-17 02:04:11Z,2026-12-17 03:04:11 MEZ,Scraper Logs (TF Play History)
+Tony Bennett & Faith Hill,The Way You Look Tonight,Station-Specific,48,9,0,2026-12-17 02:04:11Z,2026-12-17 03:04:11 MEZ,Scraper Logs (TF Play History)
 TOOL,Lateralus,Station-Specific,26,3,0,2026-12-09 22:34:39Z,2026-12-09 23:34:39 MEZ,Scraper Logs (TF Play History)
 Tori Amos,A Sorta Fairytale (2023 Remaster),Station-Specific,16,4,0,2026-12-08 23:26:31Z,2026-12-09 00:26:31 MEZ,Scraper Logs (TF Play History)
 Tori Amos,Rattlesnakes,Station-Specific,14,4,0,2026-12-05 05:58:00Z,2026-12-05 06:58:00 MEZ,Scraper Logs (TF Play History)
 Tori Amos,Winter,Station-Specific,25,9,1,2026-12-17 17:07:47Z,2026-12-17 18:07:47 MEZ,Scraper Logs (TF Play History)
-Toto,Africa,Station-Specific,102,8,1,2026-12-17 16:21:47Z,2026-12-17 17:21:47 MEZ,Scraper Logs (TF Play History)
+Toto,Africa,Station-Specific,103,9,2,2026-12-18 01:25:21Z,2026-12-18 02:25:21 MEZ,Scraper Logs (TF Play History)
 Toto,Georgy Porgy (album version),Station-Specific,59,7,0,2026-12-16 02:03:31Z,2026-12-16 03:03:31 MEZ,Scraper Logs (TF Play History)
 Toto,Rosanna (Album Version),Station-Specific,85,5,0,2026-12-08 09:43:40Z,2026-12-08 10:43:40 MEZ,Scraper Logs (TF Play History)
 Tracy Chapman,Fast Car (LP Version),Station-Specific,36,6,0,2026-12-15 18:40:28Z,2026-12-15 19:40:28 MEZ,Scraper Logs (TF Play History)

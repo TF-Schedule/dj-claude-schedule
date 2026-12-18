@@ -1,6 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1401-1500). Updated Dec 17, 6:30pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1401-1500). Updated Dec 17, 6:45pm PT.
 
-Phoenix – Lisztomania | last aired Dec 12 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 12 | Electronic
 Tame Impala – The Less I Know The Better | last aired Dec 12 | Disco / Dance
 MGMT – Time to Pretend (Album Version) | last aired Dec 12 | Electronic
@@ -25,7 +24,6 @@ Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 12 | Ro
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
-Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 12 | Disco / Dance
 Anita Baker – Sweet Love | last aired Dec 12 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | Jazz
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 13 | Country / Americana
@@ -100,5 +98,7 @@ Portishead – Roads | last aired Dec 14 | Trip-Hop
 Thievery Corporation – Facing East | last aired Dec 14 | Trip-Hop
 Portishead – Sour Times | last aired Dec 14 | Trip-Hop
 Massive Attack – Angel | last aired Dec 14 | Trip-Hop
+Portishead – Wandering Star | last aired Dec 14 | Trip-Hop
+Tricky – Hell Is Round The Corner | last aired Dec 14 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
