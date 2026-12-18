@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 18, 7:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 18, 7:30am PT.
 
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
@@ -52,7 +52,6 @@ Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 14 | Soul / R&B
 Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
 The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
-Stevie Wonder – Living For The City (Album Version) | last aired Dec 14 | Soul / R&B
 Stevie Wonder – As | last aired Dec 14 | Soul / R&B
 Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
 Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
@@ -100,5 +99,6 @@ Astor Piazzolla – Adiós Nonino | last aired Dec 14 | Latin / Brasil
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 15 | Soul / R&B
 Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 15 | Blues
+Chuck Berry – Johnny B. Goode | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
