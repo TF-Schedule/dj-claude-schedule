@@ -1,8 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 10:30pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 10:45pm PT.
 
-Don McLean – Vincent | last aired Dec 16 | Folk / Singer-Songwriter
-John Denver – Take Me Home, Country Roads | last aired Dec 16 | Country / Americana
-Miles Davis – Blue in Green | last aired Dec 16 | Jazz
 John Coltrane – Lush Life | last aired Dec 16 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 16 | Jazz
 Miles Davis – So What | last aired Dec 16 | Jazz
@@ -100,5 +97,8 @@ Fleet Foxes – Helplessness Blues | last aired Dec 17 | Folk / Singer-Songwrite
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 17 | Folk / Singer-Songwriter
 Joni Mitchell – At Last (LP Version) | last aired Dec 17 | Jazz
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 17 | Soul / R&B
+Sufjan Stevens – Fourth of July | last aired Dec 17 | Folk / Singer-Songwriter
+Ben Howard – Only Love | last aired Dec 17 | Folk / Singer-Songwriter
+Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
