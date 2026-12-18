@@ -1,7 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 12:15am PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 12:30am PT.
 
-Michael Hutchence – Slide Away | last aired Dec 17 | Alternative / Indie
-Rhye – Open | last aired Dec 17 | Electronic
 Betty Carter – Moonlight in Vermont | last aired Dec 17 | Jazz
 Van Halen – Jump (2015 Remaster) | last aired Dec 17 | Rock
 Bootsy Collins – Psychoticbumpschool (LP Version) | last aired Dec 17 | Soul / R&B
@@ -74,7 +72,7 @@ The Doobie Brothers – What a Fool Believes | last aired Dec 17 | Rock
 Earth, Wind & Fire – September | last aired Dec 17 | Disco / Dance
 Jungle – Keep Moving | last aired Dec 17 | Electronic
 Gerry Rafferty – Baker Street | last aired Dec 17 | Rock
-Mac DeMarco – My Kind of Woman | last aired Dec 17 | Pop
+Mac DeMarco – My Kind of Woman | last aired Dec 17 | Alternative / Indie
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Electronic
 Lana Del Rey – Young And Beautiful | last aired Dec 17 | Pop
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 17 | Country / Americana
@@ -100,5 +98,7 @@ A-Ha – Take on Me (2015 Remaster) | last aired Dec 17 | Alternative / Indie
 Judy Collins – Bread and Roses | last aired Dec 17 | Folk / Singer-Songwriter
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 17 | Soul / R&B
 Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
+Johnny Cash – Hurt (Album Version) | last aired Dec 17 | Blues
+Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
