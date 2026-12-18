@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 9:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 9:15am PT.
 
-Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
-Khruangbin – Time (You and I) | last aired Dec 16 | Soul / R&B
-Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | Jazz
 Stevie Wonder – Summer Soft | last aired Dec 16 | Soul / R&B
 Dire Straits – Sultans of Swing | last aired Dec 16 | Rock
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 16 | Alternative / Indie
@@ -100,5 +97,8 @@ Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Cocteau Twins – Whales Tails | last aired Dec 17 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 17 | Rock
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 17 | Alternative / Indie
+Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 17 | Classical / Neo-Classical
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

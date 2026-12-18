@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 9:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 9:15am PT.
 
-Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 17 | Classical / Neo-Classical
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 17 | Classical / Neo-Classical
 Chris Snelling – Le onde | last aired Dec 17 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 17 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 17 | Classical / Neo-Classical
@@ -10,7 +7,6 @@ Hania Rani – Eden | last aired Dec 17 | Classical / Neo-Classical
 Gregory Alan Isakov – Big Black Car | last aired Dec 17 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 17 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 17 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 17 | Folk / Singer-Songwriter
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 17 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Nina Simone – Wild Is The Wind | last aired Dec 17 | Jazz
 Tom Waits – House Where Nobody Lives | last aired Dec 17 | Blues
 Julie London – Cry Me A River | last aired Dec 17 | Jazz
 Lianne La Havas – Sour Flower | last aired Dec 17 | Soul / R&B
+Lianne La Havas – Unstoppable | last aired Dec 17 | Jazz
+Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
+Khruangbin – White Gloves | last aired Dec 17 | Soul / R&B
+Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 17 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

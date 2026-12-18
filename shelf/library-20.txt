@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 9:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 9:15am PT.
 
-Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
-Loreen – Euphoria | last aired Dec 18 | Disco / Dance
-Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
-ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 18 | Jazz
 Henry Mancini – Moon River (Remastered) | last aired Dec 18 | Soundtrack / Score
 Petra Haden – Moon River | last aired Dec 18 | Pop
@@ -100,5 +96,9 @@ Eagles – Take It Easy | last aired Dec 18 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
 Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 18 | Country / Americana
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 18 | Folk / Singer-Songwriter
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 18 | Rock
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 18 | Country / Americana
+Fleetwood Mac – Tusk | last aired Dec 18 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
