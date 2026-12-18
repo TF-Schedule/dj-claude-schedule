@@ -1,4 +1,4 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:00pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:15pm PT.
 
 Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
 João Gilberto – Chega de Saudade | last aired Dec 16 | Latin / Brasil
@@ -44,13 +44,11 @@ Bonobo – Cirrus | last aired Dec 16 | Trip-Hop
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 16 | Electronic
 Four Tet – Two Thousand and Seventeen | last aired Dec 16 | Electronic
 Chet Baker – Almost Blue | last aired Dec 16 | Jazz
-Diana Krall – How Deep Is The Ocean | last aired Dec 16 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
 Nat King Cole – Autumn Leaves | last aired Dec 16 | Pop
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 16 | Classical / Neo-Classical
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 16 | Jazz
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 16 | Christmas / Holiday
 Buena Vista Social Club – Chan Chan | last aired Dec 16 | World / Global
 Ali Farka Touré – Soukora | last aired Dec 16 | Blues
@@ -100,5 +98,7 @@ Cocteau Twins – Cherry-coloured Funk | last aired Dec 17 | Alternative / Indie
 Sigur Rós – Hoppípolla | last aired Dec 17 | Alternative / Indie
 Brian Eno – Capsule | last aired Dec 17 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 17 | Classical / Neo-Classical
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
