@@ -1,8 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 5:15pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1301-1400). Updated Dec 17, 5:30pm PT.
 
-I Monster – Daydream In Blue | last aired Dec 9 | Trip-Hop
-Wax Tailor – Just a Candle | last aired Dec 9 | Trip-Hop
-Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
 Phoebe Bridgers – Smoke Signals | last aired Dec 9 | Folk / Singer-Songwriter
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 9 | Latin / Brasil
 Amadou & Mariam – M' Bife | last aired Dec 9 | World / Global
@@ -100,5 +97,8 @@ Aphex Twin – Avril 14th | last aired Dec 12 | Electronic
 James Brown – I Got You (I Feel Good) | last aired Dec 12 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 12 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 12 | Soul / R&B
+De La Soul – Me Myself and I | last aired Dec 12 | Hip-Hop / Rap
+Kendrick Lamar – Alright | last aired Dec 12 | Hip-Hop / Rap
+Beastie Boys – Sabotage | last aired Dec 12 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
