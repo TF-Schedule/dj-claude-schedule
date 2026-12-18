@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 3:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 3:15pm PT.
 
-Bruce Springsteen – Born in the U.S.A. | last aired Dec 15 | Rock
 The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 15 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Maccabeats – Candlelight | last aired Dec 16 | Pop
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 16 | Christmas / Holiday
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 16 | Christmas / Holiday
 Bobby Helms – Jingle Bell Rock | last aired Dec 16 | Christmas / Holiday
+Kate Bush – Coffee Homeground | last aired Dec 16 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
