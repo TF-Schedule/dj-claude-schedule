@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 18, 12:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 18, 1:00pm PT.
 
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sufjan Stevens – Should Have Known Better | last aired Dec 13 | Folk / Singer-Songwriter
@@ -43,7 +43,6 @@ Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 14 | Soul / R&B
 Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
 The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
-Stevie Wonder – As | last aired Dec 14 | Soul / R&B
 Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
 Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 14 | Christmas / Holiday
@@ -100,5 +99,6 @@ Eva Cassidy – At Last (Acoustic) | last aired Dec 15 | Folk / Singer-Songwrite
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
 Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
 The Beatles – Strawberry Fields Forever | last aired Dec 15 | Rock
+Queen – Killer Queen (Remastered 2011) | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
