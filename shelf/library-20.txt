@@ -1,13 +1,11 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 4:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 5:00am PT.
 
 Beach House – Space Song | last aired Dec 17 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
-Sigur Rós – Hoppípolla | last aired Dec 17 | Alternative / Indie
 Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
 Bon Iver – Skinny Love | last aired Dec 17 | Folk / Singer-Songwriter
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Nick Drake – Northern Sky | last aired Dec 17 | Folk / Singer-Songwriter
-Elliott Smith – Angeles | last aired Dec 17 | Folk / Singer-Songwriter
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Portishead – Roads | last aired Dec 17 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 17 | Jazz
@@ -43,7 +41,6 @@ Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Tycho – A Walk | last aired Dec 18 | Electronic
 Mazzy Star – Halah | last aired Dec 18 | Alternative / Indie
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 18 | Latin / Brasil
-Ryuichi Sakamoto – energy flow | last aired Dec 18 | Classical / Neo-Classical
 Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
 Federico Aubele – Postales | last aired Dec 18 | Trip-Hop
 Ólafur Arnalds – saman | last aired Dec 18 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 18 | Country / Americana
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 18 | Folk / Singer-Songwriter
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 18 | Electronic
 Nils Frahm – All Melody | last aired Dec 18 | Classical / Neo-Classical
+Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
+Damien Rice – The Blower's Daughter | last aired Dec 18 | Folk / Singer-Songwriter
+Bon Iver – Holocene | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
