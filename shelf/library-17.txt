@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 11:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 11:45am PT.
 
-Joe Hisaishi – a Wish to the Moon | last aired Dec 16 | Jazz
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 16 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 16 | Country / Americana
 Vangelis – La petite fille de la mer | last aired Dec 16 | Soundtrack / Score
@@ -85,7 +84,6 @@ Cocteau Twins – Whales Tails | last aired Dec 17 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 17 | Rock
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 17 | Alternative / Indie
 Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
-Chris Snelling – Le onde | last aired Dec 17 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 17 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 17 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 17 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
 Hozier – From Eden | last aired Dec 17 | Soul / R&B
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 17 | Jazz
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 17 | Soul / R&B
+Hozier – Take Me To Church | last aired Dec 17 | Blues
+Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
