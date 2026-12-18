@@ -1,6 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1401-1500). Updated Dec 17, 7:15pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1401-1500). Updated Dec 17, 7:30pm PT.
 
-MGMT – Electric Feel (Album Version) | last aired Dec 12 | Electronic
 Tame Impala – The Less I Know The Better | last aired Dec 12 | Disco / Dance
 MGMT – Time to Pretend (Album Version) | last aired Dec 12 | Electronic
 Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
@@ -81,7 +80,6 @@ The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
 Stevie Wonder – I Wish | last aired Dec 14 | Soul / R&B
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 14 | Soul / R&B
 Stevie Wonder – As | last aired Dec 14 | Soul / R&B
-Etta James – At Last | last aired Dec 14 | Blues
 Mariah Carey – O Holy Night | last aired Dec 14 | Christmas / Holiday
 Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 14 | Christmas / Holiday
@@ -100,5 +98,7 @@ Portishead – Sour Times | last aired Dec 14 | Trip-Hop
 Massive Attack – Angel | last aired Dec 14 | Trip-Hop
 Portishead – Wandering Star | last aired Dec 14 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 14 | Trip-Hop
+Massive Attack – Protection | last aired Dec 14 | Trip-Hop
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 14 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

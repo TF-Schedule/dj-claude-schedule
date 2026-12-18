@@ -1,7 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:15pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 17, 7:30pm PT.
 
-Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
-João Gilberto – Chega de Saudade | last aired Dec 16 | Latin / Brasil
 Antonio Carlos Jobim – Wave | last aired Dec 16 | Latin / Brasil
 Ben E. King – Stand By Me | last aired Dec 16 | Soul / R&B
 Gilberto Gil – Aquele Abraço | last aired Dec 16 | Latin / Brasil
@@ -47,7 +45,6 @@ Chet Baker – Almost Blue | last aired Dec 16 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
-Nat King Cole – Autumn Leaves | last aired Dec 16 | Pop
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 16 | Classical / Neo-Classical
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 16 | Christmas / Holiday
 Buena Vista Social Club – Chan Chan | last aired Dec 16 | World / Global
@@ -100,5 +97,8 @@ Brian Eno – Capsule | last aired Dec 17 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 17 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 17 | Classical / Neo-Classical
+Chris Snelling – Le onde | last aired Dec 17 | Classical / Neo-Classical
+Ludovico Einaudi – Primavera | last aired Dec 17 | Classical / Neo-Classical
+Hania Rani – Glass | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
