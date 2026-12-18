@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 12:29pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 12:30pm PT.
 
-Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 17 | Electronic
 Bruno Mars – Gorilla | last aired Dec 17 | Soul / R&B
 Michael Hutchence – Slide Away | last aired Dec 17 | Alternative / Indie
 Rhye – Open | last aired Dec 17 | Electronic
@@ -100,5 +99,6 @@ Nat King Cole – Nature Boy | last aired Dec 17 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 17 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 17 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 17 | Pop
+Etta James – At Last | last aired Dec 17 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
