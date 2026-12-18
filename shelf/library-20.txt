@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 1:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 2:00am PT.
 
-Al Green – Let's Stay Together | last aired Dec 17 | Soul / R&B
-Rufus – Ain't Nobody (Album Version) | last aired Dec 17 | Disco / Dance
-Marvin Gaye – What's Going On | last aired Dec 17 | Soul / R&B
-Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 17 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 17 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 17 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 17 | Disco / Dance
@@ -100,5 +96,9 @@ Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 18 | Jazz
+Henry Mancini – Moon River (Remastered) | last aired Dec 18 | Soundtrack / Score
+Petra Haden – Moon River | last aired Dec 18 | Pop
+ABBA – Dancing Queen | last aired Dec 18 | Disco / Dance
+ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
