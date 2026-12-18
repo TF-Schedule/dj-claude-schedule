@@ -1,6 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 5:00pm PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1501-1600). Updated Dec 17, 5:15pm PT.
 
-Alexander Malter – Pärt: Für Alina | last aired Dec 14 | Classical / Neo-Classical
 Djivan Gasparyan – Fallen Star | last aired Dec 14 | World / Global
 Djivan Gasparyan – Together Forever | last aired Dec 14 | World / Global
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 14 | Jazz
@@ -60,7 +59,6 @@ Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 15 | Electronic
 Eva Cassidy – At Last (Acoustic) | last aired Dec 15 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 15 | Pop
-Stevie Wonder – Superstition (Album Version) | last aired Dec 15 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 15 | Disco / Dance
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
 Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
@@ -100,5 +98,7 @@ Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 15 | Soul / R&B
 Ben Harper – Yard Sale | last aired Dec 15 | Blues
 Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
+Marvin Gaye – Let's Get It On | last aired Dec 15 | Soul / R&B
+Tom Petty – I Won't Back Down | last aired Dec 15 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
