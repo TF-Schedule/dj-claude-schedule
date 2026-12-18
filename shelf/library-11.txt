@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1001-1100). Updated Dec 18, 1:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1001-1100). Updated Dec 18, 1:15am PT.
 
-Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 7 | Soundtrack / Score
-Santana – Put Your Lights On | last aired Dec 7 | Blues
-Zaz – Champs-Elysées | last aired Dec 7 | Jazz
 Sea Power – La Revacholiere | last aired Dec 7 | Soundtrack / Score
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 7 | Jazz
 Meat Loaf – Dead Ringer For Love (Album Version) | last aired Dec 7 | Rock
@@ -100,5 +97,8 @@ John Mayer – New Light | last aired Dec 7 | Rock
 Billy Joel – Honesty (Album Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Ed Sheeran – Beautiful People (feat. Khalid) | last aired Dec 7 | Pop
 Tom Konkle – Name On A Screen | last aired Dec 7 | Rock
+Tom Konkle – Losing Faith | last aired Dec 7 | Rock
+Tom Konkle – Camouflage (Album Mix) | last aired Dec 7 | Rock
+Soundgarden – Holy Water (Album Version) | last aired Dec 7 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

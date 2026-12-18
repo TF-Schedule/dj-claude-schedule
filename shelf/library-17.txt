@@ -1,10 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 1:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 1:15am PT.
 
-Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 15 | Folk / Singer-Songwriter
-Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
-Christopher Cross – Sailing | last aired Dec 15 | Rock
-Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 15 | Rock
-Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 Steely Dan – Home At Last | last aired Dec 15 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 15 | Soul / R&B
@@ -100,5 +95,10 @@ Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | Jazz
 Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
+Michael Jackson – Rock with You (Single Version) | last aired Dec 16 | Disco / Dance
+Herbie Hancock – River | last aired Dec 16 | Christmas / Holiday
+Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 16 | Soul / R&B
+Donny Hathaway – A Song for You | last aired Dec 16 | Soul / R&B
+Leonard Cohen – Suzanne | last aired Dec 16 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
