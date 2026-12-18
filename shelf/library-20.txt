@@ -1,15 +1,11 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 4:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 4:15am PT.
 
-Al Green – The Lord Will Make a Way | last aired Dec 17 | Soul / R&B
-Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 17 | Soul / R&B
-Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
 Mac DeMarco – Chamber Of Reflection | last aired Dec 17 | Pop
 Khruangbin – May Ninth | last aired Dec 17 | Soul / R&B
 Beach House – Space Song | last aired Dec 17 | Alternative / Indie
 Bon Iver – Holocene | last aired Dec 17 | Folk / Singer-Songwriter
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
 Sigur Rós – Hoppípolla | last aired Dec 17 | Alternative / Indie
-Fleet Foxes – Mykonos | last aired Dec 17 | Classical / Neo-Classical
 Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
 Bon Iver – Skinny Love | last aired Dec 17 | Folk / Singer-Songwriter
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
@@ -100,5 +96,9 @@ Nils Frahm – Says | last aired Dec 18 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 18 | Electronic
 Nils Frahm – Ambre | last aired Dec 18 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 18 | Electronic
+Sufjan Stevens – Fourth of July | last aired Dec 18 | Folk / Singer-Songwriter
+Joni Mitchell – River | last aired Dec 18 | Christmas / Holiday
+Joni Mitchell – A Case of You | last aired Dec 18 | Folk / Singer-Songwriter
+Fleet Foxes – Mykonos | last aired Dec 18 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
