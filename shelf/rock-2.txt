@@ -1,4 +1,4 @@
-Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 17, 7:45pm PT.
+Rock – 265 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 17, 8:00pm PT.
 
 Peter Gabriel – Sledgehammer | last aired Dec 4 | 22x
 David Bowie – Slow Burn | last aired Dec 4 | 10x
@@ -88,7 +88,6 @@ Iggy Pop – Mass Production | last aired Dec 8 | 24x
 BABYMETAL – Megitsune | last aired Dec 8 | 3x
 Styx – Mr. Roboto | last aired Dec 8 | 25x
 Tim Cappello – I Still Believe | last aired Dec 8 | 21x
-Nine Inch Nails – Hurt | last aired Dec 8 | 33x
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 9 | 14x
 David Bowie – Space Oddity | last aired Dec 9 | 121x
 Rush – Tom Sawyer | last aired Dec 9 | 29x
@@ -100,5 +99,6 @@ Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | 105x
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
 Supertramp – Even In The Quietest Moments | last aired Dec 11 | 29x
 David Bowie – Starman (2012 Remaster) | last aired Dec 11 | 39x
+Leonard Cohen – Bird on the Wire | last aired Dec 12 | 44x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
