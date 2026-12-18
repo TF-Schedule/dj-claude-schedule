@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 2:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 2:30pm PT.
 
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
-Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Portishead – Roads | last aired Dec 17 | Trip-Hop
@@ -77,7 +75,6 @@ Nils Frahm – Says | last aired Dec 18 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 18 | Electronic
 Nils Frahm – Ambre | last aired Dec 18 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 18 | Electronic
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 18 | Folk / Singer-Songwriter
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 18 | Electronic
 Nils Frahm – All Melody | last aired Dec 18 | Classical / Neo-Classical
 Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Stevie Wonder – Golden Lady | last aired Dec 18 | Soul / R&B
 Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
 Stevie Wonder – Isn't She Lovely | last aired Dec 18 | Soul / R&B
 Carole King – So Far Away | last aired Dec 18 | Folk / Singer-Songwriter
+Stevie Wonder – Sir Duke | last aired Dec 18 | Soul / R&B
+Paul Simon – Further to Fly | last aired Dec 18 | Country / Americana
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
