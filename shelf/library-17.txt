@@ -1,6 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 12:30am PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 12:45am PT.
 
-Bob Dylan – Girl from the North Country | last aired Dec 15 | Country / Americana
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 15 | Folk / Singer-Songwriter
 Leonard Cohen – Hallelujah | last aired Dec 15 | Folk / Singer-Songwriter
 Christopher Cross – Sailing | last aired Dec 15 | Rock
@@ -18,7 +17,6 @@ Mulatu Astatke – Yègellé Tezeta | last aired Dec 15 | Jazz
 Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 15 | Soul / R&B
 Suzanne Ciani – Oceanium | last aired Dec 15 | Electronic
-Ólafur Arnalds – Near Light | last aired Dec 15 | Classical / Neo-Classical
 Jeff Buckley – Calling You (Live) | last aired Dec 16 | Alternative / Indie
 Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
@@ -100,5 +98,7 @@ Nancy Wilson – Guess Who I Saw Today | last aired Dec 16 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 16 | Latin / Brasil
 Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | Jazz
+Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

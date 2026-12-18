@@ -1,7 +1,5 @@
-Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 12:30am PT.
+Your whole library in one list – 2002 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 12:45am PT.
 
-Elis Regina – Águas De Marco | last aired Dec 16 | Latin / Brasil
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 16 | Christmas / Holiday
 Michael Jackson – Rock with You (Single Version) | last aired Dec 16 | Disco / Dance
 Herbie Hancock – River | last aired Dec 16 | Christmas / Holiday
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 16 | Soul / R&B
@@ -51,7 +49,6 @@ Kylie Minogue – Spinning Around | last aired Dec 17 | Disco / Dance
 Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Cocteau Twins – Whales Tails | last aired Dec 17 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 17 | Rock
-Ryuichi Sakamoto – energy flow | last aired Dec 17 | Classical / Neo-Classical
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 17 | Alternative / Indie
 Brian Eno – Capsule | last aired Dec 17 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 17 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 17 | Electronic
 Bruno Mars – Gorilla | last aired Dec 17 | Soul / R&B
 Michael Hutchence – Slide Away | last aired Dec 17 | Alternative / Indie
 Rhye – Open | last aired Dec 17 | Electronic
+Betty Carter – Moonlight in Vermont | last aired Dec 17 | Jazz
+Van Halen – Jump (2015 Remaster) | last aired Dec 17 | Rock
+Bootsy Collins – Psychoticbumpschool (LP Version) | last aired Dec 17 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
