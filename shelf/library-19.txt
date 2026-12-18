@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 2:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 2:15pm PT.
 
-Beach House – Space Song | last aired Dec 17 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
 Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
@@ -30,7 +29,6 @@ Tycho – Dive | last aired Dec 17 | Electronic
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 17 | Electronic
 Sleeping At Last – Saturn | last aired Dec 18 | Folk / Singer-Songwriter
-Mazzy Star – Fade Into You | last aired Dec 18 | Pop
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 Jeff Buckley – Hallelujah | last aired Dec 18 | Pop
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
@@ -65,7 +63,6 @@ Chet Baker – Almost Blue | last aired Dec 18 | Jazz
 Miles Davis – Blue in Green | last aired Dec 18 | Jazz
 Nina Simone – Feeling Good | last aired Dec 18 | Jazz
 John Coltrane – Lush Life | last aired Dec 18 | Jazz
-Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 18 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 18 | Soul / R&B
 Duke Ellington – In A Sentimental Mood | last aired Dec 18 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 18 | Jazz
@@ -100,5 +97,8 @@ Leonard Cohen – Bird on the Wire | last aired Dec 18 | Folk / Singer-Songwrite
 Leonard Cohen – So Long, Marianne | last aired Dec 18 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 18 | Folk / Singer-Songwriter
 Stevie Wonder – Golden Lady | last aired Dec 18 | Soul / R&B
+Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
+Stevie Wonder – Isn't She Lovely | last aired Dec 18 | Soul / R&B
+Carole King – So Far Away | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
