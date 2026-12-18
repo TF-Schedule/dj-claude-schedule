@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 2:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 2:45pm PT.
 
-Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
-Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Portishead – Roads | last aired Dec 17 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 17 | Jazz
 Massive Attack – Teardrop | last aired Dec 17 | Trip-Hop
@@ -81,7 +79,6 @@ Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 18 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 18 | Folk / Singer-Songwriter
 Sigur Rós – Hoppípolla | last aired Dec 18 | Alternative / Indie
-Elliott Smith – Angeles | last aired Dec 18 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – energy flow | last aired Dec 18 | Classical / Neo-Classical
 Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
 Sigur Rós – Sé Lest | last aired Dec 18 | Rock
@@ -100,5 +97,8 @@ Carole King – So Far Away | last aired Dec 18 | Folk / Singer-Songwriter
 Stevie Wonder – Sir Duke | last aired Dec 18 | Soul / R&B
 Paul Simon – Further to Fly | last aired Dec 18 | Country / Americana
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 18 | Soul / R&B
+Stevie Wonder – I Wish | last aired Dec 18 | Soul / R&B
+Stevie Wonder – Superstition (Album Version) | last aired Dec 18 | Soul / R&B
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
