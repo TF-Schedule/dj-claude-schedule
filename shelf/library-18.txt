@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 5:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 18, 6:00pm PT.
 
-Adrianne Lenker – anything | last aired Dec 17 | Folk / Singer-Songwriter
 Billie Eilish – when the party's over | last aired Dec 17 | Folk / Singer-Songwriter
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 17 | Alternative / Indie
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 17 | Jazz
@@ -60,7 +59,6 @@ Etta James – I'd Rather Go Blind | last aired Dec 17 | Blues
 Nat King Cole – Nature Boy | last aired Dec 17 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 17 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 17 | Jazz
-Nat King Cole – L-O-V-E | last aired Dec 17 | Pop
 Etta James – At Last | last aired Dec 17 | Blues
 Nat King Cole – Autumn Leaves | last aired Dec 17 | Pop
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 17 | Jazz
@@ -100,5 +98,7 @@ Hammock – Tape Recorder | last aired Dec 17 | Electronic
 Tycho – Dive | last aired Dec 17 | Electronic
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 17 | Electronic
+Sleeping At Last – Saturn | last aired Dec 18 | Folk / Singer-Songwriter
+Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
