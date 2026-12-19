@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 5:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 6:00am PT.
 
-Chris Snelling – Le onde | last aired Dec 18 | Classical / Neo-Classical
-Yo-Yo Ma – Libertango | last aired Dec 18 | Latin / Brasil
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 18 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 18 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
@@ -37,7 +35,6 @@ Marvin Gaye – What's Going On | last aired Dec 18 | Soul / R&B
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 18 | Folk / Singer-Songwriter
 Al Green – Simply Beautiful | last aired Dec 18 | Soul / R&B
 Khruangbin – Friday Morning | last aired Dec 18 | Soul / R&B
-Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 18 | Soul / R&B
 Joni Mitchell – A Case of You | last aired Dec 18 | Folk / Singer-Songwriter
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 18 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 18 | Soul / R&B
@@ -46,7 +43,6 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 18 | Rock
 Carole King – It's Too Late | last aired Dec 18 | Folk / Singer-Songwriter
 Eagles – Take It Easy | last aired Dec 18 | Country / Americana
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 18 | Soul / R&B
-James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 18 | Folk / Singer-Songwriter
 The Carpenters – (They Long To Be) Close To You | last aired Dec 18 | Pop
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 18 | Disco / Dance
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 18 | Rock
@@ -100,5 +96,9 @@ Daft Punk – Face to Face | last aired Dec 18 | Disco / Dance
 Cigarettes After Sex – Apocalypse | last aired Dec 18 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 18 | Electronic
 Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
+Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
+Hania Rani – Glass | last aired Dec 18 | Classical / Neo-Classical
+Nils Frahm – Familiar | last aired Dec 18 | Classical / Neo-Classical
+Bonobo – Cirrus | last aired Dec 18 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
