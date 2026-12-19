@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1201-1300). Updated Dec 19, 1:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1201-1300). Updated Dec 19, 2:00am PT.
 
-Love and Rockets – Saudade | last aired Dec 8 | Alternative / Indie
 Haute & Freddy – Dance The Pain Away | last aired Dec 8 | Electronic
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 8 | Rock
 The Velvet Underground – Sweet Jane (Full Length Version; 2015 Remaster) | last aired Dec 8 | Rock
@@ -28,7 +27,6 @@ Evergrey – In Orbit | last aired Dec 8 | Metal
 Caifanes – La Negra Tomasa (Bilongo - Version Tropical) | last aired Dec 8 | Latin / Brasil
 Styx – Mr. Roboto | last aired Dec 8 | Rock
 Quad City DJ's – Space Jam | last aired Dec 8 | Hip-Hop / Rap
-Blur – Song 2 | last aired Dec 8 | Alternative / Indie
 Autechre – Clipper | last aired Dec 8 | Electronic
 Noisia – Pleasure Model (Rohaan Remix) | last aired Dec 8 | Electronic
 Bikini Kill – Rebel Girl | last aired Dec 8 | Alternative / Indie
@@ -100,5 +98,7 @@ Steve Miller Band – The Joker | last aired Dec 10 | Blues
 Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
+Black Sabbath – Paranoid | last aired Dec 10 | Metal
+Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

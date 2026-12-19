@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 1:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 2:00am PT.
 
-Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 17 | Soul / R&B
-The Impressions – People Get Ready (Single Version) | last aired Dec 17 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 17 | Disco / Dance
 The Isley Brothers – Between the Sheets | last aired Dec 17 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 17 | Disco / Dance
@@ -76,7 +73,6 @@ Nils Frahm – Ambre | last aired Dec 18 | Classical / Neo-Classical
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 18 | Electronic
 Nils Frahm – All Melody | last aired Dec 18 | Classical / Neo-Classical
 Bon Iver – Holocene | last aired Dec 18 | Folk / Singer-Songwriter
-Ryuichi Sakamoto – energy flow | last aired Dec 18 | Classical / Neo-Classical
 Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
 Sigur Rós – Sé Lest | last aired Dec 18 | Rock
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 18 | Electronic
@@ -100,5 +96,9 @@ The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 
 Jack Johnson – Better Together | last aired Dec 18 | Folk / Singer-Songwriter
 Mumford & Sons – Awake My Soul | last aired Dec 18 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 18 | Pop
+The Beach Boys – God Only Knows (Stereo) | last aired Dec 18 | Pop
+The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 18 | Folk / Singer-Songwriter
+Tom Petty – Runnin' Down A Dream | last aired Dec 18 | Country / Americana
+Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

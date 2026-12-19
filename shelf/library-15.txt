@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 19, 1:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 19, 2:00am PT.
 
-Thievery Corporation – Omid | last aired Dec 13 | Trip-Hop
-Vinicius Cantuaria – Lua e Estrela | last aired Dec 13 | Latin / Brasil
 Rodrigo y Gabriela – Libertango | last aired Dec 13 | Latin / Brasil
 Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 13 | Blues
 Carlos Gardel – Por una Cabeza | last aired Dec 13 | Latin / Brasil
@@ -100,5 +98,7 @@ Neil Diamond – Sweet Caroline | last aired Dec 15 | Rock
 Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Country / Americana
 Santana – Maria Maria | last aired Dec 15 | Latin / Brasil
+Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
+Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
