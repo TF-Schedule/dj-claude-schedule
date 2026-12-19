@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 7:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 7:45am PT.
 
-Bruno Mars – I Just Might | last aired Dec 18 | Pop
 The Temptations – At Last (Album Version) | last aired Dec 18 | Soul / R&B
 Earth, Wind & Fire – September | last aired Dec 18 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 18 | Soul / R&B
@@ -48,7 +47,6 @@ Queen – Flash (Remastered 2011) | last aired Dec 18 | Soundtrack / Score
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | Rock
 Cyndi Lauper – All Through the Night | last aired Dec 18 | Alternative / Indie
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 18 | Soul / R&B
-Ella Fitzgerald – Summertime | last aired Dec 18 | Jazz
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 18 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 18 | Pop
 Duke Ellington – In A Sentimental Mood | last aired Dec 18 | Jazz
@@ -100,5 +98,7 @@ Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired D
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 18 | Electronic
 Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 18 | Electronic
+Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
+Grouper – Alien Observer | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
