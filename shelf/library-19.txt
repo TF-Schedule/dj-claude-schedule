@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:45am PT.
 
-Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
-Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
-Khruangbin – White Gloves | last aired Dec 18 | Soul / R&B
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 18 | Latin / Brasil
 Gilberto Gil – Aquele Abraço | last aired Dec 18 | Latin / Brasil
 Khruangbin – August 10 | last aired Dec 18 | Soul / R&B
@@ -100,5 +97,8 @@ David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
 Portishead – Roads | last aired Dec 19 | Trip-Hop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 19 | Soul / R&B
+Madness – Our House | last aired Dec 19 | Reggae / Dub
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 19 | Rock
+Kate Bush – Under The Ivy | last aired Dec 19 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
