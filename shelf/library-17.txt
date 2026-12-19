@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 10:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 11:00pm PT.
 
-Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 16 | Electronic
 Four Tet – Two Thousand and Seventeen | last aired Dec 16 | Electronic
 Chet Baker – You Don't Know What Love Is | last aired Dec 16 | Jazz
@@ -8,7 +7,6 @@ Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 16 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 16 | Christmas / Holiday
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 16 | Soundtrack / Score
-Astor Piazzolla – Milonga Del Angel | last aired Dec 16 | Latin / Brasil
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 16 | Electronic
 Grouper – Holding | last aired Dec 16 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog I | last aired Dec 16 | Electronic
@@ -100,5 +98,7 @@ Mac DeMarco – My Kind of Woman | last aired Dec 17 | Alternative / Indie
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Electronic
 Lana Del Rey – Young And Beautiful | last aired Dec 17 | Pop
 Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
+Nina Simone – Wild Is The Wind | last aired Dec 17 | Jazz
+Tom Waits – House Where Nobody Lives | last aired Dec 17 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
