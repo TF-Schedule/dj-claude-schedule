@@ -38,7 +38,7 @@ Crazy Town,Butterfly,2026-10-20 21:21,0,Hip-Hop / Rap
 P!nk,Try,2026-10-21 15:06,0,Pop
 Jerry Cantrell,Would? (2022 Remaster),2026-10-21 15:28,0,Alternative / Indie
 Becky Levi and the Nightjars,Wake Me Up,2026-10-21 23:23,0,Folk / Singer-Songwriter
-Iron Mountain,Enthralldom,2026-10-23 14:44,0,Rock
+Iron Mountain,Enthralldom,2026-10-23 14:44,0,Folk / Singer-Songwriter
 Mree,Into the Well,2026-10-25 04:01,0,Folk / Singer-Songwriter
 Tim Curry,Sweet Transvestite,2026-10-25 05:34,0,Soundtrack / Score
 Obie Fernandez,Naked,2026-10-25 06:18,0,Electronic
@@ -97,7 +97,7 @@ Metallica,"Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8
 King Crimson,21st Century Schizoid Man (Including 'Mirrors'),2026-11-17 16:17,0,Metal
 Love and Rockets,So Alive,2026-11-17 17:54,0,Alternative / Indie
 Metallica,Spit Out The Bone,2026-11-17 18:11,0,Metal
-Henry Cow,Beautiful as the Moon; Terrible as an Army with Banners,2026-11-17 21:21,0,Rock
+Henry Cow,Beautiful as the Moon; Terrible as an Army with Banners,2026-11-17 21:21,0,Electronic
 Marie Vaunt,That Acid,2026-11-18 08:12,0,Electronic
 Lebanon Hanover,Babes of the 80s (She Past Away),2026-11-18 09:27,0,Electronic
 Peeping Tom,Your Neighborhood Spaceman,2026-11-18 09:33,0,Alternative / Indie
@@ -729,7 +729,7 @@ Christopher Cross,I Really Don't Know Anymore (2019 Remaster),2026-12-04 18:08,0
 Thom Yorke,5.17,2026-12-04 18:30,0,Electronic
 Fugees,Killing Me Softly,2026-12-04 18:39,0,Hip-Hop / Rap
 Aster Aweke,Tizita,2026-12-04 18:47,0,World / Global
-The Smile,The Smoke,2026-12-04 19:00,0,Rock
+The Smile,The Smoke,2026-12-04 19:00,0,Jazz
 Papooz,You and I,2026-12-04 19:17,0,Alternative / Indie
 The White Stripes,Seven Nation Army,2026-12-04 19:21,0,Rock
 Maria McKee,Life Is Sweet,2026-12-04 19:28,0,Alternative / Indie
@@ -987,7 +987,6 @@ George Benson,Affirmation (Album Version),2026-12-07 04:07,0,Jazz
 Chico Buarque,Construção,2026-12-07 04:32,0,Folk / Singer-Songwriter
 Sophie Hunger,Le vent nous portera,2026-12-07 04:46,0,Folk / Singer-Songwriter
 Grand Corps Malade,Mais je t'aime,2026-12-07 04:49,0,Folk / Singer-Songwriter
-Gal Costa,Baby (Original Album),2026-12-07 04:59,0,Latin / Brasil
 Shira Kammen,"Downstream (Remastered, 2024)",2026-12-07 05:08,0,Soundtrack / Score
 Percy Faith & His Orchestra,"Theme from ""A Summer Place""",2026-12-07 05:14,0,Pop
 Jockstrap,Concrete Over Water,2026-12-07 05:26,0,Alternative / Indie
@@ -1771,7 +1770,6 @@ Bill Withers,Ain't No Sunshine (Album Version),2026-12-18 14:06,11,Soul / R&B
 Phoebe Bridgers,Moon Song,2026-12-18 14:32,2,Folk / Singer-Songwriter
 Simon & Garfunkel,The Boxer,2026-12-18 14:45,13,Folk / Singer-Songwriter
 Khruangbin,White Gloves,2026-12-18 15:03,2,Soul / R&B
-Gilberto Gil,Aquele Abraço,2026-12-18 15:10,7,Latin / Brasil
 Khruangbin,August 10,2026-12-18 15:19,4,Soul / R&B
 Simon & Garfunkel,"Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981)",2026-12-18 15:32,3,Folk / Singer-Songwriter
 Khruangbin,Friday Morning,2026-12-18 15:41,6,Soul / R&B
@@ -1822,7 +1820,6 @@ Julien Baker,Hardline,2026-12-18 21:13,0,Alternative / Indie
 Bonobo,Cirrus,2026-12-18 21:37,7,Trip-Hop
 Buena Vista Social Club,Chan Chan,2026-12-18 22:01,10,World / Global
 Ali Farka Touré,Soukora,2026-12-18 22:05,5,Blues
-Bebel Gilberto,Samba Da Benção,2026-12-18 22:12,8,Latin / Brasil
 Cesária Evora,Petit pays,2026-12-18 22:16,5,World / Global
 Fela Kuti,Water No Get Enemy,2026-12-18 22:20,1,World / Global
 Mercedes Sosa,Gracias a la Vida (En Vivo NY),2026-12-18 22:30,2,Latin / Brasil
@@ -2002,3 +1999,6 @@ Supertramp,Even In The Quietest Moments,2026-12-19 13:44,0,Rock
 Eric Clapton,Change the World,2026-12-19 13:51,0,Blues
 Jorge Ben Jor,"Mas, Que Nada!",2026-12-19 13:55,1,Latin / Brasil
 Elis Regina,Águas De Marco,2026-12-19 13:58,0,Latin / Brasil
+Bebel Gilberto,Samba Da Benção,2026-12-19 14:01,9,Latin / Brasil
+Gal Costa,Baby (Original Album),2026-12-19 14:06,0,Latin / Brasil
+Gilberto Gil,Aquele Abraço,2026-12-19 14:10,8,Latin / Brasil

@@ -1,8 +1,5 @@
-Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 19, 2:00pm PT.
+Rock – 257 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 19, 2:15pm PT.
 
-The Beatles – A Day In The Life (2017 Mix) | last aired Dec 5 | 10x
-Gary Jules – Mad World | last aired Dec 5 | 40x
-Tina Turner – Private Dancer (Single Edit) | last aired Dec 5 | 3x
 Marty Friedman – Senbonzakura | last aired Dec 5 | 19x
 Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | 18x
 Kenny Loggins – This Is It | last aired Dec 5 | 43x
@@ -100,5 +97,8 @@ Pink Floyd – Coming Back to Life | last aired Dec 12 | 16x
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 12 | 17x
 Pink Floyd – Have a Cigar | last aired Dec 12 | 23x
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | 142x
+Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | 34x
+Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 14 | 20x
+Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 14 | 37x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

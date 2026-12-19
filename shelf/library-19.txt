@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 2:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 2:15pm PT.
 
-Stevie Wonder – Sir Duke | last aired Dec 18 | Soul / R&B
-Stevie Wonder – I Wish | last aired Dec 18 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 18 | Soul / R&B
 Stevie Wonder – As | last aired Dec 18 | Soul / R&B
@@ -23,7 +21,6 @@ Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Bonobo – Cirrus | last aired Dec 18 | Trip-Hop
 Buena Vista Social Club – Chan Chan | last aired Dec 18 | World / Global
 Ali Farka Touré – Soukora | last aired Dec 18 | Blues
-Bebel Gilberto – Samba Da Benção | last aired Dec 18 | Latin / Brasil
 Cesária Evora – Petit pays | last aired Dec 18 | World / Global
 Fela Kuti – Water No Get Enemy | last aired Dec 18 | World / Global
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 18 | Latin / Brasil
@@ -100,5 +97,8 @@ Chet Baker – My Funny Valentine | last aired Dec 19 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 19 | Latin / Brasil
 Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
 Carole King – So Far Away | last aired Dec 19 | Folk / Singer-Songwriter
+Bill Withers – Lovely Day | last aired Dec 19 | Soul / R&B
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

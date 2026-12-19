@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 2:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 2:15pm PT.
 
-Bill Withers – Lovely Day | last aired Dec 19 | Soul / R&B
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
-James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
 Sam Cooke – A Change Is Gonna Come | last aired Dec 19 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 19 | Soul / R&B
 Stevie Wonder – Golden Lady | last aired Dec 19 | Soul / R&B
@@ -100,5 +97,8 @@ Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 19 | Rock
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 19 | Country / Americana
 Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
+Eric Clapton – Change the World | last aired Dec 19 | Blues
+Jorge Ben Jor – Mas, Que Nada! | last aired Dec 19 | Latin / Brasil
+Elis Regina – Águas De Marco | last aired Dec 19 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
