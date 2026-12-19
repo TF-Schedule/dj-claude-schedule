@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 5:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 5:45pm PT.
 
-Tycho – Dive | last aired Dec 17 | Electronic
-Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
-Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 17 | Electronic
 Sleeping At Last – Saturn | last aired Dec 18 | Folk / Singer-Songwriter
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 Jeff Buckley – Hallelujah | last aired Dec 18 | Pop
@@ -100,5 +97,8 @@ The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec
 Fleetwood Mac – Sara | last aired Dec 18 | Rock
 Willie Nelson – On the Road Again | last aired Dec 18 | Country / Americana
 Neil Young – Heart of Gold | last aired Dec 18 | Country / Americana
+Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 18 | Country / Americana
+Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
+Dire Straits – Sultans of Swing | last aired Dec 18 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
