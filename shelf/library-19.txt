@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 3:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 3:15am PT.
 
-Neil Young – Heart of Gold | last aired Dec 18 | Country / Americana
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 18 | Country / Americana
 Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
 Dire Straits – Sultans of Swing | last aired Dec 18 | Rock
 Bob Dylan – Girl from the North Country | last aired Dec 18 | Country / Americana
@@ -19,7 +17,6 @@ Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 18 | Folk / Singer-Songwriter
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 18 | Classical / Neo-Classical
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 18 | Classical / Neo-Classical
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 18 | Classical / Neo-Classical
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 18 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 18 | Classical / Neo-Classical
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 18 | Latin / Brasil
@@ -100,5 +97,8 @@ Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 18 | Jaz
 Nat King Cole – L-O-V-E | last aired Dec 18 | Pop
 Miles Davis – Blue in Green | last aired Dec 18 | Jazz
 Chet Baker – Almost Blue | last aired Dec 18 | Jazz
+Duke Ellington – In A Sentimental Mood | last aired Dec 18 | Jazz
+Nat King Cole – Nature Boy | last aired Dec 18 | Jazz
+Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 18 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

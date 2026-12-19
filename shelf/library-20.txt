@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 3:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 3:15am PT.
 
-Duke Ellington – In A Sentimental Mood | last aired Dec 18 | Jazz
-Nat King Cole – Nature Boy | last aired Dec 18 | Jazz
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 18 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 18 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 18 | Jazz
 Norah Jones – Summertime Blue | last aired Dec 18 | Jazz
@@ -100,5 +97,8 @@ David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 19 | Rock
 Bon Iver – Skinny Love | last aired Dec 19 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 19 | Classical / Neo-Classical
+Arvo Pärt – Spiegel im spiegel | last aired Dec 19 | Classical / Neo-Classical
+Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 19 | Electronic
+Ólafur Arnalds – Near Light | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
