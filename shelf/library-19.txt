@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 12:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 12:45am PT.
 
-Paul Simon – Further to Fly | last aired Dec 18 | Country / Americana
-Stevie Wonder – Superstition (Album Version) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 18 | Soul / R&B
 Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
@@ -82,7 +80,6 @@ José González – Heartbeats | last aired Dec 18 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 18 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 18 | Folk / Singer-Songwriter
 Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
-Elliott Smith – Angeles | last aired Dec 18 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 18 | Christmas / Holiday
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 18 | Latin / Brasil
@@ -100,5 +97,8 @@ Joni Mitchell – A Case of You | last aired Dec 18 | Folk / Singer-Songwriter
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 18 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 18 | Rock
+Carole King – It's Too Late | last aired Dec 18 | Folk / Singer-Songwriter
+Eagles – Take It Easy | last aired Dec 18 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

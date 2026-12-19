@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 12:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 12:45am PT.
 
 Moby – Natural Blues | last aired Dec 17 | Electronic
 Ella Fitzgerald – Sleigh Ride | last aired Dec 17 | Christmas / Holiday
@@ -32,7 +32,6 @@ Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
 Mac DeMarco – Chamber Of Reflection | last aired Dec 17 | Pop
 Khruangbin – May Ninth | last aired Dec 17 | Soul / R&B
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
-Beach House – Bluebird | last aired Dec 17 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Portishead – Roads | last aired Dec 17 | Trip-Hop
@@ -85,7 +84,6 @@ Leonard Cohen – Famous Blue Raincoat | last aired Dec 18 | Folk / Singer-Songw
 Cat Power – The Greatest | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 18 | Folk / Singer-Songwriter
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 18 | Electronic
-Nils Frahm – Says | last aired Dec 18 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 18 | Electronic
 Nils Frahm – Ambre | last aired Dec 18 | Classical / Neo-Classical
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 18 | Electronic
@@ -100,5 +98,7 @@ Leonard Cohen – Dance Me to the End of Love | last aired Dec 18 | Folk / Singe
 Leonard Cohen – Bird on the Wire | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 18 | Folk / Singer-Songwriter
 Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
+Paul Simon – Further to Fly | last aired Dec 18 | Country / Americana
+Stevie Wonder – Superstition (Album Version) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
