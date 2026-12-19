@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 1:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 1:30am PT.
 
-Electric Light Orchestra – Mr. Blue Sky | last aired Dec 17 | Rock
-The Staple Singers – I'll Take You There | last aired Dec 17 | Soul / R&B
-Toto – Africa | last aired Dec 17 | Rock
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 17 | Pop
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
 The Weeknd – Blinding Lights | last aired Dec 17 | Soul / R&B
@@ -30,7 +27,6 @@ Khruangbin – May Ninth | last aired Dec 17 | Soul / R&B
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 17 | Alternative / Indie
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
-Portishead – Roads | last aired Dec 17 | Trip-Hop
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 17 | Jazz
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
 Elliott Smith – Independence Day | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 18 | Disco / Dance
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Distant Lover | last aired Dec 18 | Soul / R&B
+Al Green – The Lord Will Make a Way | last aired Dec 18 | Soul / R&B
+Sam Cooke – A Change Is Gonna Come | last aired Dec 18 | Soul / R&B
+The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 | Rock
+The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

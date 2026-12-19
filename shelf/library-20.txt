@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 1:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 1:30am PT.
 
-Eagles – Hotel California (2013 Remaster) | last aired Dec 18 | Country / Americana
-Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 18 | Alternative / Indie
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 18 | Country / Americana
-Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 18 | Alternative / Indie
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
 Bruce Springsteen – Thunder Road | last aired Dec 18 | Country / Americana
 ABBA – Dancing Queen | last aired Dec 18 | Disco / Dance
@@ -100,5 +96,9 @@ Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
 The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
+Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
+Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
+Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
+David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
