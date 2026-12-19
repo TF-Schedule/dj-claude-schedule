@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 8:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 8:45am PT.
 
-Etta James – I'd Rather Go Blind | last aired Dec 19 | Blues
-Beach House – Bluebird | last aired Dec 19 | Alternative / Indie
-Nils Frahm – Says | last aired Dec 19 | Classical / Neo-Classical
-Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
 The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
@@ -100,5 +96,9 @@ Eagles – Take It Easy | last aired Dec 19 | Country / Americana
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 19 | Rock
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Thunder Road | last aired Dec 19 | Country / Americana
+Tom Petty – Runnin' Down A Dream | last aired Dec 19 | Country / Americana
+The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
+Eagles – Hotel California (2013 Remaster) | last aired Dec 19 | Country / Americana
+Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
