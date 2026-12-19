@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 3:53pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 4:00pm PT.
 
-Cesária Evora – Petit pays | last aired Dec 17 | World / Global
 Ali Farka Touré – Soukora | last aired Dec 17 | Blues
 Miriam Makeba – Pata Pata | last aired Dec 17 | World / Global
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 17 | World / Global
@@ -50,7 +49,6 @@ Chet Baker – Almost Blue | last aired Dec 18 | Jazz
 Miles Davis – Blue in Green | last aired Dec 18 | Jazz
 Nina Simone – Feeling Good | last aired Dec 18 | Jazz
 John Coltrane – Lush Life | last aired Dec 18 | Jazz
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 18 | Soul / R&B
 Duke Ellington – In A Sentimental Mood | last aired Dec 18 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 18 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 18 | Jazz
@@ -100,5 +98,7 @@ Al Green – The Lord Will Make a Way | last aired Dec 18 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 18 | Soul / R&B
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 | Rock
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
+Jack Johnson – Better Together | last aired Dec 18 | Folk / Singer-Songwriter
+Mumford & Sons – Awake My Soul | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
