@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 2:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 2:15am PT.
 
-Cyndi Lauper – All Through the Night | last aired Dec 18 | Alternative / Indie
-Prince – Sometimes It Snows in April (LP Version) | last aired Dec 18 | Soul / R&B
 Ella Fitzgerald – Summertime | last aired Dec 18 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 18 | Jazz
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 18 | Jazz
@@ -42,7 +40,6 @@ Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | Elect
 Daft Punk – Face to Face | last aired Dec 18 | Disco / Dance
 Cigarettes After Sex – Apocalypse | last aired Dec 18 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 18 | Electronic
-Sigur Rós – Hoppípolla | last aired Dec 18 | Alternative / Indie
 Damien Rice – The Blower's Daughter | last aired Dec 18 | Folk / Singer-Songwriter
 Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
@@ -100,5 +97,8 @@ Madness – Our House | last aired Dec 19 | Reggae / Dub
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 19 | Rock
 Kate Bush – Under The Ivy | last aired Dec 19 | Pop
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 19 | Reggae / Dub
+The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
+Blur – Song 2 | last aired Dec 19 | Alternative / Indie
+Ryuichi Sakamoto – energy flow | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
