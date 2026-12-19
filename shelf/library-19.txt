@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 1:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 1:45am PT.
 
-Jack Johnson – Better Together | last aired Dec 18 | Folk / Singer-Songwriter
-Mumford & Sons – Awake My Soul | last aired Dec 18 | Folk / Singer-Songwriter
-Jack Johnson – Upside Down | last aired Dec 18 | Pop
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 18 | Pop
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 18 | Folk / Singer-Songwriter
 Tom Petty – Runnin' Down A Dream | last aired Dec 18 | Country / Americana
@@ -100,5 +97,8 @@ Eagles – Hotel California (2013 Remaster) | last aired Dec 18 | Country / Amer
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 18 | Alternative / Indie
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 18 | Country / Americana
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 18 | Alternative / Indie
+Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
+Bruce Springsteen – Thunder Road | last aired Dec 18 | Country / Americana
+ABBA – Dancing Queen | last aired Dec 18 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
