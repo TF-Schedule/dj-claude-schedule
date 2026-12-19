@@ -1764,8 +1764,9 @@
 "genre": "MPB"
 },
 "Café Tacvba|Eres (Album Version)": {
-"album": "Re",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/95/95/2d959591-9063-f01e-da83-b02d8d6a8651/s06.bsbqejds.jpg/100x100bb.jpg",
+"album": "Cuatro Caminos",
+"apple_url": "https://music.apple.com/de/album/eres/1444184083?i=1444184596",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/82/4e/c0824e1f-1c08-93d1-2377-8b8d13c64242/06UMGIM10078.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Rock y Alternativo"
 },
@@ -1972,10 +1973,11 @@
 "genre": "Rock y Alternativo"
 },
 "Chavela Vargas|La llorona": {
-"album": "Piensa en mí (Collection \"L'art de...\")",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bd/35/94/bd3594c9-6c65-1144-ea03-a1d95b826053/3663729013095_cover.jpg/100x100bb.jpg",
+"album": "Las 30 grandes de Chavela Vargas",
+"apple_url": "https://music.apple.com/de/album/la-llorona/556475551?i=556475553",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/25/90/17/2590170b-c7a8-15cc-32db-4877385fee48/dj.nnpklwxp.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "South America"
+"genre": "Música Mexicana"
 },
 "Chet Atkins|Why Worry (Album Version)": {
 "album": "Sails",
