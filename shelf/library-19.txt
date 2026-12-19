@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:45am PT.
 
-Little River Band – Cool Change | last aired Dec 18 | Rock
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 18 | Folk / Singer-Songwriter
@@ -39,7 +38,6 @@ Fleet Foxes – Helplessness Blues | last aired Dec 18 | Folk / Singer-Songwrite
 Phoebe Bridgers – Moon Song | last aired Dec 18 | Folk / Singer-Songwriter
 Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
-Joni Mitchell – River | last aired Dec 18 | Christmas / Holiday
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 18 | Latin / Brasil
 Khruangbin – White Gloves | last aired Dec 18 | Soul / R&B
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 18 | Latin / Brasil
@@ -100,5 +98,7 @@ Stevie Wonder – Isn't She Lovely | last aired Dec 18 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 18 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 18 | Soul / R&B
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 18 | Soul / R&B
+Stevie Wonder – I Wish | last aired Dec 18 | Soul / R&B
+Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

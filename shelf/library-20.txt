@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 4:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 4:45am PT.
 
-Stevie Wonder – I Wish | last aired Dec 18 | Soul / R&B
-Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 18 | Soul / R&B
 Stevie Wonder – As | last aired Dec 18 | Soul / R&B
 Air – La femme d'argent | last aired Dec 18 | Trip-Hop
@@ -17,7 +15,6 @@ Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | Elect
 Daft Punk – Face to Face | last aired Dec 18 | Disco / Dance
 Cigarettes After Sex – Apocalypse | last aired Dec 18 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 18 | Electronic
-Damien Rice – The Blower's Daughter | last aired Dec 18 | Folk / Singer-Songwriter
 Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Hania Rani – Glass | last aired Dec 18 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Sufjan Stevens – Casimir Pulaski Day | last aired Dec 19 | Folk / Singer-Songw
 Nick Drake – Pink Moon | last aired Dec 19 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 19 | Folk / Singer-Songwriter
 The Civil Wars – Poison & Wine | last aired Dec 19 | Folk / Singer-Songwriter
+Fleet Foxes – White Winter Hymnal | last aired Dec 19 | Country / Americana
+Sufjan Stevens – Should Have Known Better | last aired Dec 19 | Folk / Singer-Songwriter
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 19 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
