@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 18, 11:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 18, 11:45pm PT.
 
-Steve Miller Band – The Joker | last aired Dec 10 | Blues
-Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
@@ -45,7 +43,6 @@ The Stone Roses – I Wanna Be Adored | last aired Dec 12 | Alternative / Indie
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 12 | Blues
 Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 12 | Alternative / Indie
 USA for Africa – We Are The World | last aired Dec 12 | Soul / R&B
-Aphex Twin – Avril 14th | last aired Dec 12 | Electronic
 James Brown – I Got You (I Feel Good) | last aired Dec 12 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 12 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 12 | Soul / R&B
@@ -100,5 +97,8 @@ Jeff Buckley – Lover, You Should've Come Over | last aired Dec 13 | Folk / Sin
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 13 | Soundtrack / Score
 Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
 Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | Jazz
+Beatrice Rana – Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired Dec 13 | Classical / Neo-Classical
+Boards of Canada – Roygbiv | last aired Dec 13 | Electronic
+Sneaker Pimps – How Do | last aired Dec 13 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
