@@ -1362,7 +1362,6 @@ Kanye West,Devil In A New Dress (Album Version (Explicit)),2026-12-12 07:36,0,Hi
 Kendrick Lamar,Not Like Us,2026-12-12 07:42,0,Hip-Hop / Rap
 Phoenix,Lisztomania,2026-12-12 09:55,0,Alternative / Indie
 MGMT,Electric Feel (Album Version),2026-12-12 10:00,0,Electronic
-Tame Impala,The Less I Know The Better,2026-12-12 10:04,1,Disco / Dance
 MGMT,Time to Pretend (Album Version),2026-12-12 10:08,0,Electronic
 Tame Impala,Is It True,2026-12-12 10:21,0,Soul / R&B
 Cunninlynguists,My Habit (I Haven't Changed),2026-12-12 10:38,0,Hip-Hop / Rap
@@ -1455,7 +1454,6 @@ D'Angelo,Untitled (How Does It Feel),2026-12-14 16:50,1,Soul / R&B
 The National,About Today (2021 Remaster),2026-12-14 17:54,0,Alternative / Indie
 Coldplay,Talk,2026-12-14 17:58,0,Alternative / Indie
 Lamb,Gorecki,2026-12-14 18:39,5,Trip-Hop
-Röyksopp,Eple,2026-12-14 18:46,1,Trip-Hop
 The War On Drugs,Under The Pressure,2026-12-14 18:58,0,Country / Americana
 The Cure,Pictures of You,2026-12-14 19:07,0,Folk / Singer-Songwriter
 Peter Gabriel,Don't Give Up (2012 Remaster),2026-12-14 19:12,0,Rock
@@ -1918,7 +1916,6 @@ Dua Lipa,Don't Start Now,2026-12-18 13:21,0,Disco / Dance
 Daft Punk,One More Time,2026-12-18 13:28,1,Electronic
 Whitney Houston,I Wanna Dance with Somebody (Who Loves Me),2026-12-18 13:34,0,Soul / R&B
 Tracy Chapman,Fast Car (LP Version),2026-12-18 13:39,0,Folk / Singer-Songwriter
-Daft Punk,Something About Us,2026-12-18 13:44,3,Electronic
 ABBA,Gimme! Gimme! Gimme! (A Man After Midnight),2026-12-18 13:48,1,Disco / Dance
 Stevie Wonder,Master Blaster (Jammin'),2026-12-18 13:53,1,Reggae / Dub
 Bill Withers,Lovely Day,2026-12-18 13:58,24,Soul / R&B
@@ -1948,57 +1945,60 @@ Al Green,Simply Beautiful,2026-12-18 15:36,9,Soul / R&B
 Khruangbin,Friday Morning,2026-12-18 15:41,6,Soul / R&B
 Otis Redding,(Sittin' On) the Dock of the Bay,2026-12-18 15:47,10,Soul / R&B
 Joni Mitchell,A Case of You,2026-12-18 15:50,20,Folk / Singer-Songwriter
-Curtis Mayfield,The Makings of You (2019 Remaster) (Remastered),2026-12-18 15:54,12,Soul / R&B
+Curtis Mayfield,The Makings of You (2019 Remaster) (Remastered),2026-12-18 15:55,12,Soul / R&B
 Aretha Franklin,Day Dreaming (Album Version),2026-12-18 15:58,6,Soul / R&B
-Marvin Gaye,Sexual Healing (Album Version),2026-12-18 16:02,4,Soul / R&B
-Fleetwood Mac,Dreams (2004 Remaster),2026-12-18 16:06,4,Rock
-Carole King,It's Too Late,2026-12-18 16:10,6,Folk / Singer-Songwriter
-Eagles,Take It Easy,2026-12-18 16:14,7,Country / Americana
+Marvin Gaye,Sexual Healing (Album Version),2026-12-18 16:03,4,Soul / R&B
+Fleetwood Mac,Dreams (2004 Remaster),2026-12-18 16:07,4,Rock
+Carole King,It's Too Late,2026-12-18 16:11,6,Folk / Singer-Songwriter
+Eagles,Take It Easy,2026-12-18 16:15,7,Country / Americana
 Daryl Hall & John Oates,I Can't Go For That (No Can Do) (Remastered 2003),2026-12-18 16:19,5,Soul / R&B
-James Taylor,Fire and Rain (2019 Remaster),2026-12-18 16:24,12,Folk / Singer-Songwriter
-The Carpenters,(They Long To Be) Close To You,2026-12-18 16:27,3,Pop
-Carole King,So Far Away,2026-12-18 16:31,10,Folk / Singer-Songwriter
-Bee Gees,"Night Fever (From ""Saturday Night Fever"" Soundtrack)",2026-12-18 16:35,0,Disco / Dance
+James Taylor,Fire and Rain (2019 Remaster),2026-12-18 16:25,12,Folk / Singer-Songwriter
+The Carpenters,(They Long To Be) Close To You,2026-12-18 16:28,3,Pop
+Carole King,So Far Away,2026-12-18 16:32,10,Folk / Singer-Songwriter
+Bee Gees,"Night Fever (From ""Saturday Night Fever"" Soundtrack)",2026-12-18 16:36,0,Disco / Dance
 Fleetwood Mac,Go Your Own Way (2004 Remaster),2026-12-18 16:39,2,Rock
 Eagles,Hotel California (2013 Remaster),2026-12-18 16:43,2,Country / Americana
-Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),2026-12-18 16:49,2,Alternative / Indie
-Tom Petty & The Heartbreakers,American Girl,2026-12-18 16:54,5,Country / Americana
+Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),2026-12-18 16:50,2,Alternative / Indie
+Tom Petty & The Heartbreakers,American Girl,2026-12-18 16:55,5,Country / Americana
 Cyndi Lauper,Girls Just Want to Have Fun,2026-12-18 16:58,0,Alternative / Indie
 Queen,Killer Queen (Remastered 2011),2026-12-18 17:02,0,Rock
 Bruce Springsteen,Thunder Road,2026-12-18 17:05,4,Country / Americana
 ABBA,Dancing Queen,2026-12-18 17:10,4,Disco / Dance
 Prince,Adore (2020 Remaster),2026-12-18 17:14,1,Soul / R&B
-Bruce Springsteen,Born in the U.S.A.,2026-12-18 17:20,0,Rock
+Bruce Springsteen,Born in the U.S.A.,2026-12-18 17:21,0,Rock
 Queen,Flash (Remastered 2011),2026-12-18 17:25,0,Soundtrack / Score
 Queens Of The Stone Age,No One Knows,2026-12-18 17:28,0,Rock
-Cyndi Lauper,All Through the Night,2026-12-18 17:32,0,Alternative / Indie
+Cyndi Lauper,All Through the Night,2026-12-18 17:33,0,Alternative / Indie
 Prince,Sometimes It Snows in April (LP Version),2026-12-18 17:37,0,Soul / R&B
 Ella Fitzgerald,Summertime,2026-12-18 17:44,14,Jazz
 Chet Baker,My Funny Valentine,2026-12-18 17:49,6,Jazz
-Frank Sinatra,Fly Me To The Moon (Remastered 2008),2026-12-18 17:51,4,Jazz
+Frank Sinatra,Fly Me To The Moon (Remastered 2008),2026-12-18 17:52,4,Jazz
 Nat King Cole,L-O-V-E,2026-12-18 17:54,3,Pop
 Miles Davis,Blue in Green,2026-12-18 17:57,9,Jazz
-Chet Baker,Almost Blue,2026-12-18 18:02,10,Jazz
+Chet Baker,Almost Blue,2026-12-18 18:03,10,Jazz
 Duke Ellington,In A Sentimental Mood,2026-12-18 18:06,9,Jazz
-Nat King Cole,Nature Boy,2026-12-18 18:10,4,Jazz
-Nat King Cole,(I Love You) For Sentimental Reasons,2026-12-18 18:13,3,Jazz
-The Dave Brubeck Quartet,Take Five,2026-12-18 18:16,6,Jazz
+Nat King Cole,Nature Boy,2026-12-18 18:11,4,Jazz
+Nat King Cole,(I Love You) For Sentimental Reasons,2026-12-18 18:14,3,Jazz
+The Dave Brubeck Quartet,Take Five,2026-12-18 18:17,6,Jazz
 Bill Evans,Peace Piece (Album Version),2026-12-18 18:22,21,Jazz
 Norah Jones,Summertime Blue,2026-12-18 18:29,23,Jazz
-Diana Krall,How Deep Is The Ocean,2026-12-18 18:32,11,Jazz
+Diana Krall,How Deep Is The Ocean,2026-12-18 18:33,11,Jazz
 Anita Baker,Sweet Love,2026-12-18 18:38,0,Jazz
 Roberta Flack,The First Time Ever I Saw Your Face (2020 Remaster),2026-12-18 18:42,1,Soul / R&B
-Luther Vandross,A House Is Not A Home,2026-12-18 18:47,0,Soul / R&B
+Luther Vandross,A House Is Not A Home,2026-12-18 18:48,0,Soul / R&B
 Minnie Riperton,Lovin' You,2026-12-18 18:55,0,Soul / R&B
 Stevie Wonder,Golden Lady,2026-12-18 18:59,8,Soul / R&B
 Anita Baker,Angel (LP Version),2026-12-18 19:04,0,Soul / R&B
 Stevie Wonder,Isn't She Lovely,2026-12-18 19:09,7,Soul / R&B
-Roberta Flack,Killing Me Softly With His Song,2026-12-18 19:15,0,Soul / R&B
-Stevie Wonder,Sir Duke,2026-12-18 19:20,5,Soul / R&B
-Stevie Wonder,Higher Ground (Album Version),2026-12-18 19:24,10,Soul / R&B
+Roberta Flack,Killing Me Softly With His Song,2026-12-18 19:16,0,Soul / R&B
+Stevie Wonder,Sir Duke,2026-12-18 19:21,5,Soul / R&B
+Stevie Wonder,Higher Ground (Album Version),2026-12-18 19:25,10,Soul / R&B
 Stevie Wonder,I Wish,2026-12-18 19:28,2,Soul / R&B
-Anita Baker,Caught Up in the Rapture (LP Version),2026-12-18 19:32,1,Jazz
-Stevie Wonder,Living For The City (Album Version),2026-12-18 19:36,2,Soul / R&B
+Anita Baker,Caught Up in the Rapture (LP Version),2026-12-18 19:33,1,Jazz
+Stevie Wonder,Living For The City (Album Version),2026-12-18 19:37,2,Soul / R&B
 Stevie Wonder,As,2026-12-18 19:44,2,Soul / R&B
-Air,La femme d'argent,2026-12-18 19:51,8,Trip-Hop
-Kraftwerk,Computer Love (2009 Remaster),2026-12-18 19:58,0,Pop
+Air,La femme d'argent,2026-12-18 19:52,8,Trip-Hop
+Kraftwerk,Computer Love (2009 Remaster),2026-12-18 19:59,0,Pop
+Tame Impala,The Less I Know The Better,2026-12-18 20:06,1,Disco / Dance
+Daft Punk,Something About Us,2026-12-18 20:10,4,Electronic
+Röyksopp,Eple,2026-12-18 20:13,1,Trip-Hop
