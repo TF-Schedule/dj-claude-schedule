@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 8:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 9:00am PT.
 
 Elliott Smith – Independence Day | last aired Dec 17 | Folk / Singer-Songwriter
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
@@ -50,7 +50,6 @@ Leonard Cohen – Dance Me to the End of Love | last aired Dec 18 | Folk / Singe
 Leonard Cohen – So Long, Marianne | last aired Dec 18 | Folk / Singer-Songwriter
 Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
 Paul Simon – Further to Fly | last aired Dec 18 | Country / Americana
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 18 | Soul / R&B
 Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 18 | Disco / Dance
@@ -72,7 +71,6 @@ Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired 
 Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
 Dire Straits – Sultans of Swing | last aired Dec 18 | Rock
 Bob Dylan – Girl from the North Country | last aired Dec 18 | Country / Americana
-Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 18 | Country / Americana
 Little River Band – Cool Change | last aired Dec 18 | Rock
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Michael Jackson – Rock with You (Single Version) | last aired Dec 18 | Disco / Dance
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 18 | Soul / R&B
+Tracy Chapman – Fast Car (LP Version) | last aired Dec 18 | Folk / Singer-Songwriter
+ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
