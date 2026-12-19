@@ -1,10 +1,7 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 6:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 18, 6:30pm PT.
 
-Fleet Foxes – Mykonos | last aired Dec 18 | Classical / Neo-Classical
-Nick Drake – Pink Moon | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 18 | Folk / Singer-Songwriter
-Norah Jones – Summertime Blue | last aired Dec 18 | Jazz
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 18 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 18 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 18 | Jaz
 Nat King Cole – L-O-V-E | last aired Dec 18 | Pop
 Miles Davis – Blue in Green | last aired Dec 18 | Jazz
 Chet Baker – Almost Blue | last aired Dec 18 | Jazz
+Duke Ellington – In A Sentimental Mood | last aired Dec 18 | Jazz
+Nat King Cole – Nature Boy | last aired Dec 18 | Jazz
+Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 18 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
