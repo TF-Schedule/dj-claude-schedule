@@ -1,12 +1,8 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 11:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 11:15am PT.
 
-Sigur Rós – Sé Lest | last aired Dec 19 | Rock
-Max Richter – On the Nature of Daylight | last aired Dec 19 | Classical / Neo-Classical
-Arvo Pärt – Spiegel im spiegel | last aired Dec 19 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 19 | Electronic
 Ólafur Arnalds – Near Light | last aired Dec 19 | Classical / Neo-Classical
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 19 | Electronic
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 19 | Classical / Neo-Classical
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 19 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Damien Rice – The Blower's Daughter | last aired Dec 19 | Folk / Singer-Songwr
 Joni Mitchell – River | last aired Dec 19 | Christmas / Holiday
 Bon Iver – Skinny Love | last aired Dec 19 | Folk / Singer-Songwriter
 Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
+Sufjan Stevens – Fourth of July | last aired Dec 19 | Folk / Singer-Songwriter
+Mumford & Sons – Awake My Soul | last aired Dec 19 | Folk / Singer-Songwriter
+Paul Simon – Further to Fly | last aired Dec 19 | Country / Americana
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
