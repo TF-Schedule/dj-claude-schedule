@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 5:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 18, 5:30pm PT.
 
-Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 17 | Electronic
-Ryuichi Sakamoto – andata | last aired Dec 17 | Classical / Neo-Classical
-Hammock – Tape Recorder | last aired Dec 17 | Electronic
 Tycho – Dive | last aired Dec 17 | Electronic
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 17 | Electronic
@@ -100,5 +97,8 @@ Fleetwood Mac – Tusk | last aired Dec 18 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 18 | Folk / Singer-Songwriter
 Fleetwood Mac – Albatross | last aired Dec 18 | Blues
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | Rock
+Fleetwood Mac – Sara | last aired Dec 18 | Rock
+Willie Nelson – On the Road Again | last aired Dec 18 | Country / Americana
+Neil Young – Heart of Gold | last aired Dec 18 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
