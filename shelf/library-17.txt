@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 19, 3:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 19, 3:45pm PT.
 
-Beck – Devils Haircut | last aired Dec 17 | Alternative / Indie
 Tori Amos – Winter | last aired Dec 17 | Folk / Singer-Songwriter
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 17 | Folk / Singer-Songwriter
 Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
@@ -52,7 +51,6 @@ Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 17 | Soul / R&B
 The Impressions – People Get Ready (Single Version) | last aired Dec 17 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 17 | Soul / R&B
-Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 17 | Disco / Dance
 The Cranberries – Dreams | last aired Dec 17 | Alternative / Indie
 Etta James – At Last | last aired Dec 17 | Blues
 Nat King Cole – Autumn Leaves | last aired Dec 17 | Pop
@@ -100,5 +98,7 @@ Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 18 | Jazz
 Henry Mancini – Moon River (Remastered) | last aired Dec 18 | Soundtrack / Score
+Petra Haden – Moon River | last aired Dec 18 | Pop
+João Gilberto – Chega de Saudade | last aired Dec 18 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
