@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 2:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 2:30am PT.
 
-Ella Fitzgerald – Summertime | last aired Dec 18 | Jazz
-Chet Baker – My Funny Valentine | last aired Dec 18 | Jazz
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 18 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 18 | Pop
 Miles Davis – Blue in Green | last aired Dec 18 | Jazz
 Chet Baker – Almost Blue | last aired Dec 18 | Jazz
@@ -100,5 +97,8 @@ The Police – Walking On The Moon (Remastered 2003) | last aired Dec 19 | Regga
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 Blur – Song 2 | last aired Dec 19 | Alternative / Indie
 Ryuichi Sakamoto – energy flow | last aired Dec 19 | Classical / Neo-Classical
+Sigur Rós – Hoppípolla | last aired Dec 19 | Alternative / Indie
+Radiohead – Weird Fishes / Arpeggi | last aired Dec 19 | Alternative / Indie
+Bon Iver – Holocene | last aired Dec 19 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
