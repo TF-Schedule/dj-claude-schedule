@@ -1,12 +1,10 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 10:00am PT.
 
-Jorge Ben Jor – Mas, Que Nada! | last aired Dec 18 | Latin / Brasil
 Gilberto Gil – Aquele Abraço | last aired Dec 18 | Latin / Brasil
 Khruangbin – August 10 | last aired Dec 18 | Soul / R&B
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 18 | Folk / Singer-Songwriter
 Khruangbin – Friday Morning | last aired Dec 18 | Soul / R&B
 Joni Mitchell – A Case of You | last aired Dec 18 | Folk / Singer-Songwriter
-Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
 Carole King – It's Too Late | last aired Dec 18 | Folk / Singer-Songwriter
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 18 | Soul / R&B
@@ -32,7 +30,6 @@ Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last air
 Luther Vandross – A House Is Not A Home | last aired Dec 18 | Soul / R&B
 Minnie Riperton – Lovin' You | last aired Dec 18 | Soul / R&B
 Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
-Roberta Flack – Killing Me Softly With His Song | last aired Dec 18 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 18 | Soul / R&B
 Stevie Wonder – I Wish | last aired Dec 18 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
@@ -100,5 +97,8 @@ David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 19 | Soul
 Madness – Our House | last aired Dec 19 | Reggae / Dub
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 19 | Rock
 Kate Bush – Under The Ivy | last aired Dec 19 | Pop
+The Police – Walking On The Moon (Remastered 2003) | last aired Dec 19 | Reggae / Dub
+The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
+Blur – Song 2 | last aired Dec 19 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
