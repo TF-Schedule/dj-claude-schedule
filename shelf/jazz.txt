@@ -1,4 +1,4 @@
-Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 19, 7:15am PT.
+Jazz – 140 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 19, 7:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -79,7 +79,6 @@ Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired 
 Yussef Kamaal – Strings of Light | last aired Dec 11 | 113x
 Herbie Hancock – Court And Spark | last aired Dec 11 | 2x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 12 | 26x
-Miles Davis – Flamenco Sketches | last aired Dec 13 | 23x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 13 | 102x
 Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | 55x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | 21x
@@ -100,5 +99,6 @@ Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | 63x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | 84x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 16 | 48x
 Erykah Badu – On & On | last aired Dec 16 | 131x
+Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | 123x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
