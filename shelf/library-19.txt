@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 12:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 1:00am PT.
 
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 18 | Soul / R&B
-Marvin Gaye – Let's Get It On | last aired Dec 18 | Soul / R&B
-Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 18 | Disco / Dance
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Distant Lover | last aired Dec 18 | Soul / R&B
@@ -100,5 +97,8 @@ Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 18 | Rock
 Carole King – It's Too Late | last aired Dec 18 | Folk / Singer-Songwriter
 Eagles – Take It Easy | last aired Dec 18 | Country / Americana
+Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 18 | Soul / R&B
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 18 | Folk / Singer-Songwriter
+The Carpenters – (They Long To Be) Close To You | last aired Dec 18 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
