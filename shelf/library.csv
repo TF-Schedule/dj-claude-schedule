@@ -1803,9 +1803,6 @@ Bob Dylan,Girl from the North Country,2026-12-18 09:50,4,Country / Americana
 Bruce Springsteen,Streets of Philadelphia (Single Edit),2026-12-18 09:53,0,Country / Americana
 Little River Band,Cool Change,2026-12-18 09:57,0,Rock
 Fleet Foxes,White Winter Hymnal,2026-12-18 10:11,8,Country / Americana
-Sufjan Stevens,Fourth of July,2026-12-18 10:17,11,Folk / Singer-Songwriter
-Iron & Wine,Naked as We Came,2026-12-18 10:26,20,Folk / Singer-Songwriter
-Nick Drake,Pink Moon,2026-12-18 10:33,15,Folk / Singer-Songwriter
 Leonard Cohen,Anthem,2026-12-18 10:35,0,Folk / Singer-Songwriter
 Leonard Cohen,Avalanche,2026-12-18 10:53,0,Folk / Singer-Songwriter
 Billie Eilish,"What Was I Made For? [From The Motion Picture ""Barbie""]",2026-12-18 10:58,2,Folk / Singer-Songwriter
@@ -1841,7 +1838,6 @@ Bill Withers,Lovely Day,2026-12-18 13:58,24,Soul / R&B
 Al Green,Let's Stay Together,2026-12-18 14:02,13,Soul / R&B
 Bill Withers,Ain't No Sunshine (Album Version),2026-12-18 14:06,11,Soul / R&B
 Fleet Foxes,Helplessness Blues,2026-12-18 14:08,7,Folk / Singer-Songwriter
-Sufjan Stevens,Casimir Pulaski Day,2026-12-18 14:21,16,Folk / Singer-Songwriter
 Phoebe Bridgers,Moon Song,2026-12-18 14:32,2,Folk / Singer-Songwriter
 Neil Young,Harvest Moon (Album Version),2026-12-18 14:36,4,Country / Americana
 Simon & Garfunkel,The Boxer,2026-12-18 14:45,13,Folk / Singer-Songwriter
@@ -1955,50 +1951,54 @@ Tim Hecker,Harmony in Blue I,2026-12-18 23:43,0,Electronic
 Stars of the Lid,"Requiem for Dying Mothers, Pt. 2",2026-12-18 23:54,2,Electronic
 Loscil,Estuarine,2026-12-19 00:02,0,Electronic
 Beach House,Space Song,2026-12-19 00:11,13,Alternative / Indie
-Mazzy Star,Fade Into You,2026-12-19 00:15,19,Pop
-Bill Callahan,Riding For The Feeling,2026-12-19 00:20,2,Folk / Singer-Songwriter
+Mazzy Star,Fade Into You,2026-12-19 00:16,19,Pop
+Bill Callahan,Riding For The Feeling,2026-12-19 00:21,2,Folk / Singer-Songwriter
 Etta James,I'd Rather Go Blind,2026-12-19 00:27,2,Blues
-Nina Simone,Feeling Good,2026-12-19 00:29,15,Jazz
-Beach House,Bluebird,2026-12-19 00:32,7,Alternative / Indie
-Nils Frahm,Says,2026-12-19 00:36,8,Classical / Neo-Classical
+Nina Simone,Feeling Good,2026-12-19 00:30,15,Jazz
+Beach House,Bluebird,2026-12-19 00:33,7,Alternative / Indie
+Nils Frahm,Says,2026-12-19 00:37,8,Classical / Neo-Classical
 Elliott Smith,Angeles,2026-12-19 00:45,10,Folk / Singer-Songwriter
 Gerry Rafferty,Baker Street,2026-12-19 00:48,0,Rock
 The Clash,London Calling,2026-12-19 00:54,0,Alternative / Indie
-Sneaker Pimps,6 Underground,2026-12-19 00:57,0,Trip-Hop
-Amy Winehouse,Rehab,2026-12-19 01:01,2,Soul / R&B
+Sneaker Pimps,6 Underground,2026-12-19 00:58,0,Trip-Hop
+Amy Winehouse,Rehab,2026-12-19 01:02,2,Soul / R&B
 Massive Attack,Teardrop,2026-12-19 01:05,12,Trip-Hop
-Portishead,Glory Box (Album Version),2026-12-19 01:10,7,Trip-Hop
+Portishead,Glory Box (Album Version),2026-12-19 01:11,7,Trip-Hop
 David Bowie,Rebel Rebel,2026-12-19 01:16,0,Rock
 Pink Floyd,Wish You Were Here,2026-12-19 01:19,0,Rock
 Portishead,Roads,2026-12-19 01:25,6,Trip-Hop
 David Bowie,Dancing in the Street (2002 Remaster),2026-12-19 01:30,0,Soul / R&B
-Madness,Our House,2026-12-19 01:33,0,Reggae / Dub
+Madness,Our House,2026-12-19 01:34,0,Reggae / Dub
 David Bowie,"""Heroes"" (2017 Remaster)",2026-12-19 01:37,3,Rock
-Kate Bush,Under The Ivy,2026-12-19 01:43,0,Pop
-The Police,Walking On The Moon (Remastered 2003),2026-12-19 01:45,0,Reggae / Dub
-The Style Council,Iwasadoledadstoyboy,2026-12-19 01:50,0,Soul / R&B
+Kate Bush,Under The Ivy,2026-12-19 01:44,0,Pop
+The Police,Walking On The Moon (Remastered 2003),2026-12-19 01:46,0,Reggae / Dub
+The Style Council,Iwasadoledadstoyboy,2026-12-19 01:51,0,Soul / R&B
 Blur,Song 2,2026-12-19 01:55,0,Alternative / Indie
-Ryuichi Sakamoto,energy flow,2026-12-19 01:57,4,Classical / Neo-Classical
+Ryuichi Sakamoto,energy flow,2026-12-19 01:58,4,Classical / Neo-Classical
 Sigur Rós,Hoppípolla,2026-12-19 02:02,13,Alternative / Indie
-Radiohead,Weird Fishes / Arpeggi,2026-12-19 02:06,4,Alternative / Indie
+Radiohead,Weird Fishes / Arpeggi,2026-12-19 02:07,4,Alternative / Indie
 Bon Iver,Holocene,2026-12-19 02:12,17,Folk / Singer-Songwriter
-Cocteau Twins,Whales Tails,2026-12-19 02:17,2,Electronic
+Cocteau Twins,Whales Tails,2026-12-19 02:18,2,Electronic
 David Bowie,Subterraneans (2017 Remaster),2026-12-19 02:21,3,Electronic
 Sigur Rós,Sé Lest,2026-12-19 02:27,1,Rock
 Bon Iver,Skinny Love,2026-12-19 02:36,9,Folk / Singer-Songwriter
-Max Richter,On the Nature of Daylight,2026-12-19 02:40,18,Classical / Neo-Classical
-Arvo Pärt,Spiegel im spiegel,2026-12-19 02:46,4,Classical / Neo-Classical
+Max Richter,On the Nature of Daylight,2026-12-19 02:45,18,Classical / Neo-Classical
+Arvo Pärt,Spiegel im spiegel,2026-12-19 02:47,4,Classical / Neo-Classical
 Brian Eno,Deep Blue Day (Remastered 2019),2026-12-19 02:55,11,Electronic
 Ólafur Arnalds,Near Light,2026-12-19 02:59,11,Classical / Neo-Classical
-Johann Johannsson,Flight From The City - Jóhannsson: Flight from the City,2026-12-19 03:02,1,Electronic
+Johann Johannsson,Flight From The City - Jóhannsson: Flight from the City,2026-12-19 03:03,1,Electronic
 Alexandre Tharaud,Gnossienne No.1 - Gnossienne: No. 1,2026-12-19 03:09,7,Classical / Neo-Classical
-Lisa Gerrard,Until We Meet Again,2026-12-19 03:12,0,Classical / Neo-Classical
+Lisa Gerrard,Until We Meet Again,2026-12-19 03:13,0,Classical / Neo-Classical
 Claire Chevallier,Je te veux,2026-12-19 03:19,2,Classical / Neo-Classical
-Max Richter,Dream 3 (in the midst of my life),2026-12-19 03:21,10,Classical / Neo-Classical
-Cocteau Twins,Cherry-coloured Funk,2026-12-19 03:31,1,Alternative / Indie
+Max Richter,Dream 3 (in the midst of my life),2026-12-19 03:22,10,Classical / Neo-Classical
+Cocteau Twins,Cherry-coloured Funk,2026-12-19 03:32,1,Alternative / Indie
 Ólafur Arnalds,saman,2026-12-19 03:35,3,Classical / Neo-Classical
 Brian Eno,Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004),2026-12-19 03:37,3,Electronic
 Nick Drake,Northern Sky,2026-12-19 03:47,21,Folk / Singer-Songwriter
 José González,Heartbeats,2026-12-19 03:51,17,Folk / Singer-Songwriter
-Sufjan Stevens,Mystery of Love,2026-12-19 03:53,15,Folk / Singer-Songwriter
+Sufjan Stevens,Mystery of Love,2026-12-19 03:54,15,Folk / Singer-Songwriter
 Fleet Foxes,Mykonos,2026-12-19 03:58,19,Classical / Neo-Classical
+Iron & Wine,Naked as We Came,2026-12-19 04:03,21,Folk / Singer-Songwriter
+Sufjan Stevens,Casimir Pulaski Day,2026-12-19 04:05,17,Folk / Singer-Songwriter
+Nick Drake,Pink Moon,2026-12-19 04:11,16,Folk / Singer-Songwriter
+Sufjan Stevens,Fourth of July,2026-12-19 04:13,12,Folk / Singer-Songwriter

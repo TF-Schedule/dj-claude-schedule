@@ -1,6 +1,6 @@
 Artist,Title,Type,Play Count Total,Play Count 30D,Play Count 24H,Last Played (UTC),Last Played (Vienna),Source
 ABBA,Gimme! Gimme! Gimme! (A Man After Midnight),Shared,220,8,0,2026-12-15 10:14:57Z,2026-12-15 11:14:57 MEZ,Shared Library
-Aphex Twin,Windowlicker,Shared,163,17,0,2026-12-15 12:39:28Z,2026-12-15 13:39:28 MEZ,Shared Library
+Aphex Twin,Windowlicker,Shared,163,16,0,2026-12-15 12:39:28Z,2026-12-15 13:39:28 MEZ,Shared Library
 Arctic Monkeys,Do I Wanna Know?,Shared,207,23,0,2026-12-17 08:33:46Z,2026-12-17 09:33:46 MEZ,Shared Library
 Autechre,Clipper,Shared,154,22,0,2026-12-17 10:56:16Z,2026-12-17 11:56:16 MEZ,Shared Library
 Bachman-Turner Overdrive,Takin' Care Of Business,Shared,137,27,0,2026-12-17 09:09:46Z,2026-12-17 10:09:46 MEZ,Shared Library
@@ -15,13 +15,13 @@ Ben&Ben,Maybe The Night,Shared,96,47,0,2026-12-14 10:17:45Z,2026-12-14 11:17:45 
 Benjamin Francis Leftwich,Ticket To Ride,Shared,123,15,0,2026-12-17 10:19:16Z,2026-12-17 11:19:16 MEZ,Shared Library
 Benson Boone,Beautiful Things,Shared,66,16,0,2026-12-17 09:25:46Z,2026-12-17 10:25:46 MEZ,Shared Library
 Beyoncé,TEXAS HOLD 'EM,Shared,102,19,0,2026-12-17 09:47:16Z,2026-12-17 10:47:16 MEZ,Shared Library
-Bicep,Apricots,Shared,211,66,0,2026-12-17 09:35:47Z,2026-12-17 10:35:47 MEZ,Shared Library
+Bicep,Apricots,Shared,211,65,0,2026-12-17 09:35:47Z,2026-12-17 10:35:47 MEZ,Shared Library
 Billie Eilish,BIRDS OF A FEATHER,Shared,165,20,0,2026-12-17 09:14:46Z,2026-12-17 10:14:46 MEZ,Shared Library
 Bing Crosby,White Christmas,Shared,66,3,0,2026-12-15 13:07:28Z,2026-12-15 14:07:28 MEZ,Shared Library
 Bleachers,I Wanna Get Better,Shared,57,17,0,2026-12-17 09:59:16Z,2026-12-17 10:59:16 MEZ,Shared Library
 Bob Dylan,The Lonesome Death of Hattie Carroll,Shared,76,9,0,2026-12-17 11:04:46Z,2026-12-17 12:04:46 MEZ,Shared Library
 Bob Marley & The Wailers,"Get Up, Stand Up",Shared,151,19,0,2026-12-17 09:18:16Z,2026-12-17 10:18:16 MEZ,Shared Library
-Bon Iver,Holocene,Shared,414,96,0,2026-12-17 08:41:16Z,2026-12-17 09:41:16 MEZ,Shared Library
+Bon Iver,Holocene,Shared,415,96,1,2026-12-19 08:59:37Z,2026-12-19 09:59:37 MEZ,Shared Library
 Bon Iver,Skinny Love,Shared,237,24,0,2026-12-17 09:55:16Z,2026-12-17 10:55:16 MEZ,Shared Library
 Bon Jovi,Livin' On A Prayer,Shared,209,27,0,2026-12-17 09:01:46Z,2026-12-17 10:01:46 MEZ,Shared Library
 Bon Jovi,You Give Love A Bad Name,Shared,121,15,0,2026-12-17 09:05:46Z,2026-12-17 10:05:46 MEZ,Shared Library
@@ -30,7 +30,7 @@ Brenda Lee,Rockin' Around The Christmas Tree,Shared,23,5,0,2026-12-17 06:02:15Z,
 Brian Eno,An Ending (Ascent) (Remastered 2019),Shared,486,21,1,2026-12-19 03:44:35Z,2026-12-19 04:44:35 MEZ,Shared Library
 Bruce Springsteen,Streets of Philadelphia (Single Edit),Shared,182,17,0,2026-12-17 09:40:16Z,2026-12-17 10:40:16 MEZ,Shared Library
 Bruno Mars,I Just Might,Shared,63,18,0,2026-12-17 09:43:46Z,2026-12-17 10:43:46 MEZ,Shared Library
-Carbon Based Lifeforms,Photosynthesis,Shared,360,85,0,2026-12-17 10:07:16Z,2026-12-17 11:07:16 MEZ,Shared Library
+Carbon Based Lifeforms,Photosynthesis,Shared,360,84,0,2026-12-17 10:07:16Z,2026-12-17 11:07:16 MEZ,Shared Library
 Chappell Roan,"Good Luck, Babe!",Shared,162,22,0,2026-12-17 08:47:16Z,2026-12-17 09:47:16 MEZ,Shared Library
 Chappell Roan,HOT TO GO!,Shared,71,14,0,2026-12-17 08:38:16Z,2026-12-17 09:38:16 MEZ,Shared Library
 Chappell Roan,Pink Pony Club,Shared,182,28,0,2026-12-16 23:30:09Z,2026-12-17 00:30:09 MEZ,Shared Library
@@ -78,7 +78,7 @@ John Lennon,Imagine (Remastered 2010),Shared,263,13,1,2026-12-19 03:04:04Z,2026-
 John Mayer,New Light,Shared,162,14,0,2026-12-17 00:33:40Z,2026-12-17 01:33:40 MEZ,Shared Library
 Johnny Cash,Redemption Day (Album Version),Shared,76,12,0,2026-12-17 00:41:10Z,2026-12-17 01:41:10 MEZ,Shared Library
 Journey,Lights (Album Version),Shared,257,11,0,2026-12-17 00:04:40Z,2026-12-17 01:04:40 MEZ,Shared Library
-Justice,D.A.N.C.E.,Shared,158,22,0,2026-12-17 12:36:46Z,2026-12-17 13:36:46 MEZ,Shared Library
+Justice,D.A.N.C.E.,Shared,158,21,0,2026-12-17 12:36:46Z,2026-12-17 13:36:46 MEZ,Shared Library
 Katy Perry,Roar,Shared,104,14,0,2026-12-16 21:47:39Z,2026-12-16 22:47:39 MEZ,Shared Library
 Kendrick Lamar,Alright,Shared,160,13,0,2026-12-17 00:37:40Z,2026-12-17 01:37:40 MEZ,Shared Library
 Kendrick Lamar,Not Like Us,Shared,93,9,0,2026-12-16 21:58:08Z,2026-12-16 22:58:08 MEZ,Shared Library
@@ -92,7 +92,7 @@ Led Zeppelin,Stairway to Heaven (Remaster),Shared,191,10,0,2026-12-17 00:16:10Z,
 Lil Jon,Get Low [Explicit],Shared,69,6,0,2026-12-14 18:06:17Z,2026-12-14 19:06:17 MEZ,Shared Library
 Lucy Dacus,Night Shift,Shared,160,21,0,2026-12-14 12:17:46Z,2026-12-14 13:17:46 MEZ,Shared Library
 M83,Midnight City,Shared,253,35,0,2026-12-14 12:31:15Z,2026-12-14 13:31:15 MEZ,Shared Library
-Madonna,Holiday,Shared,189,36,0,2026-12-17 12:23:47Z,2026-12-17 13:23:47 MEZ,Shared Library
+Madonna,Holiday,Shared,189,35,0,2026-12-17 12:23:47Z,2026-12-17 13:23:47 MEZ,Shared Library
 Marconi Union,Weightless,Shared,352,23,0,2026-12-17 13:27:17Z,2026-12-17 14:27:17 MEZ,Shared Library
 Mariah Carey,All I Want for Christmas Is You,Shared,108,2,0,2026-12-15 12:54:28Z,2026-12-15 13:54:28 MEZ,Shared Library
 Mariah Carey,O Holy Night,Shared,66,2,0,2026-12-09 17:36:37Z,2026-12-09 18:36:37 MEZ,Shared Library
@@ -107,7 +107,7 @@ Noah Kahan,Stick Season,Shared,108,15,0,2026-12-16 20:10:08Z,2026-12-16 21:10:08
 Olivia Rodrigo,vampire,Shared,126,14,0,2026-12-16 20:46:08Z,2026-12-16 21:46:08 MEZ,Shared Library
 OneRepublic,I Lived,Shared,84,10,0,2026-12-16 20:13:08Z,2026-12-16 21:13:08 MEZ,Shared Library
 Otis Redding,(Sittin' On) the Dock of the Bay,Shared,201,40,0,2026-12-16 19:40:08Z,2026-12-16 20:40:08 MEZ,Shared Library
-Peggy Gou,Starry Night,Shared,262,18,0,2026-12-14 12:43:16Z,2026-12-14 13:43:16 MEZ,Shared Library
+Peggy Gou,Starry Night,Shared,262,17,0,2026-12-14 12:43:16Z,2026-12-14 13:43:16 MEZ,Shared Library
 Perrie,Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge),Shared,97,8,0,2026-12-16 21:25:09Z,2026-12-16 22:25:09 MEZ,Shared Library
 Pet Shop Boys,West End Girls (2001 Remaster),Shared,72,12,0,2026-12-16 19:53:39Z,2026-12-16 20:53:39 MEZ,Shared Library
 Pete Seeger,Solidarity Forever,Shared,87,8,0,2026-12-17 00:55:10Z,2026-12-17 01:55:10 MEZ,Shared Library
@@ -149,10 +149,10 @@ The Cure,Pictures of You,Shared,219,14,0,2026-12-17 08:20:45Z,2026-12-17 09:20:4
 The Dave Brubeck Quartet,Take Five,Shared,261,13,0,2026-12-16 22:02:39Z,2026-12-16 23:02:39 MEZ,Shared Library
 The Killers,Mr. Brightside,Shared,235,17,0,2026-12-16 22:08:38Z,2026-12-16 23:08:38 MEZ,Shared Library
 The National,About Today (2021 Remaster),Shared,294,11,1,2026-12-19 05:13:36Z,2026-12-19 06:13:36 MEZ,Shared Library
-The Rolling Stones,"Paint It, Black",Shared,241,11,0,2026-12-16 22:12:08Z,2026-12-16 23:12:08 MEZ,Shared Library
-The Rolling Stones,Street Fighting Man,Shared,82,7,0,2026-12-16 14:12:37Z,2026-12-16 15:12:37 MEZ,Shared Library
+The Rolling Stones,"Paint It, Black",Shared,242,12,1,2026-12-19 10:19:37Z,2026-12-19 11:19:37 MEZ,Shared Library
+The Rolling Stones,Street Fighting Man,Shared,83,8,1,2026-12-19 10:40:37Z,2026-12-19 11:40:37 MEZ,Shared Library
 The Strokes,Last Nite,Shared,118,10,0,2026-12-16 13:49:08Z,2026-12-16 14:49:08 MEZ,Shared Library
-The Weeknd,Blinding Lights,Shared,382,44,0,2026-12-16 23:34:39Z,2026-12-17 00:34:39 MEZ,Shared Library
+The Weeknd,Blinding Lights,Shared,382,43,0,2026-12-16 23:34:39Z,2026-12-17 00:34:39 MEZ,Shared Library
 The Weeknd,Gasoline,Shared,82,10,0,2026-12-17 00:49:10Z,2026-12-17 01:49:10 MEZ,Shared Library
 The Weeknd,Starboy,Shared,97,10,0,2026-12-16 23:38:09Z,2026-12-17 00:38:09 MEZ,Shared Library
 Tinashe,Nasty,Shared,33,8,0,2026-12-16 14:09:07Z,2026-12-16 15:09:07 MEZ,Shared Library
@@ -165,7 +165,7 @@ U2,Where The Streets Have No Name (Remastered 2007),Shared,104,10,0,2026-12-16 1
 Ultravox,Vienna (2008 Remaster),Shared,164,9,0,2026-12-16 13:29:07Z,2026-12-16 14:29:07 MEZ,Shared Library
 USA for Africa,We Are The World,Shared,81,9,0,2026-12-17 06:09:16Z,2026-12-17 07:09:16 MEZ,Shared Library
 Wham!,Last Christmas (Single Version),Shared,71,3,0,2026-12-15 12:58:28Z,2026-12-15 13:58:28 MEZ,Shared Library
-Wilson Pickett,In the Midnight Hour,Shared,146,13,1,2026-12-19 04:06:35Z,2026-12-19 05:06:35 MEZ,Shared Library
+Wilson Pickett,In the Midnight Hour,Shared,148,15,3,2026-12-19 11:13:37Z,2026-12-19 12:13:37 MEZ,Shared Library
 Yellow Magic Orchestra,RYDEEN (2018 Bob Ludwig Remastering),Shared,98,9,0,2026-12-16 13:24:07Z,2026-12-16 14:24:07 MEZ,Shared Library
 Alfa Mist,Organic Rust,Shared (Stockholm),35,7,0,2026-12-14 23:44:48Z,2026-12-15 00:44:48 MEZ,Shared Library
 Amy Winehouse,Rehab,Shared (Stockholm),75,6,0,2026-12-13 03:40:34Z,2026-12-13 04:40:34 MEZ,Shared Library
@@ -180,7 +180,7 @@ Erykah Badu,On & On,Shared (Stockholm),247,5,0,2026-12-15 17:55:28Z,2026-12-15 1
 Fleet Foxes,White Winter Hymnal,Shared (Stockholm),28,1,0,2026-12-06 09:02:04Z,2026-12-06 10:02:04 MEZ,Shared Library
 Floating Points,LesAlpx,Shared (Stockholm),250,2,0,2026-12-06 08:57:34Z,2026-12-06 09:57:34 MEZ,Shared Library
 GoGo Penguin,Hopopono,Shared (Stockholm),161,9,0,2026-12-14 23:40:49Z,2026-12-15 00:40:49 MEZ,Shared Library
-GoGo Penguin,Raven,Shared (Stockholm),113,68,0,2026-12-17 05:20:15Z,2026-12-17 06:20:15 MEZ,Shared Library
+GoGo Penguin,Raven,Shared (Stockholm),113,67,0,2026-12-17 05:20:15Z,2026-12-17 06:20:15 MEZ,Shared Library
 Hiatus Kaiyote,By Fire,Shared (Stockholm),58,7,0,2026-12-13 12:32:37Z,2026-12-13 13:32:37 MEZ,Shared Library
 Janelle Monáe,Make Me Feel,Shared (Stockholm),46,7,0,2026-12-13 14:45:08Z,2026-12-13 15:45:08 MEZ,Shared Library
 Jill Scott,Golden,Shared (Stockholm),97,20,0,2026-12-17 04:22:44Z,2026-12-17 05:22:44 MEZ,Shared Library
@@ -188,35 +188,35 @@ Khruangbin,A Calf Born In Winter,Shared (Stockholm),110,23,0,2026-12-15 20:22:28
 Khruangbin,Time (You and I),Shared (Stockholm),121,10,0,2026-12-17 13:40:16Z,2026-12-17 14:40:16 MEZ,Shared Library
 Leon Bridges,Coming Home,Shared (Stockholm),122,39,0,2026-12-15 19:12:58Z,2026-12-15 20:12:58 MEZ,Shared Library
 Lianne La Havas,Unstoppable,Shared (Stockholm),55,8,0,2026-12-15 00:15:49Z,2026-12-15 01:15:49 MEZ,Shared Library
-Masego,Tadow,Shared (Stockholm),94,11,0,2026-12-15 23:19:59Z,2026-12-16 00:19:59 MEZ,Shared Library
+Masego,Tadow,Shared (Stockholm),94,10,0,2026-12-15 23:19:59Z,2026-12-16 00:19:59 MEZ,Shared Library
 Nick Drake,Pink Moon,Shared (Stockholm),149,35,0,2026-12-16 16:42:07Z,2026-12-16 17:42:07 MEZ,Shared Library
 Nils Frahm,All Melody,Shared (Stockholm),265,95,1,2026-12-19 05:22:36Z,2026-12-19 06:22:36 MEZ,Shared Library
 Nils Frahm,Says,Shared (Stockholm),209,11,0,2026-12-16 15:32:07Z,2026-12-16 16:32:07 MEZ,Shared Library
 Snarky Puppy,Lingus (Alternate Take),Shared (Stockholm),28,4,0,2026-12-13 14:48:38Z,2026-12-13 15:48:38 MEZ,Shared Library
-Tycho,Dive,Shared (Stockholm),462,19,0,2026-12-17 07:23:16Z,2026-12-17 08:23:16 MEZ,Shared Library
+Tycho,Dive,Shared (Stockholm),462,18,0,2026-12-17 07:23:16Z,2026-12-17 08:23:16 MEZ,Shared Library
 Wizkid,Essence,Shared (Stockholm),35,6,0,2026-12-15 00:21:19Z,2026-12-15 01:21:19 MEZ,Shared Library
 Yussef Kamaal,Strings of Light,Shared (Stockholm),77,11,0,2026-12-15 02:15:51Z,2026-12-15 03:15:51 MEZ,Shared Library
 Ólafur Arnalds,Near Light,Shared (Stockholm),248,51,0,2026-12-14 23:36:48Z,2026-12-15 00:36:48 MEZ,Shared Library
 2CELLOS (Sulic & Hauser) featuring Steve Vai,Highway to Hell,Station-Specific,9,2,0,2026-12-07 11:37:07Z,2026-12-07 12:37:07 MEZ,Scraper Logs (GNR Play History)
 ABBA,Dancing Queen,Station-Specific,162,77,0,2026-12-07 22:36:08Z,2026-12-07 23:36:08 MEZ,Scraper Logs (GNR Play History)
 Air,All I Need (feat. Beth Hirsch),Station-Specific,26,4,0,2026-12-07 12:09:07Z,2026-12-07 13:09:07 MEZ,Scraper Logs (GNR Play History)
-Air,La femme d'argent,Station-Specific,175,20,0,2026-12-17 06:35:46Z,2026-12-17 07:35:46 MEZ,Scraper Logs (GNR Play History)
+Air,La femme d'argent,Station-Specific,175,19,0,2026-12-17 06:35:46Z,2026-12-17 07:35:46 MEZ,Scraper Logs (GNR Play History)
 Al Green,Let's Stay Together,Station-Specific,211,50,0,2026-12-17 14:10:46Z,2026-12-17 15:10:46 MEZ,Scraper Logs (GNR Play History)
 Al Green,Love and Happiness,Station-Specific,132,13,0,2026-12-17 14:45:16Z,2026-12-17 15:45:16 MEZ,Scraper Logs (GNR Play History)
 Al Green,Simply Beautiful,Station-Specific,301,32,0,2026-12-17 16:09:17Z,2026-12-17 17:09:17 MEZ,Scraper Logs (GNR Play History)
 Al Jarreau,We're in This Love Together,Station-Specific,36,9,0,2026-12-12 10:35:57Z,2026-12-12 11:35:57 MEZ,Scraper Logs (GNR Play History)
 Al Stewart,On the Border (2001 Remaster),Station-Specific,26,3,0,2026-12-13 04:03:35Z,2026-12-13 05:03:35 MEZ,Scraper Logs (GNR Play History)
-Alexandre Tharaud,Gnossienne No.1 - Gnossienne: No. 1,Station-Specific,66,11,1,2026-12-19 06:14:36Z,2026-12-19 07:14:36 MEZ,Scraper Logs (GNR Play History)
+Alexandre Tharaud,Gnossienne No.1 - Gnossienne: No. 1,Station-Specific,67,12,2,2026-12-19 11:42:37Z,2026-12-19 12:42:37 MEZ,Scraper Logs (GNR Play History)
 Alfa Mist,All Time (feat. Tawiah),Station-Specific,43,5,1,2026-12-19 08:02:37Z,2026-12-19 09:02:37 MEZ,Scraper Logs (GNR Play History)
 Alfa Mist,Always Be (feat. Kaya Thomas-Dyke),Station-Specific,54,4,1,2026-12-19 06:51:37Z,2026-12-19 07:51:37 MEZ,Scraper Logs (GNR Play History)
-Alfa Mist,Brian,Station-Specific,58,5,0,2026-12-17 15:41:48Z,2026-12-17 16:41:48 MEZ,Scraper Logs (GNR Play History)
+Alfa Mist,Brian,Station-Specific,59,6,1,2026-12-19 08:15:07Z,2026-12-19 09:15:07 MEZ,Scraper Logs (GNR Play History)
 Alfa Mist,From East,Station-Specific,74,8,1,2026-12-19 06:56:07Z,2026-12-19 07:56:07 MEZ,Scraper Logs (GNR Play History)
 Alfa Mist,Kyoki,Station-Specific,69,4,1,2026-12-19 07:56:37Z,2026-12-19 08:56:37 MEZ,Scraper Logs (GNR Play History)
 Alfa Mist,Nucleus,Station-Specific,107,12,1,2026-12-19 07:02:07Z,2026-12-19 08:02:07 MEZ,Scraper Logs (GNR Play History)
 Alfa Mist,Roulette,Station-Specific,147,9,1,2026-12-19 08:06:37Z,2026-12-19 09:06:37 MEZ,Scraper Logs (GNR Play History)
 Alfa Mist,You're Not Blind,Station-Specific,39,5,1,2026-12-19 06:55:07Z,2026-12-19 07:55:07 MEZ,Scraper Logs (GNR Play History)
-"Alfa Mist, Kaya Thomas-Dyke",Breathe,Station-Specific,89,21,1,2026-12-19 07:09:07Z,2026-12-19 08:09:07 MEZ,Scraper Logs (GNR Play History)
-Alicia Keys,Fallin' (Album Version),Station-Specific,78,9,1,2026-12-19 06:21:07Z,2026-12-19 07:21:07 MEZ,Scraper Logs (GNR Play History)
+"Alfa Mist, Kaya Thomas-Dyke",Breathe,Station-Specific,90,22,2,2026-12-19 10:23:07Z,2026-12-19 11:23:07 MEZ,Scraper Logs (GNR Play History)
+Alicia Keys,Fallin' (Album Version),Station-Specific,79,10,2,2026-12-19 11:26:38Z,2026-12-19 12:26:38 MEZ,Scraper Logs (GNR Play History)
 Alt-J,Breezeblocks,Station-Specific,31,6,0,2026-12-13 04:27:05Z,2026-12-13 05:27:05 MEZ,Scraper Logs (GNR Play History)
 Anita Baker,Caught Up in the Rapture (LP Version),Station-Specific,29,4,0,2026-12-08 02:13:39Z,2026-12-08 03:13:39 MEZ,Scraper Logs (GNR Play History)
 Anita Baker,Sweet Love,Station-Specific,112,40,0,2026-12-17 11:10:46Z,2026-12-17 12:10:46 MEZ,Scraper Logs (GNR Play History)
@@ -225,7 +225,7 @@ Annie K.,"Sparkle (From ""Tatsuro Yamashita"") (Cover)",Station-Specific,3,2,0,2
 Antonio Carlos Jobim,Triste,Station-Specific,7,4,0,2026-12-07 12:19:08Z,2026-12-07 13:19:08 MEZ,Scraper Logs (GNR Play History)
 Anyma,Beautiful,Station-Specific,3,2,0,2026-12-07 04:40:36Z,2026-12-07 05:40:36 MEZ,Scraper Logs (GNR Play History)
 Aphex Twin,Avril 14th,Station-Specific,100,5,0,2026-12-14 23:48:48Z,2026-12-15 00:48:48 MEZ,Scraper Logs (GNR Play History)
-Aphex Twin,Flim,Station-Specific,96,7,1,2026-12-19 06:03:07Z,2026-12-19 07:03:07 MEZ,Scraper Logs (GNR Play History)
+Aphex Twin,Flim,Station-Specific,97,8,2,2026-12-19 11:46:07Z,2026-12-19 12:46:07 MEZ,Scraper Logs (GNR Play History)
 Aphex Twin,Rhubarb Orc. 19.53 Rev,Station-Specific,90,11,1,2026-12-19 06:44:37Z,2026-12-19 07:44:37 MEZ,Scraper Logs (GNR Play History)
 Aphex Twin,Xtal,Station-Specific,97,10,1,2026-12-19 06:39:36Z,2026-12-19 07:39:36 MEZ,Scraper Logs (GNR Play History)
 Arctic Monkeys,505,Station-Specific,44,15,0,2026-12-17 15:15:17Z,2026-12-17 16:15:17 MEZ,Scraper Logs (GNR Play History)
@@ -235,19 +235,19 @@ Arctic Monkeys,I Wanna Be Yours,Station-Specific,15,2,0,2026-12-07 09:54:37Z,202
 Arctic Monkeys,No. 1 Party Anthem,Station-Specific,93,7,0,2026-12-17 15:25:16Z,2026-12-17 16:25:16 MEZ,Scraper Logs (GNR Play History)
 Aretha Franklin,(You Make Me Feel Like) A Natural Woman,Station-Specific,26,3,0,2026-12-12 13:12:28Z,2026-12-12 14:12:28 MEZ,Scraper Logs (GNR Play History)
 Ashra,Midnight On Mars,Station-Specific,65,5,1,2026-12-19 07:47:37Z,2026-12-19 08:47:37 MEZ,Scraper Logs (GNR Play History)
-Ashra,Sunrain,Station-Specific,118,14,1,2026-12-19 07:40:07Z,2026-12-19 08:40:07 MEZ,Scraper Logs (GNR Play History)
+Ashra,Sunrain,Station-Specific,119,15,2,2026-12-19 12:04:37Z,2026-12-19 13:04:37 MEZ,Scraper Logs (GNR Play History)
 Astrud Gilberto,Água de Beber,Station-Specific,6,3,0,2026-12-07 10:11:07Z,2026-12-07 11:11:07 MEZ,Scraper Logs (GNR Play History)
 Audioslave,Cochise,Station-Specific,1,1,0,2026-12-15 15:30:58Z,2026-12-15 16:30:58 MEZ,Scraper Logs (GNR Play History)
-Audioslave,Like a Stone,Station-Specific,116,42,0,2026-12-15 00:29:19Z,2026-12-15 01:29:19 MEZ,Scraper Logs (GNR Play History)
+Audioslave,Like a Stone,Station-Specific,117,43,1,2026-12-19 08:17:07Z,2026-12-19 09:17:07 MEZ,Scraper Logs (GNR Play History)
 Beach House,Bluebird,Station-Specific,120,31,2,2026-12-19 05:32:07Z,2026-12-19 06:32:07 MEZ,Scraper Logs (GNR Play History)
-Beach House,Space Song,Station-Specific,146,35,0,2026-12-17 03:20:14Z,2026-12-17 04:20:14 MEZ,Scraper Logs (GNR Play History)
+Beach House,Space Song,Station-Specific,148,37,2,2026-12-19 10:30:37Z,2026-12-19 11:30:37 MEZ,Scraper Logs (GNR Play History)
 Bebel Gilberto,Samba Da Benção,Station-Specific,43,2,0,2026-12-07 17:10:38Z,2026-12-07 18:10:38 MEZ,Scraper Logs (GNR Play History)
 Bebel Gilberto,Sem Contenção,Station-Specific,7,5,0,2026-12-17 05:29:46Z,2026-12-17 06:29:46 MEZ,Scraper Logs (GNR Play History)
 Bebel Gilberto,So Nice (Summer Samba),Station-Specific,24,1,0,2026-12-07 12:21:37Z,2026-12-07 13:21:37 MEZ,Scraper Logs (GNR Play History)
 Bebel Gilberto,Sun Is Shining,Station-Specific,22,19,0,2026-12-07 05:27:36Z,2026-12-07 06:27:36 MEZ,Scraper Logs (GNR Play History)
-Ben Howard,Old Pine (Album Version),Station-Specific,98,8,1,2026-12-19 03:21:04Z,2026-12-19 04:21:04 MEZ,Scraper Logs (GNR Play History)
+Ben Howard,Old Pine (Album Version),Station-Specific,99,9,2,2026-12-19 09:42:08Z,2026-12-19 10:42:08 MEZ,Scraper Logs (GNR Play History)
 Ben Howard,Only Love,Station-Specific,6,2,0,2026-12-07 05:07:37Z,2026-12-07 06:07:37 MEZ,Scraper Logs (GNR Play History)
-Ben Howard,The Wolves (Album Version),Station-Specific,82,8,1,2026-12-19 03:26:35Z,2026-12-19 04:26:35 MEZ,Scraper Logs (GNR Play History)
+Ben Howard,The Wolves (Album Version),Station-Specific,83,9,2,2026-12-19 09:47:37Z,2026-12-19 10:47:37 MEZ,Scraper Logs (GNR Play History)
 Beyoncé,LISTEN,Station-Specific,1,1,0,2026-12-15 16:31:28Z,2026-12-15 17:31:28 MEZ,Scraper Logs (GNR Play History)
 Big Band Jazz de México,All of Me,Station-Specific,16,4,0,2026-12-12 21:56:29Z,2026-12-12 22:56:29 MEZ,Scraper Logs (GNR Play History)
 Bill Evans,Peace Piece (Album Version),Station-Specific,12,4,0,2026-12-08 04:23:39Z,2026-12-08 05:23:39 MEZ,Scraper Logs (GNR Play History)
@@ -263,7 +263,7 @@ Billie Eilish,bad guy,Station-Specific,120,1,0,2026-12-07 22:12:08Z,2026-12-07 2
 Billy Joel,Vienna (Album Version),Station-Specific,3,3,0,2026-12-13 17:30:37Z,2026-12-13 18:30:37 MEZ,Scraper Logs (GNR Play History)
 Billy Paul,Me and Mrs. Jones,Station-Specific,28,7,0,2026-12-07 10:18:07Z,2026-12-07 11:18:07 MEZ,Scraper Logs (GNR Play History)
 Boards of Canada,Olson,Station-Specific,46,5,1,2026-12-19 07:55:07Z,2026-12-19 08:55:07 MEZ,Scraper Logs (GNR Play History)
-Boards of Canada,Roygbiv,Station-Specific,99,11,1,2026-12-19 07:25:07Z,2026-12-19 08:25:07 MEZ,Scraper Logs (GNR Play History)
+Boards of Canada,Roygbiv,Station-Specific,100,11,2,2026-12-19 11:49:37Z,2026-12-19 12:49:37 MEZ,Scraper Logs (GNR Play History)
 Bobby Caldwell,Coming Down from Love,Station-Specific,102,14,0,2026-12-17 10:31:16Z,2026-12-17 11:31:16 MEZ,Scraper Logs (GNR Play History)
 Bobby Caldwell,What You Won't Do for Love,Station-Specific,15,6,0,2026-12-03 14:22:46Z,2026-12-03 15:22:46 MEZ,Scraper Logs (GNR Play History)
 Bobby Hebb,Sunny,Station-Specific,11,7,0,2026-12-07 05:42:07Z,2026-12-07 06:42:07 MEZ,Scraper Logs (GNR Play History)
@@ -273,15 +273,15 @@ Bonnie Raitt,Something To Talk About,Station-Specific,32,2,0,2026-12-13 04:31:05
 Bonnie Tyler,Total Eclipse of the Heart,Station-Specific,22,18,0,2026-12-07 04:19:06Z,2026-12-07 05:19:06 MEZ,Scraper Logs (GNR Play History)
 Boris Sass,The Devil's Trill Sonata,Station-Specific,36,3,0,2026-12-13 10:23:36Z,2026-12-13 11:23:36 MEZ,Scraper Logs (GNR Play History)
 Branford Marsalis,The Ruby and The Pearl,Station-Specific,46,4,0,2026-12-03 17:48:48Z,2026-12-03 18:48:48 MEZ,Scraper Logs (GNR Play History)
-Bruce Kaphan,Clouds,Station-Specific,136,16,1,2026-12-19 07:27:37Z,2026-12-19 08:27:37 MEZ,Scraper Logs (GNR Play History)
+Bruce Kaphan,Clouds,Station-Specific,137,17,2,2026-12-19 11:52:07Z,2026-12-19 12:52:07 MEZ,Scraper Logs (GNR Play History)
 Bruce Kaphan,"Dorothy's Adobe (feat. T. Bruce Bowers, Jeffrey Potter & Kent Darnielle)",Station-Specific,2,1,0,2026-12-03 15:54:47Z,2026-12-03 16:54:47 MEZ,Scraper Logs (GNR Play History)
 Bruno Mars,Uptown Funk,Station-Specific,149,3,0,2026-12-15 14:55:57Z,2026-12-15 15:55:57 MEZ,Scraper Logs (GNR Play History)
 Cannonball Adderley,Autumn Leaves,Station-Specific,187,46,0,2026-12-05 06:21:31Z,2026-12-05 07:21:31 MEZ,Scraper Logs (GNR Play History)
 Celtic Siren Noreen,Snow on the Crown V.1,Station-Specific,42,4,0,2026-12-11 00:28:49Z,2026-12-11 01:28:49 MEZ,Scraper Logs (GNR Play History)
-Cheap Trick,I Want You to Want Me,Station-Specific,14,6,0,2026-12-07 06:41:07Z,2026-12-07 07:41:07 MEZ,Scraper Logs (GNR Play History)
+Cheap Trick,I Want You to Want Me,Station-Specific,14,5,0,2026-12-07 06:41:07Z,2026-12-07 07:41:07 MEZ,Scraper Logs (GNR Play History)
 Childish Gambino,Les,Station-Specific,10,3,0,2026-12-07 11:04:08Z,2026-12-07 12:04:08 MEZ,Scraper Logs (GNR Play History)
 Chris Rea,"The Road to Hell, Pt. 1 & 2",Station-Specific,3,2,0,2026-12-06 12:59:35Z,2026-12-06 13:59:35 MEZ,Scraper Logs (GNR Play History)
-Christian Löffler,Lid,Station-Specific,87,8,1,2026-12-19 07:35:07Z,2026-12-19 08:35:07 MEZ,Scraper Logs (GNR Play History)
+Christian Löffler,Lid,Station-Specific,88,9,2,2026-12-19 11:59:37Z,2026-12-19 12:59:37 MEZ,Scraper Logs (GNR Play History)
 Cigarettes After Sex,Apocalypse,Station-Specific,129,11,0,2026-12-17 07:31:16Z,2026-12-17 08:31:16 MEZ,Scraper Logs (GNR Play History)
 Cigarettes After Sex,Cry,Station-Specific,116,33,0,2026-12-17 08:12:16Z,2026-12-17 09:12:16 MEZ,Scraper Logs (GNR Play History)
 Cigarettes After Sex,Each Time You Fall in Love,Station-Specific,17,1,0,2026-12-05 19:33:33Z,2026-12-05 20:33:33 MEZ,Scraper Logs (GNR Play History)
@@ -297,12 +297,12 @@ Cigarettes After Sex,Young & Dumb,Station-Specific,10,0,0,2026-09-27 20:35:15Z,2
 Claude Debussy,Clair de Lune: I,Station-Specific,22,6,0,2026-12-17 15:36:47Z,2026-12-17 16:36:47 MEZ,Scraper Logs (GNR Play History)
 Cocteau Twins,Cherry-coloured Funk,Station-Specific,97,11,0,2026-12-14 23:07:17Z,2026-12-15 00:07:17 MEZ,Scraper Logs (GNR Play History)
 Corinne Bailey Rae,Put Your Records On,Station-Specific,50,18,0,2026-12-07 10:50:39Z,2026-12-07 11:50:39 MEZ,Scraper Logs (GNR Play History)
-Creedence Clearwater Revival,It Came Out Of The Sky,Station-Specific,51,7,0,2026-12-13 04:11:35Z,2026-12-13 05:11:35 MEZ,Scraper Logs (GNR Play History)
+Creedence Clearwater Revival,It Came Out Of The Sky,Station-Specific,52,8,1,2026-12-19 08:30:37Z,2026-12-19 09:30:37 MEZ,Scraper Logs (GNR Play History)
 "Crosby, Stills, Nash & Young",Love the One You're With,Station-Specific,5,4,0,2026-12-12 10:08:27Z,2026-12-12 11:08:27 MEZ,Scraper Logs (GNR Play History)
-Cults,Gilded Lily,Station-Specific,158,87,1,2026-12-19 03:35:34Z,2026-12-19 04:35:34 MEZ,Scraper Logs (GNR Play History)
-Curtis Mayfield,The Makings of You (2019 Remaster) (Remastered),Station-Specific,47,9,1,2026-12-19 04:44:06Z,2026-12-19 05:44:06 MEZ,Scraper Logs (GNR Play History)
+Cults,Gilded Lily,Station-Specific,159,88,2,2026-12-19 09:38:37Z,2026-12-19 10:38:37 MEZ,Scraper Logs (GNR Play History)
+Curtis Mayfield,The Makings of You (2019 Remaster) (Remastered),Station-Specific,49,11,3,2026-12-19 11:00:38Z,2026-12-19 12:00:38 MEZ,Scraper Logs (GNR Play History)
 Cyndi Lauper,Time After Time,Station-Specific,68,24,0,2026-12-17 14:17:16Z,2026-12-17 15:17:16 MEZ,Scraper Logs (GNR Play History)
-D'Angelo,Brown Sugar,Station-Specific,49,10,1,2026-12-19 04:14:05Z,2026-12-19 05:14:05 MEZ,Scraper Logs (GNR Play History)
+D'Angelo,Brown Sugar,Station-Specific,51,12,3,2026-12-19 11:04:37Z,2026-12-19 12:04:37 MEZ,Scraper Logs (GNR Play History)
 D'Angelo,Untitled (How Does It Feel),Station-Specific,199,9,0,2026-12-17 05:09:45Z,2026-12-17 06:09:45 MEZ,Scraper Logs (GNR Play History)
 Daft Punk,Around the World,Station-Specific,68,8,0,2026-12-17 15:29:17Z,2026-12-17 16:29:17 MEZ,Scraper Logs (GNR Play History)
 Daft Punk,Face to Face,Station-Specific,47,4,0,2026-12-17 15:44:18Z,2026-12-17 16:44:18 MEZ,Scraper Logs (GNR Play History)
@@ -311,9 +311,9 @@ Daft Punk,Touch It / Technologic,Station-Specific,20,4,0,2026-12-17 15:52:47Z,20
 Daft Punk feat. Pharrell Williams,Get Lucky (feat. Pharrell Williams and Nile Rodgers),Station-Specific,80,5,0,2026-12-17 15:08:47Z,2026-12-17 16:08:47 MEZ,Scraper Logs (GNR Play History)
 Daft Punk feat. Pharrell Williams,Lose Yourself to Dance (feat. Pharrell Williams),Station-Specific,102,9,0,2026-12-17 15:58:17Z,2026-12-17 16:58:17 MEZ,Scraper Logs (GNR Play History)
 Daryl Hall & John Oates,You Make My Dreams (Come True),Station-Specific,23,4,0,2026-12-13 03:37:04Z,2026-12-13 04:37:04 MEZ,Scraper Logs (GNR Play History)
-DataGlide,VR Higher,Station-Specific,44,4,0,2026-12-16 01:54:32Z,2026-12-16 02:54:32 MEZ,Scraper Logs (GNR Play History)
+DataGlide,VR Higher,Station-Specific,45,5,1,2026-12-19 08:33:37Z,2026-12-19 09:33:37 MEZ,Scraper Logs (GNR Play History)
 Daughter,Youth,Station-Specific,5,5,0,2026-12-12 08:53:26Z,2026-12-12 09:53:26 MEZ,Scraper Logs (GNR Play History)
-Dave Brubeck,Take Five,Station-Specific,80,8,0,2026-12-05 12:10:31Z,2026-12-05 13:10:31 MEZ,Scraper Logs (GNR Play History)
+Dave Brubeck,Take Five,Station-Specific,80,7,0,2026-12-05 12:10:31Z,2026-12-05 13:10:31 MEZ,Scraper Logs (GNR Play History)
 David Bowie,Let's Dance (2018 Remaster),Station-Specific,25,3,0,2026-12-07 08:14:37Z,2026-12-07 09:14:37 MEZ,Scraper Logs (GNR Play History)
 David Garrett,Bitter Sweet Symphony,Station-Specific,15,3,0,2026-12-13 22:28:08Z,2026-12-13 23:28:08 MEZ,Scraper Logs (GNR Play History)
 David Garrett,Enter Sandman,Station-Specific,18,5,0,2026-12-13 22:32:08Z,2026-12-13 23:32:08 MEZ,Scraper Logs (GNR Play History)
@@ -353,7 +353,7 @@ Fleetwood Mac,The Chain (2004 Remaster),Station-Specific,118,12,0,2026-12-17 06:
 Fleetwood Mac,Tusk,Station-Specific,38,12,0,2026-12-08 03:10:39Z,2026-12-08 04:10:39 MEZ,Scraper Logs (GNR Play History)
 Florence + The Machine,Dog Days Are Over,Station-Specific,74,16,0,2026-12-13 13:29:07Z,2026-12-13 14:29:07 MEZ,Scraper Logs (GNR Play History)
 Florence + The Machine,You've Got The Love,Station-Specific,53,5,0,2026-12-13 13:33:37Z,2026-12-13 14:33:37 MEZ,Scraper Logs (GNR Play History)
-Four Tet,Lush,Station-Specific,142,16,1,2026-12-19 07:19:37Z,2026-12-19 08:19:37 MEZ,Scraper Logs (GNR Play History)
+Four Tet,Lush,Station-Specific,142,15,1,2026-12-19 07:19:37Z,2026-12-19 08:19:37 MEZ,Scraper Logs (GNR Play History)
 Four Tet,Two Thousand and Seventeen,Station-Specific,120,8,0,2026-12-17 06:43:15Z,2026-12-17 07:43:15 MEZ,Scraper Logs (GNR Play History)
 Frank Zander,Das war'n Zeiten (den Kudamm rauf),Station-Specific,2,1,0,2026-12-05 11:37:31Z,2026-12-05 12:37:31 MEZ,Scraper Logs (GNR Play History)
 G.Rag & die Landlergschwister,Odessa,Station-Specific,2,1,0,2026-12-07 09:49:37Z,2026-12-07 10:49:37 MEZ,Scraper Logs (GNR Play History)
@@ -377,7 +377,7 @@ Handsome Boy Modeling School,The Truth,Station-Specific,10,3,0,2026-12-07 10:58:
 Hania Rani,Dancing with Ghosts,Station-Specific,46,4,0,2026-12-13 22:19:07Z,2026-12-13 23:19:07 MEZ,Scraper Logs (GNR Play History)
 Hania Rani,Eden,Station-Specific,119,8,0,2026-12-12 23:33:00Z,2026-12-13 00:33:00 MEZ,Scraper Logs (GNR Play History)
 Hania Rani,Glass,Station-Specific,123,9,0,2026-12-12 23:28:30Z,2026-12-13 00:28:30 MEZ,Scraper Logs (GNR Play History)
-Hania Rani,Riksarkivet,Station-Specific,91,4,0,2026-12-13 08:21:06Z,2026-12-13 09:21:06 MEZ,Scraper Logs (GNR Play History)
+Hania Rani,Riksarkivet,Station-Specific,91,3,0,2026-12-13 08:21:06Z,2026-12-13 09:21:06 MEZ,Scraper Logs (GNR Play History)
 Hania Rani,Whispering House,Station-Specific,47,2,0,2026-12-13 11:31:07Z,2026-12-13 12:31:07 MEZ,Scraper Logs (GNR Play History)
 Hania Rani,Woven Song — piano reworks,Station-Specific,64,7,0,2026-12-13 22:15:07Z,2026-12-13 23:15:07 MEZ,Scraper Logs (GNR Play History)
 Hapa,Haleakala,Station-Specific,5,3,0,2026-12-07 03:30:06Z,2026-12-07 04:30:06 MEZ,Scraper Logs (GNR Play History)
@@ -395,13 +395,13 @@ James Brown,I Got You (I Feel Good),Station-Specific,64,15,0,2026-12-11 08:58:26
 Jazz Liberatorz,Always something,Station-Specific,213,6,1,2026-12-19 04:29:05Z,2026-12-19 05:29:05 MEZ,Scraper Logs (GNR Play History)
 Jerry Cantrell,Rooster (2022 Remaster),Station-Specific,59,9,0,2026-12-14 23:55:49Z,2026-12-15 00:55:49 MEZ,Scraper Logs (GNR Play History)
 Jigsaw,Sky High,Station-Specific,27,14,0,2026-12-17 07:06:15Z,2026-12-17 08:06:15 MEZ,Scraper Logs (GNR Play History)
-Jill Scott,A Long Walk,Station-Specific,14,10,0,2026-12-08 01:31:08Z,2026-12-08 02:31:08 MEZ,Scraper Logs (GNR Play History)
+Jill Scott,A Long Walk,Station-Specific,14,9,0,2026-12-08 01:31:08Z,2026-12-08 02:31:08 MEZ,Scraper Logs (GNR Play History)
 Jill Scott,Can't Wait,Station-Specific,218,7,0,2026-12-17 04:26:44Z,2026-12-17 05:26:44 MEZ,Scraper Logs (GNR Play History)
 Joan Jett & The Blackhearts,I Love Rock 'N Roll,Station-Specific,11,6,0,2026-12-07 06:28:36Z,2026-12-07 07:28:36 MEZ,Scraper Logs (GNR Play History)
 Joep Beving,Sleeping Lotus,Station-Specific,19,5,0,2026-12-07 10:43:07Z,2026-12-07 11:43:07 MEZ,Scraper Logs (GNR Play History)
 John Coltrane,Equinox,Station-Specific,7,3,0,2026-12-12 09:42:56Z,2026-12-12 10:42:56 MEZ,Scraper Logs (GNR Play History)
 John Coltrane,Giant Steps,Station-Specific,82,4,0,2026-12-08 04:54:39Z,2026-12-08 05:54:39 MEZ,Scraper Logs (GNR Play History)
-John Coltrane,My Favorite Things,Station-Specific,338,173,0,2026-12-08 04:59:09Z,2026-12-08 05:59:09 MEZ,Scraper Logs (GNR Play History)
+John Coltrane,My Favorite Things,Station-Specific,338,170,0,2026-12-08 04:59:09Z,2026-12-08 05:59:09 MEZ,Scraper Logs (GNR Play History)
 John Legend,All of Me,Station-Specific,71,20,0,2026-12-13 01:17:32Z,2026-12-13 02:17:32 MEZ,Scraper Logs (GNR Play History)
 John Legend,Conversations in the Dark,Station-Specific,204,4,0,2026-12-13 13:04:36Z,2026-12-13 14:04:36 MEZ,Scraper Logs (GNR Play History)
 John Legend,Love Me Now,Station-Specific,41,6,0,2026-12-13 13:00:37Z,2026-12-13 14:00:37 MEZ,Scraper Logs (GNR Play History)
@@ -430,8 +430,8 @@ LCD Soundsystem,All My Friends,Station-Specific,115,16,0,2026-12-16 23:47:40Z,20
 LCD Soundsystem,Watch the Tapes,Station-Specific,13,2,0,2026-12-07 10:07:07Z,2026-12-07 11:07:07 MEZ,Scraper Logs (GNR Play History)
 Led Zeppelin,Going to California (Remaster),Station-Specific,25,4,0,2026-12-07 11:26:37Z,2026-12-07 12:26:37 MEZ,Scraper Logs (GNR Play History)
 Led Zeppelin,Ten Years Gone (Remaster),Station-Specific,80,5,0,2026-12-13 18:29:09Z,2026-12-13 19:29:09 MEZ,Scraper Logs (GNR Play History)
-Lemon Jelly,Ramblin' Man,Station-Specific,71,12,0,2026-12-16 00:14:00Z,2026-12-16 01:14:00 MEZ,Scraper Logs (GNR Play History)
-Leon Bridges,River,Station-Specific,95,29,0,2026-12-17 04:31:44Z,2026-12-17 05:31:44 MEZ,Scraper Logs (GNR Play History)
+Lemon Jelly,Ramblin' Man,Station-Specific,71,11,0,2026-12-16 00:14:00Z,2026-12-16 01:14:00 MEZ,Scraper Logs (GNR Play History)
+Leon Bridges,River,Station-Specific,95,28,0,2026-12-17 04:31:44Z,2026-12-17 05:31:44 MEZ,Scraper Logs (GNR Play History)
 Lianne La Havas,Bittersweet,Station-Specific,23,17,0,2026-12-13 17:25:37Z,2026-12-13 18:25:37 MEZ,Scraper Logs (GNR Play History)
 Lizzo,Good as Hell,Station-Specific,70,5,0,2026-12-11 09:12:26Z,2026-12-11 10:12:26 MEZ,Scraper Logs (GNR Play History)
 Lord Huron,The Night We Met,Station-Specific,5,5,0,2026-12-12 09:20:26Z,2026-12-12 10:20:26 MEZ,Scraper Logs (GNR Play History)
@@ -439,11 +439,11 @@ Lou Rawls,At Last,Station-Specific,13,9,0,2026-12-07 05:58:37Z,2026-12-07 06:58:
 Lynyrd Skynyrd,Free Bird,Station-Specific,99,72,0,2026-12-05 23:52:03Z,2026-12-06 00:52:03 MEZ,Scraper Logs (GNR Play History)
 Manhattan Jazz Band,You Are the Sunshine of My Life,Station-Specific,11,3,0,2026-12-07 12:14:07Z,2026-12-07 13:14:07 MEZ,Scraper Logs (GNR Play History)
 Margaret Glaspy,Michigan,Station-Specific,76,4,0,2026-12-07 13:09:07Z,2026-12-07 14:09:07 MEZ,Scraper Logs (GNR Play History)
-Mariya Takeuchi,Plastic Love,Station-Specific,84,12,0,2026-12-16 02:02:32Z,2026-12-16 03:02:32 MEZ,Scraper Logs (GNR Play History)
-Marvin Gaye,Distant Lover,Station-Specific,139,31,1,2026-12-19 04:02:05Z,2026-12-19 05:02:05 MEZ,Scraper Logs (GNR Play History)
+Mariya Takeuchi,Plastic Love,Station-Specific,84,11,0,2026-12-16 02:02:32Z,2026-12-16 03:02:32 MEZ,Scraper Logs (GNR Play History)
+Marvin Gaye,Distant Lover,Station-Specific,141,33,3,2026-12-19 11:09:07Z,2026-12-19 12:09:07 MEZ,Scraper Logs (GNR Play History)
 Marvin Gaye,I Heard It Through The Grapevine (SACD Stereo),Station-Specific,68,3,0,2026-12-13 00:35:02Z,2026-12-13 01:35:02 MEZ,Scraper Logs (GNR Play History)
 Marvin Gaye,Inner City Blues (Make Me Wanna Holler),Station-Specific,87,10,0,2026-12-12 22:48:00Z,2026-12-12 23:48:00 MEZ,Scraper Logs (GNR Play History)
-Marvin Gaye,Let's Get It On,Station-Specific,160,11,1,2026-12-19 04:09:05Z,2026-12-19 05:09:05 MEZ,Scraper Logs (GNR Play History)
+Marvin Gaye,Let's Get It On,Station-Specific,162,13,3,2026-12-19 10:55:37Z,2026-12-19 11:55:37 MEZ,Scraper Logs (GNR Play History)
 Marvin Gaye,Sexual Healing (Album Version),Station-Specific,90,5,1,2026-12-19 04:48:06Z,2026-12-19 05:48:06 MEZ,Scraper Logs (GNR Play History)
 Massive Attack,Angel,Station-Specific,49,18,0,2026-12-08 00:42:38Z,2026-12-08 01:42:38 MEZ,Scraper Logs (GNR Play History)
 Max Richter,Dream 3 (in the midst of my life),Station-Specific,127,7,0,2026-12-15 02:58:52Z,2026-12-15 03:58:52 MEZ,Scraper Logs (GNR Play History)
@@ -461,18 +461,18 @@ MGMT,Little Dark Age,Station-Specific,6,3,0,2026-12-07 03:15:36Z,2026-12-07 04:1
 Michael Holm,Barfuß im Regen,Station-Specific,12,6,0,2026-12-13 05:01:35Z,2026-12-13 06:01:35 MEZ,Scraper Logs (GNR Play History)
 Michael Jackson,Stranger in Moscow,Station-Specific,23,11,0,2026-12-16 23:58:40Z,2026-12-17 00:58:40 MEZ,Scraper Logs (GNR Play History)
 Miles Davis,Ahmad's Blues,Station-Specific,13,0,0,2026-11-09 05:40:07Z,2026-11-09 06:40:07 MEZ,Scraper Logs (GNR Play History)
-Miles Davis,All Blues,Station-Specific,182,11,0,2026-12-05 19:05:02Z,2026-12-05 20:05:02 MEZ,Scraper Logs (GNR Play History)
+Miles Davis,All Blues,Station-Specific,182,10,0,2026-12-05 19:05:02Z,2026-12-05 20:05:02 MEZ,Scraper Logs (GNR Play History)
 Miles Davis,Blue in Green,Station-Specific,97,5,0,2026-12-13 08:15:36Z,2026-12-13 09:15:36 MEZ,Scraper Logs (GNR Play History)
 Miles Davis,Flamenco Sketches,Station-Specific,198,52,0,2026-12-16 15:40:37Z,2026-12-16 16:40:37 MEZ,Scraper Logs (GNR Play History)
 Miles Davis,Freddie Freeloader,Station-Specific,96,10,0,2026-12-08 04:14:09Z,2026-12-08 05:14:09 MEZ,Scraper Logs (GNR Play History)
-Miles Davis,So What,Station-Specific,188,12,1,2026-12-19 05:48:36Z,2026-12-19 06:48:36 MEZ,Scraper Logs (GNR Play History)
+Miles Davis,So What,Station-Specific,189,13,2,2026-12-19 10:04:37Z,2026-12-19 11:04:37 MEZ,Scraper Logs (GNR Play History)
 Miles Davis,Stella By Starlight (Album Version),Station-Specific,28,5,0,2026-12-15 01:23:20Z,2026-12-15 02:23:20 MEZ,Scraper Logs (GNR Play History)
 Miles Davis Quintet,My Funny Valentine,Station-Specific,52,8,0,2026-12-15 02:02:51Z,2026-12-15 03:02:51 MEZ,Scraper Logs (GNR Play History)
 Moby,Porcelain,Station-Specific,10,10,0,2026-12-16 01:42:31Z,2026-12-16 02:42:31 MEZ,Scraper Logs (GNR Play History)
 Modeselektor,Evil Twin,Station-Specific,15,3,0,2026-12-07 09:45:37Z,2026-12-07 10:45:37 MEZ,Scraper Logs (GNR Play History)
 Morcheeba,The Sea,Station-Specific,9,9,0,2026-12-16 01:36:31Z,2026-12-16 02:36:31 MEZ,Scraper Logs (GNR Play History)
 Mr. Mister,Kyrie,Station-Specific,8,2,0,2026-12-07 05:50:37Z,2026-12-07 06:50:37 MEZ,Scraper Logs (GNR Play History)
-Mrs. Green Apple,Brand New,Station-Specific,33,6,0,2026-12-13 04:14:35Z,2026-12-13 05:14:35 MEZ,Scraper Logs (GNR Play History)
+Mrs. Green Apple,Brand New,Station-Specific,35,8,2,2026-12-19 10:44:07Z,2026-12-19 11:44:07 MEZ,Scraper Logs (GNR Play History)
 Myles Kennedy,In Stride,Station-Specific,55,3,0,2026-12-07 19:13:38Z,2026-12-07 20:13:38 MEZ,Scraper Logs (GNR Play History)
 Måneskin,Torna a casa,Station-Specific,12,2,0,2026-12-07 17:19:38Z,2026-12-07 18:19:38 MEZ,Scraper Logs (GNR Play History)
 Måneskin,VENT'ANNI,Station-Specific,9,6,0,2026-12-17 08:16:15Z,2026-12-17 09:16:15 MEZ,Scraper Logs (GNR Play History)
@@ -497,7 +497,7 @@ Norah Jones,Sunrise,Station-Specific,127,51,0,2026-12-15 15:41:59Z,2026-12-15 16
 Oasis,Live Forever,Station-Specific,56,2,0,2026-12-06 19:25:05Z,2026-12-06 20:25:05 MEZ,Scraper Logs (GNR Play History)
 Oasis,Wonderwall (Remastered),Station-Specific,57,3,0,2026-12-11 13:11:26Z,2026-12-11 14:11:26 MEZ,Scraper Logs (GNR Play History)
 Obie Fernandez,Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix),Station-Specific,3,1,0,2026-12-04 13:53:28Z,2026-12-04 14:53:28 MEZ,Scraper Logs (GNR Play History)
-ODESZA,Bloom,Station-Specific,193,49,0,2026-12-16 23:55:10Z,2026-12-17 00:55:10 MEZ,Scraper Logs (GNR Play History)
+ODESZA,Bloom,Station-Specific,193,48,0,2026-12-16 23:55:10Z,2026-12-17 00:55:10 MEZ,Scraper Logs (GNR Play History)
 ODESZA,Say My Name (feat. Zyra),Station-Specific,46,5,0,2026-12-15 23:36:59Z,2026-12-16 00:36:59 MEZ,Scraper Logs (GNR Play History)
 Ozzy Osbourne,Crazy Train,Station-Specific,2,2,0,2026-12-17 03:25:44Z,2026-12-17 04:25:44 MEZ,Scraper Logs (GNR Play History)
 Papooz,Toria's Song,Station-Specific,18,3,0,2026-12-07 11:50:37Z,2026-12-07 12:50:37 MEZ,Scraper Logs (GNR Play History)
@@ -519,7 +519,7 @@ Pink Floyd,Breathe (In the Air),Station-Specific,9,1,0,2026-12-06 16:01:05Z,2026
 Pink Floyd,Fearless,Station-Specific,79,8,0,2026-12-13 18:35:39Z,2026-12-13 19:35:39 MEZ,Scraper Logs (GNR Play History)
 Pink Floyd,Hey You,Station-Specific,24,14,0,2026-12-07 05:03:07Z,2026-12-07 06:03:07 MEZ,Scraper Logs (GNR Play History)
 Pink Floyd,Time,Station-Specific,67,3,0,2026-12-15 14:39:28Z,2026-12-15 15:39:28 MEZ,Scraper Logs (GNR Play History)
-Pink Floyd,Welcome to the Machine,Station-Specific,46,17,0,2026-12-17 12:01:46Z,2026-12-17 13:01:46 MEZ,Scraper Logs (GNR Play History)
+Pink Floyd,Welcome to the Machine,Station-Specific,46,15,0,2026-12-17 12:01:46Z,2026-12-17 13:01:46 MEZ,Scraper Logs (GNR Play History)
 Pink Floyd,Wish You Were Here,Station-Specific,64,4,0,2026-12-08 18:05:41Z,2026-12-08 19:05:41 MEZ,Scraper Logs (GNR Play History)
 PJ Morton,How Deep Is Your Love,Station-Specific,8,3,0,2026-12-12 13:20:29Z,2026-12-12 14:20:29 MEZ,Scraper Logs (GNR Play History)
 Portishead,Wandering Star,Station-Specific,104,64,0,2026-12-08 00:25:08Z,2026-12-08 01:25:08 MEZ,Scraper Logs (GNR Play History)
@@ -530,16 +530,16 @@ Prince,Sometimes It Snows in April (LP Version),Station-Specific,20,0,0,2026-10-
 Procol Harum,A Whiter Shade of Pale (Original Single Version (2007 Remaster)),Station-Specific,13,5,0,2026-12-07 07:43:37Z,2026-12-07 08:43:37 MEZ,Scraper Logs (GNR Play History)
 Queen,Radio Ga Ga,Station-Specific,3,3,0,2026-12-07 02:32:06Z,2026-12-07 03:32:06 MEZ,Scraper Logs (GNR Play History)
 Queens Of The Stone Age,Mosquito Song (Album Version),Station-Specific,53,7,0,2026-12-14 00:35:38Z,2026-12-14 01:35:38 MEZ,Scraper Logs (GNR Play History)
-R.E.M.,Nightswimming,Station-Specific,8,8,0,2026-12-12 09:23:56Z,2026-12-12 10:23:56 MEZ,Scraper Logs (GNR Play History)
+R.E.M.,Nightswimming,Station-Specific,10,10,2,2026-12-19 10:36:08Z,2026-12-19 11:36:08 MEZ,Scraper Logs (GNR Play History)
 Radiohead,Burn the Witch,Station-Specific,13,2,0,2026-12-08 02:59:08Z,2026-12-08 03:59:08 MEZ,Scraper Logs (GNR Play History)
 Radiohead,Creep,Station-Specific,40,5,0,2026-12-17 15:48:17Z,2026-12-17 16:48:17 MEZ,Scraper Logs (GNR Play History)
 Radiohead,Jigsaw Falling Into Place,Station-Specific,29,12,0,2026-12-08 02:55:09Z,2026-12-08 03:55:09 MEZ,Scraper Logs (GNR Play History)
 Radiohead,No Surprises,Station-Specific,44,3,0,2026-12-08 02:51:09Z,2026-12-08 03:51:09 MEZ,Scraper Logs (GNR Play History)
 Radiohead,Nude,Station-Specific,52,6,0,2026-12-17 14:50:17Z,2026-12-17 15:50:17 MEZ,Scraper Logs (GNR Play History)
 Radiohead,Paranoid Android,Station-Specific,88,19,0,2026-12-14 00:46:09Z,2026-12-14 01:46:09 MEZ,Scraper Logs (GNR Play History)
-Ramin Djawadi,Dr. Ford,Station-Specific,41,1,0,2026-12-13 20:30:38Z,2026-12-13 21:30:38 MEZ,Scraper Logs (GNR Play History)
+Ramin Djawadi,Dr. Ford,Station-Specific,42,2,1,2026-12-19 08:39:38Z,2026-12-19 09:39:38 MEZ,Scraper Logs (GNR Play History)
 Ramin Djawadi,Exit Music (For a Film),Station-Specific,28,5,0,2026-12-13 20:42:10Z,2026-12-13 21:42:10 MEZ,Scraper Logs (GNR Play History)
-Ramin Djawadi,Heart-Shaped Box (Piano),Station-Specific,34,1,0,2026-12-13 20:46:37Z,2026-12-13 21:46:37 MEZ,Scraper Logs (GNR Play History)
+Ramin Djawadi,Heart-Shaped Box (Piano),Station-Specific,35,2,1,2026-12-19 08:37:37Z,2026-12-19 09:37:37 MEZ,Scraper Logs (GNR Play History)
 Ramin Djawadi,"Paint It, Black",Station-Specific,32,8,0,2026-12-15 01:17:20Z,2026-12-15 02:17:20 MEZ,Scraper Logs (GNR Play History)
 Ramin Djawadi,Runaway,Station-Specific,30,7,1,2026-12-19 04:59:06Z,2026-12-19 05:59:06 MEZ,Scraper Logs (GNR Play History)
 Ramin Djawadi,Sweetwater,Station-Specific,27,2,0,2026-12-13 20:27:38Z,2026-12-13 21:27:38 MEZ,Scraper Logs (GNR Play History)
@@ -579,7 +579,7 @@ Sharon Van Etten,Seventeen,Station-Specific,5,5,0,2026-12-12 08:48:56Z,2026-12-1
 Shaé Universe,D'ANGELO'S JOINT,Station-Specific,31,3,0,2026-12-13 02:04:33Z,2026-12-13 03:04:33 MEZ,Scraper Logs (GNR Play History)
 Shaé Universe,Journey To The Sun (feat. Ariel J.),Station-Specific,201,2,0,2026-12-13 02:39:34Z,2026-12-13 03:39:34 MEZ,Scraper Logs (GNR Play History)
 Sinéad O'Connor,Nothing Compares 2 U,Station-Specific,59,8,0,2026-12-07 15:30:08Z,2026-12-07 16:30:08 MEZ,Scraper Logs (GNR Play History)
-Snoh Aalegra,IN YOUR EYES,Station-Specific,78,10,0,2026-12-13 21:16:38Z,2026-12-13 22:16:38 MEZ,Scraper Logs (GNR Play History)
+Snoh Aalegra,IN YOUR EYES,Station-Specific,78,9,0,2026-12-13 21:16:38Z,2026-12-13 22:16:38 MEZ,Scraper Logs (GNR Play History)
 Snoh Aalegra,Nothing Burns Like The Cold,Station-Specific,52,11,0,2026-12-13 21:09:39Z,2026-12-13 22:09:39 MEZ,Scraper Logs (GNR Play History)
 Soft Cell,Tainted Love,Station-Specific,12,6,0,2026-12-07 03:43:36Z,2026-12-07 04:43:36 MEZ,Scraper Logs (GNR Play History)
 Solar Void,Krieg Field Manual: Straight to Shovel,Station-Specific,13,3,0,2026-12-13 04:22:35Z,2026-12-13 05:22:35 MEZ,Scraper Logs (GNR Play History)
@@ -588,20 +588,20 @@ Spandau Ballet,Gold (2003 Remaster),Station-Specific,1,1,0,2026-12-15 12:25:58Z,
 Stan Getz,Corcovado (Quiet Nights Of Quiet Stars),Station-Specific,11,2,0,2026-12-07 10:13:37Z,2026-12-07 11:13:37 MEZ,Scraper Logs (GNR Play History)
 Stan Getz,Desafinado,Station-Specific,41,3,0,2026-12-12 21:50:29Z,2026-12-12 22:50:29 MEZ,Scraper Logs (GNR Play History)
 Stealers Wheel,Stuck In The Middle With You,Station-Specific,16,5,0,2026-12-07 07:48:07Z,2026-12-07 08:48:07 MEZ,Scraper Logs (GNR Play History)
-Steely Dan,Deacon Blues,Station-Specific,104,27,0,2026-12-15 15:59:58Z,2026-12-15 16:59:58 MEZ,Scraper Logs (GNR Play History)
-Steely Dan,Glamour Profession,Station-Specific,83,26,1,2026-12-19 02:45:38Z,2026-12-19 03:45:38 MEZ,Scraper Logs (GNR Play History)
-Steely Dan,Hey Nineteen,Station-Specific,61,18,1,2026-12-19 02:41:03Z,2026-12-19 03:41:03 MEZ,Scraper Logs (GNR Play History)
+Steely Dan,Deacon Blues,Station-Specific,105,28,1,2026-12-19 09:25:38Z,2026-12-19 10:25:38 MEZ,Scraper Logs (GNR Play History)
+Steely Dan,Glamour Profession,Station-Specific,84,27,2,2026-12-19 09:53:07Z,2026-12-19 10:53:07 MEZ,Scraper Logs (GNR Play History)
+Steely Dan,Hey Nineteen,Station-Specific,62,19,2,2026-12-19 09:33:08Z,2026-12-19 10:33:08 MEZ,Scraper Logs (GNR Play History)
 Steely Dan,Home At Last,Station-Specific,88,20,1,2026-12-19 05:57:37Z,2026-12-19 06:57:37 MEZ,Scraper Logs (GNR Play History)
 Steely Dan,Peg,Station-Specific,88,13,0,2026-12-17 14:02:46Z,2026-12-17 15:02:46 MEZ,Scraper Logs (GNR Play History)
 Steely Dan,Reelin' In The Years,Station-Specific,14,2,0,2026-12-07 04:44:06Z,2026-12-07 05:44:06 MEZ,Scraper Logs (GNR Play History)
 Steely Dan,Third World Man,Station-Specific,73,13,0,2026-12-14 00:05:38Z,2026-12-14 01:05:38 MEZ,Scraper Logs (GNR Play History)
 Steppenwolf,Born To Be Wild (Single Version),Station-Specific,4,2,0,2026-12-07 06:56:07Z,2026-12-07 07:56:07 MEZ,Scraper Logs (GNR Play History)
-Stevie Wonder,As,Station-Specific,73,9,1,2026-12-19 06:06:37Z,2026-12-19 07:06:37 MEZ,Scraper Logs (GNR Play History)
+Stevie Wonder,As,Station-Specific,74,10,2,2026-12-19 11:35:38Z,2026-12-19 12:35:38 MEZ,Scraper Logs (GNR Play History)
 Stevie Wonder,For Once In My Life,Station-Specific,60,15,0,2026-12-17 11:55:46Z,2026-12-17 12:55:46 MEZ,Scraper Logs (GNR Play History)
-Stevie Wonder,Higher Ground (Album Version),Station-Specific,114,6,1,2026-12-19 06:25:07Z,2026-12-19 07:25:07 MEZ,Scraper Logs (GNR Play History)
-Stevie Wonder,Isn't She Lovely,Station-Specific,95,22,1,2026-12-19 06:28:37Z,2026-12-19 07:28:37 MEZ,Scraper Logs (GNR Play History)
+Stevie Wonder,Higher Ground (Album Version),Station-Specific,115,7,2,2026-12-19 10:47:37Z,2026-12-19 11:47:37 MEZ,Scraper Logs (GNR Play History)
+Stevie Wonder,Isn't She Lovely,Station-Specific,96,23,2,2026-12-19 11:16:08Z,2026-12-19 12:16:08 MEZ,Scraper Logs (GNR Play History)
 Stevie Wonder,"Signed, Sealed, Delivered (I'm Yours)",Station-Specific,51,7,0,2026-12-17 04:04:14Z,2026-12-17 05:04:14 MEZ,Scraper Logs (GNR Play History)
-Stevie Wonder,Summer Soft,Station-Specific,72,9,1,2026-12-19 06:35:37Z,2026-12-19 07:35:37 MEZ,Scraper Logs (GNR Play History)
+Stevie Wonder,Summer Soft,Station-Specific,73,10,2,2026-12-19 10:51:37Z,2026-12-19 11:51:37 MEZ,Scraper Logs (GNR Play History)
 Stevie Wonder,Superstition (Album Version),Station-Specific,5,5,0,2026-12-08 05:31:39Z,2026-12-08 06:31:39 MEZ,Scraper Logs (GNR Play History)
 Stevie Wonder,You Are The Sunshine Of My Life,Station-Specific,62,16,0,2026-12-17 11:58:47Z,2026-12-17 12:58:47 MEZ,Scraper Logs (GNR Play History)
 Sting,Fields Of Gold (Album Version),Station-Specific,67,2,0,2026-12-13 04:38:06Z,2026-12-13 05:38:06 MEZ,Scraper Logs (GNR Play History)
@@ -627,8 +627,8 @@ The Pretty Reckless,Messed up World (F'd up World),Station-Specific,23,10,0,2026
 The Rolling Stones,Brown Sugar,Station-Specific,2,1,0,2026-12-07 04:26:36Z,2026-12-07 05:26:36 MEZ,Scraper Logs (GNR Play History)
 The Rolling Stones,Let's Spend The Night Together,Station-Specific,5,2,0,2026-12-06 13:25:35Z,2026-12-06 14:25:35 MEZ,Scraper Logs (GNR Play History)
 The Rolling Stones,Sympathy For The Devil,Station-Specific,39,11,0,2026-12-07 08:22:07Z,2026-12-07 09:22:07 MEZ,Scraper Logs (GNR Play History)
-The Rolling Stones,Wild Horses (Remastered 2009),Station-Specific,19,3,0,2026-12-07 08:04:37Z,2026-12-07 09:04:37 MEZ,Scraper Logs (GNR Play History)
-The Rolling Stones,You Can't Always Get What You Want,Station-Specific,38,13,0,2026-12-12 10:00:57Z,2026-12-12 11:00:57 MEZ,Scraper Logs (GNR Play History)
+The Rolling Stones,Wild Horses (Remastered 2009),Station-Specific,20,4,1,2026-12-19 10:13:38Z,2026-12-19 11:13:38 MEZ,Scraper Logs (GNR Play History)
+The Rolling Stones,You Can't Always Get What You Want,Station-Specific,38,12,0,2026-12-12 10:00:57Z,2026-12-12 11:00:57 MEZ,Scraper Logs (GNR Play History)
 The Roots,You Got Me,Station-Specific,41,5,0,2026-12-13 14:41:07Z,2026-12-13 15:41:07 MEZ,Scraper Logs (GNR Play History)
 The Verve,Bitter Sweet Symphony (Remastered 2016),Station-Specific,21,3,0,2026-12-07 08:36:37Z,2026-12-07 09:36:37 MEZ,Scraper Logs (GNR Play History)
 The War On Drugs,Under The Pressure,Station-Specific,83,16,0,2026-12-13 18:46:08Z,2026-12-13 19:46:08 MEZ,Scraper Logs (GNR Play History)
@@ -651,12 +651,12 @@ Tom Misch,Movie,Station-Specific,5,4,0,2026-12-07 05:31:37Z,2026-12-07 06:31:37 
 Tom Petty,Wildflowers (Album Version),Station-Specific,31,5,0,2026-12-13 04:35:05Z,2026-12-13 05:35:05 MEZ,Scraper Logs (GNR Play History)
 Tomaso Albinoni,Adagio in G Minor,Station-Specific,10,3,0,2026-12-05 11:45:31Z,2026-12-05 12:45:31 MEZ,Scraper Logs (GNR Play History)
 Toni Braxton,Un-Break My Heart,Station-Specific,11,6,0,2026-12-07 03:38:06Z,2026-12-07 04:38:06 MEZ,Scraper Logs (GNR Play History)
-TOOL,Lateralus,Station-Specific,42,17,0,2026-12-14 22:17:17Z,2026-12-14 23:17:17 MEZ,Scraper Logs (GNR Play History)
+TOOL,Lateralus,Station-Specific,42,16,0,2026-12-14 22:17:17Z,2026-12-14 23:17:17 MEZ,Scraper Logs (GNR Play History)
 Toto,Africa,Station-Specific,47,18,0,2026-12-07 04:35:36Z,2026-12-07 05:35:36 MEZ,Scraper Logs (GNR Play History)
 Toto,Hold the Line,Station-Specific,10,2,0,2026-11-21 10:24:30Z,2026-11-21 11:24:30 MEZ,Scraper Logs (GNR Play History)
 Tracy Chapman,All That You Have Is Your Soul,Station-Specific,5,3,0,2026-12-07 03:20:36Z,2026-12-07 04:20:36 MEZ,Scraper Logs (GNR Play History)
 Tracy Chapman,Freedom Now,Station-Specific,4,1,0,2026-12-07 04:10:36Z,2026-12-07 05:10:36 MEZ,Scraper Logs (GNR Play History)
-Tricky,Aftermath,Station-Specific,41,8,0,2026-12-06 12:31:05Z,2026-12-06 13:31:05 MEZ,Scraper Logs (GNR Play History)
+Tricky,Aftermath,Station-Specific,41,7,0,2026-12-06 12:31:05Z,2026-12-06 13:31:05 MEZ,Scraper Logs (GNR Play History)
 TV Girl,Stay Away (It's Like That),Station-Specific,11,4,0,2026-12-13 04:45:35Z,2026-12-13 05:45:35 MEZ,Scraper Logs (GNR Play History)
 Tycho,Awake,Station-Specific,166,33,0,2026-12-17 14:21:47Z,2026-12-17 15:21:47 MEZ,Scraper Logs (GNR Play History)
 Tycho,Daydream,Station-Specific,16,3,0,2026-12-07 06:48:07Z,2026-12-07 07:48:07 MEZ,Scraper Logs (GNR Play History)
@@ -665,7 +665,7 @@ U2,Beautiful Day (Remastered 2020),Station-Specific,60,2,0,2026-12-07 15:22:08Z,
 Unkle,Lonely Soul,Station-Specific,50,6,0,2026-12-13 13:47:07Z,2026-12-13 14:47:07 MEZ,Scraper Logs (GNR Play History)
 Unkle,Rabbit in Your Headlights,Station-Specific,41,5,0,2026-12-13 05:13:06Z,2026-12-13 06:13:06 MEZ,Scraper Logs (GNR Play History)
 Van Halen,Jump (2015 Remaster),Station-Specific,34,5,0,2026-12-07 10:36:07Z,2026-12-07 11:36:07 MEZ,Scraper Logs (GNR Play History)
-Van Morrison,Brown Eyed Girl,Station-Specific,35,4,0,2026-12-07 09:28:37Z,2026-12-07 10:28:37 MEZ,Scraper Logs (GNR Play History)
+Van Morrison,Brown Eyed Girl,Station-Specific,35,3,0,2026-12-07 09:28:37Z,2026-12-07 10:28:37 MEZ,Scraper Logs (GNR Play History)
 Vance Joy,Riptide,Station-Specific,14,7,0,2026-12-07 06:34:37Z,2026-12-07 07:34:37 MEZ,Scraper Logs (GNR Play History)
 Vanessa-mae,Aurora,Station-Specific,199,6,0,2026-12-13 10:13:06Z,2026-12-13 11:13:06 MEZ,Scraper Logs (GNR Play History)
 Vanessa-mae,Bach Street Prelude,Station-Specific,34,2,0,2026-12-13 10:17:37Z,2026-12-13 11:17:37 MEZ,Scraper Logs (GNR Play History)
@@ -675,12 +675,12 @@ Vicente Amigo,Tangos del Arco Bajo (Tangos),Station-Specific,15,4,0,2026-12-13 0
 Videoclub,Mai,Station-Specific,8,3,0,2026-12-07 09:25:07Z,2026-12-07 10:25:07 MEZ,Scraper Logs (GNR Play History)
 Vladimir Ashkenazy,"Ravel: Pavane pour une infante défunte, M. 19",Station-Specific,8,3,0,2026-12-04 22:44:00Z,2026-12-04 23:44:00 MEZ,Scraper Logs (GNR Play History)
 Walk The Moon,Shut Up and Dance,Station-Specific,10,6,0,2026-12-07 06:38:07Z,2026-12-07 07:38:07 MEZ,Scraper Logs (GNR Play History)
-Whitesnake,Here I Go Again,Station-Specific,40,21,0,2026-12-17 03:41:44Z,2026-12-17 04:41:44 MEZ,Scraper Logs (GNR Play History)
-Whitney Houston,I Wanna Dance with Somebody (Who Loves Me),Station-Specific,57,4,0,2026-12-17 11:42:46Z,2026-12-17 12:42:46 MEZ,Scraper Logs (GNR Play History)
-Whitney Houston,Saving All My Love for You,Station-Specific,158,25,1,2026-12-19 06:17:07Z,2026-12-19 07:17:07 MEZ,Scraper Logs (GNR Play History)
+Whitesnake,Here I Go Again,Station-Specific,40,20,0,2026-12-17 03:41:44Z,2026-12-17 04:41:44 MEZ,Scraper Logs (GNR Play History)
+Whitney Houston,I Wanna Dance with Somebody (Who Loves Me),Station-Specific,59,6,2,2026-12-19 11:30:38Z,2026-12-19 12:30:38 MEZ,Scraper Logs (GNR Play History)
+Whitney Houston,Saving All My Love for You,Station-Specific,159,26,2,2026-12-19 11:22:37Z,2026-12-19 12:22:37 MEZ,Scraper Logs (GNR Play History)
 WillyB,Egyptus,Station-Specific,27,13,0,2026-12-17 10:52:16Z,2026-12-17 11:52:16 MEZ,Scraper Logs (GNR Play History)
-Yazoo,Only You (Remastered 2008),Station-Specific,59,9,0,2026-12-17 07:00:15Z,2026-12-17 08:00:15 MEZ,Scraper Logs (GNR Play History)
+Yazoo,Only You (Remastered 2008),Station-Specific,60,10,1,2026-12-19 10:00:37Z,2026-12-19 11:00:37 MEZ,Scraper Logs (GNR Play History)
 Yes,Total Mass Retain (Steven Wilson Edit),Station-Specific,5,2,0,2026-12-07 08:32:07Z,2026-12-07 09:32:07 MEZ,Scraper Logs (GNR Play History)
 Yussef Dayes,Gelato,Station-Specific,7,3,0,2026-12-07 07:08:37Z,2026-12-07 08:08:37 MEZ,Scraper Logs (GNR Play History)
-Zero 7,In The Waiting Line,Station-Specific,188,101,1,2026-12-19 03:49:05Z,2026-12-19 04:49:05 MEZ,Scraper Logs (GNR Play History)
+Zero 7,In The Waiting Line,Station-Specific,189,101,2,2026-12-19 08:49:37Z,2026-12-19 09:49:37 MEZ,Scraper Logs (GNR Play History)
 Ólafur Arnalds,saman,Station-Specific,121,9,0,2026-12-14 23:30:48Z,2026-12-15 00:30:48 MEZ,Scraper Logs (GNR Play History)

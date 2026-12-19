@@ -1,12 +1,9 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:15am PT.
 
 Bob Dylan – Girl from the North Country | last aired Dec 18 | Country / Americana
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 18 | Country / Americana
 Little River Band – Cool Change | last aired Dec 18 | Rock
 Fleet Foxes – White Winter Hymnal | last aired Dec 18 | Country / Americana
-Sufjan Stevens – Fourth of July | last aired Dec 18 | Folk / Singer-Songwriter
-Iron & Wine – Naked as We Came | last aired Dec 18 | Folk / Singer-Songwriter
-Nick Drake – Pink Moon | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 18 | Folk / Singer-Songwriter
@@ -42,7 +39,6 @@ Bill Withers – Lovely Day | last aired Dec 18 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 18 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 18 | Soul / R&B
 Fleet Foxes – Helplessness Blues | last aired Dec 18 | Folk / Singer-Songwriter
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 18 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 18 | Folk / Singer-Songwriter
 Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Diana Krall – How Deep Is The Ocean | last aired Dec 18 | Jazz
 Anita Baker – Sweet Love | last aired Dec 18 | Jazz
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 18 | Soul / R&B
 Luther Vandross – A House Is Not A Home | last aired Dec 18 | Soul / R&B
+Minnie Riperton – Lovin' You | last aired Dec 18 | Soul / R&B
+Stevie Wonder – Golden Lady | last aired Dec 18 | Soul / R&B
+Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
+Stevie Wonder – Isn't She Lovely | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
