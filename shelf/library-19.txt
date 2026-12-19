@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:30am PT.
 
-Fleet Foxes – Helplessness Blues | last aired Dec 18 | Folk / Singer-Songwriter
-Phoebe Bridgers – Moon Song | last aired Dec 18 | Folk / Singer-Songwriter
 Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
 Khruangbin – White Gloves | last aired Dec 18 | Soul / R&B
@@ -12,7 +10,6 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Khruangbin – Friday Morning | last aired Dec 18 | Soul / R&B
 Joni Mitchell – A Case of You | last aired Dec 18 | Folk / Singer-Songwriter
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 18 | Soul / R&B
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
 Carole King – It's Too Late | last aired Dec 18 | Folk / Singer-Songwriter
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 18 | Soul / R&B
@@ -100,5 +97,8 @@ Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
 Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
 David Bowie – Rebel Rebel | last aired Dec 19 | Rock
+Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
+Portishead – Roads | last aired Dec 19 | Trip-Hop
+David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
