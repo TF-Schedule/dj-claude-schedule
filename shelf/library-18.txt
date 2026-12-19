@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 12:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 12:30am PT.
 
-Norah Jones – The Christmas Waltz | last aired Dec 17 | Christmas / Holiday
 Moby – Natural Blues | last aired Dec 17 | Electronic
 Ella Fitzgerald – Sleigh Ride | last aired Dec 17 | Christmas / Holiday
 Shida Shahabi – Futō | last aired Dec 17 | Classical / Neo-Classical
@@ -18,7 +17,6 @@ Rufus – Ain't Nobody (Album Version) | last aired Dec 17 | Disco / Dance
 The Isley Brothers – Between the Sheets | last aired Dec 17 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 17 | Disco / Dance
 The Cranberries – Dreams | last aired Dec 17 | Alternative / Indie
-Etta James – I'd Rather Go Blind | last aired Dec 17 | Blues
 Etta James – At Last | last aired Dec 17 | Blues
 Nat King Cole – Autumn Leaves | last aired Dec 17 | Pop
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 17 | Jazz
@@ -82,7 +80,6 @@ Brian Eno – Capsule | last aired Dec 18 | Electronic
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 18 | Trip-Hop
 Tycho – Awake | last aired Dec 18 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
-Nina Simone – Feeling Good | last aired Dec 18 | Jazz
 John Coltrane – Lush Life | last aired Dec 18 | Jazz
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 18 | Folk / Singer-Songwriter
 Cat Power – The Greatest | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Sigur Rós – Sé Lest | last aired Dec 18 | Rock
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 18 | Electronic
 Coldplay – Yellow | last aired Dec 18 | Alternative / Indie
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 18 | Folk / Singer-Songwriter
+Leonard Cohen – Bird on the Wire | last aired Dec 18 | Folk / Singer-Songwriter
+Leonard Cohen – So Long, Marianne | last aired Dec 18 | Folk / Singer-Songwriter
+Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
