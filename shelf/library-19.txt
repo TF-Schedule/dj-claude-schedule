@@ -1,9 +1,6 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:30am PT.
 
-Bob Dylan – Girl from the North Country | last aired Dec 18 | Country / Americana
-Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 18 | Country / Americana
 Little River Band – Cool Change | last aired Dec 18 | Rock
-Fleet Foxes – White Winter Hymnal | last aired Dec 18 | Country / Americana
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Minnie Riperton – Lovin' You | last aired Dec 18 | Soul / R&B
 Stevie Wonder – Golden Lady | last aired Dec 18 | Soul / R&B
 Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 18 | Soul / R&B
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 18 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 18 | Soul / R&B
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 4:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 4:30am PT.
 
-Nat King Cole – Autumn Leaves | last aired Dec 17 | Pop
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 17 | Jazz
 Tears For Fears – Mad World | last aired Dec 17 | Pop
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 17 | Soul / R&B
@@ -57,7 +56,6 @@ Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 18 |
 Tycho – Awake | last aired Dec 18 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 John Coltrane – Lush Life | last aired Dec 18 | Jazz
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 18 | Folk / Singer-Songwriter
 Cat Power – The Greatest | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 18 | Folk / Singer-Songwriter
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 18 | Electronic
@@ -100,5 +98,7 @@ Neil Young – Heart of Gold | last aired Dec 18 | Country / Americana
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 18 | Country / Americana
 Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
 Dire Straits – Sultans of Swing | last aired Dec 18 | Rock
+Bob Dylan – Girl from the North Country | last aired Dec 18 | Country / Americana
+Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 18 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
