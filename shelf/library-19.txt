@@ -1,16 +1,13 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 3:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:00am PT.
 
 Bob Dylan – Girl from the North Country | last aired Dec 18 | Country / Americana
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 18 | Country / Americana
 Little River Band – Cool Change | last aired Dec 18 | Rock
-Nick Drake – Northern Sky | last aired Dec 18 | Folk / Singer-Songwriter
 Fleet Foxes – White Winter Hymnal | last aired Dec 18 | Country / Americana
 Sufjan Stevens – Fourth of July | last aired Dec 18 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 18 | Folk / Singer-Songwriter
-Fleet Foxes – Mykonos | last aired Dec 18 | Classical / Neo-Classical
 Nick Drake – Pink Moon | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
-Sufjan Stevens – Mystery of Love | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 18 | Folk / Singer-Songwriter
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 18 | Classical / Neo-Classical
@@ -45,7 +42,6 @@ Bill Withers – Lovely Day | last aired Dec 18 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 18 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 18 | Soul / R&B
 Fleet Foxes – Helplessness Blues | last aired Dec 18 | Folk / Singer-Songwriter
-José González – Heartbeats | last aired Dec 18 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 18 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 18 | Folk / Singer-Songwriter
 Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
@@ -100,5 +96,9 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 18 | Jaz
 The Dave Brubeck Quartet – Take Five | last aired Dec 18 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 18 | Jazz
 Norah Jones – Summertime Blue | last aired Dec 18 | Jazz
+Diana Krall – How Deep Is The Ocean | last aired Dec 18 | Jazz
+Anita Baker – Sweet Love | last aired Dec 18 | Jazz
+Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 18 | Soul / R&B
+Luther Vandross – A House Is Not A Home | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
