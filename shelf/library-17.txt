@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 5:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 18, 5:15pm PT.
 
-Antonio Carlos Jobim – Wave | last aired Dec 16 | Latin / Brasil
-Ben E. King – Stand By Me | last aired Dec 16 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 16 | Soul / R&B
 Erykah Badu – On & On | last aired Dec 16 | Jazz
 Lauryn Hill – Ex-Factor | last aired Dec 16 | Soul / R&B
@@ -100,5 +98,7 @@ Beck – Devils Haircut | last aired Dec 17 | Alternative / Indie
 Tori Amos – Winter | last aired Dec 17 | Folk / Singer-Songwriter
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 17 | Folk / Singer-Songwriter
 Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
+The Dave Brubeck Quartet – Take Five | last aired Dec 17 | Jazz
+George Michael – Somebody to Love (Album Version) | last aired Dec 17 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

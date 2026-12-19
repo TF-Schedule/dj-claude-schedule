@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 5:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 18, 5:15pm PT.
 
-Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
 The Beatles – This Boy (Remastered) | last aired Dec 15 | Rock
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 15 | Folk / Singer-Songwriter
@@ -76,7 +75,6 @@ Khruangbin – Time (You and I) | last aired Dec 16 | Soul / R&B
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | Jazz
 Stevie Wonder – Summer Soft | last aired Dec 16 | Soul / R&B
 Stevie Wonder – Happy Birthday | last aired Dec 16 | Soul / R&B
-Prince – Adore (2020 Remaster) | last aired Dec 16 | Soul / R&B
 Dire Straits – Your Latest Trick | last aired Dec 16 | Rock
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 16 | Soul / R&B
 Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
@@ -100,5 +98,7 @@ Anita Baker – Angel (LP Version) | last aired Dec 16 | Soul / R&B
 Wham! – Last Christmas (Single Version) | last aired Dec 16 | Christmas / Holiday
 Diana Krall – Christmas Time Is Here | last aired Dec 16 | Christmas / Holiday
 Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
+Antonio Carlos Jobim – Wave | last aired Dec 16 | Latin / Brasil
+Ben E. King – Stand By Me | last aired Dec 16 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
