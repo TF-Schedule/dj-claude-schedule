@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 2:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 2:45pm PT.
 
-Stevie Wonder – As | last aired Dec 18 | Soul / R&B
-Air – La femme d'argent | last aired Dec 18 | Trip-Hop
-Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 18 | Pop
 Tame Impala – The Less I Know The Better | last aired Dec 18 | Disco / Dance
 Daft Punk – Something About Us | last aired Dec 18 | Electronic
 Röyksopp – Eple | last aired Dec 18 | Trip-Hop
@@ -18,7 +15,6 @@ Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Bonobo – Cirrus | last aired Dec 18 | Trip-Hop
 Ali Farka Touré – Soukora | last aired Dec 18 | Blues
-Cesária Evora – Petit pays | last aired Dec 18 | World / Global
 Fela Kuti – Water No Get Enemy | last aired Dec 18 | World / Global
 Miriam Makeba – Pata Pata | last aired Dec 18 | World / Global
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 18 | World / Global
@@ -100,5 +96,9 @@ Sam Cooke – A Change Is Gonna Come | last aired Dec 19 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 19 | Soul / R&B
 Stevie Wonder – Golden Lady | last aired Dec 19 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 19 | Soul / R&B
+Stevie Wonder – Isn't She Lovely | last aired Dec 19 | Soul / R&B
+Al Green – Simply Beautiful | last aired Dec 19 | Soul / R&B
+Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
+Stevie Wonder – Summer Soft | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
