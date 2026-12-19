@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:15am PT.
 
-Stevie Wonder – Master Blaster (Jammin') | last aired Dec 18 | Reggae / Dub
-Al Green – Let's Stay Together | last aired Dec 18 | Soul / R&B
-Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 18 | Soul / R&B
 Fleet Foxes – Helplessness Blues | last aired Dec 18 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 18 | Folk / Singer-Songwriter
 Neil Young – Harvest Moon (Album Version) | last aired Dec 18 | Country / Americana
@@ -10,7 +7,6 @@ Simon & Garfunkel – The Boxer | last aired Dec 18 | Folk / Singer-Songwriter
 Khruangbin – White Gloves | last aired Dec 18 | Soul / R&B
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 18 | Latin / Brasil
 Gilberto Gil – Aquele Abraço | last aired Dec 18 | Latin / Brasil
-Aretha Franklin – I Say a Little Prayer | last aired Dec 18 | Soul / R&B
 Khruangbin – August 10 | last aired Dec 18 | Soul / R&B
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 18 | Folk / Singer-Songwriter
 Khruangbin – Friday Morning | last aired Dec 18 | Soul / R&B
@@ -100,5 +96,9 @@ Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
 The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
+Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
+Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
+Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
+David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

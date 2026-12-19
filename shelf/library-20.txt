@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 9:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 9:15am PT.
 
-Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
-Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
-Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
-David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
 Portishead – Roads | last aired Dec 19 | Trip-Hop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 19 | Soul / R&B
@@ -100,5 +96,9 @@ Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / America
 The Beatles – This Boy (Remastered) | last aired Dec 19 | Rock
 Fleetwood Mac – Albatross | last aired Dec 19 | Blues
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 19 | Soul / R&B
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 19 | Latin / Brasil
+Duke Ellington – In A Sentimental Mood | last aired Dec 19 | Jazz
+Earth, Wind & Fire – September | last aired Dec 19 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
