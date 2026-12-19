@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 1:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 1:15am PT.
 
-Carole King – So Far Away | last aired Dec 18 | Folk / Singer-Songwriter
-Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 18 | Disco / Dance
-Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 18 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 18 | Country / Americana
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 18 | Alternative / Indie
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 18 | Country / Americana
@@ -100,5 +97,8 @@ Nina Simone – Feeling Good | last aired Dec 19 | Jazz
 Beach House – Bluebird | last aired Dec 19 | Alternative / Indie
 Nils Frahm – Says | last aired Dec 19 | Classical / Neo-Classical
 Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
+Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
+The Clash – London Calling | last aired Dec 19 | Alternative / Indie
+Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
