@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:15pm PT.
 
-Sigur Rós – Hoppípolla | last aired Dec 19 | Alternative / Indie
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 19 | Alternative / Indie
-Bon Iver – Holocene | last aired Dec 19 | Folk / Singer-Songwriter
-Cocteau Twins – Whales Tails | last aired Dec 19 | Electronic
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 19 | Rock
 Arvo Pärt – Spiegel im spiegel | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ The Doobie Brothers – What a Fool Believes | last aired Dec 19 | Rock
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 19 | Soul / R&B
 Dire Straits – Sultans of Swing | last aired Dec 19 | Rock
 Billy Joel – Vienna (Album Version) | last aired Dec 19 | Pop
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 19 | Rock
+Steely Dan – Babylon Sisters | last aired Dec 19 | Jazz
+Dire Straits – Your Latest Trick | last aired Dec 19 | Rock
+Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
