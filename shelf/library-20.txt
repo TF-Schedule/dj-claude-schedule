@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 1:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 2:00am PT.
 
-Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 19 | Soul / R&B
-Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
-Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
 Tears For Fears – Mad World | last aired Dec 19 | Pop
 Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
@@ -100,5 +97,8 @@ Björk – Hyperballad | last aired Dec 20 | Electronic
 Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 20 | Pop
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 20 | Christmas / Holiday
 Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 20 | Christmas / Holiday
+Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 20 | Christmas / Holiday
+Bing Crosby – White Christmas | last aired Dec 20 | Christmas / Holiday
+Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 20 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

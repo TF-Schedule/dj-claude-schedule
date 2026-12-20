@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 1:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 2:00am PT.
 
 Johnny Cash – Hurt (Album Version) | last aired Dec 17 | Blues
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
@@ -56,7 +56,6 @@ Petra Haden – Moon River | last aired Dec 18 | Pop
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 18 | Electronic
 Brian Eno – Capsule | last aired Dec 18 | Electronic
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 18 | Trip-Hop
-Tycho – Awake | last aired Dec 18 | Electronic
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Cat Power – The Greatest | last aired Dec 18 | Folk / Singer-Songwriter
 Nils Frahm – Ambre | last aired Dec 18 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ The Temptations – At Last (Album Version) | last aired Dec 18 | Soul / R&B
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 18 | Folk / Singer-Songwriter
+ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

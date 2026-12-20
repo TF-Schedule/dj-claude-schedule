@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 1:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 2:00am PT.
 
-Fleetwood Mac – Albatross | last aired Dec 19 | Blues
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 19 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 19 | Soul / R&B
@@ -28,9 +27,7 @@ Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 19 | 
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 19 | Jazz
 Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
-Nils Frahm – Familiar | last aired Dec 19 | Classical / Neo-Classical
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 19 | Classical / Neo-Classical
-Max Richter – On the Nature of Daylight | last aired Dec 19 | Classical / Neo-Classical
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 19 | Classical / Neo-Classical
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 19 | Classical / Neo-Classical
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
@@ -100,5 +97,8 @@ Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative /
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 19 | Rock
 Toto – Africa | last aired Dec 19 | Rock
 Human League – Don't You Want Me | last aired Dec 19 | Pop
+Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 19 | Soul / R&B
+Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
+Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
