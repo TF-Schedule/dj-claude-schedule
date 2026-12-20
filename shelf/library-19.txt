@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 1:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 1:15am PT.
 
-Miles Davis – Flamenco Sketches | last aired Dec 19 | Jazz
-Eagles – Take It Easy | last aired Dec 19 | Country / Americana
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Thunder Road | last aired Dec 19 | Country / Americana
 Tom Petty – Runnin' Down A Dream | last aired Dec 19 | Country / Americana
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
@@ -100,5 +97,8 @@ Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 19 | Country / Americana
 Leonard Cohen – Suzanne | last aired Dec 19 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 19 | Country / Americana
+Carole King – It's Too Late | last aired Dec 19 | Folk / Singer-Songwriter
+Leonard Cohen – Hallelujah | last aired Dec 19 | Folk / Singer-Songwriter
+Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

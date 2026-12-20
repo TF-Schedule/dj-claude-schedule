@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 1:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 1:15am PT.
 
-Lianne La Havas – Sour Flower | last aired Dec 17 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 17 | Jazz
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
 Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 17 | Blues
@@ -10,7 +9,6 @@ Johnny Cash – Hurt (Album Version) | last aired Dec 17 | Blues
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 17 | Christmas / Holiday
 Moby – Natural Blues | last aired Dec 17 | Electronic
-Ella Fitzgerald – Sleigh Ride | last aired Dec 17 | Christmas / Holiday
 Shida Shahabi – Futō | last aired Dec 17 | Classical / Neo-Classical
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 17 | Rock
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 17 | Rock
@@ -100,5 +98,7 @@ Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | las
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 18 | Latin / Brasil
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
+Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
+Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 18 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 1:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 1:15am PT.
 
-Carole King – It's Too Late | last aired Dec 19 | Folk / Singer-Songwriter
-Leonard Cohen – Hallelujah | last aired Dec 19 | Folk / Singer-Songwriter
-Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 19 | Folk / Singer-Songwriter
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 19 | Alternative / Indie
@@ -100,5 +97,8 @@ Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 Air – La femme d'argent | last aired Dec 20 | Trip-Hop
 Cocteau Twins – Whales Tails | last aired Dec 20 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 20 | Electronic
+Bonobo – Cirrus | last aired Dec 20 | Trip-Hop
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 20 | Pop
+Prince – Sometimes It Snows in April (LP Version) | last aired Dec 20 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
