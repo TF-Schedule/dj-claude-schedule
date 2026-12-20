@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1001-1100). Updated Dec 19, 5:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1001-1100). Updated Dec 19, 5:52pm PT.
 
-Jimi Hendrix – Hey Joe (Live At Winterland, San Francisco, CA) | last aired Dec 7 | Blues
 Sea Power – Instrument of Surrender | last aired Dec 7 | Soundtrack / Score
 Gorillaz – Rock the House | last aired Dec 7 | Alternative / Indie
 Gorillaz – Pac-Man (feat. ScHoolboy Q) | last aired Dec 7 | Hip-Hop / Rap
@@ -100,5 +99,6 @@ Guns N' Roses – Sweet Child O' Mine | last aired Dec 7 | Folk / Singer-Songwri
 Evanescence – Bring Me To Life | last aired Dec 7 | Metal
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | Jazz
 Shakatak – Night Birds | last aired Dec 7 | Jazz
+Mahalia Jackson – How I Got Over (Live) | last aired Dec 7 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
