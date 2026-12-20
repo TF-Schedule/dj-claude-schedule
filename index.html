@@ -410,7 +410,7 @@ async function load() {
 }
 
 // Cover von Apple: klein in der Liste, Tippen öffnet es groß
-let artMap = new Map(), playsBy = new Map(), openRows = new Set();
+let artMap = new Map(), playsBy = new Map(), openRows = new Set(), allHist = new Set();   // allHist: Details mit ganzem Verlauf (sonst nur die letzten 10)
 // Spalte „24 h“ nur für Arrly: einmal mit ?ich öffnen (merkt sich der Browser), mit ?nichtich wieder aus.
 const MINE = (() => { try {
   if (/[?&]nichtich\b/.test(location.search)) localStorage.removeItem("tf_ich");
@@ -533,14 +533,15 @@ function render() {
 }
 
 function detailRow(t, n, mine, film) {
+  const hk = noteKey(t.artist, t.title), all = allHist.has(hk), shown = all ? mine : mine.slice(0, 10);
   const hist = mine.length
-    ? `<ol>${mine.map(p => `<li>${fmt(p.start_utc)}${p.show ? ` · ${esc(p.show)}` : ""}</li>`).join("")}</ol>`
+    ? `<ol>${shown.map(p => `<li>${fmt(p.start_utc)}${p.show ? ` · ${esc(p.show)}` : ""}</li>`).join("")}</ol>${mine.length > 10 ? `<button class="more allhist" data-k="${esc(hk)}">${all ? "▴ nur die letzten 10" : `▾ alle ${mine.length} anzeigen`}</button>` : ""}`
     : `<div class="new">Noch kein eigener Verlauf (wir zeichnen seit 28.10.2026 auf).</div>`;
   const kurt = t.source !== "Regal" && !t.unplayed ? `<div class="new" style="margin-top:4px">Insgesamt ${t.plays} Plays (inkl. Kurts Liste, die weiter zurückreicht).</div>` : "";
   const src = /allmusic\.com/.test(t.apple_url || "") ? "Bei AllMusic ansehen" : /music\.apple\.com/.test(t.apple_url || "") ? "Bei Apple Music ansehen" : "Quelle ansehen";
   const apple = t.apple_url ? `<div style="margin-top:6px"><a href="${esc(t.apple_url)}" target="_blank" rel="noopener">${src}</a></div>` : "";
   return `<tr class="detail"><td colspan="7"><div class="cols">
-    <div><h4>Verlauf</h4>${hist}${kurt}</div>
+    <div><h4>Verlauf${mine.length ? ` (${mine.length})` : ""}</h4>${hist}${kurt}</div>
     <div><h4>Playlists</h4>${tagsOf(t).length ? `<ul style="margin:0;padding-left:18px">${tagsOf(t).map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : `<span class="new">–</span>`}
       ${tagsOf(t).some(s => s.startsWith("Europe Express: ")) ? `<div class="new" style="margin-top:4px">In der Liste abgekürzt: EE = Europe Express</div>` : ""}</div>
     <div><h4>Album</h4>${t.album ? esc(t.album) : `<span class="new">–</span>`}${apple}</div>
@@ -548,6 +549,7 @@ function detailRow(t, n, mine, film) {
 }
 
 document.addEventListener("click", e => {
+  const a = e.target.closest(".allhist"); if (a) { const k = a.dataset.k; allHist.has(k) ? allHist.delete(k) : allHist.add(k); render(); return; }
   const b = e.target.closest(".more"); if (!b) return;
   const k = b.dataset.k; openRows.has(k) ? openRows.delete(k) : openRows.add(k); render();
 });
