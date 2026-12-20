@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 9:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 10:00am PT.
 
-Khruangbin – May Ninth | last aired Dec 17 | Soul / R&B
-Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
-Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 17 | Jazz
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
 Elliott Smith – Independence Day | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec
 Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 18 | Electronic
 Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
+Grouper – Alien Observer | last aired Dec 18 | Folk / Singer-Songwriter
+Tim Hecker – In the Fog I | last aired Dec 18 | Electronic
+Tim Hecker – Black Refraction | last aired Dec 18 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
