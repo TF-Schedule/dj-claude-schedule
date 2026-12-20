@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 6:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 6:45pm PT.
 
-Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
-Sufjan Stevens – Fourth of July | last aired Dec 19 | Folk / Singer-Songwriter
-Mumford & Sons – Awake My Soul | last aired Dec 19 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 19 | Country / Americana
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 19 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Ella Fitzgerald – Summertime | last aired Dec 19 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 19 | Jazz
 Miles Davis – Blue in Green | last aired Dec 19 | Jazz
 Nat King Cole – Autumn Leaves | last aired Dec 19 | Pop
+The Dave Brubeck Quartet – Take Five | last aired Dec 19 | Jazz
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 19 | Jazz
+Bill Evans – Peace Piece (Album Version) | last aired Dec 19 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
