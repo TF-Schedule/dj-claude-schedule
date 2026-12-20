@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 4:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 4:30am PT.
 
-Joni Mitchell – River | last aired Dec 19 | Christmas / Holiday
-Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Mumford & Sons – Awake My Soul | last aired Dec 19 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 19 | Country / Americana
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 19 | Classical / Neo-Classical
@@ -54,7 +52,6 @@ Rufus – Ain't Nobody (Album Version) | last aired Dec 19 | Disco / Dance
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 19 | Disco / Dance
 James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Michael Jackson – Rock with You (Single Version) | last aired Dec 19 | Disco / Dance
-Bill Withers – Lovely Day | last aired Dec 19 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
@@ -100,5 +97,8 @@ Nat King Cole – Nature Boy | last aired Dec 19 | Jazz
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 19 | Jazz
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 19 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 19 | Soul / R&B
+Luther Vandross – A House Is Not A Home | last aired Dec 19 | Soul / R&B
+Nina Simone – Feeling Good | last aired Dec 19 | Jazz
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

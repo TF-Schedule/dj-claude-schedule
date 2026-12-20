@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 4:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 4:30am PT.
 
-Moby – Natural Blues | last aired Dec 17 | Electronic
 Shida Shahabi – Futō | last aired Dec 17 | Classical / Neo-Classical
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 17 | Rock
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 17 | Rock
@@ -55,7 +54,6 @@ Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
 Coldplay – Yellow | last aired Dec 18 | Alternative / Indie
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 18 | Folk / Singer-Songwriter
 Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
-Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 18 | Soul / R&B
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 | Rock
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Khruangbin – Friday Morning | last aired Dec 18 | Soul / R&B
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
 The Carpenters – (They Long To Be) Close To You | last aired Dec 18 | Pop
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 18 | Rock
+Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 18 | Alternative / Indie
+Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
