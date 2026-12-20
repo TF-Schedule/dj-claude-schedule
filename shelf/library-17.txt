@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 12:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 12:15pm PT.
 
-Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
-Jeff Buckley – Hallelujah | last aired Dec 18 | Pop
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Lena – Satellite | last aired Dec 18 | Pop
 Abor & Tynna – Baller | last aired Dec 18 | Pop
@@ -100,5 +98,7 @@ Beach House – Bluebird | last aired Dec 19 | Alternative / Indie
 Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
 The Clash – London Calling | last aired Dec 19 | Alternative / Indie
+Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
+Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
