@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 6:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 7:00am PT.
 
-Carlos Gardel – Por una Cabeza | last aired Dec 19 | Latin / Brasil
-Antonio Carlos Jobim – Wave | last aired Dec 19 | Latin / Brasil
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 19 | Latin / Brasil
 Federico Aubele – Postales | last aired Dec 19 | Trip-Hop
 Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | Pop
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 19 | Electronic
@@ -100,5 +97,8 @@ Neil Young – Harvest Moon (Album Version) | last aired Dec 20 | Country / Amer
 Mazzy Star – Fade Into You | last aired Dec 20 | Pop
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 20 | Soul / R&B
+Mazzy Star – Halah | last aired Dec 20 | Alternative / Indie
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

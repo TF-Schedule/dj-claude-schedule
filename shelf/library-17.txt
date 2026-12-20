@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 6:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 7:00am PT.
 
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 17 | Soul / R&B
-The Impressions – People Get Ready (Single Version) | last aired Dec 17 | Soul / R&B
 The Cranberries – Dreams | last aired Dec 17 | Alternative / Indie
 Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
@@ -42,7 +40,6 @@ Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Nils Frahm – All Melody | last aired Dec 18 | Classical / Neo-Classical
 Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
 Coldplay – Yellow | last aired Dec 18 | Alternative / Indie
-Leonard Cohen – Dance Me to the End of Love | last aired Dec 18 | Folk / Singer-Songwriter
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 18 | Soul / R&B
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 | Rock
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Tame Impala – The Less I Know The Better | last aired Dec 18 | Disco / Dance
 Daft Punk – Something About Us | last aired Dec 18 | Electronic
 Röyksopp – Eple | last aired Dec 18 | Trip-Hop
 Daft Punk – Around the World | last aired Dec 18 | Electronic
+Morcheeba – Trigger Hippie | last aired Dec 18 | Trip-Hop
+Daft Punk – One More Time | last aired Dec 18 | Electronic
+Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
