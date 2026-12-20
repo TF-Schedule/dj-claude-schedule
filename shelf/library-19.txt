@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 4:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 5:00am PT.
 
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 19 | Classical / Neo-Classical
-Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 19 | Jazz
-Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
-Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 19 | Classical / Neo-Classical
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 19 | Classical / Neo-Classical
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 19 | Classical / Neo-Classical
@@ -55,7 +51,6 @@ Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Stevie Wonder – I Wish | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
-Carole King – So Far Away | last aired Dec 19 | Folk / Singer-Songwriter
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 19 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 19 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
@@ -100,5 +95,10 @@ Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired
 Nina Simone – Wild Is The Wind | last aired Dec 19 | Jazz
 The Isley Brothers – Between the Sheets | last aired Dec 19 | Soul / R&B
 Edith Piaf – La Vie en rose | last aired Dec 19 | Folk / Singer-Songwriter
+Miriam Makeba – Pata Pata | last aired Dec 19 | World / Global
+Cesária Evora – Petit pays | last aired Dec 19 | World / Global
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 19 | World / Global
+Astor Piazzolla – Milonga Del Angel | last aired Dec 19 | Latin / Brasil
+Fela Kuti – Water No Get Enemy | last aired Dec 19 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
