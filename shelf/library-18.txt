@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 12:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 12:30am PT.
 
-Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 18 | Classical / Neo-Classical
 The Supremes – Automatically Sunshine | last aired Dec 18 | Soul / R&B
@@ -60,7 +59,6 @@ Tim Hecker – Black Refraction | last aired Dec 18 | Electronic
 Aphex Twin – Avril 14th | last aired Dec 18 | Electronic
 Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
 Loscil – Estuarine | last aired Dec 19 | Electronic
-Beach House – Space Song | last aired Dec 19 | Alternative / Indie
 Bill Callahan – Riding For The Feeling | last aired Dec 19 | Folk / Singer-Songwriter
 Beach House – Bluebird | last aired Dec 19 | Alternative / Indie
 Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
@@ -76,7 +74,6 @@ Kate Bush – Under The Ivy | last aired Dec 19 | Pop
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 19 | Reggae / Dub
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 Blur – Song 2 | last aired Dec 19 | Alternative / Indie
-Sigur Rós – Hoppípolla | last aired Dec 19 | Alternative / Indie
 Cocteau Twins – Whales Tails | last aired Dec 19 | Electronic
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 19 | Rock
@@ -100,5 +97,8 @@ Chet Baker – My Funny Valentine | last aired Dec 19 | Jazz
 Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
 Stevie Wonder – Golden Lady | last aired Dec 19 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 19 | Soul / R&B
+Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
+Stevie Wonder – Summer Soft | last aired Dec 19 | Soul / R&B
+Al Green – The Lord Will Make a Way | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
