@@ -1,7 +1,6 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 3:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 3:15pm PT.
 
 Sigur Rós – Sé Lest | last aired Dec 19 | Rock
-Ólafur Arnalds – Near Light | last aired Dec 19 | Classical / Neo-Classical
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 19 | Classical / Neo-Classical
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 19 | Classical / Neo-Classical
@@ -36,7 +35,6 @@ Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Mumford & Sons – Awake My Soul | last aired Dec 19 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 19 | Country / Americana
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 19 | Classical / Neo-Classical
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 19 | Classical / Neo-Classical
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 19 | Jazz
 Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ John Coltrane – Lush Life | last aired Dec 19 | Jazz
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 19 | Soul / R&B
 Luther Vandross – A House Is Not A Home | last aired Dec 19 | Soul / R&B
 Nina Simone – Feeling Good | last aired Dec 19 | Jazz
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 19 | Soul / R&B
+Nina Simone – Wild Is The Wind | last aired Dec 19 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
