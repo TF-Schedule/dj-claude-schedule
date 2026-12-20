@@ -105,7 +105,7 @@
 
   <section id="viewTracks">
     <div class="filters">
-      <label>Suche<input id="q" placeholder="Künstler, Titel, Notiz … („hem“ = ganzes Wort)"></label>
+      <label>Suche<input id="q" placeholder="Künstler, Titel, Notiz … („hem“ = ganzes Wort, #moon = nur Künstler/Titel)"></label>
       <label>Genre<select id="fGenre"><option value="">alle</option></select></label>
       <label>Gelaufen in Sendung<select id="fShow"><option value="">alle</option></select></label>
       <label>Frei seit mindestens<select id="fFree">
@@ -145,7 +145,7 @@
 
   <section id="viewPlays" hidden>
     <div class="filters">
-      <label>Suche<input id="q2" placeholder="Künstler, Titel, Sendung … („hem“ = ganzes Wort)"></label>
+      <label>Suche<input id="q2" placeholder="Künstler, Titel, Sendung … („hem“ = ganzes Wort, #moon = nur Künstler/Titel)"></label>
       <label>Sendung<select id="fShow2"><option value="">alle</option></select></label>
     </div>
     <div class="row"><span class="count" id="count2"></span></div>
@@ -471,8 +471,10 @@ function fillSelects() {
   showNames = tags;                                          // Auswahl im Bearbeiten-Fenster
 }
 
+// „#“ vorneweg (seit 20.12.2026): nur in Künstler und Titel suchen, nicht in Notizen, Sendungen, Listen usw.
+const narrowQ = raw => { const q = fold(raw).trim(); return q.startsWith("#") ? [q.slice(1).trim(), true] : [q, false]; };
 function filtered() {
-  const q = fold(document.getElementById("q").value).trim(), hit = matcher(q);
+  const [q, onlyAT] = narrowQ(document.getElementById("q").value), hit = matcher(q);
   const la = fLand.value, g = fGenre.value, sh = fShow.value, free = freeHours(), film = fFilm.value, li = fList.value, st = fStatus.value;
   return rows.filter(t => {
     const n = noteFor(t);
@@ -485,7 +487,8 @@ function filtered() {
     if (st === "mine" && !pending[noteKey(t.artist, t.title)]) return false;
     if (free && hoursSince(t.last_played_utc) < free) return false;
     if (film && !(filmOf(n) || t.film_hint)) return false;
-    if (q && !hit(fold([t.artist, t.title, mainOf(t), genreOf(t), t.genre, t.shows, t.album, n.fits_show, n.film, n.note, n.lists, n.style, countryOf(t)].join(" ")))) return false;
+    if (q && onlyAT && !hit(fold([t.artist, shownArtist(t), t.title].join(" ")))) return false;
+    if (q && !onlyAT && !hit(fold([t.artist, t.title, mainOf(t), genreOf(t), t.genre, t.shows, t.album, n.fits_show, n.film, n.note, n.lists, n.style, countryOf(t)].join(" ")))) return false;
     return true;
   }).sort((a, b) => {
     const val = x => sortK === "genre" ? mainOf(x) : sortK in x ? x[sortK] : noteFor(x)[sortK] || "";
@@ -555,8 +558,8 @@ document.addEventListener("click", e => {
 });
 
 function renderPlays() {
-  const q = fold(document.getElementById("q2").value).trim(), sh = fShow2.value, hit = matcher(q);
-  const rows = plays.filter(p => (!sh || groupOfShow(p.show) === sh) && (!q || hit(fold([p.artist, p.title, p.show].join(" ")))));
+  const [q, onlyAT] = narrowQ(document.getElementById("q2").value), sh = fShow2.value, hit = matcher(q);
+  const rows = plays.filter(p => (!sh || groupOfShow(p.show) === sh) && (!q || hit(fold((onlyAT ? [p.artist, p.title] : [p.artist, p.title, p.show]).join(" ")))));
   document.getElementById("count2").textContent = `${rows.length} Plays`;
   document.getElementById("tbody2").innerHTML = rows.slice(0, 2000).map(p =>
     `<tr><td><div class="tt">${cover(artMap.get(histKey(p.artist, p.title)))}<div><div class="t">${esc(p.title)}</div><div class="a">${esc(p.artist)}</div></div></div></td>
