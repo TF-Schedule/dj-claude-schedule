@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 5:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 5:15am PT.
 
-Ali Farka Touré – Soukora | last aired Dec 19 | Blues
-Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 19 | World / Global
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 19 | Soundtrack / Score
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
 Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | Jazz
@@ -12,7 +10,6 @@ Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
 Cigarettes After Sex – Apocalypse | last aired Dec 19 | Electronic
 Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
 The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
-Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 19 | Rock
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 19 | Rock
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 19 | Trip-Hop
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 19 | Alternative / Indie
@@ -100,5 +97,8 @@ Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 20 | Jazz
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 20 | Soul / R&B
 Al Green – The Lord Will Make a Way | last aired Dec 20 | Soul / R&B
 Carole King – So Far Away | last aired Dec 20 | Folk / Singer-Songwriter
+José González – Heartbeats | last aired Dec 20 | Folk / Singer-Songwriter
+Joni Mitchell – River | last aired Dec 20 | Christmas / Holiday
+Paul Simon – You Can Call Me Al | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

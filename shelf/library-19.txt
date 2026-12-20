@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 5:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 5:15am PT.
 
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 19 | Classical / Neo-Classical
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 19 | Classical / Neo-Classical
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 19 | Classical / Neo-Classical
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
@@ -52,7 +51,6 @@ Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Stevie Wonder – I Wish | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 19 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 19 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
 Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 19 | Country / Americana
@@ -100,5 +98,7 @@ Cesária Evora – Petit pays | last aired Dec 19 | World / Global
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 19 | World / Global
 Astor Piazzolla – Milonga Del Angel | last aired Dec 19 | Latin / Brasil
 Fela Kuti – Water No Get Enemy | last aired Dec 19 | World / Global
+Ali Farka Touré – Soukora | last aired Dec 19 | Blues
+Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 19 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
