@@ -167,14 +167,19 @@ def main():
                 nav = "<p>Part " + " · ".join(
                     (f"<b>{i}</b>" if i == no else f'<a href="{links[i - 1]}">{i}</a>') for i in range(1, len(parts) + 1)) + "</p>"
             li = "".join(
-                f"<li>{e(t['artist'])} – {e(t['title'])} <small>({aired(t['last_played_utc'])}"
+                f"<li data-t=\"{e(t['artist'])} – {e(t['title'])}\">{e(t['artist'])} – {e(t['title'])} <small>({aired(t['last_played_utc'])}"
                 f"{', ' + t['plays'] + '×' if t.get('plays') and t['plays'] != '0' else ''})</small></li>" for t in part)
             first = (no - 1) * PAGE_SIZE + 1
             (OUT / "shelf" / links[no - 1]).write_text(
                 head(f"{g} – shelf") + f"<h1>{e(g)}</h1>"
                 f"<p>{len(items)} titles in your library. Longest unplayed first"
                 f"{f' – titles {first}–{first + len(part) - 1}' if len(parts) > 1 else ''}. ({stamp})</p>{nav}"
-                f"<ul>{li}</ul>{nav}<p><a href=\"../shelf.html\">all genres</a></p></body></html>", encoding="utf-8")
+                # Knopf „Copy titles“ (seit 20.12.2026): nur „Künstler – Titel“ je Zeile, ohne Punkte und Play-Angaben
+                f'<p><button id="cp" style="font:inherit;padding:4px 10px;cursor:pointer">Copy titles</button></p>'
+                f"<ul>{li}</ul>{nav}<p><a href=\"../shelf.html\">all genres</a></p>"
+                '<script>document.getElementById("cp").onclick=async()=>{const t=[...document.querySelectorAll("li[data-t]")].map(x=>x.dataset.t).join("\\n");'
+                'try{await navigator.clipboard.writeText(t);cp.textContent="Copied ✓";setTimeout(()=>cp.textContent="Copy titles",1500)}catch(e){prompt("Copy:",t)}};</script>'
+                "</body></html>", encoding="utf-8")
         # Textfassung (für Abrufwerkzeuge von KIs: weniger Ballast, wird wörtlicher gelesen)
         for no, part in enumerate(parts, 1):
             tname = f"{slug(g)}.txt" if no == 1 else f"{slug(g)}-{no}.txt"
