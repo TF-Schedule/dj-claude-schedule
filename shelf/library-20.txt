@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 2:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 2:45pm PT.
 
-Dolly Parton – Jolene | last aired Dec 20 | Country / Americana
-Neil Young – Heart of Gold | last aired Dec 20 | Country / Americana
-Neil Young – Harvest Moon (Album Version) | last aired Dec 20 | Country / Americana
-Mazzy Star – Fade Into You | last aired Dec 20 | Pop
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 20 | Soul / R&B
@@ -100,5 +96,9 @@ Jack Johnson – Better Together | last aired Dec 20 | Folk / Singer-Songwriter
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 20 | Soul / R&B
 Leon Bridges – Coming Home | last aired Dec 20 | Soul / R&B
 Carole King – So Far Away | last aired Dec 20 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 20 | Folk / Singer-Songwriter
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 20 | Jazz
+Bill Evans – Peace Piece (Album Version) | last aired Dec 20 | Jazz
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 20 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

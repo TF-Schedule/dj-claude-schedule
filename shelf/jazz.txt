@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 20, 2:30pm PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 20, 2:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -77,11 +77,9 @@ Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | 3x
 Milt Jackson – Bag's New Groove | last aired Dec 9 | 23x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 10 | 87x
 Yussef Kamaal – Strings of Light | last aired Dec 11 | 113x
-Herbie Hancock – Court And Spark | last aired Dec 11 | 2x
 Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | 55x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | 21x
 Floating Points – LesAlpx | last aired Dec 14 | 55x
-Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 14 | 20x
 Hailu Mergia – Tezeta | last aired Dec 14 | 70x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 14 | 21x
 Fiona Apple – Slow Like Honey | last aired Dec 14 | 31x
@@ -100,5 +98,7 @@ Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | 123x
 Miles Davis – So What | last aired Dec 16 | 37x
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 16 | 34x
 Katharine McPhee – Night and Day | last aired Dec 16 | 1x
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | 48x
+Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | 26x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
