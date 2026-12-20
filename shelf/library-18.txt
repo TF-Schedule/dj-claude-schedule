@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 5:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 5:30pm PT.
 
-Nils Frahm – All Melody | last aired Dec 18 | Classical / Neo-Classical
-Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
-Coldplay – Yellow | last aired Dec 18 | Alternative / Indie
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 18 | Folk / Singer-Songwriter
 Paul Simon – You Can Call Me Al | last aired Dec 18 | Country / Americana
 Al Green – Love and Happiness | last aired Dec 18 | Soul / R&B
@@ -39,7 +36,6 @@ Bruno Mars – I Just Might | last aired Dec 18 | Pop
 The Temptations – At Last (Album Version) | last aired Dec 18 | Soul / R&B
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
-Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 18 | Soul / R&B
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 18 | Folk / Singer-Songwriter
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 18 | Reggae / Dub
@@ -100,5 +96,9 @@ Astor Piazzolla – Milonga Del Angel | last aired Dec 18 | Latin / Brasil
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 18 | Electronic
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 18 | Electronic
 Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
+Tim Hecker – In the Fog II | last aired Dec 18 | Electronic
+Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
+Grouper – Alien Observer | last aired Dec 18 | Folk / Singer-Songwriter
+Tim Hecker – In the Fog I | last aired Dec 18 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

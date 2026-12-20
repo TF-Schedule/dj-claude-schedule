@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 5:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 5:30pm PT.
 
-Tim Hecker – In the Fog II | last aired Dec 18 | Electronic
-Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
-Grouper – Alien Observer | last aired Dec 18 | Folk / Singer-Songwriter
-Tim Hecker – In the Fog I | last aired Dec 18 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 18 | Electronic
 Aphex Twin – Avril 14th | last aired Dec 18 | Electronic
 Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
@@ -100,5 +96,9 @@ Aretha Franklin – I Say a Little Prayer | last aired Dec 19 | Soul / R&B
 Earth, Wind & Fire – Shining Star | last aired Dec 19 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 19 | Soul / R&B
 Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 19 | Soul / R&B
+Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 19 | Soul / R&B
+Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
+Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
