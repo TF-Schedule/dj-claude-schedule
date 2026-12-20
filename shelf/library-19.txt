@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 5:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 5:15pm PT.
 
-Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 18 | Electronic
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 18 | Electronic
-Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 18 | Electronic
 Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
 Grouper – Alien Observer | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 19 | Latin / Brasil
 Duke Ellington – In A Sentimental Mood | last aired Dec 19 | Jazz
 Aretha Franklin – I Say a Little Prayer | last aired Dec 19 | Soul / R&B
+Earth, Wind & Fire – Shining Star | last aired Dec 19 | Soul / R&B
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 19 | Soul / R&B
+Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
