@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 3:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 3:41am PT.
 
-Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
 The Carpenters – (They Long To Be) Close To You | last aired Dec 18 | Pop
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 18 | Rock
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 18 | Alternative / Indie
@@ -61,13 +60,11 @@ Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Class
 Claire Chevallier – Je te veux | last aired Dec 19 | Classical / Neo-Classical
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 19 | Alternative / Indie
 Fleet Foxes – Mykonos | last aired Dec 19 | Classical / Neo-Classical
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 19 | Folk / Singer-Songwriter
 The Civil Wars – Poison & Wine | last aired Dec 19 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 19 | Folk / Singer-Songwriter
 Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 19 | Folk / Singer-Songwriter
 Norah Jones – Summertime Blue | last aired Dec 19 | Jazz
-Chet Baker – My Funny Valentine | last aired Dec 19 | Jazz
 Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
 Stevie Wonder – Golden Lady | last aired Dec 19 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 19 | Soul / R&B
@@ -100,5 +97,8 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 19 | Soul / R&
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 19 | Soul / R&B
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
+José González – Heartbeats | last aired Dec 19 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 19 | Folk / Singer-Songwriter
+Neil Young – Harvest Moon (Album Version) | last aired Dec 19 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

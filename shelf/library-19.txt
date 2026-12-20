@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 3:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 3:41am PT.
 
-José González – Heartbeats | last aired Dec 19 | Folk / Singer-Songwriter
-Joni Mitchell – A Case of You | last aired Dec 19 | Folk / Singer-Songwriter
-Neil Young – Harvest Moon (Album Version) | last aired Dec 19 | Country / Americana
 Fleet Foxes – Helplessness Blues | last aired Dec 19 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 19 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Nat King Cole – Autumn Leaves | last aired Dec 19 | Pop
 The Dave Brubeck Quartet – Take Five | last aired Dec 19 | Jazz
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 19 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 19 | Jazz
+John Coltrane – Lush Life | last aired Dec 19 | Jazz
+Duke Ellington – In A Sentimental Mood | last aired Dec 19 | Jazz
+Nat King Cole – Nature Boy | last aired Dec 19 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
