@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 7:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 7:45pm PT.
 
-Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
-Joe Hisaishi – Departures (from 'Departures') | last aired Dec 19 | Soundtrack / Score
-John Williams – Theme From Superman (Concert Version) | last aired Dec 19 | Soundtrack / Score
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 19 | Soundtrack / Score
 Ólafur Arnalds – saman | last aired Dec 19 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last air
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 19 | Soul / R&B
 Etta James – I'd Rather Go Blind | last aired Dec 19 | Blues
 Donny Hathaway – A Song for You | last aired Dec 19 | Soul / R&B
+Sam Cooke – A Change Is Gonna Come | last aired Dec 19 | Soul / R&B
+Luther Vandross – A House Is Not A Home | last aired Dec 19 | Soul / R&B
+Al Green – Simply Beautiful | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
