@@ -543,10 +543,7 @@ function detailRow(t, n, mine, film) {
     <div><h4>Verlauf</h4>${hist}${kurt}</div>
     <div><h4>Playlists</h4>${tagsOf(t).length ? `<ul style="margin:0;padding-left:18px">${tagsOf(t).map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : `<span class="new">–</span>`}
       ${tagsOf(t).some(s => s.startsWith("Europe Express: ")) ? `<div class="new" style="margin-top:4px">In der Liste abgekürzt: EE = Europe Express</div>` : ""}</div>
-    <div><h4>Notiz</h4>${n.note ? esc(n.note) : `<span class="new">–</span>`}
-      ${film ? `<div style="margin-top:6px"><b>Film:</b> ${esc(film)}</div>` : ""}
-      ${n.style ? `<div style="margin-top:6px"><b>Stil:</b> ${esc(n.style)}</div>` : ""}
-      ${t.album ? `<div style="margin-top:6px"><b>Album:</b> ${esc(t.album)}</div>` : ""}${apple}</div>
+    <div><h4>Album</h4>${t.album ? esc(t.album) : `<span class="new">–</span>`}${apple}</div>
   </div></td></tr>`;
 }
 
