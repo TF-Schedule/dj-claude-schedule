@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 11:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 12:00am PT.
 
-Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
-Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 18 | Latin / Brasil
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 18 | Classical / Neo-Classical
@@ -84,7 +82,6 @@ Sigur Rós – Hoppípolla | last aired Dec 19 | Alternative / Indie
 Cocteau Twins – Whales Tails | last aired Dec 19 | Electronic
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 19 | Rock
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 19 | Electronic
 Ólafur Arnalds – Near Light | last aired Dec 19 | Classical / Neo-Classical
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 19 | Classical / Neo-Classical
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 19 | Country / Americana
 Sufjan Stevens – Should Have Known Better | last aired Dec 19 | Folk / Singer-Songwriter
 Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 19 | Folk / Singer-Songwriter
+Norah Jones – Summertime Blue | last aired Dec 19 | Jazz
+Chet Baker – My Funny Valentine | last aired Dec 19 | Jazz
+Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
