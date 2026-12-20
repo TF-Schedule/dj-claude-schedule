@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 6:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 6:15am PT.
 
-Hania Rani – Glass | last aired Dec 19 | Classical / Neo-Classical
-Ryuichi Sakamoto – andata | last aired Dec 19 | Classical / Neo-Classical
-Ryuichi Sakamoto – energy flow | last aired Dec 19 | Classical / Neo-Classical
-Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 19 | Classical / Neo-Classical
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 19 | Classical / Neo-Classical
 Steely Dan – Peg | last aired Dec 19 | Jazz
 The Doobie Brothers – What a Fool Believes | last aired Dec 19 | Rock
@@ -39,7 +35,6 @@ Marvin Gaye – What's Going On | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
-Stevie Wonder – I Wish | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 19 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
@@ -100,5 +95,10 @@ Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
 Cigarettes After Sex – Apocalypse | last aired Dec 19 | Electronic
 Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
 The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 19 | Rock
+Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 19 | Trip-Hop
+Radiohead – Weird Fishes / Arpeggi | last aired Dec 19 | Alternative / Indie
+Bon Iver – Holocene | last aired Dec 19 | Folk / Singer-Songwriter
+Depeche Mode – Policy of Truth | last aired Dec 19 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
