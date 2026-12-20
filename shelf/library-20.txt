@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 1:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 2:00pm PT.
 
-Fleetwood Mac – Albatross | last aired Dec 20 | Blues
-Stevie Wonder – Isn't She Lovely | last aired Dec 20 | Soul / R&B
 Stevie Wonder – I Wish | last aired Dec 20 | Soul / R&B
 Willie Nelson – On the Road Again | last aired Dec 20 | Country / Americana
 Dolly Parton – Coat of Many Colors | last aired Dec 20 | Country / Americana
@@ -37,12 +35,10 @@ Ella Fitzgerald – Summertime | last aired Dec 20 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 20 | Pop
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 20 | Jazz
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 20 | Rock
-Jack Johnson – Better Together | last aired Dec 20 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 20 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 20 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 20 | Folk / Singer-Songwriter
 Earth, Wind & Fire – September | last aired Dec 20 | Disco / Dance
-Bill Withers – Lovely Day | last aired Dec 20 | Soul / R&B
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 20 | Soul / R&B
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 20 | Country / Americana
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
@@ -100,5 +96,9 @@ Bon Iver – Skinny Love | last aired Dec 20 | Folk / Singer-Songwriter
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 20 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 20 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 20 | Soul / R&B
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 20 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 20 | Soul / R&B
+Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 20 | Soul / R&B
+Al Green – Let's Stay Together | last aired Dec 20 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
