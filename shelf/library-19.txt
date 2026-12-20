@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 12:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 12:45am PT.
 
-Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 19 | Soul / R&B
-Stevie Wonder – Happy Birthday | last aired Dec 19 | Soul / R&B
-Diana Krall – How Deep Is The Ocean | last aired Dec 19 | Jazz
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 19 | Christmas / Holiday
 Diana Krall – A Case Of You (Live) | last aired Dec 19 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 19 | Jazz
@@ -100,5 +97,8 @@ Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Carole King – So Far Away | last aired Dec 19 | Folk / Singer-Songwriter
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 19 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 19 | Folk / Singer-Songwriter
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
+Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
+Bob Dylan – Girl from the North Country | last aired Dec 19 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
