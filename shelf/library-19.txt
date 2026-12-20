@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 4:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 5:00pm PT.
 
-Tinariwen – Sastanàqqàm | last aired Dec 18 | Blues
-Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 18 | World / Global
-Astor Piazzolla – Milonga Del Angel | last aired Dec 18 | Latin / Brasil
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 18 | Electronic
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 18 | Electronic
 Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
@@ -68,7 +65,6 @@ Norah Jones – Summertime Blue | last aired Dec 19 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 19 | Jazz
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 19 | Latin / Brasil
 Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
 Sam Cooke – A Change Is Gonna Come | last aired Dec 19 | Soul / R&B
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 19 | Soul / R&B
 Stevie Wonder – Golden Lady | last aired Dec 19 | Soul / R&B
@@ -100,5 +96,9 @@ Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / America
 The Beatles – This Boy (Remastered) | last aired Dec 19 | Rock
 Fleetwood Mac – Albatross | last aired Dec 19 | Blues
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 19 | Soul / R&B
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 19 | Latin / Brasil
+Duke Ellington – In A Sentimental Mood | last aired Dec 19 | Jazz
+Aretha Franklin – I Say a Little Prayer | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 4:45pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 19, 5:00pm PT.
 
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 19 | Soul / R&B
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 19 | Latin / Brasil
-Duke Ellington – In A Sentimental Mood | last aired Dec 19 | Jazz
-Aretha Franklin – I Say a Little Prayer | last aired Dec 19 | Soul / R&B
 Earth, Wind & Fire – Shining Star | last aired Dec 19 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 19 | Soul / R&B
 Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
@@ -100,5 +96,9 @@ Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 19 | Country / Americana
 Leonard Cohen – Suzanne | last aired Dec 19 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 19 | Country / Americana
+Carole King – It's Too Late | last aired Dec 19 | Folk / Singer-Songwriter
+Leonard Cohen – Hallelujah | last aired Dec 19 | Folk / Singer-Songwriter
+Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
