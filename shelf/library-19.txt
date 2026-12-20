@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 3:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 3:30pm PT.
 
 The Isley Brothers – Between the Sheets | last aired Dec 19 | Soul / R&B
 Edith Piaf – La Vie en rose | last aired Dec 19 | Folk / Singer-Songwriter
@@ -68,7 +68,6 @@ Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
 Brian Eno – Capsule | last aired Dec 20 | Electronic
 Nils Frahm – Says | last aired Dec 20 | Classical / Neo-Classical
 Sufjan Stevens – Mystery of Love | last aired Dec 20 | Folk / Singer-Songwriter
-Chet Baker – You Don't Know What Love Is | last aired Dec 20 | Jazz
 Sufjan Stevens – Fourth of July | last aired Dec 20 | Folk / Singer-Songwriter
 Tycho – A Walk | last aired Dec 20 | Electronic
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 20 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-So
 Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 20 | Soul / R&B
 Mazzy Star – Halah | last aired Dec 20 | Alternative / Indie
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
