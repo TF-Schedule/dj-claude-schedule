@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 5:33am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 5:45am PT.
 
-M83 – Midnight City | last aired Dec 19 | Alternative / Indie
-The Weeknd – Blinding Lights | last aired Dec 19 | Disco / Dance
-Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
 Cigarettes After Sex – Apocalypse | last aired Dec 19 | Electronic
 Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
 The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
@@ -100,5 +97,8 @@ Jack Johnson – Better Together | last aired Dec 20 | Folk / Singer-Songwriter
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 20 | Rock
 Simon & Garfunkel – The Boxer | last aired Dec 20 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 20 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 20 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 20 | Folk / Singer-Songwriter
+Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 20 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
