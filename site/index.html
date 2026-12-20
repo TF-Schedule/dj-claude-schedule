@@ -652,7 +652,7 @@ dropNotes.onclick = () => { if (confirm("Ungespeicherte Notizen verwerfen?")) { 
 const EXPORT_COLS = [
   ["Künstler", t => t.artist, 1], ["Titel", t => t.title, 1], ["Land", t => countryOf(t)], ["Genre", t => mainOf(t)], ["Stil", t => noteFor(t).style],
   ["Passt zu", t => fitsOf(t).filter(isLive).join(", ")], ["Playlists", t => listsOf(t).join(", ")], ["Film", t => filmOf(noteFor(t)) || t.film_hint],
-  ["Notiz", t => noteFor(t).note], ["Album", t => t.album], ["Plays", t => String(t.plays)], ["Zuletzt (deutsche Zeit)", t => fmt(t.last_played_utc)],
+  ["Notiz", t => noteFor(t).note], ["Album", t => t.album], ["Plays", t => String(t.plays)], ["24 h", t => t.p24 ? String(t.p24) : "0"], ["Zuletzt (deutsche Zeit)", t => fmt(t.last_played_utc)],
   ["Status", t => { const h = hoursSince(t.last_played_utc); return t.unplayed ? "noch nicht gelaufen" : (h >= (freeHours() || 36) ? "frei" : `vor ${Math.round(h)} Std.`); }]];
 let colSel; try { colSel = JSON.parse(localStorage.getItem("tf_cols") || "null"); } catch (e) {}
 if (!Array.isArray(colSel)) colSel = EXPORT_COLS.filter(c => c[2]).map(c => c[0]);
