@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 5:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 6:00am PT.
 
-Cigarettes After Sex – Apocalypse | last aired Dec 19 | Electronic
-Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
-The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 19 | Rock
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 19 | Trip-Hop
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 19 | Alternative / Indie
@@ -100,5 +97,8 @@ Carole King – It's Too Late | last aired Dec 20 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 20 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 20 | Folk / Singer-Songwriter
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 20 | Reggae / Dub
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 20 | Rock
+Stevie Wonder – Golden Lady | last aired Dec 20 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 20 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
