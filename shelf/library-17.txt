@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 2:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 2:15am PT.
 
-Johnny Cash – Hurt (Album Version) | last aired Dec 17 | Blues
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 17 | Christmas / Holiday
 Moby – Natural Blues | last aired Dec 17 | Electronic
@@ -29,7 +28,6 @@ Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Coun
 Elliott Smith – Independence Day | last aired Dec 17 | Folk / Singer-Songwriter
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
 Hammock – Tape Recorder | last aired Dec 17 | Electronic
-Tycho – Dive | last aired Dec 17 | Electronic
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 17 | Electronic
 Sleeping At Last – Saturn | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 18 | Folk / Singer-Songwriter
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
+Stevie Wonder – Master Blaster (Jammin') | last aired Dec 18 | Reggae / Dub
+Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
