@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 11:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 12:00pm PT.
 
-Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
-The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 David Bowie – Rebel Rebel | last aired Dec 19 | Rock
@@ -100,5 +98,7 @@ Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 19 | Country / Americana
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
+A-Ha – Take on Me (2015 Remaster) | last aired Dec 19 | Alternative / Indie
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

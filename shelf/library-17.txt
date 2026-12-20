@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 11:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 12:00pm PT.
 
-Sleeping At Last – Saturn | last aired Dec 18 | Folk / Singer-Songwriter
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 Jeff Buckley – Hallelujah | last aired Dec 18 | Pop
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
@@ -29,7 +28,6 @@ The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 18 | Pop
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 18 | Pop
-The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 18 | Folk / Singer-Songwriter
 Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
 Fleetwood Mac – Tusk | last aired Dec 18 | Rock
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | Rock
@@ -100,5 +98,7 @@ Loscil – Estuarine | last aired Dec 19 | Electronic
 Bill Callahan – Riding For The Feeling | last aired Dec 19 | Folk / Singer-Songwriter
 Beach House – Bluebird | last aired Dec 19 | Alternative / Indie
 Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
+Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
+The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
