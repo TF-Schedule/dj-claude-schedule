@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 11:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 11:15am PT.
 
-Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
-James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
-Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 19 | Country / Americana
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Hammock – Tape Recorder | last aired Dec 20 | Electronic
 Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
 Brian Eno – Capsule | last aired Dec 20 | Electronic
 Nils Frahm – Says | last aired Dec 20 | Classical / Neo-Classical
+Bill Evans – Peace Piece (Album Version) | last aired Dec 20 | Jazz
+Chet Baker – Almost Blue | last aired Dec 20 | Jazz
+Nick Drake – Northern Sky | last aired Dec 20 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 11:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 11:15am PT.
 
-Beach House – Bluebird | last aired Dec 19 | Alternative / Indie
 Elliott Smith – Angeles | last aired Dec 19 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
 The Clash – London Calling | last aired Dec 19 | Alternative / Indie
@@ -27,7 +26,6 @@ Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / 
 Leonard Cohen – Bird on the Wire | last aired Dec 19 | Folk / Singer-Songwriter
 Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
 Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
-Stevie Wonder – Summer Soft | last aired Dec 19 | Soul / R&B
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 19 | Soul / R&B
 Stevie Wonder – Happy Birthday | last aired Dec 19 | Soul / R&B
 Diana Krall – How Deep Is The Ocean | last aired Dec 19 | Jazz
@@ -90,7 +88,6 @@ João Gilberto – Garota de Ipanema (Live) | last aired Dec 19 | Latin / Brasil
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 19 | Latin / Brasil
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 19 | Disco / Dance
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 19 | Disco / Dance
-Stevie Wonder – Superstition (Album Version) | last aired Dec 19 | Soul / R&B
 Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 19 | Disco / Dance
 Rufus – Ain't Nobody (Album Version) | last aired Dec 19 | Disco / Dance
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 19 | Disco / Dance
@@ -100,5 +97,8 @@ Marvin Gaye – What's Going On | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
+Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 19 | Folk / Singer-Songwriter
+Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
