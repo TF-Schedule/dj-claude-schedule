@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 1:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 1:45am PT.
 
-Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
-Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 17 | Blues
-Judy Collins – Bread and Roses | last aired Dec 17 | Folk / Singer-Songwriter
-Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
 Johnny Cash – Hurt (Album Version) | last aired Dec 17 | Blues
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 17 | Christmas / Holiday
@@ -32,7 +28,6 @@ Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 17 | Jazz
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
 Elliott Smith – Independence Day | last aired Dec 17 | Folk / Singer-Songwriter
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
-Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 17 | Electronic
 Hammock – Tape Recorder | last aired Dec 17 | Electronic
 Tycho – Dive | last aired Dec 17 | Electronic
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
@@ -100,5 +95,10 @@ Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired 
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 18 | Classical / Neo-Classical
 The Supremes – Automatically Sunshine | last aired Dec 18 | Soul / R&B
+Bruno Mars – I Just Might | last aired Dec 18 | Pop
+The Temptations – At Last (Album Version) | last aired Dec 18 | Soul / R&B
+Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
+Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
+Tracy Chapman – Fast Car (LP Version) | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

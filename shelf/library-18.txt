@@ -1,10 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 1:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 1:45am PT.
 
-Bruno Mars – I Just Might | last aired Dec 18 | Pop
-The Temptations – At Last (Album Version) | last aired Dec 18 | Soul / R&B
-Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
-Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
-Tracy Chapman – Fast Car (LP Version) | last aired Dec 18 | Folk / Singer-Songwriter
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 18 | Reggae / Dub
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 18 | Soul / R&B
@@ -100,5 +95,10 @@ Eagles – Take It Easy | last aired Dec 19 | Country / Americana
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Thunder Road | last aired Dec 19 | Country / Americana
 Tom Petty – Runnin' Down A Dream | last aired Dec 19 | Country / Americana
+The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
+Eagles – Hotel California (2013 Remaster) | last aired Dec 19 | Country / Americana
+Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
+The Beatles – This Boy (Remastered) | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
