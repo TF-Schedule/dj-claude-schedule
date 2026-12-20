@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 4:32am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 4:45am PT.
 
 Shida Shahabi – Futō | last aired Dec 17 | Classical / Neo-Classical
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 17 | Rock
@@ -10,7 +10,6 @@ Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 17 | Soul / R&B
 The Impressions – People Get Ready (Single Version) | last aired Dec 17 | Soul / R&B
 The Cranberries – Dreams | last aired Dec 17 | Alternative / Indie
-The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 17 | Soul / R&B
 Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Electronic
@@ -48,7 +47,6 @@ Henry Mancini – Moon River (Remastered) | last aired Dec 18 | Soundtrack / Sco
 Petra Haden – Moon River | last aired Dec 18 | Pop
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 18 | Trip-Hop
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
-Cat Power – The Greatest | last aired Dec 18 | Folk / Singer-Songwriter
 Nils Frahm – All Melody | last aired Dec 18 | Classical / Neo-Classical
 Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
 Coldplay – Yellow | last aired Dec 18 | Alternative / Indie
@@ -100,5 +98,7 @@ The Carpenters – (They Long To Be) Close To You | last aired Dec 18 | Pop
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 18 | Rock
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 18 | Alternative / Indie
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
+ABBA – Dancing Queen | last aired Dec 18 | Disco / Dance
+Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
