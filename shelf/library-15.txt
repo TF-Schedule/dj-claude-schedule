@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 19, 5:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 19, 5:45pm PT.
 
-Alexander Malter – Pärt: Für Alina | last aired Dec 14 | Classical / Neo-Classical
 Djivan Gasparyan – Fallen Star | last aired Dec 14 | World / Global
 Djivan Gasparyan – Together Forever | last aired Dec 14 | World / Global
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 14 | Jazz
@@ -20,7 +19,6 @@ The War On Drugs – Under The Pressure | last aired Dec 14 | Country / American
 The Cure – Pictures of You | last aired Dec 14 | Folk / Singer-Songwriter
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 14 | Rock
 Fiona Apple – Slow Like Honey | last aired Dec 14 | Jazz
-The Cure – A Forest | last aired Dec 14 | Alternative / Indie
 Pixies – Ana | last aired Dec 14 | Alternative / Indie
 Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
 Groove Armada – At the River | last aired Dec 14 | Electronic
@@ -100,5 +98,7 @@ Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
 Björk – Hyperballad | last aired Dec 16 | Electronic
 Sigur Rós – Starálfur | last aired Dec 16 | Alternative / Indie
+Bonobo – Kiara | last aired Dec 16 | Trip-Hop
+Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
