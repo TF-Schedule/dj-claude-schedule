@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 12:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 20, 12:45pm PT.
 
-Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
-Tears For Fears – Mad World | last aired Dec 19 | Pop
-Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
 Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
@@ -100,5 +97,8 @@ Sufjan Stevens – Casimir Pulaski Day | last aired Dec 20 | Folk / Singer-Songw
 Sufjan Stevens – Should Have Known Better | last aired Dec 20 | Folk / Singer-Songwriter
 Donny Hathaway – A Song for You | last aired Dec 20 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 20 | Soul / R&B
+Etta James – At Last | last aired Dec 20 | Blues
+Al Green – Let's Stay Together | last aired Dec 20 | Soul / R&B
+Etta James – I'd Rather Go Blind | last aired Dec 20 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

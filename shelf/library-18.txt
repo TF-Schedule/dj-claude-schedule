@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 12:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 12:45pm PT.
 
-Madness – Our House | last aired Dec 19 | Reggae / Dub
-Kate Bush – Under The Ivy | last aired Dec 19 | Pop
-The Police – Walking On The Moon (Remastered 2003) | last aired Dec 19 | Reggae / Dub
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 Blur – Song 2 | last aired Dec 19 | Alternative / Indie
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
@@ -100,5 +97,8 @@ Toto – Africa | last aired Dec 19 | Rock
 Human League – Don't You Want Me | last aired Dec 19 | Pop
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 19 | Soul / R&B
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
+Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
+Tears For Fears – Mad World | last aired Dec 19 | Pop
+Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
