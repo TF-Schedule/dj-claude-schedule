@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 20, 6:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 20, 6:45am PT.
 
 The Beatles – Rain (Remastered) | last aired Dec 12 | Rock
 New Order – True Faith | last aired Dec 12 | Pop
@@ -91,7 +91,6 @@ Thievery Corporation – Facing East | last aired Dec 14 | Trip-Hop
 Portishead – Wandering Star | last aired Dec 14 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 14 | Trip-Hop
 Massive Attack – Protection | last aired Dec 14 | Trip-Hop
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 14 | Country / Americana
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 14 | Rock
 Jill Scott – Golden | last aired Dec 14 | Soul / R&B
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 14 | Soul / R&B
@@ -100,5 +99,6 @@ Coldplay – Talk | last aired Dec 14 | Alternative / Indie
 Lamb – Gorecki | last aired Dec 14 | Trip-Hop
 The War On Drugs – Under The Pressure | last aired Dec 14 | Country / Americana
 The Cure – Pictures of You | last aired Dec 14 | Folk / Singer-Songwriter
+Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 14 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
