@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 2:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 2:45am PT.
 
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 19 | Jazz
-Ella Fitzgerald – Summertime | last aired Dec 19 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 19 | Jazz
 Miles Davis – Blue in Green | last aired Dec 19 | Jazz
 Nat King Cole – Autumn Leaves | last aired Dec 19 | Pop
@@ -67,7 +65,6 @@ Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | Pop
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 19 | Electronic
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 19 | Electronic
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 19 | Classical / Neo-Classical
-Nils Frahm – Says | last aired Dec 19 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 19 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 19 | Classical / Neo-Classical
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 19 | Electronic
@@ -100,5 +97,8 @@ Max Richter – On the Nature of Daylight | last aired Dec 20 | Classical / Neo-
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 20 | Electronic
 Boards of Canada – Roygbiv | last aired Dec 20 | Electronic
 Tycho – Dive | last aired Dec 20 | Electronic
+Nils Frahm – Ambre | last aired Dec 20 | Classical / Neo-Classical
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 20 | Electronic
+Hammock – Tape Recorder | last aired Dec 20 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
