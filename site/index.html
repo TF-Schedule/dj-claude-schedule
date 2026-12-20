@@ -132,6 +132,8 @@
       <span class="count" id="count"></span>
       <button class="btn" id="copyList">Liste kopieren</button>
       <button class="btn" id="dlCsv">Als CSV herunterladen</button>
+      <details id="colPick" style="font-size:14px"><summary style="cursor:pointer">Spalten wählen</summary><div id="colBoxes" style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px"></div>
+        <div class="help">Gilt für „Liste kopieren“ und „Als CSV herunterladen“ (merkt sich dein Browser). Nur Künstler + Titel kopiert wie gewohnt „Künstler – Titel“, sonst mit Tabulatoren (zum Einfügen in eine Tabelle).</div></details>
     </div>
     <div class="tablewrap"><table>
       <thead><tr>
@@ -646,23 +648,34 @@ saveNotes.onclick = async () => {
   window.open(REPO_EDIT, "_blank");
 };
 dropNotes.onclick = () => { if (confirm("Ungespeicherte Notizen verwerfen?")) { pending = {}; savePending(); buildRows(); fillSelects(); render(); } };
+// Spaltenauswahl für Kopieren und CSV (seit 20.12.2026); Auswahl bleibt im Browser gespeichert.
+const EXPORT_COLS = [
+  ["Künstler", t => t.artist, 1], ["Titel", t => t.title, 1], ["Land", t => countryOf(t)], ["Genre", t => mainOf(t)], ["Stil", t => noteFor(t).style],
+  ["Passt zu", t => fitsOf(t).filter(isLive).join(", ")], ["Playlists", t => listsOf(t).join(", ")], ["Film", t => filmOf(noteFor(t)) || t.film_hint],
+  ["Notiz", t => noteFor(t).note], ["Album", t => t.album], ["Plays", t => String(t.plays)], ["Zuletzt (deutsche Zeit)", t => fmt(t.last_played_utc)],
+  ["Status", t => { const h = hoursSince(t.last_played_utc); return t.unplayed ? "noch nicht gelaufen" : (h >= (freeHours() || 36) ? "frei" : `vor ${Math.round(h)} Std.`); }]];
+let colSel; try { colSel = JSON.parse(localStorage.getItem("tf_cols") || "null"); } catch (e) {}
+if (!Array.isArray(colSel)) colSel = EXPORT_COLS.filter(c => c[2]).map(c => c[0]);
+document.getElementById("colBoxes").innerHTML = EXPORT_COLS.map(([n]) => `<label style="display:flex;gap:4px;align-items:center"><input type="checkbox" value="${esc(n)}"${colSel.includes(n) ? " checked" : ""}>${esc(n.replace(" (deutsche Zeit)", ""))}</label>`).join("");
+document.getElementById("colBoxes").addEventListener("change", () => {
+  colSel = [...document.querySelectorAll("#colBoxes input:checked")].map(x => x.value);
+  try { localStorage.setItem("tf_cols", JSON.stringify(colSel)); } catch (e) {}
+});
+const chosenCols = () => { const c = EXPORT_COLS.filter(x => colSel.includes(x[0])); return c.length ? c : EXPORT_COLS.filter(x => x[2]); };
 copyList.onclick = async () => {
-  const text = filtered().map(t => `${t.artist} – ${t.title}`).join("\n");
+  const cols = chosenCols(), plain = cols.length === 2 && cols[0][0] === "Künstler" && cols[1][0] === "Titel";
+  const clean = v => String(v ?? "").replace(/[\t\n]+/g, " ");
+  const text = plain ? filtered().map(t => `${t.artist} – ${t.title}`).join("\n")
+    : [cols.map(c => c[0]).join("\t"), ...filtered().map(t => cols.map(c => clean(c[1](t))).join("\t"))].join("\n");
   try { await navigator.clipboard.writeText(text); copyList.textContent = "Kopiert ✓"; setTimeout(() => copyList.textContent = "Liste kopieren", 1500); }
   catch (e) { prompt("Bitte kopieren:", text); }
 };
 dlCsv.onclick = () => {
-  const head = ["Künstler", "Land", "Titel", "Genre", "Stil", "Passt zu", "Playlists", "Film", "Notiz", "Plays", "Zuletzt (deutsche Zeit)", "Status"];
-  const lines = [head.join(",")];
-  for (const t of filtered()) {
-    const n = noteFor(t), h = hoursSince(t.last_played_utc);
-    const status = t.unplayed ? "noch nicht gelaufen" : (h >= (freeHours() || 36) ? "frei" : `vor ${Math.round(h)} Std.`);
-    lines.push([t.artist, countryOf(t), t.title, mainOf(t), n.style, fitsOf(t).filter(isLive).join(", "), listsOf(t).join(", "), filmOf(n) || t.film_hint, n.note, String(t.plays), fmt(t.last_played_utc), status]
-      .map(v => csvCell(String(v ?? ""))).join(","));
-  }
+  const cols = chosenCols(), lines = [cols.map(c => csvCell(c[0])).join(",")];
+  for (const t of filtered()) lines.push(cols.map(c => csvCell(String(c[1](t) ?? ""))).join(","));
   const parts = [fList.value, fShow.value, fGenre.value].filter(Boolean).join("_") || "Plattenregal";
   const name = parts.replace(/[^A-Za-z0-9ÄÖÜäöüß&+ -]+/g, "").replace(/\s+/g, "_") + ".csv";
-  const blob = new Blob(["﻿" + lines.join("\n") + "\n"], { type: "text/csv;charset=utf-8" });
+  const blob = new Blob(["\ufeff" + lines.join("\n") + "\n"], { type: "text/csv;charset=utf-8" });
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name;
   document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
 };
