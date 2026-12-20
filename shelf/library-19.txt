@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 19, 9:30pm PT.
 
-David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
-Sigur Rós – Sé Lest | last aired Dec 19 | Rock
-Arvo Pärt – Spiegel im spiegel | last aired Dec 19 | Classical / Neo-Classical
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 19 | Electronic
 Ólafur Arnalds – Near Light | last aired Dec 19 | Classical / Neo-Classical
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 19 | Rock
 Steely Dan – Babylon Sisters | last aired Dec 19 | Jazz
 Dire Straits – Your Latest Trick | last aired Dec 19 | Rock
 Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 19 | Rock
+Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 19 | Country / Americana
+Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

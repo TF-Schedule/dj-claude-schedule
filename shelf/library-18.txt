@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 9:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 19, 9:30pm PT.
 
-Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
 Little River Band – Cool Change | last aired Dec 18 | Rock
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
@@ -57,7 +56,6 @@ Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 18 | Electronic
 Daft Punk – One More Time | last aired Dec 18 | Electronic
 Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | Electronic
 Daft Punk – Face to Face | last aired Dec 18 | Disco / Dance
-Cigarettes After Sex – Apocalypse | last aired Dec 18 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 18 | Electronic
 Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
@@ -85,7 +83,6 @@ Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
 The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
-Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
 David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
 Portishead – Roads | last aired Dec 19 | Trip-Hop
@@ -100,5 +97,8 @@ Sigur Rós – Hoppípolla | last aired Dec 19 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 19 | Alternative / Indie
 Bon Iver – Holocene | last aired Dec 19 | Folk / Singer-Songwriter
 Cocteau Twins – Whales Tails | last aired Dec 19 | Electronic
+David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
+Sigur Rós – Sé Lest | last aired Dec 19 | Rock
+Arvo Pärt – Spiegel im spiegel | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
