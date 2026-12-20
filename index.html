@@ -202,7 +202,8 @@ function parseCSV(text) {
 }
 const csvCell = v => /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
 // Suche: Akzente und Groß/klein ignorieren (Boléro = bolero, Živković = zivkovic, ß = ss)
-const fold = x => (x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/đ/g, "d").replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ł/g, "l");
+const fold = x => (x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/đ/g, "d").replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ł/g, "l")
+  .replace(/\s+[-–—]\s+/g, " ").replace(/[–—]/g, " ").replace(/\s+/g, " ");   // Spiegelstriche („Künstler – Titel“) ignorieren (20.12.2026)
 // In Anführungszeichen ("hem", „hem“) nur ganze Wörter finden, sonst wie bisher jeden Wortteil.
 function matcher(q) {
   const m = q.match(/^["„“”](.+?)["„“”]?$/);
