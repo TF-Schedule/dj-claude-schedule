@@ -1,9 +1,7 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 4:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 4:45pm PT.
 
-Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 19 | Classical / Neo-Classical
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 19 | Alternative / Indie
-Fleet Foxes – Mykonos | last aired Dec 19 | Classical / Neo-Classical
 The Civil Wars – Poison & Wine | last aired Dec 19 | Folk / Singer-Songwriter
 Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 19 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Nina Simone – Wild Is The Wind | last aired Dec 19 | Jazz
 The Isley Brothers – Between the Sheets | last aired Dec 19 | Soul / R&B
 Edith Piaf – La Vie en rose | last aired Dec 19 | Folk / Singer-Songwriter
 Miriam Makeba – Pata Pata | last aired Dec 19 | World / Global
+Cesária Evora – Petit pays | last aired Dec 19 | World / Global
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 19 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
