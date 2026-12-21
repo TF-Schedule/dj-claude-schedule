@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 7:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 7:30am PT.
 
-Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
@@ -34,7 +33,6 @@ Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the 
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
 Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | Jazz
 Kavinsky – Nightcall | last aired Dec 19 | Electronic
-M83 – Midnight City | last aired Dec 19 | Alternative / Indie
 The Weeknd – Blinding Lights | last aired Dec 19 | Disco / Dance
 Massive Attack – Teardrop | last aired Dec 19 | Trip-Hop
 Cigarettes After Sex – Apocalypse | last aired Dec 19 | Electronic
@@ -51,7 +49,6 @@ Federico Aubele – Postales | last aired Dec 19 | Trip-Hop
 Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | Pop
 Arvo Pärt – Spiegel im spiegel | last aired Dec 19 | Classical / Neo-Classical
 Boards of Canada – Dayvan Cowboy | last aired Dec 20 | Electronic
-Portishead – Roads | last aired Dec 20 | Trip-Hop
 Beach House – Space Song | last aired Dec 20 | Alternative / Indie
 Air – La femme d'argent | last aired Dec 20 | Trip-Hop
 Cocteau Twins – Whales Tails | last aired Dec 20 | Electronic
@@ -100,5 +97,8 @@ Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Song
 The Dave Brubeck Quartet – Take Five | last aired Dec 20 | Jazz
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 20 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 20 | Pop
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 20 | Jazz
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 20 | Rock
+Carole King – It's Too Late | last aired Dec 20 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
