@@ -20,7 +20,7 @@ BER = ZoneInfo("Europe/Berlin")
 OUT = Path(os.environ.get("OUT_DIR", "pages"))
 POOLS = json.loads((Path(__file__).resolve().parent / "daycard_pools.json").read_text(encoding="utf-8"))
 RITUAL = "Dein Ohr kennt den Weg, und Deine Geschichten dazwischen sind das Schönste."
-SIGN = "Liebe Grüße\nArrly\n💙"
+SIGN = "Liebe Grüße\n[Name]\n💙"
 LOG_PS = "PS 2: Jedes gespielte Lied kommt in mein eigenes Log. 📖\nPS 3: Wie Du jedes Lied in Deinem crate schnell findest, steht auf X. 🔎"
 RULES = ("📒 Bevor Du eine Stunde planst, blätterst Du in Deinem Logbuch: Was lief gestern um diese Zeit? Heute spielst Du etwas anderes.\n"
          "Jeder Stunde gibst Du selbst einen Namen und ein Bild, auf das sich die Hörer freuen können.\n"
@@ -123,7 +123,7 @@ def main():
             '.card{border-top:1px solid #ddd;padding:8px 0 16px}button{font:inherit;padding:4px 10px;cursor:pointer}'
             '.hint{background:#fff6d8;padding:8px;border-radius:8px}</style></head><body>'
             '<h1>Tageskarten für den DJ</h1><p class="hint">🔎 Vor dem Versand: Steht Dein X-Post mit dem Suchtool ganz oben? '
-            'Die Reise um eins und das Noon Concert kommen weiter als eigene Mails. Beim PS den Liebling einsetzen.</p>'
+            'Die Reise um eins und das Noon Concert kommen weiter als eigene Mails. Unten Deinen Namen und beim PS den Liebling einsetzen.</p>'
             + "".join(secs) +
             '<script>document.addEventListener("click",async e=>{const b=e.target.closest("button[data-c]");if(!b)return;'
             'const t=document.getElementById(b.dataset.c).innerText,o=b.textContent;try{await navigator.clipboard.writeText(t);'
