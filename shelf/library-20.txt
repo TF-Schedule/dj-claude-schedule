@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 4:01am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 4:15am PT.
 
-Norah Jones – The Christmas Waltz | last aired Dec 20 | Christmas / Holiday
-Hania Rani – Eden | last aired Dec 20 | Classical / Neo-Classical
-Nils Frahm – Ambre | last aired Dec 20 | Classical / Neo-Classical
-Claire Chevallier – Je te veux | last aired Dec 20 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 20 | Classical / Neo-Classical
 John Coltrane – My Favorite Things | last aired Dec 20 | Jazz
 Miles Davis – So What | last aired Dec 20 | Jazz
@@ -49,7 +45,7 @@ Nils Frahm – Says | last aired Dec 20 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 20 | Classical / Neo-Classical
 Hammock – Tape Recorder | last aired Dec 20 | Electronic
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 20 | Electronic
-Cat Power – The Greatest | last aired Dec 20 | Folk / Singer-Songwriter
+Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songwriter
 Emmylou Harris – Mister Sandman | last aired Dec 21 | Country / Americana
 Fleet Foxes – Helplessness Blues | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired De
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
 Sigur Rós – Hoppípolla | last aired Dec 21 | Alternative / Indie
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
+Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
+Tycho – Awake | last aired Dec 21 | Electronic
+Beach House – Bluebird | last aired Dec 21 | Alternative / Indie
+The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
