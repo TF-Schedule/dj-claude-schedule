@@ -1,6 +1,5 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 21, 7:00am PT.
+Rock – 255 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 21, 7:15am PT.
 
-Kenny Loggins – Footloose (Album Version) | last aired Dec 5 | 18x
 Kenny Loggins – This Is It | last aired Dec 5 | 43x
 Rammstein – Deutschland | last aired Dec 5 | 22x
 Juli – Perfekte Welle | last aired Dec 5 | 18x
@@ -100,5 +99,6 @@ David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | 21x
 The Rolling Stones – Paint It, Black | last aired Dec 15 | 173x
 Pink Floyd – Comfortably Numb | last aired Dec 15 | 20x
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | 123x
+Golden Earring – Radar Love | last aired Dec 15 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
