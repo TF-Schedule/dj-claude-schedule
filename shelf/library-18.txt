@@ -1,11 +1,10 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 6:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 20, 6:15pm PT.
 
 The Civil Wars – Poison & Wine | last aired Dec 19 | Folk / Singer-Songwriter
 Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
 Leonard Cohen – Bird on the Wire | last aired Dec 19 | Folk / Singer-Songwriter
 Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
 Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
-Miles Davis – Flamenco Sketches | last aired Dec 19 | Jazz
 Eagles – Take It Easy | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Thunder Road | last aired Dec 19 | Country / Americana
 Tom Petty – Runnin' Down A Dream | last aired Dec 19 | Country / Americana
@@ -26,7 +25,6 @@ Damien Rice – The Blower's Daughter | last aired Dec 19 | Folk / Singer-Songwr
 Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Mumford & Sons – Awake My Soul | last aired Dec 19 | Folk / Singer-Songwriter
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 19 | Classical / Neo-Classical
-Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 19 | Jazz
 Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
@@ -84,7 +82,6 @@ Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
 Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
-John Coltrane – Lush Life | last aired Dec 19 | Jazz
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 19 | Soul / R&B
 Luther Vandross – A House Is Not A Home | last aired Dec 19 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 19 | Soul / R&B
@@ -100,5 +97,8 @@ Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 19 | Soundtrack / Score
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
 Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | Jazz
+Kavinsky – Nightcall | last aired Dec 19 | Electronic
+M83 – Midnight City | last aired Dec 19 | Alternative / Indie
+The Weeknd – Blinding Lights | last aired Dec 19 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 6:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 6:15pm PT.
 
-Earth, Wind & Fire – September | last aired Dec 20 | Disco / Dance
-Stevie Wonder – Higher Ground (Album Version) | last aired Dec 20 | Soul / R&B
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 20 | Country / Americana
-Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
 Stevie Wonder – Golden Lady | last aired Dec 20 | Soul / R&B
 Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 20 | Soul / R&B
@@ -100,5 +96,9 @@ Sufjan Stevens – Casimir Pulaski Day | last aired Dec 20 | Folk / Singer-Songw
 Sufjan Stevens – Should Have Known Better | last aired Dec 20 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 20 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 20 | Folk / Singer-Songwriter
+Joni Mitchell – River | last aired Dec 20 | Christmas / Holiday
+Henry Mancini – Moon River (Remastered) | last aired Dec 20 | Soundtrack / Score
+Miles Davis – Blue in Green | last aired Dec 20 | Jazz
+Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 20 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
