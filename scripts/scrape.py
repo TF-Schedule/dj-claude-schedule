@@ -585,7 +585,7 @@ def main():
             a["new_utc"] = r["first_utc"] if r and r["kind"] == "neu" else ""
     except Exception as e:
         print("Neu-gekauft-Erkennung übersprungen:", e)
-    # Cover-Briefkasten (seit 13.12.2026): Arrly trägt neue Apple-Links mit „?i=“ ins Filmfeld einer Notiz ein.
+    # Cover-Briefkasten (seit 13.12.2026): Die Redaktion trägt neue Apple-Links mit „?i=“ ins Filmfeld einer Notiz ein.
     # Sie werden als von Hand korrigierter Link übernommen (genre_cache.json: apple_url), das Cover wird neu geholt.
     # notes.csv bleibt unverändert; die Webseite zeigt einen Link im Filmfeld nicht als Film an.
     try:

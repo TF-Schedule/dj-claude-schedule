@@ -79,7 +79,7 @@ def main_of(t, n):
     if norm_key(t["artist"], t["title"]) not in YEAR_ROUND and (
             "christmas" in (n.get("lists") or "").lower() or XMAS_RE.search(t["title"])):
         return XMAS
-    # Trip-Hop (seit 08.12., Arrly): eigenes Fach, sobald Genre, Stil oder Playlist „Trip-Hop“ nennen – vor allem anderen
+    # Trip-Hop (seit 08.12.): eigenes Fach, sobald Genre, Stil oder Playlist „Trip-Hop“ nennen – vor allem anderen
     if TRIP_RE.search(" ".join((n.get("genre") or "", n.get("style") or "", n.get("lists") or ""))):
         return "Trip-Hop"
     if n.get("genre") in MAIN:
@@ -193,7 +193,7 @@ def main():
                 + "\n".join(lines) + f"\n{nxt}\n", encoding="utf-8")
         tindex.append(f"{g}{' (for December)' if g == XMAS else ''} – {len(items)} titles: {BASE}shelf/{slug(g)}.txt")
         index.append(f'<li><a href="shelf/{links[0]}">{e(g)}</a> – {len(items)}{" (for December)" if g == XMAS else ""}</li>')
-    # Ganze Bibliothek in einer Liste, am längsten nicht gelaufen zuerst (seit 10.12., Arrly):
+    # Ganze Bibliothek in einer Liste, am längsten nicht gelaufen zuerst (seit 10.12.):
     # shelf/library.csv (komplett) + shelf/library.txt (Teile à PAGE_SIZE). Ohne Fake/Defekt.
     try:
         write_library(by, BASE, stamp)
@@ -284,7 +284,7 @@ def pair_key(title):
 
 
 def write_pairs(by, BASE, stamp):
-    """Paare (seit 21.12., Arrly, Idee „geborgter Mantel“): gleicher Titel, verschiedene Künstler im Regal.
+    """Paare (seit 21.12., Idee „geborgter Mantel“): gleicher Titel, verschiedene Künstler im Regal.
     Meist Original und Cover, manchmal nur Namensvettern (Angel, Holiday) – das sieht man beim Lesen."""
     groups = {}
     for items in by.values():
@@ -314,7 +314,7 @@ def write_pairs(by, BASE, stamp):
     return len(pairs)
 
 
-# Fäden (seit 21.12., Arrly): Notizen, die einen anderen Künstler aus dem crate nennen. Kurze oder allgemeine
+# Fäden (seit 21.12.): Notizen, die einen anderen Künstler aus dem crate nennen. Kurze oder allgemeine
 # Namen (Love, Young, Berlin …) würden sonst überall „gefunden“ – daher mind. 2 Wörter oder 6 Zeichen, plus Sperrliste.
 THREAD_STOP = {"love", "young", "jones", "berlin", "home", "earth", "wind", "journey", "queen", "belle", "jungle", "stardust",
                "angus", "tyler", "smith", "simon", "baker", "sebastian", "chic", "heart", "live", "japan", "europe", "boston",

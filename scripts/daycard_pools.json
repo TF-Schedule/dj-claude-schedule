@@ -1,5 +1,5 @@
 {
-  "_info": "Töpfe für die Tageskarten (seit 21.12.2026, Arrly + Claude). Wochentag nach PT: 0 = Montag. Orte rotieren wochenweise, je 8 pro Postkarten-Stunde.",
+  "_info": "Töpfe für die Tageskarten (seit 21.12.2026, Redaktion). Wochentag nach PT: 0 = Montag. Orte rotieren wochenweise, je 8 pro Postkarten-Stunde.",
   "week": [
     {"day": "Montag", "region": "Britische Inseln", "region_en": "the British Isles", "concert": "Gitarren, von klassisch über Flamenco bis Rock", "special": "🔦 11 Uhr, Crate Dig: Heute gräbst Du ganz hinten im Regal. Nur Lieder, die Du seit Wochen nicht gespielt hast, und zu jedem erzählst Du, warum es so lange geschlafen hat."},
     {"day": "Dienstag", "region": "Norden und Osten", "region_en": "the North and East", "concert": "das Klavier"},

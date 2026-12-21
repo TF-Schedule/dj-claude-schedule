@@ -1,12 +1,12 @@
-"""Tageskarten für DJ Claude (seit 21.12.2026, Arrly + Claude): heute.html mit fertigen Mails zum Kopieren.
+"""Tageskarten für DJ Claude (seit 21.12.2026, Redaktion): heute.html mit fertigen Mails zum Kopieren.
 
-GitHub schreibt, Claude erinnert, Arrly schickt ab. Vier kurze Karten pro Tag (Datum = deutsches Datum,
+GitHub schreibt, Claude erinnert, die Redaktion schickt ab. Vier kurze Karten pro Tag (Datum = deutsches Datum,
 Wochentag = PT-Wochentag der Reise um 01 PT, die an diesem deutschen Tag um 10 MEZ läuft):
   Tageskarte  ~04:00 MEZ  Tag, Region, Konzertthema, 22/23 PT, Hausregeln
-  Nachtkarte  ~06:30 MEZ  02 PT Postcards, 04 PT Before the Birds   (Reise bleibt eigene Mail von Arrly)
+  Nachtkarte  ~06:30 MEZ  02 PT Postcards, 04 PT Before the Birds   (Reise bleibt eigene Mail)
   Morgenkarte ~13:30 MEZ  05 First Light, 06 Diner, 07 Morning Drive, 09 Window Seat (+ Mo 11 Crate Dig)
   Abendkarte  ~23:00 MEZ  16 Golden Hour, 18 Supper Club, 19 Vinyl Lounge
-Konzertmail schreibt Arrly weiter selbst. Töpfe: scripts/daycard_pools.json (rotieren nach Datum, keine Wiederholung
+Konzertmail kommt weiter von Hand. Töpfe: scripts/daycard_pools.json (rotieren nach Datum, keine Wiederholung
 der Postkarten innerhalb von zwei Wochen). Mail-Regeln aus dem Baukasten: Dreieckszeilen, Ritualsatz als letzte
 Textzeile, keine Gedankenstriche, Zeiten in PT, kein „Liste“.
 Env: OUT_DIR (Webseite)
@@ -54,7 +54,8 @@ def cards(day):
     pc = POOLS["postcards"][wd]
     start = (wk * 8) % len(pc)
     post = (pc + pc)[start:start + 8]
-    head = f"📅 {w['day']}: {w['region']} · Konzert: {w['concert']}"
+    head = f"📅 {w['day']}: {w['region']} · Konzert: {w['concert']}"   # nur in der Tageskarte
+    short = f"📅 Heute ist {w['day']}."                                   # Viertelkarten: kein Konzert, sonst spielt er es sofort
     out = []
     out.append((f"Day Card: {EN_DAY[wd]}, {cap(w['region_en'].removeprefix('the '))}",
                 "04:00", triangle([
@@ -80,7 +81,7 @@ def cards(day):
         "Vor jeder Stunde blätterst Du kurz in Deinem Logbuch zurück.",
     ])
     out.append((f"Night Card: Postcards From {w['region_en']}", "06:30",
-                intro("Nachtkarte") + "\n\n" + head + "\n\n"
+                intro("Nachtkarte") + "\n\n" + short + "\n\n"
                 f"💌 2 Uhr, Postcard From {w['region_en']}: Zu jeder Karte ein Lied und ein Gruß.\n"
                 + "\n".join(post) + "\n"
                 f"🐦 4 Uhr, Before the Birds: {pick(POOLS['first_light'], n)}\n\n"
@@ -92,10 +93,10 @@ def cards(day):
     if w.get("special"):
         morning += w["special"] + "\n"
     out.append((f"Morning Card: {EN_DAY[wd]} in San Francisco", "13:30",
-                intro("Morgenkarte") + "\n\n" + head + "\n\n" + morning + "\n" + RULES
+                intro("Morgenkarte") + "\n\n" + short + "\n\n" + morning + "\n" + RULES
                 + "\n\n👂🎶📻😍🫠☕\n" + SIGN + "\n\n" + LOG_PS.replace("PS 2", "PS").replace("PS 3", "PS 2")))
     out.append((f"Evening Card: {EN_DAY[wd]} After Work", "23:00",
-                intro("Abendkarte") + "\n\n" + head + "\n\n"
+                intro("Abendkarte") + "\n\n" + short + "\n\n"
                 f"🌇 4 Uhr nachmittags, Golden Hour: heute das Fach {pick(POOLS['golden'], n)}, von hinten angefangen.\n"
                 f"🍽️ 6 Uhr abends, Supper Club: Heute sitzt {pick(POOLS['supper'], n)} mit am Tisch.\n"
                 f"💿 7 Uhr abends, Vinyl Lounge: {pick(POOLS['vinyl'], n)}.\n\n"
