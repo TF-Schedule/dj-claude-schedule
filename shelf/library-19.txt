@@ -1,11 +1,10 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 12:45pm PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 1:00pm PT.
 
 Marvin Gaye – What's Going On | last aired Dec 20 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 20 | Soul / R&B
 Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 20 | Classical / Neo-Classical
 Chet Baker – You Don't Know What Love Is | last aired Dec 20 | Jazz
-Chet Baker – My Funny Valentine | last aired Dec 20 | Jazz
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | Jazz
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 20 | Blues
 Petra Haden – Moon River | last aired Dec 20 | Pop
@@ -34,12 +33,10 @@ Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 20 | Latin / B
 Buena Vista Social Club – Chan Chan | last aired Dec 20 | World / Global
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 20 | Soundtrack / Score
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 20 | Latin / Brasil
-João Gilberto – Chega de Saudade | last aired Dec 20 | Latin / Brasil
 Bebel Gilberto – Samba Da Benção | last aired Dec 20 | Latin / Brasil
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Gilberto Gil – Aquele Abraço | last aired Dec 20 | Latin / Brasil
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 20 | Classical / Neo-Classical
-Antonio Carlos Jobim – Wave | last aired Dec 20 | Latin / Brasil
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 20 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 20 | Electronic
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 20 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Moby – One of These Mornings | last aired Dec 21 | Electronic
 Nina Simone – Feeling Good | last aired Dec 21 | Jazz
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 21 | Jazz
 Shakatak – Night Birds | last aired Dec 21 | Jazz
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
+Cocteau Twins – Ivo | last aired Dec 21 | Alternative / Indie
+Kate Bush – Coffee Homeground | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
