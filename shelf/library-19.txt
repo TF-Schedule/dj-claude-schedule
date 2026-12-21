@@ -1,7 +1,5 @@
-Your whole library in one list – 2011 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 3:15pm PT.
+Your whole library in one list – 2012 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 3:30pm PT.
 
-Nils Frahm – Ambre | last aired Dec 20 | Classical / Neo-Classical
-Claire Chevallier – Je te veux | last aired Dec 20 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 20 | Classical / Neo-Classical
 John Coltrane – My Favorite Things | last aired Dec 20 | Jazz
 Miles Davis – So What | last aired Dec 20 | Jazz
@@ -100,5 +98,7 @@ Paolo Conte – Via Con Me | last aired Dec 21 | Jazz
 Bruce Springsteen – Thunder Road | last aired Dec 21 | Country / Americana
 Milton Nascimento – Bridges (Travessia) | last aired Dec 21 | Latin / Brasil
 Gerry Rafferty – Baker Street | last aired Dec 21 | Rock
+Portishead – Roads | last aired Dec 21 | Trip-Hop
+Hem – Betting on Trains (Remastered 2025) | last aired Dec 21 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
