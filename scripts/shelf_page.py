@@ -201,6 +201,12 @@ def main():
         index.append('<li><a href="shelf/library.csv">All genres in one list (CSV)</a> · <a href="shelf/library.txt">text</a></li>')
     except Exception as ex:
         print("library.csv übersprungen:", ex)
+    try:
+        n = write_pairs(by, BASE, stamp)
+        tindex.append(f"Same title, different artists ({n} pairs, often cover and original): {BASE}shelf/pairs.txt")
+        index.append(f'<li><a href="shelf/pairs.html">Pairs</a> – {n} titles you have in two or more versions</li>')
+    except Exception as ex:
+        print("pairs übersprungen:", ex)
     (OUT / "shelf.html").write_text(
         head("Your library by genre") +
         "<h1>Your library by genre</h1>"
@@ -259,6 +265,47 @@ def write_library(by, BASE, stamp):
             f"Your whole library in one list – {len(rows)} titles, longest unplayed first "
             f"(titles {first}-{first + len(part) - 1}). Updated {stamp}.\n\n" + "\n".join(lines) + f"\n{nxt}\n",
             encoding="utf-8")
+
+
+PAIR_TAIL = re.compile(r"\s+-\s+.*\b(remaster\w*|live|version|edit|mono|stereo|single|mix|demo|acoustic|from)\b.*$", re.I)
+
+
+def pair_key(title):
+    t = re.sub(r"\s*[\(\[].*?[\)\]]", "", title)
+    t = PAIR_TAIL.sub("", t)
+    t = re.sub(r"[^\w\s]", "", t.lower(), flags=re.U)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def write_pairs(by, BASE, stamp):
+    """Paare (seit 21.12., Arrly, Idee „geborgter Mantel“): gleicher Titel, verschiedene Künstler im Regal.
+    Meist Original und Cover, manchmal nur Namensvettern (Angel, Holiday) – das sieht man beim Lesen."""
+    groups = {}
+    for items in by.values():
+        for t in items:
+            k = pair_key(t["title"])
+            if len(k) > 2:
+                groups.setdefault(k, []).append(t)
+    pairs = []
+    for k, ts in groups.items():
+        if len({t["artist"].strip().lower() for t in ts}) > 1:
+            ts.sort(key=lambda t: (t["artist"].lower(), t["title"].lower()))
+            pairs.append((k, ts))
+    pairs.sort()
+    e = html.escape
+    body = "".join(
+        "<li>" + "<br>".join(f"<span data-t=\"{e(t['artist'])} – {e(t['title'])}\">{e(t['artist'])} – {e(t['title'])}</span> "
+                             f"<small>({aired(t['last_played_utc'])})</small>" for t in ts) + "</li>" for k, ts in pairs)
+    (OUT / "shelf" / "pairs.html").write_text(
+        head("Pairs – shelf") + "<h1>Pairs</h1>"
+        f"<p>{len(pairs)} song titles you have in two or more versions by different artists. Mostly an original and a cover, "
+        f"sometimes just two songs with the same name. ({stamp})</p>"
+        f'<ul style="line-height:1.5">{body}</ul><p><a href="../shelf.html">all genres</a></p></body></html>', encoding="utf-8")
+    (OUT / "shelf" / "pairs.txt").write_text(
+        f"Pairs – {len(pairs)} song titles in your library in two or more versions by different artists.\n"
+        f"Mostly an original and a cover, sometimes just two songs with the same name. Updated {stamp}.\n\n"
+        + "\n".join(" / ".join(f"{t['artist']} – {t['title']}" for t in ts) for k, ts in pairs) + "\n", encoding="utf-8")
+    return len(pairs)
 
 
 if __name__ == "__main__":
