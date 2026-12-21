@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 20, 7:15pm PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 20, 7:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -84,7 +84,6 @@ Hailu Mergia – Tezeta | last aired Dec 14 | 70x
 Fiona Apple – Slow Like Honey | last aired Dec 14 | 31x
 Steely Dan – Kid Charlemagne | last aired Dec 15 | 28x
 Hiatus Kaiyote – By Fire | last aired Dec 15 | 136x
-John Coltrane – My Favorite Things | last aired Dec 15 | 60x
 Herbie Hancock – Chameleon | last aired Dec 15 | 38x
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | 103x
 Steely Dan – Home At Last | last aired Dec 15 | 41x
@@ -100,5 +99,6 @@ Katharine McPhee – Night and Day | last aired Dec 16 | 1x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | 48x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | 26x
 Horace Silver Quintet – Peace | last aired Dec 16 | 35x
+Betty Carter – Moonlight in Vermont | last aired Dec 17 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
