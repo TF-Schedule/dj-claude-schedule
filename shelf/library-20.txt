@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 9:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 9:30pm PT.
 
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 20 | Disco / Dance
@@ -37,7 +37,6 @@ Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 20 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 20 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 20 | Classical / Neo-Classical
-Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 20 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 20 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 20 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 20 | Jazz
@@ -46,9 +45,7 @@ Chet Baker – My Funny Valentine | last aired Dec 20 | Jazz
 Diana Krall – A Case Of You (Live) | last aired Dec 20 | Jazz
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | Jazz
 Etta James – I'd Rather Go Blind | last aired Dec 20 | Blues
-Norah Jones – Summertime Blue | last aired Dec 20 | Jazz
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 20 | Blues
-Etta James – At Last | last aired Dec 20 | Blues
 Willie Nelson – On the Road Again | last aired Dec 20 | Country / Americana
 Bon Iver – Holocene | last aired Dec 20 | Folk / Singer-Songwriter
 Petra Haden – Moon River | last aired Dec 20 | Pop
@@ -100,5 +97,8 @@ Mazzy Star – Halah | last aired Dec 20 | Alternative / Indie
 Fleet Foxes – White Winter Hymnal | last aired Dec 20 | Country / Americana
 José González – Heartbeats | last aired Dec 20 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 20 | Classical / Neo-Classical
+Eva Cassidy – At Last (Acoustic) | last aired Dec 20 | Folk / Singer-Songwriter
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 20 | Soul / R&B
+Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 20 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
