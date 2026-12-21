@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 21, 5:30am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 21, 5:45am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -80,7 +80,6 @@ Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | 55x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | 21x
 Floating Points – LesAlpx | last aired Dec 14 | 55x
 Hailu Mergia – Tezeta | last aired Dec 14 | 70x
-Fiona Apple – Slow Like Honey | last aired Dec 14 | 31x
 Steely Dan – Kid Charlemagne | last aired Dec 15 | 28x
 Hiatus Kaiyote – By Fire | last aired Dec 15 | 136x
 Herbie Hancock – Chameleon | last aired Dec 15 | 38x
@@ -100,5 +99,6 @@ Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 Betty Carter – Moonlight in Vermont | last aired Dec 17 | 35x
 Julie London – Cry Me A River | last aired Dec 17 | 91x
 Lianne La Havas – Unstoppable | last aired Dec 17 | 98x
+Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | 115x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
