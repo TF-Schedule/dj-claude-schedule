@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 12:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 1:00am PT.
 
-Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 19 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 19 | Soul / R&B
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 19 | Soul / R&B
@@ -49,7 +48,6 @@ Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
 John Denver – Take Me Home, Country Roads | last aired Dec 19 | Country / Americana
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 19 | Folk / Singer-Songwriter
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 19 | Alternative / Indie
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 19 | Rock
@@ -100,5 +98,7 @@ Portishead – Roads | last aired Dec 20 | Trip-Hop
 Beach House – Space Song | last aired Dec 20 | Alternative / Indie
 Sigur Rós – Hoppípolla | last aired Dec 20 | Alternative / Indie
 Air – La femme d'argent | last aired Dec 20 | Trip-Hop
+Cocteau Twins – Whales Tails | last aired Dec 20 | Electronic
+Slowdive – Erik's Song (Album Version) | last aired Dec 20 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
