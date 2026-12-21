@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 21, 6:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 21, 6:30am PT.
 
-Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 12 | Alternative / Indie
 The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 Pink Floyd – Breathe (In the Air) | last aired Dec 12 | Rock
 Pink Floyd – Money | last aired Dec 12 | Rock
@@ -100,5 +99,6 @@ Bruce Springsteen – Born to Run | last aired Dec 15 | Country / Americana
 Dire Straits – Money for Nothing | last aired Dec 15 | Rock
 The Doors – Riders on the Storm | last aired Dec 15 | Rock
 Santana – Samba Pa Ti | last aired Dec 15 | Latin / Brasil
+Santana – Oye Como Va | last aired Dec 15 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
