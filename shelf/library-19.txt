@@ -1,6 +1,5 @@
-Your whole library in one list – 2009 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 10:15am PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 10:30am PT.
 
-Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | Jazz
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 20 | Disco / Dance
 Stevie Wonder – Happy Birthday | last aired Dec 20 | Soul / R&B
@@ -80,10 +79,8 @@ Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songw
 Emmylou Harris – Mister Sandman | last aired Dec 21 | Country / Americana
 Fleet Foxes – Helplessness Blues | last aired Dec 21 | Folk / Singer-Songwriter
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
-Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
 Tom Waits – House Where Nobody Lives | last aired Dec 21 | Blues
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 21 | Folk / Singer-Songwriter
-Paul Simon – Further to Fly | last aired Dec 21 | Country / Americana
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 21 | Soul / R&B
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 21 | Folk / Singer-Songwriter
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
@@ -100,5 +97,8 @@ Hania Rani – Glass | last aired Dec 21 | Classical / Neo-Classical
 Iron & Wine – Naked as We Came | last aired Dec 21 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 21 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 21 | Folk / Singer-Songwriter
+Mazzy Star – Fade Into You | last aired Dec 21 | Pop
+Santana – Maria Maria | last aired Dec 21 | Latin / Brasil
+Miles Davis – Blue in Green | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
