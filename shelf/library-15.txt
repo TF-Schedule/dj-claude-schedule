@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 21, 1:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 21, 1:45am PT.
 
-Johnny Cash – Folsom Prison Blues | last aired Dec 15 | Blues
 The Cinematic Orchestra – To Build A Home | last aired Dec 15 | Trip-Hop
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
 Hiatus Kaiyote – By Fire | last aired Dec 15 | Jazz
@@ -100,5 +99,6 @@ Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
 Hozier – From Eden | last aired Dec 17 | Soul / R&B
 Hozier – Take Me To Church | last aired Dec 17 | Blues
 Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
+Katy Perry – Roar | last aired Dec 17 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
