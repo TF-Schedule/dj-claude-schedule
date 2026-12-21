@@ -1,4 +1,4 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 11:00am PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 11:15am PT.
 
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 20 | Jazz
 Nat King Cole – Autumn Leaves | last aired Dec 20 | Pop
@@ -23,8 +23,6 @@ Eva Cassidy – Route 66 (Nightbird) | last aired Dec 20 | Blues
 Bon Iver – Holocene | last aired Dec 20 | Folk / Singer-Songwriter
 Petra Haden – Moon River | last aired Dec 20 | Pop
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
-Bon Iver – Skinny Love | last aired Dec 20 | Folk / Singer-Songwriter
-Sufjan Stevens – Fourth of July | last aired Dec 20 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 20 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 20 | Folk / Singer-Songwriter
 Henry Mancini – Moon River (Remastered) | last aired Dec 20 | Soundtrack / Score
@@ -40,7 +38,6 @@ Miles Davis – So What | last aired Dec 20 | Jazz
 Joni Mitchell – A Case of You | last aired Dec 20 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 20 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 20 | Folk / Singer-Songwriter
-Nick Drake – Northern Sky | last aired Dec 20 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 20 | Folk / Singer-Songwriter
 Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwriter
 Mazzy Star – Halah | last aired Dec 20 | Alternative / Indie
@@ -90,7 +87,6 @@ Mana – Rayando el Sol | last aired Dec 21 | Latin / Brasil
 Leonard Cohen – Bird on the Wire | last aired Dec 21 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 21 | Folk / Singer-Songwriter
 Hania Rani – Glass | last aired Dec 21 | Classical / Neo-Classical
-Iron & Wine – Naked as We Came | last aired Dec 21 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 21 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 21 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 21 | Pop
@@ -100,5 +96,9 @@ John Coltrane – Lush Life | last aired Dec 21 | Jazz
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 21 | Classical / Neo-Classical
 Eva Cassidy – At Last (Acoustic) | last aired Dec 21 | Folk / Singer-Songwriter
+Max Richter – On the Nature of Daylight | last aired Dec 21 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 21 | Electronic
+Chet Baker – Almost Blue | last aired Dec 21 | Jazz
+Nina Simone – Wild Is The Wind | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
