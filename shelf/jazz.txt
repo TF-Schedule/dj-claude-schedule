@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 20, 4:00pm PT.
+Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 20, 4:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -81,7 +81,6 @@ Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | 55x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | 21x
 Floating Points – LesAlpx | last aired Dec 14 | 55x
 Hailu Mergia – Tezeta | last aired Dec 14 | 70x
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 14 | 21x
 Fiona Apple – Slow Like Honey | last aired Dec 14 | 31x
 Steely Dan – Kid Charlemagne | last aired Dec 15 | 28x
 Hiatus Kaiyote – By Fire | last aired Dec 15 | 136x
@@ -100,5 +99,6 @@ Nancy Wilson – Guess Who I Saw Today | last aired Dec 16 | 34x
 Katharine McPhee – Night and Day | last aired Dec 16 | 1x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | 48x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | 26x
+Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
