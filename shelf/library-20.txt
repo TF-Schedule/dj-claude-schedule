@@ -1,10 +1,7 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 5:33pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 5:45pm PT.
 
-Nat King Cole – L-O-V-E | last aired Dec 20 | Pop
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 20 | Jazz
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 20 | Rock
 Carole King – It's Too Late | last aired Dec 20 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 20 | Folk / Singer-Songwriter
 Earth, Wind & Fire – September | last aired Dec 20 | Disco / Dance
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 20 | Soul / R&B
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 20 | Country / Americana
@@ -100,5 +97,8 @@ Bon Iver – Skinny Love | last aired Dec 20 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 20 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 20 | Folk / Singer-Songwriter
 Nina Simone – Wild Is The Wind | last aired Dec 20 | Jazz
+Sufjan Stevens – Mystery of Love | last aired Dec 20 | Folk / Singer-Songwriter
+Nina Simone – Feeling Good | last aired Dec 20 | Jazz
+Sufjan Stevens – Casimir Pulaski Day | last aired Dec 20 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
