@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 5:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 6:00am PT.
 
-Neil Young – Heart of Gold | last aired Dec 20 | Country / Americana
-Neil Young – Harvest Moon (Album Version) | last aired Dec 20 | Country / Americana
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / Americana
@@ -100,5 +98,7 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 20 | Country / Americana
 Fleet Foxes – Mykonos | last aired Dec 20 | Classical / Neo-Classical
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 20 | Jazz
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 20 | Jazz
+Diana Krall – How Deep Is The Ocean | last aired Dec 20 | Jazz
+Ella Fitzgerald – Summertime | last aired Dec 20 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 5:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 6:00am PT.
 
-Etta James – At Last | last aired Dec 20 | Blues
-Diana Krall – How Deep Is The Ocean | last aired Dec 20 | Jazz
-Ella Fitzgerald – Summertime | last aired Dec 20 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 20 | Jazz
 Bill Withers – Lovely Day | last aired Dec 20 | Soul / R&B
 Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
@@ -34,7 +31,6 @@ Fleet Foxes – Helplessness Blues | last aired Dec 21 | Folk / Singer-Songwrite
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
 Tom Waits – House Where Nobody Lives | last aired Dec 21 | Blues
-Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 21 | Soul / R&B
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 21 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 21 | Country / Americana
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Norah Jones – Summertime Blue | last aired Dec 21 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 21 | Jazz
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 21 | Classical / Neo-Classical
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 21 | Jazz
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 21 | Jazz
+Sam Cooke – A Change Is Gonna Come | last aired Dec 21 | Soul / R&B
+Fiona Apple – Slow Like Honey | last aired Dec 21 | Jazz
+Zaz – Champs-Elysées | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
