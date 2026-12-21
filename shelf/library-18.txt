@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 8:50am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 9:00am PT.
 
-Human League – Don't You Want Me | last aired Dec 19 | Pop
-Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 19 | Soul / R&B
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
 Tears For Fears – Mad World | last aired Dec 19 | Pop
@@ -87,7 +85,6 @@ Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Song
 The Dave Brubeck Quartet – Take Five | last aired Dec 20 | Jazz
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 20 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 20 | Pop
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 20 | Jazz
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 20 | Rock
 Carole King – It's Too Late | last aired Dec 20 | Folk / Singer-Songwriter
 Earth, Wind & Fire – September | last aired Dec 20 | Disco / Dance
@@ -100,5 +97,8 @@ Earth, Wind & Fire – Shining Star | last aired Dec 20 | Soul / R&B
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 20 | Soundtrack / Score
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 20 | Soundtrack / Score
 Joe Hisaishi – a Wish to the Moon | last aired Dec 20 | Jazz
+Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 20 | Soundtrack / Score
+Joe Hisaishi – Departures (from 'Departures') | last aired Dec 20 | Soundtrack / Score
+Joe Hisaishi – Asian Dream Song | last aired Dec 20 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

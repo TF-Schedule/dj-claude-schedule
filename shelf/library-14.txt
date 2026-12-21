@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 21, 8:50am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 21, 9:00am PT.
 
-Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
 Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
@@ -32,7 +31,6 @@ Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 14 | Soul / R&B
 Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
 The Sundays – Wild Horses | last aired Dec 14 | Alternative / Indie
-Dean Martin – Everybody Loves Somebody | last aired Dec 14 | Pop
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 14 | Christmas / Holiday
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 14 | Christmas / Holiday
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
@@ -100,5 +98,7 @@ Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack 
 Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Journey – Lights (Album Version) | last aired Dec 15 | Rock
+The Police – Message In A Bottle (Remastered 2003) | last aired Dec 15 | Reggae / Dub
+Grateful Dead – Eyes of the World | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
