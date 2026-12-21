@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 2:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 2:45am PT.
 
-Petra Haden – Moon River | last aired Dec 20 | Pop
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 20 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 20 | Folk / Singer-Songwriter
@@ -14,7 +13,6 @@ Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 20 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 20 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 20 | Jazz
 Norah Jones – The Christmas Waltz | last aired Dec 20 | Christmas / Holiday
-Bill Evans – Peace Piece (Album Version) | last aired Dec 20 | Jazz
 Chet Baker – Almost Blue | last aired Dec 20 | Jazz
 Nils Frahm – Familiar | last aired Dec 20 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 20 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Santana – Maria Maria | last aired Dec 21 | Latin / Brasil
 Miles Davis – Blue in Green | last aired Dec 21 | Jazz
 John Coltrane – Lush Life | last aired Dec 21 | Jazz
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
+Ólafur Arnalds – Near Light | last aired Dec 21 | Classical / Neo-Classical
+Eva Cassidy – At Last (Acoustic) | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
