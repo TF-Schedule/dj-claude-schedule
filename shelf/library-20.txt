@@ -1,7 +1,5 @@
-Your whole library in one list – 2011 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 3:00pm PT.
+Your whole library in one list – 2011 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 3:15pm PT.
 
-Milton Nascimento – Bridges (Travessia) | last aired Dec 21 | Latin / Brasil
-Gerry Rafferty – Baker Street | last aired Dec 21 | Rock
 Portishead – Roads | last aired Dec 21 | Trip-Hop
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 21 | Country / Americana
 M83 – Midnight City | last aired Dec 21 | Alternative / Indie
@@ -26,7 +24,6 @@ Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 21 | Alt
 Norah Jones – Summertime Blue | last aired Dec 21 | Jazz
 Carole King – So Far Away | last aired Dec 21 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 21 | Jazz
 Jack Johnson – Upside Down | last aired Dec 21 | Pop
 Norah Jones – The Christmas Waltz | last aired Dec 21 | Christmas / Holiday
 Joni Mitchell – River | last aired Dec 21 | Christmas / Holiday
@@ -100,5 +97,8 @@ Stevie Wonder – Sir Duke | last aired Dec 21 | Soul / R&B
 Jack Johnson – Better Together | last aired Dec 21 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
 Aretha Franklin – I Say a Little Prayer | last aired Dec 21 | Soul / R&B
+Al Green – Let's Stay Together | last aired Dec 21 | Soul / R&B
+Stevie Wonder – Isn't She Lovely | last aired Dec 21 | Soul / R&B
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 21 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
