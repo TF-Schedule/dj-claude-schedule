@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 5:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 5:30am PT.
 
-Fleet Foxes – White Winter Hymnal | last aired Dec 20 | Country / Americana
-Fleet Foxes – Mykonos | last aired Dec 20 | Classical / Neo-Classical
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 20 | Jazz
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 20 | Jazz
 Etta James – At Last | last aired Dec 20 | Blues
@@ -69,7 +67,6 @@ Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | 
 Eva Cassidy – At Last (Acoustic) | last aired Dec 21 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 21 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 21 | Electronic
-Bill Evans – Peace Piece (Album Version) | last aired Dec 21 | Jazz
 Chet Baker – Almost Blue | last aired Dec 21 | Jazz
 Nina Simone – Wild Is The Wind | last aired Dec 21 | Jazz
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 21 | Electronic
@@ -100,5 +97,8 @@ Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R
 Cocteau Twins – Ivo | last aired Dec 21 | Alternative / Indie
 Kate Bush – Coffee Homeground | last aired Dec 21 | Alternative / Indie
 Erykah Badu – Window Seat | last aired Dec 21 | Soul / R&B
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 21 | Latin / Brasil
+Jack Johnson – Better Together | last aired Dec 21 | Folk / Singer-Songwriter
+Norah Jones – Summertime Blue | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
