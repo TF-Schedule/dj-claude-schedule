@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 4:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 5:00am PT.
 
-Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
-Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 18 | Classical / Neo-Classical
 The Supremes – Automatically Sunshine | last aired Dec 18 | Soul / R&B
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
@@ -100,5 +98,7 @@ Dire Straits – Sultans of Swing | last aired Dec 19 | Rock
 Billy Joel – Vienna (Album Version) | last aired Dec 19 | Pop
 Steely Dan – Babylon Sisters | last aired Dec 19 | Jazz
 Dire Straits – Your Latest Trick | last aired Dec 19 | Rock
+Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
