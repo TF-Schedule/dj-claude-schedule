@@ -1,9 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 11:30am PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 11:45am PT.
 
-Nils Frahm – Familiar | last aired Dec 21 | Classical / Neo-Classical
-Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 21 | Electronic
-Grouper – Alien Observer | last aired Dec 21 | Folk / Singer-Songwriter
-A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 21 | Electronic
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
 Sigur Rós – Hoppípolla | last aired Dec 21 | Alternative / Indie
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
@@ -100,5 +96,9 @@ Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
 Mark Knopfler – The Long Road | last aired Dec 21 | Country / Americana
 Train – Drops of Jupiter (Tell Me) | last aired Dec 21 | Rock
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 21 | Soul / R&B
+The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
+Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 21 | Classical / Neo-Classical
+Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
+Nick Drake – Northern Sky | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
