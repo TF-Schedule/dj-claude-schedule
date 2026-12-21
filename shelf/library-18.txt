@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 4:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 4:45am PT.
 
-Billy Joel – Vienna (Album Version) | last aired Dec 19 | Pop
-Steely Dan – Babylon Sisters | last aired Dec 19 | Jazz
-Dire Straits – Your Latest Trick | last aired Dec 19 | Rock
 Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 19 | Rock
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 19 | Country / Americana
@@ -100,5 +97,8 @@ Frizzy P & Mr Cole – Christmas Time | last aired Dec 20 | Christmas / Holiday
 Al Green – Love and Happiness | last aired Dec 20 | Soul / R&B
 Al Green – The Lord Will Make a Way | last aired Dec 20 | Soul / R&B
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 20 | Reggae / Dub
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 20 | Rock
+Stevie Wonder – Sir Duke | last aired Dec 20 | Soul / R&B
+Fleetwood Mac – Albatross | last aired Dec 20 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
