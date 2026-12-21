@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 10:00pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 10:15pm PT.
 
-Nat King Cole – Nature Boy | last aired Dec 20 | Jazz
-Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 20 | Jazz
 Nat King Cole – Autumn Leaves | last aired Dec 20 | Pop
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 20 | Jazz
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 20 | Folk / Singer-Songwriter
@@ -13,7 +11,6 @@ Mariah Carey – All I Want for Christmas Is You | last aired Dec 20 | Christmas
 Mariah Carey – O Holy Night | last aired Dec 20 | Christmas / Holiday
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 20 | Soundtrack / Score
 Wham! – Last Christmas (Single Version) | last aired Dec 20 | Christmas / Holiday
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 20 | Latin / Brasil
 Antonio Carlos Jobim – Wave | last aired Dec 20 | Latin / Brasil
 Cat Power – The Greatest | last aired Dec 20 | Folk / Singer-Songwriter
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 20 | Soul / R&B
@@ -100,5 +97,8 @@ Diana Krall – How Deep Is The Ocean | last aired Dec 20 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 20 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 20 | Jazz
 Leonard Cohen – Bird on the Wire | last aired Dec 20 | Folk / Singer-Songwriter
+Bill Withers – Lovely Day | last aired Dec 20 | Soul / R&B
+Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
+Jeff Buckley – Lover, You Should've Come Over | last aired Dec 20 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
