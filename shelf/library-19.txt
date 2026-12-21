@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 12:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 12:15am PT.
 
 Sigur Rós – Hoppípolla | last aired Dec 20 | Alternative / Indie
 Air – La femme d'argent | last aired Dec 20 | Trip-Hop
@@ -44,10 +44,8 @@ Neil Young – Harvest Moon (Album Version) | last aired Dec 20 | Country / Amer
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / Americana
-Emmylou Harris – Mister Sandman | last aired Dec 20 | Country / Americana
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 20 | Folk / Singer-Songwriter
 Leonard Cohen – Hallelujah | last aired Dec 20 | Folk / Singer-Songwriter
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 20 | Folk / Singer-Songwriter
 Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 Leonard Cohen – So Long, Marianne | last aired Dec 20 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 20 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 20 | Soundtra
 Wham! – Last Christmas (Single Version) | last aired Dec 20 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 20 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 20 | Soul / R&B
+Sam Cooke – A Change Is Gonna Come | last aired Dec 20 | Soul / R&B
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 20 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
