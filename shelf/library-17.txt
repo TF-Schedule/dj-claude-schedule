@@ -1,6 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 12:30pm PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 12:45pm PT.
 
-Daft Punk – Face to Face | last aired Dec 18 | Disco / Dance
 Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Tinariwen – Sastanàqqàm | last aired Dec 18 | Blues
@@ -100,5 +99,6 @@ Luther Vandross – A House Is Not A Home | last aired Dec 19 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 19 | Soul / R&B
 The Isley Brothers – Between the Sheets | last aired Dec 19 | Soul / R&B
 Miriam Makeba – Pata Pata | last aired Dec 19 | World / Global
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 19 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
