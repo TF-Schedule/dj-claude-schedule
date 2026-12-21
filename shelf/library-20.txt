@@ -1,9 +1,5 @@
-Your whole library in one list – 2011 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 1:15pm PT.
+Your whole library in one list – 2011 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 1:30pm PT.
 
-Sam Cooke – A Change Is Gonna Come | last aired Dec 21 | Soul / R&B
-Fiona Apple – Slow Like Honey | last aired Dec 21 | Jazz
-Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 21 | Soul / R&B
-Etta James – At Last | last aired Dec 21 | Blues
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 21 | Soul / R&B
 Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 21 | Soul / R&B
@@ -100,5 +96,9 @@ Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 21 | Christm
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 21 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 21 | Christmas / Holiday
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 21 | Latin / Brasil
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 21 | Latin / Brasil
+Chet Baker – Almost Blue | last aired Dec 21 | Jazz
+Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
+João Gilberto – Chega de Saudade | last aired Dec 21 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
