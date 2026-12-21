@@ -1,7 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 10:30am PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 10:45am PT.
 
-Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
-Stevie Wonder – As | last aired Dec 18 | Soul / R&B
 Tame Impala – The Less I Know The Better | last aired Dec 18 | Disco / Dance
 Daft Punk – Something About Us | last aired Dec 18 | Electronic
 Röyksopp – Eple | last aired Dec 18 | Trip-Hop
@@ -100,5 +98,7 @@ Human League – Don't You Want Me | last aired Dec 19 | Pop
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 19 | Soul / R&B
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
+Tears For Fears – Mad World | last aired Dec 19 | Pop
+Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

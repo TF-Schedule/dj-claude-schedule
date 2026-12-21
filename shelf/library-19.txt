@@ -1,7 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 10:30am PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 10:45am PT.
 
-The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
-Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 20 | Disco / Dance
 Stevie Wonder – Happy Birthday | last aired Dec 20 | Soul / R&B
 Nat King Cole – Nature Boy | last aired Dec 20 | Jazz
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 20 | Jazz
@@ -100,5 +98,7 @@ José González – Heartbeats | last aired Dec 21 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 21 | Pop
 Santana – Maria Maria | last aired Dec 21 | Latin / Brasil
 Miles Davis – Blue in Green | last aired Dec 21 | Jazz
+John Coltrane – Lush Life | last aired Dec 21 | Jazz
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

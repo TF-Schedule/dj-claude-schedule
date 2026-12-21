@@ -1,7 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 10:30am PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 10:45am PT.
 
-Tears For Fears – Mad World | last aired Dec 19 | Pop
-Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
 Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – energy flow | last aired Dec 20 | Classical / Neo-Classical
 Stevie Wonder – Superstition (Album Version) | last aired Dec 20 | Soul / R&B
 Stevie Wonder – Summer Soft | last aired Dec 20 | Soul / R&B
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | Jazz
+The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 20 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
