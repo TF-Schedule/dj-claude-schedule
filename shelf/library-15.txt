@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 21, 1:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1401-1500). Updated Dec 21, 1:30am PT.
 
-The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
-Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
-Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | Rock
 Johnny Cash – Folsom Prison Blues | last aired Dec 15 | Blues
 The Cinematic Orchestra – To Build A Home | last aired Dec 15 | Trip-Hop
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
@@ -100,5 +96,9 @@ Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Explosions In The Sky – Your Hand in Mine | last aired Dec 17 | Rock
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Ben Howard – Only Love | last aired Dec 17 | Folk / Singer-Songwriter
+Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
+Hozier – From Eden | last aired Dec 17 | Soul / R&B
+Hozier – Take Me To Church | last aired Dec 17 | Blues
+Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

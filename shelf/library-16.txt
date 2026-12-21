@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 1:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 1:30am PT.
 
-Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
-Hozier – From Eden | last aired Dec 17 | Soul / R&B
-Hozier – Take Me To Church | last aired Dec 17 | Blues
-Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
 Katy Perry – Roar | last aired Dec 17 | Rock
 Fred again.. – Victory Lap | last aired Dec 17 | Hip-Hop / Rap
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 17 | Electronic
@@ -100,5 +96,9 @@ The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 18 | Pop
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 18 | Pop
+Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
+Fleetwood Mac – Tusk | last aired Dec 18 | Rock
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | Rock
+Fleetwood Mac – Sara | last aired Dec 18 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

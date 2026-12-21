@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 1:15am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 1:30am PT.
 
-Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
-Fleetwood Mac – Tusk | last aired Dec 18 | Rock
-The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | Rock
-Fleetwood Mac – Sara | last aired Dec 18 | Rock
 Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
 Little River Band – Cool Change | last aired Dec 18 | Rock
 Leonard Cohen – Anthem | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ The Beatles – This Boy (Remastered) | last aired Dec 19 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 19 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 19 | Soul / R&B
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 19 | Soul / R&B
+Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
+Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 19 | Soul / R&B
+Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
