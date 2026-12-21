@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 3:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 3:45am PT.
 
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 18 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 18 | Classical / Neo-Classical
@@ -49,7 +49,6 @@ Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Tinariwen – Sastanàqqàm | last aired Dec 18 | Blues
 Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
-Tim Hecker – In the Fog II | last aired Dec 18 | Electronic
 Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
 Tim Hecker – In the Fog I | last aired Dec 18 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 18 | Electronic
@@ -100,5 +99,6 @@ Mumford & Sons – Awake My Soul | last aired Dec 19 | Folk / Singer-Songwriter
 Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
+John Williams – Theme From Superman (Concert Version) | last aired Dec 19 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
