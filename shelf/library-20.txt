@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 8:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 8:30pm PT.
 
-Joe Hisaishi – Asian Dream Song | last aired Dec 20 | Soundtrack / Score
-Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 20 | Classical / Neo-Classical
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 20 | Classical / Neo-Classical
 Ryuichi Sakamoto – energy flow | last aired Dec 20 | Classical / Neo-Classical
 Stevie Wonder – Superstition (Album Version) | last aired Dec 20 | Soul / R&B
@@ -59,7 +57,6 @@ Norah Jones – Summertime Blue | last aired Dec 20 | Jazz
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 20 | Blues
 Etta James – At Last | last aired Dec 20 | Blues
 Willie Nelson – On the Road Again | last aired Dec 20 | Country / Americana
-Nick Drake – Northern Sky | last aired Dec 20 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 20 | Folk / Singer-Songwriter
 Petra Haden – Moon River | last aired Dec 20 | Pop
 José González – Heartbeats | last aired Dec 20 | Folk / Singer-Songwriter
@@ -79,7 +76,6 @@ Paul Simon – Further to Fly | last aired Dec 20 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 20 | Folk / Singer-Songwriter
 Joni Mitchell – River | last aired Dec 20 | Christmas / Holiday
 Henry Mancini – Moon River (Remastered) | last aired Dec 20 | Soundtrack / Score
-Miles Davis – Blue in Green | last aired Dec 20 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 20 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 20 | Jazz
 John Coltrane – Lush Life | last aired Dec 20 | Jazz
@@ -100,5 +96,9 @@ John Coltrane – My Favorite Things | last aired Dec 20 | Jazz
 Hania Rani – Glass | last aired Dec 20 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 20 | Classical / Neo-Classical
 Miles Davis – So What | last aired Dec 20 | Jazz
+Joni Mitchell – A Case of You | last aired Dec 20 | Folk / Singer-Songwriter
+Iron & Wine – Naked as We Came | last aired Dec 20 | Folk / Singer-Songwriter
+Sufjan Stevens – Mystery of Love | last aired Dec 20 | Folk / Singer-Songwriter
+Miles Davis – Blue in Green | last aired Dec 20 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
