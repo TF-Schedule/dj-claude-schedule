@@ -1,10 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 12:00pm PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 12:15pm PT.
 
-Nat King Cole – Autumn Leaves | last aired Dec 20 | Pop
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 20 | Jazz
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 20 | Christmas / Holiday
-Herbie Hancock – River | last aired Dec 20 | Christmas / Holiday
-Diana Krall – Christmas Time Is Here | last aired Dec 20 | Christmas / Holiday
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 20 | Christmas / Holiday
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 20 | Christmas / Holiday
 Mariah Carey – O Holy Night | last aired Dec 20 | Christmas / Holiday
@@ -100,5 +95,10 @@ Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
 Sigur Rós – Hoppípolla | last aired Dec 21 | Alternative / Indie
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
 Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
+Tycho – Awake | last aired Dec 21 | Electronic
+Beach House – Bluebird | last aired Dec 21 | Alternative / Indie
+The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 21 | Folk / Singer-Songwriter
+Dead Can Dance – Bird | last aired Dec 21 | World / Global
+William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

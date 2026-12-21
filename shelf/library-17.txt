@@ -1,9 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 12:00pm PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 12:15pm PT.
 
-Daft Punk – Something About Us | last aired Dec 18 | Electronic
-Röyksopp – Eple | last aired Dec 18 | Trip-Hop
-Daft Punk – Around the World | last aired Dec 18 | Electronic
-Morcheeba – Trigger Hippie | last aired Dec 18 | Trip-Hop
 Daft Punk – One More Time | last aired Dec 18 | Electronic
 Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | Electronic
 Daft Punk – Face to Face | last aired Dec 18 | Disco / Dance
@@ -100,5 +96,9 @@ Tears For Fears – Mad World | last aired Dec 19 | Pop
 Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
+Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
+Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 19 | Soul / R&B
+Luther Vandross – A House Is Not A Home | last aired Dec 19 | Soul / R&B
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
