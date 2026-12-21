@@ -1,6 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 3:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 4:01am PT.
 
-Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 18 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 18 | Classical / Neo-Classical
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 18 | Latin / Brasil
 Yo-Yo Ma – Libertango | last aired Dec 18 | Latin / Brasil
@@ -56,7 +55,6 @@ Aphex Twin – Avril 14th | last aired Dec 18 | Electronic
 Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
 Loscil – Estuarine | last aired Dec 19 | Electronic
 Bill Callahan – Riding For The Feeling | last aired Dec 19 | Folk / Singer-Songwriter
-Beach House – Bluebird | last aired Dec 19 | Alternative / Indie
 Gerry Rafferty – Baker Street | last aired Dec 19 | Rock
 The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 Sneaker Pimps – 6 Underground | last aired Dec 19 | Trip-Hop
@@ -100,5 +98,7 @@ Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
 John Williams – Theme From Superman (Concert Version) | last aired Dec 19 | Soundtrack / Score
+Ryuichi Sakamoto – andata | last aired Dec 19 | Classical / Neo-Classical
+Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
