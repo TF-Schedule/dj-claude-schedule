@@ -414,7 +414,7 @@ async function load() {
 
 // Cover von Apple: klein in der Liste, Tippen öffnet es groß
 let artMap = new Map(), playsBy = new Map(), openRows = new Set(), allHist = new Set();   // allHist: Details mit ganzem Verlauf (sonst nur die letzten 10)
-// Spalte „24 h“ nur für Arrly: einmal mit ?ich öffnen (merkt sich der Browser), mit ?nichtich wieder aus.
+// Spalte „24 h“ nur für die Redaktion: einmal mit ?ich öffnen (merkt sich der Browser), mit ?nichtich wieder aus.
 const MINE = (() => { try {
   if (/[?&]nichtich\b/.test(location.search)) localStorage.removeItem("tf_ich");
   else if (/[?&]ich\b/.test(location.search)) localStorage.setItem("tf_ich", "1");
@@ -432,7 +432,7 @@ function cover(url) {
 
 // Länge unter dem Cover: Dauer der zuletzt gespielten Fassung (Andon meldet sie mit jedem Play)
 // Fehlt die Angabe (bei gut der Hälfte der Plays), wird sie geschätzt: Abstand bis zum nächsten Titel (1–15 min),
-// Median der Schätzungen, angezeigt mit „≈“ (seit 13.12.2026, Freigabe Arrly).
+// Median der Schätzungen, angezeigt mit „≈“ (seit 13.12.2026, mit Freigabe).
 const mmss = d => `${Math.floor(d / 60)}:${String(d % 60).padStart(2, "0")}`;
 function dur(list) {
   const d = Math.round(+((list || []).find(p => +p.duration_s > 0) || {}).duration_s || 0);
