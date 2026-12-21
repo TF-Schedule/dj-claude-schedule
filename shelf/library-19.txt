@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 7:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 8:00am PT.
 
-Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
-Stevie Wonder – Golden Lady | last aired Dec 20 | Soul / R&B
 Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 20 | Soul / R&B
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 20 | Soundtrack / Score
@@ -33,7 +31,6 @@ Wham! – Last Christmas (Single Version) | last aired Dec 20 | Christmas / Holi
 Al Green – Simply Beautiful | last aired Dec 20 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 20 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 20 | Soul / R&B
-Leon Bridges – Coming Home | last aired Dec 20 | Soul / R&B
 Carole King – So Far Away | last aired Dec 20 | Folk / Singer-Songwriter
 Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 20 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Hammock – Tape Recorder | last aired Dec 20 | Electronic
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 20 | Electronic
 Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songwriter
+Emmylou Harris – Mister Sandman | last aired Dec 21 | Country / Americana
+Fleet Foxes – Helplessness Blues | last aired Dec 21 | Folk / Singer-Songwriter
+Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
