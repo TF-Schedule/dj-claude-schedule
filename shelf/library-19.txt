@@ -1,7 +1,5 @@
-Your whole library in one list – 2011 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 1:45pm PT.
+Your whole library in one list – 2011 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 2:00pm PT.
 
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 20 | Classical / Neo-Classical
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | Jazz
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 20 | Blues
 Petra Haden – Moon River | last aired Dec 20 | Pop
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 21 | Soul / R
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 21 | Soul / R&B
 Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 21 | Soul / R&B
+Chuck Berry – Johnny B. Goode | last aired Dec 21 | Rock
+Etta James – I'd Rather Go Blind | last aired Dec 21 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
