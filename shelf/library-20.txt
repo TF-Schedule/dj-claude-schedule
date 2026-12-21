@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 6:45am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 7:00am PT.
 
-Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
-Gilberto Gil – Aquele Abraço | last aired Dec 20 | Latin / Brasil
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 20 | Latin / Brasil
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 20 | Classical / Neo-Classical
 Antonio Carlos Jobim – Wave | last aired Dec 20 | Latin / Brasil
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 20 | Electronic
@@ -100,5 +97,8 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 21 | Soul / R&
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 21 | Soul / R&B
 Dope Lemon – Honey Bones | last aired Dec 21 | Alternative / Indie
+Stevie Wonder – Sir Duke | last aired Dec 21 | Soul / R&B
+Ben E. King – Stand By Me | last aired Dec 21 | Soul / R&B
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
