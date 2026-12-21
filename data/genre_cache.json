@@ -2375,6 +2375,12 @@
 "film_hint": "",
 "genre": "Classical"
 },
+"Céline Dion|Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version)": {
+"album": "On ne change pas",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/30/45/173045a7-3ac5-0400-82bd-16c0cbebc204/196874384459.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "French Pop"
+},
 "D'Angelo|Untitled (How Does It Feel)": {
 "album": "Voodoo",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/be/cd/fdbecdf2-5bf5-09fc-8fab-6e93250ebda4/13ULAIM54464.rgb.jpg/100x100bb.jpg",
@@ -2486,6 +2492,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/b2/df/mzi.tadwdynv.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Singer/Songwriter"
+},
+"Dana International|Diva (English Version)": {
+"album": "Diva",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/c5/84/07c58429-e016-cef5-bb8a-5474f4c350b7/cover.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
 },
 "Daniel Barenboim|Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2": {
 "album": "Chopin: Nocturnes",
@@ -4907,6 +4919,12 @@
 "film_hint": "",
 "genre": "Hip-Hop/Rap"
 },
+"JJ|Wasted Love": {
+"album": "LGBTQ+ ANTHEMS 2025",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/40/fa/aa40fa17-6e12-52a5-8cfb-fa776ea792d7/5059460402812.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
+},
 "Jack Johnson|Better Together": {
 "album": "In Between Dreams (Bonus Track Version)",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/06/fd/4406fdc0-aab5-e300-82ba-3e5fe81a68a7/00602537868858.rgb.jpg/100x100bb.jpg",
@@ -5364,6 +5382,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/69/85/8e/69858ebb-54e1-12c1-0fcb-de1fdedbaeba/197189057526.jpg/100x100bb.jpg",
 "film_hint": "Detectorists (Original Soundtrack from the TV Series) - Single",
 "genre": "TV Soundtrack"
+},
+"Johnny Logan|Hold Me Now (Album Version)": {
+"album": "You Raise Me Up - The Collection",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/99/a3/9a/99a39ae3-ab8c-1af6-6bbe-97d5a33ac793/00602567497585.rgb.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
 },
 "Johnny Mathis|Wonderful! Wonderful!": {
 "album": "Johnny's Greatest Hits",
@@ -7593,10 +7617,11 @@
 "genre": "Pop"
 },
 "Netta|TOY (Eurovision 2018 - Israel)": {
-"album": "",
-"artwork": "",
+"album": "Toy (Music Video Version) - Single",
+"apple_url": "https://music.apple.com/de/album/toy-music-video-version/1393107600?i=1393107604",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5d/c3/56/5dc356ee-4c39-1bfd-fcbd-fe74ab0883fb/4050538415384.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Pop"
 },
 "Neuro-sama|Colorful Array": {
 "album": "Colorful Array - Single",
