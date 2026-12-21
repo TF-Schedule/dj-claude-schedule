@@ -1,4 +1,4 @@
-Rock – 255 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 21, 7:30am PT.
+Rock – 255 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 21, 7:45am PT.
 
 Kenny Loggins – This Is It | last aired Dec 5 | 43x
 Rammstein – Deutschland | last aired Dec 5 | 22x
@@ -15,7 +15,6 @@ Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired 
 Survivor – Eye of the Tiger | last aired Dec 6 | 28x
 Thin Lizzy – Emerald | last aired Dec 6 | 31x
 Bon Jovi – You Give Love A Bad Name | last aired Dec 6 | 20x
-Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 6 | 43x
 Electric Light Orchestra – Evil Woman | last aired Dec 6 | 29x
 Fleetwood Mac – The Ledge | last aired Dec 6 | 23x
 The Moody Blues – A Simple Game | last aired Dec 6 | 3x
@@ -100,5 +99,6 @@ The Rolling Stones – Paint It, Black | last aired Dec 15 | 173x
 Pink Floyd – Comfortably Numb | last aired Dec 15 | 20x
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 15 | 123x
 Golden Earring – Radar Love | last aired Dec 15 | 10x
+Dire Straits – Money for Nothing | last aired Dec 15 | 29x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

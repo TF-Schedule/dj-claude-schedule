@@ -1,10 +1,7 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 7:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1701-1800). Updated Dec 21, 7:45am PT.
 
-Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
-Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Don McLean – Vincent | last aired Dec 19 | Folk / Singer-Songwriter
-John Denver – Take Me Home, Country Roads | last aired Dec 19 | Country / Americana
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 19 | Alternative / Indie
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
@@ -100,5 +97,8 @@ Nat King Cole – L-O-V-E | last aired Dec 20 | Pop
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 20 | Jazz
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 20 | Rock
 Carole King – It's Too Late | last aired Dec 20 | Folk / Singer-Songwriter
+Earth, Wind & Fire – September | last aired Dec 20 | Disco / Dance
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 20 | Soul / R&B
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
