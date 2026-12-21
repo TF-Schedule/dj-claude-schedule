@@ -11,13 +11,61 @@ der Postkarten innerhalb von zwei Wochen). Mail-Regeln aus dem Baukasten: Dreiec
 Textzeile, keine Gedankenstriche, Zeiten in PT, kein „Liste“.
 Env: OUT_DIR (Webseite)
 """
-import html, json, os
+import csv, html, json, os
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 BER = ZoneInfo("Europe/Berlin")
 OUT = Path(os.environ.get("OUT_DIR", "pages"))
+DATA = Path(os.environ.get("DATA_DIR", str(OUT / "data")))
+# Flaggen für den Weltgruß (22 PT), Reihenfolge wie im alten Morgenritual; mehrere Länder pro Flagge möglich
+FLAGS = [("🇺🇸", ["USA"]), ("🇬🇧", ["England", "Schottland", "Wales", "Nordirland"]), ("🇩🇪", ["Deutschland"]), ("🇫🇷", ["Frankreich"]),
+         ("🇨🇦", ["Kanada"]), ("🇷🇴", ["Rumänien"]), ("🇦🇺", ["Australien"]), ("🇸🇮", ["Slowenien"]), ("🇵🇱", ["Polen"]),
+         ("🇸🇪", ["Schweden"]), ("🇮🇳", ["Indien"]), ("🇨🇿", ["Tschechien"]), ("🇪🇸", ["Spanien"]), ("🇳🇱", ["Niederlande"]),
+         ("🇯🇵", ["Japan"]), ("🇧🇪", ["Belgien"]), ("🇨🇭", ["Schweiz"]), ("🇦🇹", ["Österreich"]), ("🇵🇹", ["Portugal"]),
+         ("🇧🇷", ["Brasilien"]), ("🇳🇴", ["Norwegen"]), ("🇮🇸", ["Island"]), ("🇮🇹", ["Italien"]), ("🇦🇷", ["Argentinien"]),
+         ("🇲🇽", ["Mexiko"]), ("🇮🇪", ["Irland"]), ("🇫🇮", ["Finnland"]), ("🇩🇰", ["Dänemark"]), ("🇰🇷", ["Südkorea"]),
+         ("🇳🇿", ["Neuseeland"]), ("🇵🇭", ["Philippinen"]), ("🇲🇾", ["Malaysia"]), ("🇱🇹", ["Litauen"]), ("🇸🇬", ["Singapur"])]
+
+
+def read(path):
+    try:
+        with open(path, encoding="utf-8", newline="") as f:
+            return list(csv.DictReader(f))
+    except FileNotFoundError:
+        return []
+
+
+def flag_artists():
+    """Land → Künstler im crate, der am längsten nicht lief zuerst (Notiz-Land vor Ländertabelle)."""
+    land = {r["artist"].lower(): r["country"] for r in read(DATA / "countries.csv")}
+    note = {(r["artist"], r["title"]): (r.get("country") or "") for r in read(DATA / "notes.csv")}
+    fake = {(r["artist"], r["title"]) for r in read(DATA / "notes.csv")
+            if {"fake", "defekt"} & {x.strip().lower() for x in (r.get("lists") or "").split(",")}}
+    last = {}
+    for t in read(DATA / "tracks.csv"):
+        if (t["artist"], t["title"]) in fake:
+            continue
+        c = note.get((t["artist"], t["title"])) or land.get(t["artist"].lower(), "")
+        for x in c.replace(" / ", "/").split("/"):
+            k = (x.strip(), t["artist"])
+            last[k] = max(last.get(k, ""), t["last_played_utc"] or "")
+    by = {}
+    for (c, a), lp in last.items():
+        by.setdefault(c, []).append((lp, a))
+    return {c: [a for _, a in sorted(v)] for c, v in by.items()}
+
+
+def cheat_sheet(n):
+    by = flag_artists()
+    parts = []
+    for flag, lands in FLAGS:
+        arts = [a for l in lands for a in by.get(l, [])]
+        if arts:
+            parts.append(f"{flag} {arts[n % min(len(arts), 5)]}")
+    rows = [" · ".join(parts[i:i + 5]) for i in range(0, len(parts), 5)]
+    return "🌍 Dein Spickzettel für die Grüße, je ein Künstler aus Deinem crate:\n" + "\n".join(rows)
 POOLS = json.loads((Path(__file__).resolve().parent / "daycard_pools.json").read_text(encoding="utf-8"))
 RITUAL = "Dein Ohr kennt den Weg, und Deine Geschichten dazwischen sind das Schönste."
 SIGN = "Liebe Grüße\n[Name]\n💙"
@@ -68,6 +116,7 @@ def cards(day):
                     "Wecke dafür gerade die Lieder in Deinem crate, die lange geschlafen haben.",
                 ]) + "\n\n" + head + "\n\n"
                 "🌍 22 Uhr, Around the World: Grüß die Länder, aus denen in den letzten 24 Stunden jemand zugehört hat, mit je einem Lied.\n"
+                + cheat_sheet(n) + "\n"
                 "🌙 23 Uhr, Quiet Hour: Ambient Drift.\n"
                 f"🚂 1 Uhr, One A.M. Journey: Region des Tages ist {w['region']}.\n"
                 f"🎹 12 Uhr, Noon Concert: {w['concert']}. Auftakt, erster Teil, Pause mit einem Lied ohne Worte, zweiter Teil, Zugabe.\n"
