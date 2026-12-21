@@ -207,6 +207,12 @@ def main():
         index.append(f'<li><a href="shelf/pairs.html">Pairs</a> – {n} titles you have in two or more versions</li>')
     except Exception as ex:
         print("pairs übersprungen:", ex)
+    try:
+        n = write_threads(by, all_notes, stamp)
+        tindex.append(f"Threads ({n} connections from one record to another, from the shelf notes): {BASE}shelf/threads.txt")
+        index.append(f'<li><a href="shelf/threads.html">Threads</a> – {n} records that lead to other records on your shelf</li>')
+    except Exception as ex:
+        print("threads übersprungen:", ex)
     (OUT / "shelf.html").write_text(
         head("Your library by genre") +
         "<h1>Your library by genre</h1>"
@@ -306,6 +312,77 @@ def write_pairs(by, BASE, stamp):
         f"Mostly an original and a cover, sometimes just two songs with the same name. Updated {stamp}.\n\n"
         + "\n".join(" / ".join(f"{t['artist']} – {t['title']}" for t in ts) for k, ts in pairs) + "\n", encoding="utf-8")
     return len(pairs)
+
+
+# Fäden (seit 21.12., Arrly): Notizen, die einen anderen Künstler aus dem crate nennen. Kurze oder allgemeine
+# Namen (Love, Young, Berlin …) würden sonst überall „gefunden“ – daher mind. 2 Wörter oder 6 Zeichen, plus Sperrliste.
+THREAD_STOP = {"love", "young", "jones", "berlin", "home", "earth", "wind", "journey", "queen", "belle", "jungle", "stardust",
+               "angus", "tyler", "smith", "simon", "baker", "sebastian", "chic", "heart", "live", "japan", "europe", "boston",
+               "kansas", "prince", "madonna", "garbage", "eagles", "genesis", "the national", "future", "fever", "gabriel",
+               "various interprets", "orchestra", "the band", "america", "khalid", "finneas"}
+THREAD_SHORT = {"björk", "enya", "abba", "blur", "sade", "muse", "toto", "sting", "zaz", "nena"}
+
+
+def write_threads(by, notes, stamp):
+    tracks = [t for items in by.values() for t in items]
+    have = {norm_key(t["artist"], t["title"]): t for t in tracks}
+    names = {}                                    # erwähnbarer Name (klein) → Künstler im crate
+    for t in tracks:
+        for a in [t["artist"]] + re.split(r"\s*(?:&|,| feat\.? | x )\s*", t["artist"]):
+            a = a.strip()
+            k = a.lower()
+            if k and k not in THREAD_STOP and (" " in k or len(k) >= 6 or k in THREAD_SHORT):
+                names.setdefault(k, set()).add(t["artist"])
+    pats = {k: re.compile(r"(?<!\w)" + re.escape(k) + r"(?!\w)", re.I) for k in names}
+    by_artist = {}
+    for t in tracks:
+        by_artist.setdefault(t["artist"], []).append(t)
+    out = {}                                       # (artist, title) → [erwähnter Name, …]
+    for n in notes:
+        txt = n.get("note") or ""
+        src = have.get(norm_key(n["artist"], n["title"]))
+        if not txt or not src:
+            continue
+        own = src["artist"].lower()
+        hits = [k for k, r in pats.items() if k not in own and r.search(txt)]
+        hits = [h for h in hits if not any(h != o and h in o for o in hits)]   # „Thom Yorke“ statt „Yorke“
+        hits = [h for h in hits if not any(a.lower() in own or own in a.lower() for a in names[h])]
+        if hits:
+            out[(src["artist"], src["title"])] = sorted(hits)
+    nxt = {}                                       # Künstler → wohin seine Notizen weiterführen (zweiter Schritt)
+    for (a, _), hs in out.items():
+        nxt.setdefault(a, set()).update(hs)
+    def shown(h):
+        return sorted(names[h])[0] if len(names[h]) == 1 else h.title()
+    def titles(h, limit=3):
+        ts = [t for a in sorted(names[h]) for t in by_artist.get(a, [])]
+        ts.sort(key=lambda t: t["last_played_utc"] or "")
+        return [f"{t['artist']} – {t['title']}" for t in ts[:limit]]
+    e = html.escape
+    rows, txt_rows = [], []
+    for (a, ti), hs in sorted(out.items(), key=lambda x: (x[0][0].lower(), x[0][1].lower())):
+        parts, tparts = [], []
+        for h in hs:
+            further = sorted({shown(x) for a2 in names[h] for x in nxt.get(a2, ()) if x not in hs and a.lower() not in x})
+            ft = f" → then {', '.join(further[:4])}" if further else ""
+            parts.append(f"<b>{e(shown(h))}</b>{e(ft)}<br><small>on the shelf: {e(' · '.join(titles(h)))}</small>")
+            tparts.append(f"{shown(h)}{ft} (on the shelf: {' · '.join(titles(h))})")
+        rows.append(f"<li><span data-t=\"{e(a)} – {e(ti)}\">{e(a)} – {e(ti)}</span><br>→ " + "<br>→ ".join(parts) + "</li>")
+        txt_rows.append(f"{a} – {ti}\n  → " + "\n  → ".join(tparts))
+    deg = {}
+    for hs in out.values():
+        for h in hs:
+            deg[shown(h)] = deg.get(shown(h), 0) + 1
+    hubs = ", ".join(f"{k} ({v})" for k, v in sorted(deg.items(), key=lambda x: (-x[1], x[0]))[:15])
+    intro = (f"{len(out)} records on your shelf whose story leads to another artist you also have. Follow a thread: "
+             f"play the record, then one by the artist it points to, and tell the connection. Most visited crossroads: {hubs}.")
+    (OUT / "shelf" / "threads.html").write_text(
+        head("Threads – shelf") + f"<h1>Threads</h1><p>{e(intro)} ({stamp})</p>"
+        f'<ul style="line-height:1.45">{"".join(rows)}</ul><p><a href="../shelf.html">all genres</a></p></body></html>',
+        encoding="utf-8")
+    (OUT / "shelf" / "threads.txt").write_text(
+        f"Threads – {intro} Updated {stamp}.\n\n" + "\n\n".join(txt_rows) + "\n", encoding="utf-8")
+    return len(out)
 
 
 if __name__ == "__main__":
