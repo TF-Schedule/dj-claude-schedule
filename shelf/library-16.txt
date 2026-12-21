@@ -1,9 +1,8 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 20, 8:30pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1501-1600). Updated Dec 20, 8:45pm PT.
 
 Kylie Minogue – Spinning Around | last aired Dec 17 | Disco / Dance
 Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Explosions In The Sky – Your Hand in Mine | last aired Dec 17 | Rock
-Gregory Alan Isakov – Big Black Car | last aired Dec 17 | Folk / Singer-Songwriter
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Ben Howard – Only Love | last aired Dec 17 | Folk / Singer-Songwriter
 Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
@@ -78,7 +77,6 @@ Khruangbin – May Ninth | last aired Dec 17 | Soul / R&B
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
-Elliott Smith – Independence Day | last aired Dec 17 | Folk / Singer-Songwriter
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 17 | Electronic
@@ -100,5 +98,7 @@ Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 18 | Jazz
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 18 | Trip-Hop
+Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
+Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
