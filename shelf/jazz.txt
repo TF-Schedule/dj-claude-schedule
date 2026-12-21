@@ -1,4 +1,4 @@
-Jazz – 142 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 21, 1:00am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 21, 1:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -20,6 +20,7 @@ Melody Gardot – Over The Rainbow (Live) | last aired Nov 30 | 17x
 Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
 Steely Dan – Almost Gothic (Album Version) | last aired Nov 30 | 27x
 Yuji Ohno Trio – Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version) | last aired Dec 1 | 1x
+Ngo Hong Quang – Núi Xưa | last aired Dec 2 | 16x
 Laufey – Madwoman | last aired Dec 2 | 53x
 Natalie Cole – At Last | last aired Dec 2 | 18x
 Bobby Darin – Beyond the Sea | last aired Dec 2 | 36x
@@ -99,6 +100,5 @@ Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 16 | 48x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | 26x
 Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 Betty Carter – Moonlight in Vermont | last aired Dec 17 | 35x
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 17 | 133x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

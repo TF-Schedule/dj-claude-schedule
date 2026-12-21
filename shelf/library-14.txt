@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 21, 1:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1301-1400). Updated Dec 21, 1:15am PT.
 
-Beastie Boys – Sabotage | last aired Dec 12 | Hip-Hop / Rap
-Peter Fox – Haus am See | last aired Dec 12 | Reggae / Dub
 Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
@@ -100,5 +98,7 @@ Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 Marvin Gaye – Save The Children | last aired Dec 15 | Soul / R&B
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
+Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
