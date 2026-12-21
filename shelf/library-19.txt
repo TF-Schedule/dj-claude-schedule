@@ -1,7 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 8:00am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 8:15am PT.
 
-Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
-Earth, Wind & Fire – Shining Star | last aired Dec 20 | Soul / R&B
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 20 | Soundtrack / Score
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 20 | Soundtrack / Score
 Joe Hisaishi – a Wish to the Moon | last aired Dec 20 | Jazz
@@ -69,7 +67,6 @@ Mazzy Star – Halah | last aired Dec 20 | Alternative / Indie
 Fleet Foxes – White Winter Hymnal | last aired Dec 20 | Country / Americana
 Fleet Foxes – Mykonos | last aired Dec 20 | Classical / Neo-Classical
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 20 | Jazz
-Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 20 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 20 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 20 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 20 | Jazz
@@ -100,5 +97,8 @@ Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songw
 Emmylou Harris – Mister Sandman | last aired Dec 21 | Country / Americana
 Fleet Foxes – Helplessness Blues | last aired Dec 21 | Folk / Singer-Songwriter
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
+Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
+Tom Waits – House Where Nobody Lives | last aired Dec 21 | Blues
+Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
