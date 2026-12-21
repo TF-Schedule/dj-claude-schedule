@@ -1,8 +1,5 @@
-Your whole library in one list – 2011 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 2:00pm PT.
+Your whole library in one list – 2011 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 2:15pm PT.
 
-Cibo Matto – Sugar Water (Album Version) | last aired Dec 21 | Trip-Hop
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 21 | Soul / R&B
-Al Green – Let's Stay Together | last aired Dec 21 | Soul / R&B
 Dope Lemon – Honey Bones | last aired Dec 21 | Alternative / Indie
 Ben E. King – Stand By Me | last aired Dec 21 | Soul / R&B
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 21 | Soul / R&B
@@ -37,7 +34,6 @@ Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 21 | Alt
 Norah Jones – Summertime Blue | last aired Dec 21 | Jazz
 Carole King – So Far Away | last aired Dec 21 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
-Jack Johnson – Better Together | last aired Dec 21 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 21 | Jazz
 Jack Johnson – Upside Down | last aired Dec 21 | Pop
@@ -100,5 +96,9 @@ Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 21 | Pop
 Nina Simone – Feeling Good | last aired Dec 21 | Jazz
 Etta James – At Last | last aired Dec 21 | Blues
 Nat King Cole – Nature Boy | last aired Dec 21 | Jazz
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 21 | Jazz
+Nina Simone – Wild Is The Wind | last aired Dec 21 | Jazz
+Nat King Cole – L-O-V-E | last aired Dec 21 | Pop
+Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
