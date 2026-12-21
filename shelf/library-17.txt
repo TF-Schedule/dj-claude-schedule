@@ -1,4 +1,4 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 20, 11:53pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 12:00am PT.
 
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 18 | Soul / R&B
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 18 | Rock
@@ -62,7 +62,6 @@ Big Thief – Mary | last aired Dec 18 | Folk / Singer-Songwriter
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Tinariwen – Sastanàqqàm | last aired Dec 18 | Blues
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 18 | Electronic
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 18 | Electronic
 Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
 Tim Hecker – In the Fog II | last aired Dec 18 | Electronic
 Goldmund – Threnody | last aired Dec 18 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Bruce Springsteen – Thunder Road | last aired Dec 19 | Country / Americana
 Tom Petty – Runnin' Down A Dream | last aired Dec 19 | Country / Americana
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 19 | Country / Americana
+Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
