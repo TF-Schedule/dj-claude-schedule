@@ -1,7 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 12:15pm PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 12:30pm PT.
 
-Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 17 | Blues
-Judy Collins – Bread and Roses | last aired Dec 17 | Folk / Singer-Songwriter
 Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
 Johnny Cash – Hurt (Album Version) | last aired Dec 17 | Blues
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Daft Punk – Something About Us | last aired Dec 18 | Electronic
 Röyksopp – Eple | last aired Dec 18 | Trip-Hop
 Daft Punk – Around the World | last aired Dec 18 | Electronic
 Morcheeba – Trigger Hippie | last aired Dec 18 | Trip-Hop
+Daft Punk – One More Time | last aired Dec 18 | Electronic
+Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
