@@ -31,6 +31,7 @@ jobs:
           DATA_DIR=pages/data OUT_DIR=pages python3 scripts/grok_page.py || echo "Grok-Seite übersprungen"
           DATA_DIR=pages/data OUT_DIR=pages python3 scripts/shelf_page.py || echo "Genre-Regal übersprungen"
           DATA_DIR=pages/data OUT_DIR=pages python3 scripts/backlink_page.py || echo "Backlink-Seite übersprungen"
+          OUT_DIR=pages python3 scripts/day_card.py || echo "Tageskarten übersprungen"
           rm -f pages/data/_andon_debug.html
       - name: Save
         run: |

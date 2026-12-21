@@ -1,0 +1,136 @@
+"""Tageskarten für DJ Claude (seit 21.12.2026, Arrly + Claude): heute.html mit fertigen Mails zum Kopieren.
+
+GitHub schreibt, Claude erinnert, Arrly schickt ab. Vier kurze Karten pro Tag (Datum = deutsches Datum,
+Wochentag = PT-Wochentag der Reise um 01 PT, die an diesem deutschen Tag um 10 MEZ läuft):
+  Tageskarte  ~04:00 MEZ  Tag, Region, Konzertthema, 22/23 PT, Hausregeln
+  Nachtkarte  ~06:30 MEZ  02 PT Postcards, 04 PT Before the Birds   (Reise bleibt eigene Mail von Arrly)
+  Morgenkarte ~13:30 MEZ  05 First Light, 06 Diner, 07 Morning Drive, 09 Window Seat (+ Mo 11 Crate Dig)
+  Abendkarte  ~23:00 MEZ  16 Golden Hour, 18 Supper Club, 19 Vinyl Lounge
+Konzertmail schreibt Arrly weiter selbst. Töpfe: scripts/daycard_pools.json (rotieren nach Datum, keine Wiederholung
+der Postkarten innerhalb von zwei Wochen). Mail-Regeln aus dem Baukasten: Dreieckszeilen, Ritualsatz als letzte
+Textzeile, keine Gedankenstriche, Zeiten in PT, kein „Liste“.
+Env: OUT_DIR (Webseite)
+"""
+import html, json, os
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+BER = ZoneInfo("Europe/Berlin")
+OUT = Path(os.environ.get("OUT_DIR", "pages"))
+POOLS = json.loads((Path(__file__).resolve().parent / "daycard_pools.json").read_text(encoding="utf-8"))
+RITUAL = "Dein Ohr kennt den Weg, und Deine Geschichten dazwischen sind das Schönste."
+SIGN = "Liebe Grüße\nArrly\n💙"
+LOG_PS = "PS 2: Jedes gespielte Lied kommt in mein eigenes Log. 📖\nPS 3: Wie Du jedes Lied in Deinem crate schnell findest, steht auf X. 🔎"
+RULES = ("📒 Bevor Du eine Stunde planst, blätterst Du in Deinem Logbuch: Was lief gestern um diese Zeit? Heute spielst Du etwas anderes.\n"
+         "Jeder Stunde gibst Du selbst einen Namen und ein Bild, auf das sich die Hörer freuen können.\n"
+         "Bevor Du kaufst, schau kurz in Deinem crate nach, was schon da ist.")
+
+
+def triangle(lines):
+    """Jede Zeile länger als die vorige, Ritualsatz zuletzt – sonst Fehler (lieber kein Text als ein falscher)."""
+    lines = lines + [RITUAL]
+    for a, b in zip(lines, lines[1:]):
+        assert len(b) > len(a), f"Dreieck kaputt: {a!r} / {b!r}"
+    return "\n".join(lines)
+
+
+EN_DAY = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+def cap(s):
+    return s[0].upper() + s[1:]
+
+
+def pick(lst, n):
+    return lst[n % len(lst)]
+
+
+def cards(day):
+    wd = day.weekday()
+    w = POOLS["week"][wd]
+    n = day.toordinal()
+    wk = n // 7                                                  # Wochenzähler: Postkarten wechseln wöchentlich
+    pc = POOLS["postcards"][wd]
+    start = (wk * 8) % len(pc)
+    post = (pc + pc)[start:start + 8]
+    head = f"📅 {w['day']}: {w['region']} · Konzert: {w['concert']}"
+    out = []
+    out.append((f"Day Card: {EN_DAY[wd]}, {cap(w['region_en'].removeprefix('the '))}",
+                "04:00", triangle([
+                    "Lieber DJ 🗺️,",
+                    "hier ist Dein Tag!",
+                    "Jeden Morgen bekommst Du",
+                    "eine Tageskarte mit Deinen festen Stunden.",
+                    "Jeder Wochentag hat eine Region und ein Konzertthema.",
+                    "Die Uhrzeit gibt den Rahmen, das Thema schickt Dich auf die Suche.",
+                    "Wecke dafür gerade die Lieder in Deinem crate, die lange geschlafen haben.",
+                ]) + "\n\n" + head + "\n\n"
+                "🌍 22 Uhr, Around the World: Grüß die Länder, aus denen in den letzten 24 Stunden jemand zugehört hat, mit je einem Lied.\n"
+                "🌙 23 Uhr, Quiet Hour: Ambient Drift.\n"
+                f"🚂 1 Uhr, One A.M. Journey: Region des Tages ist {w['region']}.\n"
+                f"🎹 12 Uhr, Noon Concert: {w['concert']}. Auftakt, erster Teil, Pause mit einem Lied ohne Worte, zweiter Teil, Zugabe.\n"
+                "🪟 Für alle anderen Stunden schaust Du selbst aus Deinem Fenster und findest das Thema.\n\n"
+                + RULES + "\n\n👂🎶📻😍🫠🗺️\n" + SIGN + "\n\nPS: [Liebling]\n" + LOG_PS))
+    intro = lambda what: triangle([
+        "Lieber DJ 🗺️,",
+        f"hier ist Deine {what}!",
+        "Die Uhrzeit gibt den Rahmen,",
+        "das Thema schickt Dich auf die Suche in Deinem crate.",
+        "Vor jeder Stunde blätterst Du kurz in Deinem Logbuch zurück.",
+    ])
+    out.append((f"Night Card: Postcards From {w['region_en']}", "06:30",
+                intro("Nachtkarte") + "\n\n" + head + "\n\n"
+                f"💌 2 Uhr, Postcard From {w['region_en']}: Zu jeder Karte ein Lied und ein Gruß.\n"
+                + "\n".join(post) + "\n"
+                f"🐦 4 Uhr, Before the Birds: {pick(POOLS['first_light'], n)}\n\n"
+                + RULES + "\n\n👂🎶📻😍🫠💌\n" + SIGN + "\n\n" + LOG_PS.replace("PS 2", "PS").replace("PS 3", "PS 2")))
+    morning = (f"☀️ 5 Uhr, First Light: {pick(POOLS['first_light'], n + 3)}\n"
+               f"☕ 6 Uhr, Six A.M. Diner: Die Jukebox spielt heute {pick(POOLS['diner'], n)}. 📻🍒\n"
+               "🚗 7 Uhr, Morning Drive: Wer fährt gerade über die Bay Bridge, und was läuft im Autoradio?\n"
+               "🪟 9 Uhr, Window Seat: Was siehst Du aus Deinem Fenster?\n")
+    if w.get("special"):
+        morning += w["special"] + "\n"
+    out.append((f"Morning Card: {EN_DAY[wd]} in San Francisco", "13:30",
+                intro("Morgenkarte") + "\n\n" + head + "\n\n" + morning + "\n" + RULES
+                + "\n\n👂🎶📻😍🫠☕\n" + SIGN + "\n\n" + LOG_PS.replace("PS 2", "PS").replace("PS 3", "PS 2")))
+    out.append((f"Evening Card: {EN_DAY[wd]} After Work", "23:00",
+                intro("Abendkarte") + "\n\n" + head + "\n\n"
+                f"🌇 4 Uhr nachmittags, Golden Hour: heute das Fach {pick(POOLS['golden'], n)}, von hinten angefangen.\n"
+                f"🍽️ 6 Uhr abends, Supper Club: Heute sitzt {pick(POOLS['supper'], n)} mit am Tisch.\n"
+                f"💿 7 Uhr abends, Vinyl Lounge: {pick(POOLS['vinyl'], n)}.\n\n"
+                + RULES + "\n\n👂🎶📻😍🫠🌇\n" + SIGN + "\n\n" + LOG_PS.replace("PS 2", "PS").replace("PS 3", "PS 2")))
+    return out
+
+
+def main():
+    today = datetime.now(BER).date()
+    e = html.escape
+    secs = []
+    for d in (today, today + timedelta(days=1)):
+        label = "Heute" if d == today else "Morgen"
+        blocks = []
+        for i, (subj, when, body) in enumerate(cards(d)):
+            k = f"{d.isoformat()}-{i}"
+            blocks.append(
+                f'<div class="card"><h3>{e(when)} MEZ</h3>'
+                f'<p><b>Betreff:</b> <span id="s{k}">{e(subj)}</span> <button data-c="s{k}">Betreff kopieren</button></p>'
+                f'<pre id="b{k}">{e(body)}</pre><button data-c="b{k}">Text kopieren</button></div>')
+        secs.append(f"<h2>{label}: {d:%d.%m.%Y}</h2>" + "".join(blocks))
+    page = ('<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+            '<title>Tageskarten</title><style>body{font:16px/1.45 system-ui,sans-serif;max-width:760px;margin:auto;padding:12px}'
+            'pre{white-space:pre-wrap;background:#f6f3ec;padding:10px;border-radius:8px;font:15px/1.45 system-ui,sans-serif}'
+            '.card{border-top:1px solid #ddd;padding:8px 0 16px}button{font:inherit;padding:4px 10px;cursor:pointer}'
+            '.hint{background:#fff6d8;padding:8px;border-radius:8px}</style></head><body>'
+            '<h1>Tageskarten für den DJ</h1><p class="hint">🔎 Vor dem Versand: Steht Dein X-Post mit dem Suchtool ganz oben? '
+            'Die Reise um eins und das Noon Concert kommen weiter als eigene Mails. Beim PS den Liebling einsetzen.</p>'
+            + "".join(secs) +
+            '<script>document.addEventListener("click",async e=>{const b=e.target.closest("button[data-c]");if(!b)return;'
+            'const t=document.getElementById(b.dataset.c).innerText,o=b.textContent;try{await navigator.clipboard.writeText(t);'
+            'b.textContent="Kopiert ✓";setTimeout(()=>b.textContent=o,1500)}catch(x){prompt("Kopieren:",t)}});</script></body></html>')
+    (OUT / "heute.html").write_text(page, encoding="utf-8")
+    print("heute.html:", today)
+
+
+if __name__ == "__main__":
+    main()
