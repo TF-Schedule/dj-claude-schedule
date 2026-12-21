@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 6:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 6:45am PT.
 
-Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
-Leonard Cohen – So Long, Marianne | last aired Dec 20 | Folk / Singer-Songwriter
-Leonard Cohen – Suzanne | last aired Dec 20 | Folk / Singer-Songwriter
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 20 | Folk / Singer-Songwriter
 Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 20 | Latin / B
 Buena Vista Social Club – Chan Chan | last aired Dec 20 | World / Global
 Edith Piaf – La Vie en rose | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 20 | Soundtrack / Score
+Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 20 | Latin / Brasil
+João Gilberto – Chega de Saudade | last aired Dec 20 | Latin / Brasil
+Bebel Gilberto – Samba Da Benção | last aired Dec 20 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 6:30am PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 6:45am PT.
 
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 20 | Latin / Brasil
-João Gilberto – Chega de Saudade | last aired Dec 20 | Latin / Brasil
-Bebel Gilberto – Samba Da Benção | last aired Dec 20 | Latin / Brasil
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Gilberto Gil – Aquele Abraço | last aired Dec 20 | Latin / Brasil
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 20 | Latin / Brasil
@@ -100,5 +97,8 @@ Chuck Berry – Johnny B. Goode | last aired Dec 21 | Rock
 Etta James – I'd Rather Go Blind | last aired Dec 21 | Blues
 Cibo Matto – Sugar Water (Album Version) | last aired Dec 21 | Trip-Hop
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 21 | Soul / R&B
+Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
+Al Green – Let's Stay Together | last aired Dec 21 | Soul / R&B
+Dope Lemon – Honey Bones | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
