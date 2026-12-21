@@ -1,9 +1,5 @@
-Your whole library in one list – 2010 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 11:45am PT.
+Your whole library in one list – 2010 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 12:00pm PT.
 
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
-Sigur Rós – Hoppípolla | last aired Dec 21 | Alternative / Indie
-Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
-Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
 Tycho – Awake | last aired Dec 21 | Electronic
 Beach House – Bluebird | last aired Dec 21 | Alternative / Indie
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 21 | Classical / Neo-Classical
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Nick Drake – Northern Sky | last aired Dec 21 | Folk / Singer-Songwriter
+Iron & Wine – Naked as We Came | last aired Dec 21 | Folk / Singer-Songwriter
+Bon Iver – Skinny Love | last aired Dec 21 | Folk / Singer-Songwriter
+Sufjan Stevens – Fourth of July | last aired Dec 21 | Folk / Singer-Songwriter
+Bon Iver – Holocene | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
