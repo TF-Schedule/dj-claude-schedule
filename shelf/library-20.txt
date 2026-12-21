@@ -1,9 +1,5 @@
-Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 10:15pm PT.
+Your whole library in one list – 2003 titles, longest unplayed first (titles 1901-2000). Updated Dec 20, 10:30pm PT.
 
-Nat King Cole – Autumn Leaves | last aired Dec 20 | Pop
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 20 | Jazz
-The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 20 | Folk / Singer-Songwriter
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 20 | Christmas / Holiday
 Herbie Hancock – River | last aired Dec 20 | Christmas / Holiday
 Diana Krall – Christmas Time Is Here | last aired Dec 20 | Christmas / Holiday
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 20 | Christmas / Holiday
@@ -100,5 +96,9 @@ Leonard Cohen – Bird on the Wire | last aired Dec 20 | Folk / Singer-Songwrite
 Bill Withers – Lovely Day | last aired Dec 20 | Soul / R&B
 Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 20 | Folk / Singer-Songwriter
+Cesária Evora – Petit pays | last aired Dec 20 | World / Global
+Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 20 | Latin / Brasil
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 20 | Latin / Brasil
+Buena Vista Social Club – Chan Chan | last aired Dec 20 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
