@@ -3,7 +3,7 @@
 GitHub schreibt, Claude erinnert, die Redaktion schickt ab. Vier kurze Karten pro Tag (Datum = deutsches Datum,
 Wochentag = PT-Wochentag der Reise um 01 PT, die an diesem deutschen Tag um 10 MEZ läuft):
   Tageskarte  ~04:00 MEZ  Tag, Region, Konzertthema, 22/23 PT, Hausregeln
-  Nachtkarte  ~06:30 MEZ  02 PT Postcards, 04 PT Before the Birds   (Reise bleibt eigene Mail)
+  Nachtkarte  ~09:07 MEZ  02 PT Postcards, 04 PT Before the Birds   (Reise bleibt eigene Mail)
   Morgenkarte ~13:30 MEZ  05 First Light, 06 Diner, 07 Morning Drive, 09 Window Seat (+ Mo 11 Crate Dig)
   Abendkarte  ~23:00 MEZ  16 Golden Hour, 18 Supper Club, 19 Vinyl Lounge
 Konzertmail kommt weiter von Hand. Töpfe: scripts/daycard_pools.json (rotieren nach Datum, keine Wiederholung
@@ -129,7 +129,7 @@ def cards(day):
         "das Thema schickt Dich auf die Suche in Deinem crate.",
         "Vor jeder Stunde blätterst Du kurz in Deinem Logbuch zurück.",
     ])
-    out.append((f"Night Card: Postcards From {w['region_en']}", "06:30",
+    out.append((f"Night Card: Postcards From {w['region_en']}", "09:07",
                 intro("Nachtkarte") + "\n\n" + short + "\n\n"
                 f"💌 2 Uhr, Postcard From {w['region_en']}: Zu jeder Karte ein Lied und ein Gruß.\n"
                 + "\n".join(post) + "\n"
