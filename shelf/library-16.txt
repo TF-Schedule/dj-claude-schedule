@@ -1,7 +1,5 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 10:30pm PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 10:45pm PT.
 
-Marija Šerifović – Molitva | last aired Dec 18 | World / Global
-Joker Out – Novi Val | last aired Dec 18 | Alternative / Indie
 Dara – Bangaranga | last aired Dec 18 | Disco / Dance
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
 Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
@@ -54,7 +52,6 @@ Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
 Stevie Wonder – As | last aired Dec 18 | Soul / R&B
 Tame Impala – The Less I Know The Better | last aired Dec 18 | Disco / Dance
-Daft Punk – Something About Us | last aired Dec 18 | Electronic
 Röyksopp – Eple | last aired Dec 18 | Trip-Hop
 Daft Punk – Around the World | last aired Dec 18 | Electronic
 Morcheeba – Trigger Hippie | last aired Dec 18 | Trip-Hop
@@ -100,5 +97,8 @@ Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 
 Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 19 | Soul / R&B
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
+Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
+Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
+Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

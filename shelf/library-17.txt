@@ -1,8 +1,5 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 10:30pm PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 10:45pm PT.
 
-Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
-Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
-Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
 John Williams – Theme From Superman (Concert Version) | last aired Dec 19 | Soundtrack / Score
@@ -100,5 +97,8 @@ John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired De
 Dolly Parton – Jolene | last aired Dec 20 | Country / Americana
 Neil Young – Heart of Gold | last aired Dec 20 | Country / Americana
 Neil Young – Harvest Moon (Album Version) | last aired Dec 20 | Country / Americana
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
+Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
