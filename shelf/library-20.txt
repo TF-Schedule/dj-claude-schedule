@@ -1,8 +1,5 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 10:00pm PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 10:15pm PT.
 
-Nat King Cole – Nature Boy | last aired Dec 21 | Jazz
-Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 21 | Jazz
-Nina Simone – Wild Is The Wind | last aired Dec 21 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 21 | Pop
 Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
 Dean Martin – Everybody Loves Somebody | last aired Dec 21 | Pop
@@ -100,5 +97,8 @@ Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 David Bowie – Space Oddity | last aired Dec 21 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
+Electric Light Orchestra – Mr. Blue Sky | last aired Dec 21 | Rock
+Henry Mancini – Moon River (Remastered) | last aired Dec 21 | Soundtrack / Score
+Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
