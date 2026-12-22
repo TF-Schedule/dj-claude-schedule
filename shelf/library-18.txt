@@ -1,8 +1,5 @@
-Your whole library in one list – 2017 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 6:45am PT.
+Your whole library in one list – 2017 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 6:57am PT.
 
-John Coltrane – My Favorite Things | last aired Dec 20 | Jazz
-Gregory Alan Isakov – Big Black Car | last aired Dec 20 | Folk / Singer-Songwriter
-Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwriter
 Mazzy Star – Halah | last aired Dec 20 | Alternative / Indie
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 20 | Jazz
 Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
@@ -100,5 +97,8 @@ Damien Rice – The Blower's Daughter | last aired Dec 21 | Folk / Singer-Songwr
 Fleet Foxes – Mykonos | last aired Dec 21 | Classical / Neo-Classical
 Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 21 | Christmas / Holiday
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 21 | Christmas / Holiday
+Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 21 | Christmas / Holiday
+Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 21 | Christmas / Holiday
+Bobby Helms – Jingle Bell Rock | last aired Dec 21 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2017 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 6:45am PT.
+Your whole library in one list – 2017 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 6:57am PT.
 
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
-Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 21 | Rock
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
 Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 David Bowie – Space Oddity | last aired Dec 21 | Rock
@@ -100,5 +97,8 @@ Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
 Tycho – Awake | last aired Dec 22 | Electronic
 Antonio Carlos Jobim – Wave | last aired Dec 22 | Latin / Brasil
 Kings Of Convenience – Rocky Trail | last aired Dec 22 | Folk / Singer-Songwriter
+Bill Evans – Peace Piece (Album Version) | last aired Dec 22 | Jazz
+Norah Jones – Summertime Blue | last aired Dec 22 | Jazz
+Gilberto Gil – Aquele Abraço | last aired Dec 22 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2017 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 6:45am PT.
+Your whole library in one list – 2017 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 6:57am PT.
 
-Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 21 | Christmas / Holiday
-Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 21 | Christmas / Holiday
-Bobby Helms – Jingle Bell Rock | last aired Dec 21 | Christmas / Holiday
 Khruangbin – A Calf Born In Winter | last aired Dec 21 | Soul / R&B
 Ella Fitzgerald – Sleigh Ride | last aired Dec 21 | Christmas / Holiday
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 21 | Christmas / Holiday
@@ -100,5 +97,8 @@ Dolly Parton – Coat of Many Colors | last aired Dec 21 | Country / Americana
 Johnny Cash – Folsom Prison Blues | last aired Dec 21 | Blues
 Dire Straits – Sultans of Swing | last aired Dec 21 | Rock
 Tom Waits – House Where Nobody Lives | last aired Dec 21 | Blues
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
