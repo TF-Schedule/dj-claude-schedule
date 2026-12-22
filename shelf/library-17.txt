@@ -1,9 +1,7 @@
-Your whole library in one list – 2012 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 7:30pm PT.
+Your whole library in one list – 2012 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 7:45pm PT.
 
-Sigur Rós – Sé Lest | last aired Dec 19 | Rock
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 19 | Alternative / Indie
-The Civil Wars – Poison & Wine | last aired Dec 19 | Folk / Singer-Songwriter
 Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
 Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
 Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
@@ -100,5 +98,7 @@ Beach House – Space Song | last aired Dec 20 | Alternative / Indie
 Air – La femme d'argent | last aired Dec 20 | Trip-Hop
 Cocteau Twins – Whales Tails | last aired Dec 20 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 20 | Electronic
+Bonobo – Cirrus | last aired Dec 20 | Trip-Hop
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 20 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
