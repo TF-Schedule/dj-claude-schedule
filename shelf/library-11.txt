@@ -1,4 +1,4 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1001-1100). Updated Dec 21, 9:30pm PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1001-1100). Updated Dec 21, 9:45pm PT.
 
 Fat Bard – The Tendraam | last aired Dec 7 | Soundtrack / Score
 Six13 – Chanukah (Shake It Off) | last aired Dec 7 | Pop
@@ -14,7 +14,6 @@ Linkin Park – Numb | last aired Dec 7 | Metal
 Muse – Won’t Stand Down | last aired Dec 7 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 7 | Alternative / Indie
 Muse – Feeling Good | last aired Dec 7 | Alternative / Indie
-John Mayer – New Light | last aired Dec 7 | Rock
 Billy Joel – Honesty (Album Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Ed Sheeran – Beautiful People (feat. Khalid) | last aired Dec 7 | Disco / Dance
 Tom Konkle – Name On A Screen | last aired Dec 7 | Rock
@@ -100,5 +99,6 @@ Måneskin – ZITTI E BUONI | last aired Dec 8 | Rock
 ABBA – Don't Shut Me Down | last aired Dec 8 | Pop
 ABBA – I Wonder (Departure) | last aired Dec 8 | Soundtrack / Score
 Cyndi Lauper – Time After Time | last aired Dec 8 | Folk / Singer-Songwriter
+Cyndi Lauper – At Last (Album Version) | last aired Dec 8 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
