@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 21, 4:00pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 21, 4:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -81,7 +81,6 @@ Steely Dan – Kid Charlemagne | last aired Dec 15 | 28x
 Hiatus Kaiyote – By Fire | last aired Dec 15 | 136x
 Herbie Hancock – Chameleon | last aired Dec 15 | 38x
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | 103x
-Steely Dan – Home At Last | last aired Dec 15 | 41x
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | 25x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 15 | 68x
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | 63x
@@ -100,5 +99,6 @@ Grethe & Jørgen Ingmann – Dansevise | last aired Dec 18 | 22x
 Joni Mitchell – At Last (LP Version) | last aired Dec 18 | 20x
 Anita Baker – Sweet Love | last aired Dec 18 | 132x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | 112x
+Steely Dan – Peg | last aired Dec 19 | 122x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
