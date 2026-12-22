@@ -1,7 +1,5 @@
-Your whole library in one list – 2020 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 2:15pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 2:30pm PT.
 
-Judy Collins – Bread and Roses | last aired Dec 17 | Folk / Singer-Songwriter
-Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
 Moby – Natural Blues | last aired Dec 17 | Electronic
 The Staple Singers – I'll Take You There | last aired Dec 17 | Soul / R&B
@@ -22,7 +20,6 @@ Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Coun
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
-Jeff Buckley – Hallelujah | last aired Dec 18 | Pop
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Lena – Satellite | last aired Dec 18 | Pop
 Abor & Tynna – Baller | last aired Dec 18 | Pop
@@ -100,5 +97,8 @@ The Police – Walking On The Moon (Remastered 2003) | last aired Dec 19 | Regga
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Sigur Rós – Sé Lest | last aired Dec 19 | Rock
+Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
+Cocteau Twins – Cherry-coloured Funk | last aired Dec 19 | Alternative / Indie
+Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

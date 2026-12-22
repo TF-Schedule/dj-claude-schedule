@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 2:15pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 2:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -25,7 +25,6 @@ Natalie Cole – At Last | last aired Dec 2 | 18x
 Mahavishnu Orchestra – I Wonder (Album Version) | last aired Dec 2 | 33x
 THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The Koln Concert - Part IIc) | last aired Dec 2 | 18x
 Masego – Tadow | last aired Dec 3 | 79x
-Elvis Costello – Almost Blue | last aired Dec 3 | 22x
 Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
 -M- – La bonne étoile (Live 2020) | last aired Dec 4 | 10x
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 4 | 26x
@@ -100,5 +99,6 @@ Herbie Hancock – Court And Spark | last aired Dec 20 | 3x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | 22x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 20 | 110x
 Miles Davis – Flamenco Sketches | last aired Dec 20 | 25x
+John Coltrane – My Favorite Things | last aired Dec 20 | 61x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
