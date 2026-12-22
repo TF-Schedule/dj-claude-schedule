@@ -1,8 +1,5 @@
-Your whole library in one list – 2019 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 9:00am PT.
+Your whole library in one list – 2019 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 9:15am PT.
 
-Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 20 | Classical / Neo-Classical
-Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 20 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 20 | Electronic
 Hammock – Tape Recorder | last aired Dec 20 | Electronic
 Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
@@ -89,7 +86,6 @@ Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 2
 Bobby Helms – Jingle Bell Rock | last aired Dec 21 | Christmas / Holiday
 Khruangbin – A Calf Born In Winter | last aired Dec 21 | Soul / R&B
 Ella Fitzgerald – Sleigh Ride | last aired Dec 21 | Christmas / Holiday
-Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 21 | Christmas / Holiday
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 21 | Christmas / Holiday
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 21 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 21 | Christmas / Holiday
@@ -100,5 +96,9 @@ Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Lati
 Chet Baker – My Funny Valentine | last aired Dec 21 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 21 | Jazz
 Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 21 | Christmas / Holiday
+Etta James – At Last | last aired Dec 21 | Blues
+Nat King Cole – Nature Boy | last aired Dec 21 | Jazz
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 21 | Jazz
+Nina Simone – Wild Is The Wind | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

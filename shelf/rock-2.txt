@@ -1,4 +1,4 @@
-Rock – 255 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 22, 9:00am PT.
+Rock – 255 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 22, 9:15am PT.
 
 Simple Plan – Untitled (How Could This Happen to Me?) | last aired Dec 5 | 2x
 Fleetwood Mac – That's All for Everyone | last aired Dec 6 | 26x
@@ -69,7 +69,6 @@ King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 
 King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | 105x
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
-The Beatles – Rain (Remastered) | last aired Dec 12 | 26x
 The Strokes – Last Nite | last aired Dec 12 | 89x
 Pink Floyd – Money | last aired Dec 12 | 15x
 Pink Floyd – Coming Back to Life | last aired Dec 12 | 16x
@@ -100,5 +99,6 @@ Roxette – The Look | last aired Dec 17 | 21x
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 17 | 85x
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | 32x
 Nine Inch Nails – Hurt | last aired Dec 17 | 34x
+Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | 34x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

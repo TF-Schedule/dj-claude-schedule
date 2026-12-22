@@ -1,9 +1,5 @@
-Your whole library in one list – 2019 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 9:00am PT.
+Your whole library in one list – 2019 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 9:15am PT.
 
-Tarkan – Şımarık | last aired Dec 21 | World / Global
-ABBA – Don't Shut Me Down | last aired Dec 21 | Pop
-Daft Punk – Something About Us | last aired Dec 21 | Electronic
-Paolo Conte – Via Con Me | last aired Dec 21 | Jazz
 Harris Jayaraj – Adiyae Kolluthey (From "Vaaranam Aayiram") | last aired Dec 21 | Soundtrack / Score
 Hania Rani – Eden | last aired Dec 21 | Classical / Neo-Classical
 Crowded House – Don't Dream It's Over | last aired Dec 21 | Rock
@@ -100,5 +96,9 @@ Tracy Chapman – Fast Car (LP Version) | last aired Dec 22 | Folk / Singer-Song
 Canned Heat – On The Road Again | last aired Dec 22 | Blues
 Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
+Leon Bridges – Coming Home | last aired Dec 22 | Soul / R&B
+John Denver – Take Me Home, Country Roads | last aired Dec 22 | Country / Americana
+Gregory Alan Isakov – Big Black Car | last aired Dec 22 | Folk / Singer-Songwriter
+Jim White – Static on the Radio | last aired Dec 22 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
