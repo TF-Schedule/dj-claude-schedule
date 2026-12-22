@@ -1,11 +1,9 @@
-Your whole library in one list – 2016 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 2:45am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 3:00am PT.
 
-Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Explosions In The Sky – Your Hand in Mine | last aired Dec 17 | Rock
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Ben Howard – Only Love | last aired Dec 17 | Folk / Singer-Songwriter
 Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
-Hozier – From Eden | last aired Dec 17 | Soul / R&B
 Hozier – Take Me To Church | last aired Dec 17 | Blues
 Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
 Katy Perry – Roar | last aired Dec 17 | Rock
@@ -100,5 +98,7 @@ Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" 
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 18 | Latin / Brasil
 Yo-Yo Ma – Libertango | last aired Dec 18 | Latin / Brasil
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 18 | Classical / Neo-Classical
+Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
+Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 18 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
