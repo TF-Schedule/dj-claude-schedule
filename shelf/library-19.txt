@@ -1,7 +1,5 @@
-Your whole library in one list – 2019 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 1:30pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 1:45pm PT.
 
-Luther Vandross – A House Is Not A Home | last aired Dec 21 | Soul / R&B
-Boney M. – Gotta Go Home | last aired Dec 21 | Disco / Dance
 Kate Bush – Coffee Homeground | last aired Dec 21 | Alternative / Indie
 Portishead – Roads | last aired Dec 21 | Trip-Hop
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 21 | Country / Americana
@@ -59,7 +57,6 @@ Paco de Lucía – Entre Dos Aguas | last aired Dec 21 | Latin / Brasil
 Tarkan – Şımarık | last aired Dec 21 | World / Global
 ABBA – Don't Shut Me Down | last aired Dec 21 | Pop
 Daft Punk – Something About Us | last aired Dec 21 | Electronic
-Paolo Conte – Via Con Me | last aired Dec 21 | Jazz
 Harris Jayaraj – Adiyae Kolluthey (From "Vaaranam Aayiram") | last aired Dec 21 | Soundtrack / Score
 Hania Rani – Eden | last aired Dec 21 | Classical / Neo-Classical
 Crowded House – Don't Dream It's Over | last aired Dec 21 | Rock
@@ -100,5 +97,8 @@ Clannad – Theme From Harry's Game | last aired Dec 22 | Pop
 Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
 Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 22 | Alternative / Indie
+Hozier – From Eden | last aired Dec 22 | Soul / R&B
+Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 22 | Electronic
+Max Richter – Dream 3 (in the midst of my life) | last aired Dec 22 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
