@@ -1,8 +1,5 @@
-Your whole library in one list – 2016 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 4:15am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 4:30am PT.
 
-Pink Floyd – Breathe (In the Air) | last aired Dec 21 | Rock
-MGMT – Little Dark Age | last aired Dec 21 | Alternative / Indie
-M83 – Midnight City | last aired Dec 21 | Alternative / Indie
 The Dave Brubeck Quartet – Take Five | last aired Dec 21 | Jazz
 Jill Scott – Golden | last aired Dec 21 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 21 | Soul / R&B
@@ -100,5 +97,8 @@ The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 22 | Other
 The Cranberries – Dreams | last aired Dec 22 | Alternative / Indie
 Clannad – Theme From Harry's Game | last aired Dec 22 | Pop
 Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
+Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
+Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 22 | Alternative / Indie
+Hozier – From Eden | last aired Dec 22 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
