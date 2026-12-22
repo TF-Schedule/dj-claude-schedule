@@ -4639,10 +4639,11 @@
 "genre": "Pop"
 },
 "Herbert Grönemeyer|Was soll das (Remastered 2016)": {
-"album": "",
-"artwork": "",
+"album": "Ö",
+"apple_url": "https://music.apple.com/de/album/was-soll-das/1440949921?i=1440949928",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cc/2b/fa/cc2bfab4-1efc-fa28-d539-6c1ab69bf354/05060238632720.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Rock"
 },
 "Herbert Waltl|Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro": {
 "album": "Bach: Brandenburg Concerto No. 3 in G major, BWV 1048",
@@ -5139,10 +5140,11 @@
 "genre": "Rock"
 },
 "Jim White|Static on the Radio": {
-"album": "Twenty First Century Twenty First Year",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1c/99/60/mzi.mbzecacu.jpg/100x100bb.jpg",
+"album": "Drill a Hole in That Substrate and Tell Me What You See",
+"apple_url": "https://music.apple.com/de/album/static-on-the-radio-feat-aimee-mann/732954008?i=732954041",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/32/a4/cc/32a4cc5f-11ad-cc07-2a3a-64ef9a33920a/0680899005524.png/100x100bb.jpg",
 "film_hint": "",
-"genre": "Worldwide"
+"genre": "Rock"
 },
 "Jimi Hendrix|Hey Joe (Live At Winterland, San Francisco, CA)": {
 "album": "Voodoo Child: The Jimi Hendrix Collection",
