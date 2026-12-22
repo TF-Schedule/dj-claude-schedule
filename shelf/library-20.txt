@@ -1,8 +1,5 @@
-Your whole library in one list – 2016 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 5:30am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 5:45am PT.
 
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 21 | Jazz
-Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 21 | Soul / R&B
-Leonard Cohen – Anthem | last aired Dec 21 | Folk / Singer-Songwriter
 Nils Frahm – Ambre | last aired Dec 21 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
 The Civil Wars – Poison & Wine | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Fleetwood Mac – Albatross | last aired Dec 22 | Blues
 Nick Drake – Northern Sky | last aired Dec 22 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 22 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
+Sufjan Stevens – Mystery of Love | last aired Dec 22 | Folk / Singer-Songwriter
+Bon Iver – Holocene | last aired Dec 22 | Folk / Singer-Songwriter
+Keola Beamer – E Ku'u Morning Dew | last aired Dec 22 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2016 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 5:30am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 5:45am PT.
 
-Train – Drops of Jupiter (Tell Me) | last aired Dec 21 | Rock
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 21 | Soul / R&B
 The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Bon Iver – Skinny Love | last aired Dec 21 | Folk / Singer-Songwriter
@@ -26,7 +25,6 @@ Chet Baker – Almost Blue | last aired Dec 21 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 João Gilberto – Chega de Saudade | last aired Dec 21 | Latin / Brasil
 Chet Baker – My Funny Valentine | last aired Dec 21 | Jazz
-Gilberto Gil – Aquele Abraço | last aired Dec 21 | Latin / Brasil
 Chet Baker – You Don't Know What Love Is | last aired Dec 21 | Jazz
 Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 21 | Christmas / Holiday
 Etta James – At Last | last aired Dec 21 | Blues
@@ -64,7 +62,6 @@ Norah Jones – The Christmas Waltz | last aired Dec 21 | Christmas / Holiday
 Enya – Journey of the Angels | last aired Dec 21 | Christmas / Holiday
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 21 | Folk / Singer-Songwriter
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
-Norah Jones – Summertime Blue | last aired Dec 21 | Jazz
 Joni Mitchell – River | last aired Dec 21 | Christmas / Holiday
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 21 | Folk / Singer-Songwriter
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
@@ -100,5 +97,8 @@ Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 21 | Soul / R&B
 Miles Davis – So What | last aired Dec 21 | Jazz
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
+Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 21 | Jazz
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 21 | Soul / R&B
+Leonard Cohen – Anthem | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
