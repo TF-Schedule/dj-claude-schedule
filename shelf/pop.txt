@@ -1,8 +1,7 @@
-Pop – 149 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 1:00am PT.
+Pop – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 1:05am PT.
 
 P!nk – Just Give Me a Reason | last aired Sep 12 | 1x
 P!nk – TRUSTFALL | last aired Sep 12 | 1x
-Neuro-sama – Pattern Recognition (feat. ODDEEO) | last aired Sep 25 | 1x
 P!nk – Please Don't Leave Me | last aired Oct 8 | 2x
 Weird Al Yankovic – Ode to a Superhero (Parody of "Piano Man" by Billy Joel) | last aired Oct 17 | 5x
 Ashley Tisdale – Bop to the Top | last aired Oct 19 | 5x
@@ -16,7 +15,6 @@ Tom Konkle – Manipulation (The Dance) | last aired Nov 14 | 7x
 Pebe Sebert – City's Burning | last aired Nov 18 | 23x
 Daft Punk feat. Julian Casablancas – Instant Crush (feat. Julian Casablancas) | last aired Nov 18 | 25x
 S Club – I Really Miss You | last aired Nov 19 | 9x
-Neuro-sama – Colorful Array | last aired Nov 22 | 7x
 Djo – End of Beginning | last aired Nov 22 | 19x
 Wolfsheim – Künstliche Welten | last aired Nov 22 | 9x
 P!nk – Family Portrait | last aired Nov 22 | 3x
@@ -26,7 +24,6 @@ Mike Marshall – Big Country (Instrumental) | last aired Nov 23 | 14x
 Pent Up Pup – ORDER:SCORE | last aired Nov 24 | 4x
 The Opium Cartel – Beach House | last aired Nov 24 | 27x
 JAWNY – true | last aired Nov 27 | 9x
-Neuro-sama – LIFE | last aired Nov 27 | 4x
 Ray Anthony – The Hokey Pokey | last aired Nov 27 | 11x
 Still Woozy – Get Down | last aired Nov 27 | 10x
 The Chordettes – Mr. Sandman | last aired Nov 28 | 14x
@@ -100,5 +97,8 @@ The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 8 | 9x
 Rick Springfield – Jessie's Girl | last aired Dec 8 | 8x
 Sabrina Carpenter – Taste | last aired Dec 8 | 55x
 Harry Styles – As It Was | last aired Dec 10 | 73x
+Nation of Language – Weak In Your Light | last aired Dec 11 | 38x
+Glass Animals – Life Itself | last aired Dec 12 | 31x
+New Order – True Faith | last aired Dec 12 | 26x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
