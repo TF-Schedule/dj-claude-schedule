@@ -1,4 +1,4 @@
-Your whole library in one list – 2016 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 4:45am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 5:00am PT.
 
 Marvin Gaye – What's Going On | last aired Dec 20 | Soul / R&B
 Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
@@ -40,7 +40,6 @@ Caifanes – Afuera | last aired Dec 21 | Rock
 Zoé – Vía Láctea | last aired Dec 21 | Pop
 Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
 Mana – Rayando el Sol | last aired Dec 21 | Latin / Brasil
-Leonard Cohen – Bird on the Wire | last aired Dec 21 | Folk / Singer-Songwriter
 Hania Rani – Glass | last aired Dec 21 | Classical / Neo-Classical
 Elliott Smith – Angeles | last aired Dec 21 | Folk / Singer-Songwriter
 Santana – Maria Maria | last aired Dec 21 | Latin / Brasil
@@ -54,7 +53,6 @@ Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
 Sigur Rós – Hoppípolla | last aired Dec 21 | Alternative / Indie
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
 Tycho – Awake | last aired Dec 21 | Electronic
-Beach House – Bluebird | last aired Dec 21 | Alternative / Indie
 Dead Can Dance – Bird | last aired Dec 21 | World / Global
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
 Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Paul Simon – You Can Call Me Al | last aired Dec 21 | Country / Americana
 Nemo – The Code | last aired Dec 21 | Pop
 Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
 Johnny Logan – Hold Me Now (Album Version) | last aired Dec 21 | Pop
+Dana International – Diva (English Version) | last aired Dec 21 | Pop
+Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
