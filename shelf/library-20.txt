@@ -1,4 +1,4 @@
-Your whole library in one list – 2014 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 1:05am PT.
+Your whole library in one list – 2014 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 1:15am PT.
 
 Norah Jones – The Christmas Waltz | last aired Dec 21 | Christmas / Holiday
 Enya – Journey of the Angels | last aired Dec 21 | Christmas / Holiday
@@ -44,7 +44,6 @@ Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 21 | Jazz
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 21 | Soul / R&B
 Arvo Pärt – Spiegel im spiegel | last aired Dec 21 | Classical / Neo-Classical
 Leonard Cohen – Anthem | last aired Dec 21 | Folk / Singer-Songwriter
-Sigur Rós – Starálfur | last aired Dec 21 | Alternative / Indie
 Nils Frahm – Ambre | last aired Dec 21 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
 The Civil Wars – Poison & Wine | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 21 | Elec
 Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
 Marconi Union – Weightless | last aired Dec 21 | Electronic
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 21 | Classical / Neo-Classical
+Max Richter – On the Nature of Daylight | last aired Dec 21 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
