@@ -1,13 +1,9 @@
-Your whole library in one list – 2012 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 3:45pm PT.
+Your whole library in one list – 2012 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 4:00pm PT.
 
-M83 – Midnight City | last aired Dec 21 | Alternative / Indie
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
-Willie Nelson – On the Road Again | last aired Dec 21 | Country / Americana
 Ride – Vapour Trail | last aired Dec 21 | Alternative / Indie
-John Denver – Take Me Home, Country Roads | last aired Dec 21 | Country / Americana
 Tangerine Dream – Love On A Real Train | last aired Dec 21 | Soundtrack / Score
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 21 | Soul / R&B
-Leon Bridges – Coming Home | last aired Dec 21 | Soul / R&B
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 21 | Folk / Singer-Songwriter
 Zaz – Sous le ciel de Paris | last aired Dec 21 | Jazz
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 21 | Jazz
@@ -44,7 +40,6 @@ Bon Iver – Skinny Love | last aired Dec 21 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 21 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 21 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
-Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Nick Drake – Pink Moon | last aired Dec 21 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 21 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +95,10 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 Eagles – Take It Easy | last aired Dec 21 | Country / Americana
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 21 | Rock
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | Jazz
+The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 21 | Folk / Singer-Songwriter
+Diana Krall – How Deep Is The Ocean | last aired Dec 21 | Jazz
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
