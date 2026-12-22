@@ -1,8 +1,5 @@
-Your whole library in one list – 2019 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 11:45am PT.
+Your whole library in one list – 2019 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 12:00pm PT.
 
-John Coltrane – Lush Life | last aired Dec 21 | Jazz
-Eva Cassidy – At Last (Acoustic) | last aired Dec 21 | Folk / Singer-Songwriter
-Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 21 | Electronic
 Grouper – Alien Observer | last aired Dec 21 | Folk / Singer-Songwriter
 A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 21 | Electronic
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
@@ -100,5 +97,8 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 Eagles – Take It Easy | last aired Dec 21 | Country / Americana
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 21 | Rock
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | Jazz
+The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 21 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

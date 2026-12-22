@@ -9432,10 +9432,11 @@
 "genre": "Alternative"
 },
 "Scorpions|Holiday (Remastered 2015)": {
-"album": "",
-"artwork": "",
+"album": "Lovedrive",
+"apple_url": "https://music.apple.com/de/album/holiday-2015-remaster/1437554996?i=1437555010",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/b8/7e/38b87eff-fc37-d964-601c-72966f63e4c0/4050538167597.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Rock"
 },
 "Scorpions|Still Loving You (2011 Version)": {
 "album": "Bad for Good: The Very Best of Scorpions",
@@ -10946,10 +10947,11 @@
 "genre": "New Age"
 },
 "The Jetzons|When the Sun Goes Down": {
-"album": "When the Sun Goes Down",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/28/f5/27/28f5277d-5c64-ec46-8de1-582dc7e002f9/dj.sxriubhh.jpg/100x100bb.jpg",
+"album": "The Complete Jetzons",
+"apple_url": "https://music.apple.com/de/album/when-the-sun-goes-down/291709057?i=291709188",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/b4/1e/5e/mzi.htcvifyh.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Country"
+"genre": "New Age"
 },
 "The Jetzons|You": {
 "album": "The Complete Jetzons",

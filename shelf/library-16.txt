@@ -1,7 +1,5 @@
-Your whole library in one list – 2019 titles, longest unplayed first (titles 1501-1600). Updated Dec 22, 11:45am PT.
+Your whole library in one list – 2019 titles, longest unplayed first (titles 1501-1600). Updated Dec 22, 12:00pm PT.
 
-Bill Callahan – Riding For The Feeling | last aired Dec 19 | Folk / Singer-Songwriter
-The Clash – London Calling | last aired Dec 19 | Alternative / Indie
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
@@ -30,7 +28,6 @@ Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
 Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
-Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 19 | Electronic
 John Williams – Theme From Superman (Concert Version) | last aired Dec 19 | Soundtrack / Score
 Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 19 | Classical / Neo-Classical
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Federico Aubele – Postales | last aired Dec 19 | Trip-Hop
 Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | Pop
 Cocteau Twins – Whales Tails | last aired Dec 20 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 20 | Electronic
+Bonobo – Cirrus | last aired Dec 20 | Trip-Hop
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 20 | Pop
+Prince – Sometimes It Snows in April (LP Version) | last aired Dec 20 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
