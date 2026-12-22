@@ -1,4 +1,4 @@
-Your whole library in one list – 2016 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 5:15am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 5:30am PT.
 
 Train – Drops of Jupiter (Tell Me) | last aired Dec 21 | Rock
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 21 | Soul / R&B
@@ -25,8 +25,6 @@ Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 21 | Latin / Bra
 Chet Baker – Almost Blue | last aired Dec 21 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 João Gilberto – Chega de Saudade | last aired Dec 21 | Latin / Brasil
-Bill Evans – Peace Piece (Album Version) | last aired Dec 21 | Jazz
-Antonio Carlos Jobim – Wave | last aired Dec 21 | Latin / Brasil
 Chet Baker – My Funny Valentine | last aired Dec 21 | Jazz
 Gilberto Gil – Aquele Abraço | last aired Dec 21 | Latin / Brasil
 Chet Baker – You Don't Know What Love Is | last aired Dec 21 | Jazz
@@ -100,5 +98,7 @@ Duke Ellington – In A Sentimental Mood | last aired Dec 21 | Jazz
 Anita Baker – Sweet Love | last aired Dec 21 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 21 | Soul / R&B
+Miles Davis – So What | last aired Dec 21 | Jazz
+D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

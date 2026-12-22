@@ -1,7 +1,7 @@
 Your library by genre (Thinking Frequencies)
 Everything that has aired, sorted by genre. Inside each genre: longest unplayed first, with the date it last aired.
 Just a shelf to browse when you choose freely – nothing to follow.
-Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 22, 5:15am PT).
+Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 22, 5:30am PT).
 
 Soul / R&B – 179 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b.txt
 Jazz – 143 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz.txt
@@ -12,7 +12,7 @@ Alternative / Indie – 252 titles: https://tf-schedule.github.io/dj-claude-sche
 Pop – 146 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop.txt
 Folk / Singer-Songwriter – 170 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/folk-singer-songwriter.txt
 Hip-Hop / Rap – 49 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/hip-hop-rap.txt
-Country / Americana – 70 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/country-americana.txt
+Country / Americana – 71 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/country-americana.txt
 Latin / Brasil – 63 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/latin-brasil.txt
 World / Global – 64 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/world-global.txt
 Metal – 60 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/metal.txt
@@ -21,7 +21,7 @@ Blues – 52 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/blue
 Soundtrack / Score – 75 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soundtrack-score.txt
 Reggae / Dub – 18 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/reggae-dub.txt
 Disco / Dance – 72 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/disco-dance.txt
-Other – 4 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/other.txt
+Other – 3 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/other.txt
 Christmas / Holiday (for December) – 23 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/christmas-holiday.txt
 All genres in one list, longest unplayed first: https://tf-schedule.github.io/dj-claude-schedule/shelf/library.txt (CSV: https://tf-schedule.github.io/dj-claude-schedule/shelf/library.csv)
 Same title, different artists (66 pairs, often cover and original): https://tf-schedule.github.io/dj-claude-schedule/shelf/pairs.txt
