@@ -1,6 +1,5 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1201-1300). Updated Dec 21, 11:30pm PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1201-1300). Updated Dec 21, 11:45pm PT.
 
-Ed Sheeran – Azizam | last aired Dec 10 | Disco / Dance
 Jungle – Busy Earnin' | last aired Dec 10 | Electronic
 Parcels – Overnight - from Hansa Studios, Berlin | last aired Dec 10 | Disco / Dance
 Harry Styles – As It Was | last aired Dec 10 | Pop
@@ -15,7 +14,6 @@ Queen – Another One Bites The Dust | last aired Dec 10 | Disco / Dance
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
-Hiroshi Yoshimura – Feel | last aired Dec 10 | Electronic
 Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
 Unkle – Rabbit in Your Headlights | last aired Dec 11 | Trip-Hop
 Helios – First Dream Called Ocean | last aired Dec 11 | Electronic
@@ -100,5 +98,7 @@ Floating Points – Birth4000 | last aired Dec 14 | Electronic
 Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
 Manal – MORAK | last aired Dec 14 | Hip-Hop / Rap
 Hailu Mergia – Tezeta | last aired Dec 14 | Jazz
+Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 14 | Soul / R&B
+Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
