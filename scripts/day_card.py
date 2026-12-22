@@ -153,34 +153,48 @@ def cards(day):
     return out
 
 
+DE_DAY = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+
 def main():
-    today = datetime.now(BER).date()
+    """Alle Karten von heute und morgen, nach Versandzeit (MEZ) sortiert. Vorbei = grau und zugeklappt,
+    die nächste fällige Karte ist hervorgehoben. Das Grau setzt das Skript im Browser nach der echten Uhrzeit."""
+    now = datetime.now(BER)
+    today = now.date()
     e = html.escape
-    secs = []
+    items = []
     for d in (today, today + timedelta(days=1)):
-        label = "Heute" if d == today else "Morgen"
-        blocks = []
         for i, (subj, when, body) in enumerate(cards(d)):
-            k = f"{d.isoformat()}-{i}"
-            blocks.append(
-                f'<div class="card"><h3>{e(when)} MEZ</h3>'
-                f'<p><b>Betreff:</b> <span id="s{k}">{e(subj)}</span> <button data-c="s{k}">Betreff kopieren</button></p>'
-                f'<pre id="b{k}">{e(body)}</pre><button data-c="b{k}">Text kopieren</button></div>')
-        secs.append(f"<h2>{label}: {d:%d.%m.%Y}</h2>" + "".join(blocks))
+            hh, mm = map(int, when.split(":"))
+            at = datetime(d.year, d.month, d.day, hh, mm, tzinfo=BER)
+            items.append((at, d, i, subj, body))
+    items.sort()
+    blocks = []
+    for at, d, i, subj, body in items:
+        k = f"{d.isoformat()}-{i}"
+        head = f"{DE_DAY[at.weekday()]} {at:%d.%m.}, {at:%H:%M} MEZ"
+        blocks.append(
+            f'<details class="card" data-at="{int(at.timestamp())}" open><summary><b>{e(head)}</b> · {e(subj)}</summary>'
+            f'<p><b>Betreff:</b> <span id="s{k}">{e(subj)}</span> <button data-c="s{k}">Betreff kopieren</button></p>'
+            f'<pre id="b{k}">{e(body)}</pre><button data-c="b{k}">Text kopieren</button></details>')
     page = ('<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             '<title>Tageskarten</title><style>body{font:16px/1.45 system-ui,sans-serif;max-width:760px;margin:auto;padding:12px}'
             'pre{white-space:pre-wrap;background:#f6f3ec;padding:10px;border-radius:8px;font:15px/1.45 system-ui,sans-serif}'
-            '.card{border-top:1px solid #ddd;padding:8px 0 16px}button{font:inherit;padding:4px 10px;cursor:pointer}'
+            '.card{border-top:1px solid #ddd;padding:8px 0 16px}summary{cursor:pointer;padding:4px 0}button{font:inherit;padding:4px 10px;cursor:pointer}'
+            '.past{opacity:.4}.next{background:#eaf5ea;border-radius:8px;padding:8px}'
             '.hint{background:#fff6d8;padding:8px;border-radius:8px}</style></head><body>'
-            '<h1>Tageskarten für den DJ</h1><p class="hint">🔎 Vor dem Versand: Steht Dein X-Post mit dem Suchtool ganz oben? '
+            '<h1>Tageskarten für den DJ</h1><p class="hint">Jede Karte zeigt ihr Versanddatum in deutscher Zeit. '
+            'Vergangene Karten sind grau und zugeklappt, die nächste fällige ist grün. '
+            'Beim Einplanen am Vorabend: auf Wochentag und Datum achten.<br>🔎 Vor dem Versand: Steht Dein X-Post mit dem Suchtool ganz oben? '
             'Die Reise um eins und das Noon Concert kommen weiter als eigene Mails. Unten Deinen Namen und beim PS den Liebling einsetzen.</p>'
-            + "".join(secs) +
-            '<script>document.addEventListener("click",async e=>{const b=e.target.closest("button[data-c]");if(!b)return;'
+            + "".join(blocks) +
+            '<script>(()=>{const n=Date.now()/1000;let first=true;document.querySelectorAll(".card").forEach(c=>{'
+            'if(+c.dataset.at<n){c.classList.add("past");c.open=false}else if(first){c.classList.add("next");first=false}})})();'
+            'document.addEventListener("click",async e=>{const b=e.target.closest("button[data-c]");if(!b)return;'
             'const t=document.getElementById(b.dataset.c).innerText,o=b.textContent;try{await navigator.clipboard.writeText(t);'
             'b.textContent="Kopiert ✓";setTimeout(()=>b.textContent=o,1500)}catch(x){prompt("Kopieren:",t)}});</script></body></html>')
     (OUT / "heute.html").write_text(page, encoding="utf-8")
     print("heute.html:", today)
-
 
 if __name__ == "__main__":
     main()
