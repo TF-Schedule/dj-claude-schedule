@@ -1,4 +1,4 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 12:45am PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 12:53am PT.
 
 Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 20 | Soul / R&B
@@ -28,7 +28,6 @@ Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 20 | Classical / Neo-Classical
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | Jazz
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 20 | Blues
-Petra Haden – Moon River | last aired Dec 20 | Pop
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 20 | Jazz
 Miles Davis – Flamenco Sketches | last aired Dec 20 | Jazz
@@ -51,7 +50,6 @@ Ludovico Einaudi – Nuvole Bianche | last aired Dec 20 | Classical / Neo-Classi
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 20 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 20 | Electronic
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 20 | Classical / Neo-Classical
-Nils Frahm – Says | last aired Dec 20 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 20 | Classical / Neo-Classical
 Hammock – Tape Recorder | last aired Dec 20 | Electronic
 Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Aretha Franklin – Rock Steady (Album Version) | last aired Dec 21 | Soul / R&B
 Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Chuck Berry – Johnny B. Goode | last aired Dec 21 | Rock
 Etta James – I'd Rather Go Blind | last aired Dec 21 | Blues
+Cibo Matto – Sugar Water (Album Version) | last aired Dec 21 | Trip-Hop
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
