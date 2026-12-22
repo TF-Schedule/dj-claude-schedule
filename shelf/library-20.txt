@@ -1,8 +1,5 @@
-Your whole library in one list – 2012 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 4:45pm PT.
+Your whole library in one list – 2012 titles, longest unplayed first (titles 1901-2000). Updated Dec 21, 5:00pm PT.
 
-Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
-Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 21 | Alternative / Indie
-Diana Krall – A Case Of You (Live) | last aired Dec 21 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 21 | Folk / Singer-Songwriter
 Cesária Evora – Petit pays | last aired Dec 21 | World / Global
 Zaz – Champs-Elysées | last aired Dec 21 | Jazz
@@ -100,5 +97,8 @@ Norah Jones – Summertime Blue | last aired Dec 21 | Jazz
 Joni Mitchell – River | last aired Dec 21 | Christmas / Holiday
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 21 | Folk / Singer-Songwriter
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
+Leon Bridges – Coming Home | last aired Dec 21 | Soul / R&B
+John Denver – Take Me Home, Country Roads | last aired Dec 21 | Country / Americana
+Willie Nelson – On the Road Again | last aired Dec 21 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
