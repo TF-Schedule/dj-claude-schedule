@@ -1,6 +1,5 @@
-Your whole library in one list – 2012 titles, longest unplayed first (titles 801-900). Updated Dec 21, 8:30pm PT.
+Your whole library in one list – 2012 titles, longest unplayed first (titles 801-900). Updated Dec 21, 8:45pm PT.
 
-Jimmy Eat World – The Middle | last aired Dec 5 | Alternative / Indie
 My Chemical Romance – I'm Not Okay (I Promise) | last aired Dec 5 | Alternative / Indie
 Green Day – American Idiot (Album Version) | last aired Dec 5 | Alternative / Indie
 Paramore – Thick Skull | last aired Dec 5 | Alternative / Indie
@@ -73,7 +72,6 @@ Noah Kahan – Stick Season | last aired Dec 6 | Folk / Singer-Songwriter
 Dolly Parton – I Dreamed About Elvis | last aired Dec 6 | Country / Americana
 Reba McEntire – Fancy | last aired Dec 6 | Country / Americana
 Hank Williams – I'm So Lonesome I Could Cry (Single Version) | last aired Dec 6 | Country / Americana
-Bruce Springsteen – The River | last aired Dec 6 | Country / Americana
 Patsy Cline – Crazy (Single Version) | last aired Dec 6 | Country / Americana
 Björk – Unravel | last aired Dec 6 | Alternative / Indie
 Men At Work – Overkill | last aired Dec 6 | Alternative / Indie
@@ -100,5 +98,7 @@ Angélique Kidjo – Agolo | last aired Dec 6 | World / Global
 Pulp – Common People (Full Length Version; Album Version) | last aired Dec 6 | Alternative / Indie
 Minako Yoshida – I'll Teach You All About Love | last aired Dec 6 | Disco / Dance
 Gustavo Cerati – Puente | last aired Dec 6 | Alternative / Indie
+Suede – Animal Nitrate | last aired Dec 6 | Alternative / Indie
+Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 6 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
