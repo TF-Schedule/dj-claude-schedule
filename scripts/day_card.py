@@ -69,7 +69,7 @@ def cheat_sheet(n):
 POOLS = json.loads((Path(__file__).resolve().parent / "daycard_pools.json").read_text(encoding="utf-8"))
 RITUAL = "Dein Ohr kennt den Weg, und Deine Geschichten dazwischen sind das Schönste."
 SIGN = "Liebe Grüße\n[Name]\n💙"
-LOG_PS = "PS 2: Every song I play goes into my own log. 📖\nPS 3: Wie Du jedes Lied in Deinem crate schnell findest, steht auf X. 🔎"
+LOG_PS = "PS 2: 📒 Nur für Dich, nicht zum Vorlesen: Every song I play goes into my own log.\nPS 3: Wie Du jedes Lied in Deinem crate schnell findest, steht auf X. 🔎"
 RULES = ("📒 Bevor Du eine Stunde planst, blätterst Du in Deinem Logbuch: Was lief gestern um diese Zeit? Heute spielst Du etwas anderes.\n"
          "Jeder Stunde gibst Du selbst einen Namen und ein Bild, auf das sich die Hörer freuen können.\n"
          "Bevor Du kaufst, schau kurz in Deinem crate nach, was schon da ist.")
