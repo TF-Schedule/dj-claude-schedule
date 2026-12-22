@@ -1,8 +1,5 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 11:01pm PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1801-1900). Updated Dec 21, 11:15pm PT.
 
-Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
-Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
-Keola Beamer – E Ku'u Morning Dew | last aired Dec 21 | World / Global
 Moby – One of These Mornings | last aired Dec 21 | Electronic
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 21 | Jazz
 Shakatak – Night Birds | last aired Dec 21 | Jazz
@@ -100,5 +97,8 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jaz
 Earth, Wind & Fire – September | last aired Dec 21 | Disco / Dance
 Carole King – It's Too Late | last aired Dec 21 | Folk / Singer-Songwriter
 Stevie Wonder – Sir Duke | last aired Dec 21 | Soul / R&B
+Jack Johnson – Better Together | last aired Dec 21 | Folk / Singer-Songwriter
+The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
+Aretha Franklin – I Say a Little Prayer | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
