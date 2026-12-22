@@ -1,6 +1,5 @@
-Your whole library in one list – 2019 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 1:15pm PT.
+Your whole library in one list – 2019 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 1:30pm PT.
 
-Stevie Wonder – Go Home | last aired Dec 21 | Soul / R&B
 Luther Vandross – A House Is Not A Home | last aired Dec 21 | Soul / R&B
 Boney M. – Gotta Go Home | last aired Dec 21 | Disco / Dance
 Kate Bush – Coffee Homeground | last aired Dec 21 | Alternative / Indie
@@ -35,7 +34,6 @@ Ryuichi Sakamoto – energy flow | last aired Dec 21 | Classical / Neo-Classical
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
 Dolly Parton – Coat of Many Colors | last aired Dec 21 | Country / Americana
 Johnny Cash – Folsom Prison Blues | last aired Dec 21 | Blues
-Dire Straits – Sultans of Swing | last aired Dec 21 | Rock
 Tom Waits – House Where Nobody Lives | last aired Dec 21 | Blues
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 22 | Countr
 The Cranberries – Dreams | last aired Dec 22 | Alternative / Indie
 Clannad – Theme From Harry's Game | last aired Dec 22 | Pop
 Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
+Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
+Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
