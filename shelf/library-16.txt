@@ -1,8 +1,5 @@
-Your whole library in one list – 2020 titles, longest unplayed first (titles 1501-1600). Updated Dec 22, 2:30pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1501-1600). Updated Dec 22, 2:45pm PT.
 
-Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
-Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
-The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
@@ -100,5 +97,8 @@ Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 20 | Reggae / Dub
 Stevie Wonder – I Wish | last aired Dec 20 | Soul / R&B
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 20 | Country / Americana
 Dolly Parton – Jolene | last aired Dec 20 | Country / Americana
+Neil Young – Heart of Gold | last aired Dec 20 | Country / Americana
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2020 titles, longest unplayed first (titles 1601-1700). Updated Dec 22, 2:30pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1601-1700). Updated Dec 22, 2:45pm PT.
 
-Neil Young – Heart of Gold | last aired Dec 20 | Country / Americana
-Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / Americana
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 20 | Folk / Singer-Songwriter
 Leonard Cohen – Hallelujah | last aired Dec 20 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Cibo Matto – Sugar Water (Album Version) | last aired Dec 21 | Trip-Hop
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 21 | Soul / R&B
 Dope Lemon – Honey Bones | last aired Dec 21 | Alternative / Indie
 Ben E. King – Stand By Me | last aired Dec 21 | Soul / R&B
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 21 | Soul / R&B
+Al Green – Love and Happiness | last aired Dec 21 | Soul / R&B
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
