@@ -1,7 +1,5 @@
-Your whole library in one list – 2013 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 10:15pm PT.
+Your whole library in one list – 2013 titles, longest unplayed first (titles 1601-1700). Updated Dec 21, 10:30pm PT.
 
-Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 19 | Soul / R&B
-Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
 Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Fleetwood Mac – Albatross | last aired Dec 20 | Blues
 Stevie Wonder – I Wish | last aired Dec 20 | Soul / R&B
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 20 | Country / Americana
 Dolly Parton – Jolene | last aired Dec 20 | Country / Americana
+Neil Young – Heart of Gold | last aired Dec 20 | Country / Americana
+Neil Young – Harvest Moon (Album Version) | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
