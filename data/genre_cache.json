@@ -859,6 +859,12 @@
 "film_hint": "",
 "genre": "Alternative"
 },
+"Bear McCreary|Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough]": {
+"album": "Outlander: Season 1, Vol. 1 (Original Television Soundtrack)",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/93/77/7c/93777cfb-7572-3495-72fc-f6fa6062bde7/dj.cchwrpvt.jpg/100x100bb.jpg",
+"film_hint": "Outlander: Season 1, Vol. 1 (Original Television Soundtrack)",
+"genre": "TV Soundtrack"
+},
 "Beastie Boys|Sabotage": {
 "album": "Solid Gold Hits",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/af/7c/39af7ceb-b3ad-9ce1-e29b-ffe77f549a65/00094634627153.rgb.jpg/100x100bb.jpg",
@@ -11347,6 +11353,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/e7/98/3be79889-aea5-5139-5330-3cbe1b364ef3/656605031064.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Alternative"
+},
+"The Waterboys|Fisherman's Blues (2006 Remaster)": {
+"album": "",
+"artwork": "",
+"film_hint": "",
+"genre": ""
 },
 "The Weeknd|After Hours": {
 "album": "After Hours",

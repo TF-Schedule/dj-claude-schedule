@@ -1,6 +1,5 @@
-Your whole library in one list – 2014 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 2:15am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 2:30am PT.
 
-Iration – Fly with Me | last aired Dec 17 | Reggae / Dub
 Chicane – Saltwater | last aired Dec 17 | Electronic
 Kylie Minogue – Spinning Around | last aired Dec 17 | Disco / Dance
 Slowdive – Alison | last aired Dec 17 | Alternative / Indie
@@ -59,7 +58,6 @@ David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
 Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 17 | Soul / R&B
 The Impressions – People Get Ready (Single Version) | last aired Dec 17 | Soul / R&B
-The Cranberries – Dreams | last aired Dec 17 | Alternative / Indie
 Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Electronic
@@ -100,5 +98,7 @@ Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
 Little River Band – Cool Change | last aired Dec 18 | Rock
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 18 | Classical / Neo-Classical
+Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 18 | Classical / Neo-Classical
+Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 18 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
