@@ -1,6 +1,5 @@
-Your whole library in one list – 2012 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 9:00pm PT.
+Your whole library in one list – 2012 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 9:15pm PT.
 
-Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 Jeff Buckley – Hallelujah | last aired Dec 18 | Pop
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Lena – Satellite | last aired Dec 18 | Pop
@@ -100,5 +99,6 @@ Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classi
 Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
 Tom Petty – Runnin' Down A Dream | last aired Dec 19 | Country / Americana
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
+Eagles – Hotel California (2013 Remaster) | last aired Dec 19 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
