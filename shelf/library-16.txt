@@ -1,4 +1,4 @@
-Your whole library in one list – 2019 titles, longest unplayed first (titles 1501-1600). Updated Dec 22, 12:45pm PT.
+Your whole library in one list – 2019 titles, longest unplayed first (titles 1501-1600). Updated Dec 22, 12:49pm PT.
 
 Madness – Our House | last aired Dec 19 | Reggae / Dub
 Kate Bush – Under The Ivy | last aired Dec 19 | Pop
@@ -22,7 +22,6 @@ Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 19 
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
 Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
-Chris Snelling – Le onde | last aired Dec 19 | Classical / Neo-Classical
 Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
 John Williams – Theme From Superman (Concert Version) | last aired Dec 19 | Soundtrack / Score
 Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Tori Amos – Winter | last aired Dec 20 | Folk / Singer-Songwriter
 Björk – Hyperballad | last aired Dec 20 | Electronic
 Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 20 | Pop
 Bing Crosby – White Christmas | last aired Dec 20 | Christmas / Holiday
+Boards of Canada – Roygbiv | last aired Dec 20 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
