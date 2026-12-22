@@ -1,7 +1,5 @@
-Your whole library in one list – 2016 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 5:00am PT.
+Your whole library in one list – 2016 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 5:15am PT.
 
-Marvin Gaye – What's Going On | last aired Dec 20 | Soul / R&B
-Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 20 | Classical / Neo-Classical
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | Jazz
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 20 | Blues
@@ -52,7 +50,6 @@ A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired De
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
 Sigur Rós – Hoppípolla | last aired Dec 21 | Alternative / Indie
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
-Tycho – Awake | last aired Dec 21 | Electronic
 Dead Can Dance – Bird | last aired Dec 21 | World / Global
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
 Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
 Johnny Logan – Hold Me Now (Album Version) | last aired Dec 21 | Pop
 Dana International – Diva (English Version) | last aired Dec 21 | Pop
 Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
+JJ – Wasted Love | last aired Dec 21 | Pop
+KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
+Paul Simon – Further to Fly | last aired Dec 21 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
