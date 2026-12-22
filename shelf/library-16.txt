@@ -1,9 +1,5 @@
-Your whole library in one list – 2012 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 8:45pm PT.
+Your whole library in one list – 2012 titles, longest unplayed first (titles 1501-1600). Updated Dec 21, 9:00pm PT.
 
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
-Portishead – Sour Times | last aired Dec 17 | Trip-Hop
-Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
-Sleeping At Last – Saturn | last aired Dec 18 | Folk / Singer-Songwriter
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 Jeff Buckley – Hallelujah | last aired Dec 18 | Pop
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
@@ -100,5 +96,9 @@ Sigur Rós – Sé Lest | last aired Dec 19 | Rock
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 19 | Alternative / Indie
 Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
+Claude Debussy – Clair de Lune: I | last aired Dec 19 | Classical / Neo-Classical
+Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
+Tom Petty – Runnin' Down A Dream | last aired Dec 19 | Country / Americana
+The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
