@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 8:15am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 8:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -22,7 +22,6 @@ Steely Dan – Almost Gothic (Album Version) | last aired Nov 30 | 27x
 Yuji Ohno Trio – Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version) | last aired Dec 1 | 1x
 Ngo Hong Quang – Núi Xưa | last aired Dec 2 | 16x
 Natalie Cole – At Last | last aired Dec 2 | 18x
-Bobby Darin – Beyond the Sea | last aired Dec 2 | 36x
 Mahavishnu Orchestra – I Wonder (Album Version) | last aired Dec 2 | 33x
 THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The Koln Concert - Part IIc) | last aired Dec 2 | 18x
 Masego – Tadow | last aired Dec 3 | 79x
@@ -100,5 +99,6 @@ Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 20 | 8x
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | 13x
 Herbie Hancock – Court And Spark | last aired Dec 20 | 3x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | 22x
+Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 20 | 110x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
