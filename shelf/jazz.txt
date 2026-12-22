@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 9:15am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 22, 9:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -37,7 +37,6 @@ Tlahoun Gessesse – Tchuheten Betsemu | last aired Dec 4 | 39x
 Al Di Meola – Red Moon | last aired Dec 4 | 25x
 Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Dec 4 | 28x
 The Smile – The Smoke | last aired Dec 4 | 11x
-Acker Bilk – Stranger On The Shore | last aired Dec 5 | 19x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Dec 5 | 17x
 Squirrel Nut Zippers – Hell | last aired Dec 5 | 2x
 GoGo Penguin – Raven | last aired Dec 5 | 91x
@@ -100,5 +99,6 @@ Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | 13x
 Herbie Hancock – Court And Spark | last aired Dec 20 | 3x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 20 | 22x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 20 | 110x
+Miles Davis – Flamenco Sketches | last aired Dec 20 | 25x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
