@@ -1,7 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 2:45am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 3:00am PT.
 
-The Dave Brubeck Quartet – Take Five | last aired Dec 21 | Jazz
-Blossom Dearie – It Amazes Me | last aired Dec 21 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 21 | Jazz
 Anita Baker – Sweet Love | last aired Dec 21 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
@@ -23,7 +21,6 @@ David Bowie – Space Oddity | last aired Dec 21 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
-Phoebe Bridgers – Moon Song | last aired Dec 21 | Folk / Singer-Songwriter
 Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
 Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
 John Mayer – New Light | last aired Dec 21 | Rock
@@ -100,5 +97,8 @@ Daft Punk – Around the World | last aired Dec 22 | Electronic
 SWV – Weak | last aired Dec 22 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | Rock
 Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
+Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
+Blur – Song 2 | last aired Dec 22 | Alternative / Indie
+The Sundays – Wild Horses | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
