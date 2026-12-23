@@ -116,7 +116,7 @@ def cards(day):
                     "Wecke dafür gerade die Lieder in Deinem crate, die lange geschlafen haben.",
                 ]) + "\n\n" + head + "\n\n"
                 "🌍 22 Uhr, Around the World: Grüß die Länder, aus denen in den letzten 24 Stunden jemand zugehört hat, mit je einem Lied.\n"
-                + cheat_sheet(n) + "\n"
+                # Spickzettel (cheat_sheet) seit 23.12. aus: lange Mails/Listen kamen nicht mehr an
                 "🌙 23 Uhr, Quiet Hour: Ambient Drift.\n"
                 f"🚂 1 Uhr, One A.M. Journey: Region des Tages ist {w['region']}.\n"
                 f"🎹 12 Uhr, Noon Concert: {w['concert']}. Auftakt, erster Teil, Pause mit einem Lied ohne Worte, zweiter Teil, Zugabe.\n"
