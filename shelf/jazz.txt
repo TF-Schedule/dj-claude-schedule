@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 3:30pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 3:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -51,7 +51,6 @@ Julian Lage – Emily | last aired Dec 7 | 15x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | 25x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 7 | 6x
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | 54x
-Bobby Hutcherson – Stardust | last aired Dec 7 | 21x
 Ken Thomson And Slow/Fast – We Are Not All in This Together | last aired Dec 7 | 15x
 Melody Gardot – Moon River | last aired Dec 8 | 16x
 Melody Gardot – If You Love Me | last aired Dec 8 | 10x
@@ -100,5 +99,6 @@ Ella Fitzgerald – Summertime | last aired Dec 21 | 130x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | 61x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | 49x
 The Dave Brubeck Quartet – Take Five | last aired Dec 21 | 73x
+Blossom Dearie – It Amazes Me | last aired Dec 21 | 32x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
