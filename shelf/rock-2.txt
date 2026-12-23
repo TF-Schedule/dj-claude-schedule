@@ -1,4 +1,4 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 22, 5:20pm PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 22, 5:30pm PT.
 
 Fleetwood Mac – That's All for Everyone | last aired Dec 6 | 26x
 Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | 4x
@@ -66,7 +66,6 @@ Rush – Tom Sawyer | last aired Dec 9 | 29x
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 9 | 11x
 King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 | 24x
 King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
-Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 10 | 105x
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
 The Strokes – Last Nite | last aired Dec 12 | 89x
 Pink Floyd – Money | last aired Dec 12 | 15x
@@ -100,5 +99,6 @@ Fleetwood Mac – Tusk | last aired Dec 18 | 34x
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | 39x
 Fleetwood Mac – Sara | last aired Dec 18 | 37x
 Little River Band – Cool Change | last aired Dec 18 | 23x
+Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | 44x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

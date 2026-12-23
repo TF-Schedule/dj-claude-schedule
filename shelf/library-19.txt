@@ -1,7 +1,5 @@
-Your whole library in one list – 2020 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 5:20pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 5:30pm PT.
 
-Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
-David Bowie – Space Oddity | last aired Dec 21 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
 Henry Mancini – Moon River (Remastered) | last aired Dec 21 | Soundtrack / Score
@@ -100,5 +98,7 @@ Daft Punk – Around the World | last aired Dec 22 | Electronic
 SWV – Weak | last aired Dec 22 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | Rock
 Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
+Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
+Blur – Song 2 | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
