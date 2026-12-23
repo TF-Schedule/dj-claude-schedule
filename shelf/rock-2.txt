@@ -1,10 +1,9 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 22, 7:15pm PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 22, 7:30pm PT.
 
 Fleetwood Mac – That's All for Everyone | last aired Dec 6 | 26x
 Genesis – Many Too Many (2007 Remaster) | last aired Dec 6 | 4x
 Richard O Brien – The Time Warp | last aired Dec 6 | 7x
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 6 | 15x
-Survivor – Eye of the Tiger | last aired Dec 6 | 28x
 Thin Lizzy – Emerald | last aired Dec 6 | 31x
 Bon Jovi – You Give Love A Bad Name | last aired Dec 6 | 20x
 Electric Light Orchestra – Evil Woman | last aired Dec 6 | 29x
@@ -100,5 +99,6 @@ The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec
 Fleetwood Mac – Sara | last aired Dec 18 | 37x
 Little River Band – Cool Change | last aired Dec 18 | 23x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | 44x
+Queens Of The Stone Age – No One Knows | last aired Dec 18 | 37x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
