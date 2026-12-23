@@ -1,4 +1,4 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 9:15pm PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 9:30pm PT.
 
 Aretha Franklin – I Say a Little Prayer | last aired Dec 21 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 21 | Soul / R&B
@@ -9,7 +9,6 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 Eagles – Take It Easy | last aired Dec 21 | Country / Americana
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | Jazz
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
-Joni Mitchell – A Case of You | last aired Dec 21 | Folk / Singer-Songwriter
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 21 | Jazz
 Billy Joel – Vienna (Album Version) | last aired Dec 21 | Pop
 Enya – Journey of the Angels | last aired Dec 21 | Christmas / Holiday
@@ -56,7 +55,6 @@ Dolly Parton – Coat of Many Colors | last aired Dec 21 | Country / Americana
 Johnny Cash – Folsom Prison Blues | last aired Dec 21 | Blues
 Tom Waits – House Where Nobody Lives | last aired Dec 21 | Blues
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 21 | Folk / Singer-Songwriter
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
 Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 David Bowie – Space Oddity | last aired Dec 21 | Rock
@@ -100,5 +98,7 @@ Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
 Auringon Lapset – Etäpäivä | last aired Dec 22 | Disco / Dance
 Arvo Pärt – Spiegel im spiegel | last aired Dec 22 | Classical / Neo-Classical
 Laufey – Madwoman | last aired Dec 22 | Jazz
+Blur – The Universal | last aired Dec 22 | Alternative / Indie
+The La's – There She Goes | last aired Dec 22 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
