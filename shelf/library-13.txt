@@ -1,7 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 11:45am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 12:00pm PT.
 
-The National – About Today (2021 Remaster) | last aired Dec 14 | Alternative / Indie
-Coldplay – Talk | last aired Dec 14 | Alternative / Indie
 Lamb – Gorecki | last aired Dec 14 | Trip-Hop
 The Cure – Pictures of You | last aired Dec 14 | Folk / Singer-Songwriter
 Pixies – Ana | last aired Dec 14 | Alternative / Indie
@@ -100,5 +98,7 @@ Tate McRae – TIT FOR TAT | last aired Dec 17 | Disco / Dance
 The Killers – Mr. Brightside | last aired Dec 17 | Alternative / Indie
 Moloko – The Time Is Now | last aired Dec 17 | Trip-Hop
 Roxette – See Me | last aired Dec 17 | Pop
+Beck – Devils Haircut | last aired Dec 17 | Alternative / Indie
+Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

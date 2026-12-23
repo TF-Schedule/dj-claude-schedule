@@ -1,8 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 11:45am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 12:00pm PT.
 
-Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 20 | Jazz
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 20 | Country / Americana
-Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
 Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 20 | Soundtrack / Score
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 20 | Soundtrack / Score
@@ -100,5 +97,8 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 Eagles – Take It Easy | last aired Dec 21 | Country / Americana
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | Jazz
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
+Billy Joel – Vienna (Album Version) | last aired Dec 21 | Pop
+Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
+Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
