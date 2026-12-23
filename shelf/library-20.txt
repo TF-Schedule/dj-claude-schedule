@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 1:00am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 1:15am PT.
 
-Ali Farka Touré – Soukora | last aired Dec 22 | Blues
-João Gilberto – Chega de Saudade | last aired Dec 22 | Latin / Brasil
-Andra Day – Carol of the Bells | last aired Dec 22 | Christmas / Holiday
 Mariza – Ó gente da minha terra | last aired Dec 22 | Folk / Singer-Songwriter
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 22 | Latin / Brasil
 Angélique Kidjo – Agolo | last aired Dec 22 | World / Global
@@ -28,7 +25,6 @@ Wham! – Last Christmas (Single Version) | last aired Dec 22 | Christmas / Holi
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 22 | Rock
-Bing Crosby – White Christmas | last aired Dec 22 | Christmas / Holiday
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 22 | Soul / R&B
 Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
 The Staple Singers – I'll Take You There | last aired Dec 22 | Soul / R&B
@@ -100,5 +96,9 @@ Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 22 |
 Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 Sigur Rós – Hoppípolla | last aired Dec 22 | Alternative / Indie
 Enya – Journey of the Angels | last aired Dec 22 | Christmas / Holiday
+Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 22 | Electronic
+Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
+Max Richter – Dream 3 (in the midst of my life) | last aired Dec 22 | Classical / Neo-Classical
+Nils Frahm – Says | last aired Dec 22 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
