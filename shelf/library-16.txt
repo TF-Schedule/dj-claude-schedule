@@ -1,8 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 11:15am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 11:30am PT.
 
-Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
-Leonard Cohen – So Long, Marianne | last aired Dec 20 | Folk / Singer-Songwriter
-Leonard Cohen – Suzanne | last aired Dec 20 | Folk / Singer-Songwriter
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 20 | Folk / Singer-Songwriter
 Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
 Dean Martin – Everybody Loves Somebody | last aired Dec 21 | Pop
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jazz
 Carole King – It's Too Late | last aired Dec 21 | Folk / Singer-Songwriter
+The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 21 | Soul / R&B
+Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

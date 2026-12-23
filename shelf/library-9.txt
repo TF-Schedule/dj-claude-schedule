@@ -1,8 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 801-900). Updated Dec 23, 11:15am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 801-900). Updated Dec 23, 11:30am PT.
 
-Hank Williams – I'm So Lonesome I Could Cry (Single Version) | last aired Dec 6 | Country / Americana
-Patsy Cline – Crazy (Single Version) | last aired Dec 6 | Country / Americana
-Björk – Unravel | last aired Dec 6 | Alternative / Indie
 Men At Work – Overkill | last aired Dec 6 | Alternative / Indie
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 6 | Electronic
 Wizkid – Essence | last aired Dec 6 | Soul / R&B
@@ -100,5 +97,8 @@ Bruce Springsteen – No Surrender | last aired Dec 7 | Country / Americana
 Disturbed – Won't Back Down | last aired Dec 7 | Metal
 Supercell – The World Is Mine (feat. Hatsune Miku) | last aired Dec 7 | World / Global
 Queen – Somebody To Love | last aired Dec 7 | Soul / R&B
+Queen – Under Pressure (Remastered 2011) | last aired Dec 7 | Rock
+Lil Jon – Get Low [Explicit] | last aired Dec 7 | Hip-Hop / Rap
+Howard Shore – Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired Dec 7 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
