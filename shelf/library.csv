@@ -620,7 +620,6 @@ Christina Aguilera,Genie In a Bottle,2026-12-04 08:29,0,Disco / Dance
 Tenacious D,...Baby One More Time (from Kung Fu Panda 4),2026-12-04 08:33,0,Soundtrack / Score
 Alabama 3,Woke Up This Morning,2026-12-04 09:10,0,Blues
 Benjamin Francis Leftwich,Ticket To Ride,2026-12-04 09:49,0,Folk / Singer-Songwriter
-Sea Power,Polyhedrons,2026-12-04 10:02,0,Soundtrack / Score
 Luca Di Sabatino,Switched-on Wendy,2026-12-04 10:14,0,Jazz
 Joywave,Rumors,2026-12-04 10:30,0,Alternative / Indie
 Kenshi Yonezu,Lemon,2026-12-04 10:49,0,World / Global
@@ -1288,7 +1287,6 @@ Ambrosia,Biggest Part of Me (Album Version),2026-12-15 21:52,0,Rock
 Mulatu Astatke,Yègellé Tezeta,2026-12-15 22:26,2,Jazz
 Hikaru Utada,First Love,2026-12-15 22:33,0,World / Global
 Sinéad O'Connor,Nothing Compares 2 U (2009 Remaster),2026-12-15 22:52,1,Soul / R&B
-Suzanne Ciani,Oceanium,2026-12-15 23:24,0,Electronic
 Jeff Buckley,Calling You (Live),2026-12-16 00:30,0,Alternative / Indie
 Patti Smith Group,Dancing Barefoot,2026-12-16 00:51,0,Alternative / Indie
 Patti Smith,People Have the Power,2026-12-16 00:56,0,Rock
@@ -1321,7 +1319,6 @@ Olivia Foa'i,Aulelei,2026-12-17 01:15,0,World / Global
 Apo Hiking Society,When I Met You,2026-12-17 01:17,0,Pop
 Ledward Kaapana,Salomila (Live),2026-12-17 01:22,0,World / Global
 Iration,Fly with Me,2026-12-17 01:29,0,Reggae / Dub
-Chicane,Saltwater,2026-12-17 01:38,0,Electronic
 Kylie Minogue,Spinning Around,2026-12-17 01:41,0,Disco / Dance
 Slowdive,Alison,2026-12-17 01:45,0,Alternative / Indie
 Lord Huron,Life Is Strange,2026-12-17 04:50,3,Folk / Singer-Songwriter
@@ -1972,11 +1969,11 @@ Leonard Cohen,Anthem,2026-12-22 21:36,0,Folk / Singer-Songwriter
 Damien Rice,The Blower's Daughter,2026-12-22 21:42,18,Folk / Singer-Songwriter
 Eva Cassidy,At Last (Acoustic),2026-12-22 21:48,3,Folk / Singer-Songwriter
 Josh Rouse,Street Lights,2026-12-22 21:51,1,Folk / Singer-Songwriter
-Ben Harper,Yard Sale,2026-12-22 21:55,1,Blues
+Ben Harper,Yard Sale,2026-12-22 21:56,1,Blues
 Mariya Takeuchi,Plastic Love,2026-12-22 22:00,1,Pop
-Annenmaykantereit,Oft gefragt,2026-12-22 22:05,0,Folk / Singer-Songwriter
+Annenmaykantereit,Oft gefragt,2026-12-22 22:06,0,Folk / Singer-Songwriter
 Ella Fitzgerald,Sleigh Ride,2026-12-22 22:09,3,Christmas / Holiday
-Peggy Gou,Starry Night,2026-12-22 22:12,0,Electronic
+Peggy Gou,Starry Night,2026-12-22 22:13,0,Electronic
 Kate Bush,Under The Ivy,2026-12-22 22:19,0,Pop
 Zaz,Champs-Elysées,2026-12-22 22:22,2,Jazz
 The Tallest Man On Earth,The Gardener,2026-12-22 22:25,1,Folk / Singer-Songwriter
@@ -1988,11 +1985,11 @@ Neil Young,Heart of Gold,2026-12-22 22:47,5,Country / Americana
 Sigur Rós,Hoppípolla,2026-12-22 22:50,15,Alternative / Indie
 Enya,Journey of the Angels,2026-12-22 22:55,0,Christmas / Holiday
 Stars of the Lid,"Requiem for Dying Mothers, Pt. 1",2026-12-22 23:00,9,Electronic
-Brian Eno,Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004),2026-12-22 23:06,5,Electronic
-Max Richter,Dream 3 (in the midst of my life),2026-12-22 23:16,17,Classical / Neo-Classical
+Brian Eno,Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004),2026-12-22 23:07,5,Electronic
+Max Richter,Dream 3 (in the midst of my life),2026-12-22 23:17,17,Classical / Neo-Classical
 Nils Frahm,Says,2026-12-22 23:27,14,Classical / Neo-Classical
 Stars of the Lid,"Requiem for Dying Mothers, Pt. 2",2026-12-22 23:35,4,Electronic
-Arvo Pärt,Spiegel im spiegel,2026-12-22 23:42,7,Classical / Neo-Classical
+Arvo Pärt,Spiegel im spiegel,2026-12-22 23:43,7,Classical / Neo-Classical
 Vince Guaraldi Trio,Christmas Time Is Here (Instrumental),2026-12-22 23:51,1,Christmas / Holiday
 Brian Eno,An Ending (Ascent) (Remastered 2019),2026-12-22 23:57,5,Electronic
 Judy Collins,Bread and Roses,2026-12-23 00:02,1,Folk / Singer-Songwriter
@@ -2013,10 +2010,13 @@ Tangerine Dream,Love On A Real Train,2026-12-23 01:04,0,Soundtrack / Score
 Bing Crosby,White Christmas,2026-12-23 01:09,1,Christmas / Holiday
 Sigur Rós,Sé Lest,2026-12-23 01:12,1,Rock
 Khruangbin,A Calf Born In Winter,2026-12-23 01:21,3,Soul / R&B
-Tori Amos,Winter,2026-12-23 01:25,1,Folk / Singer-Songwriter
+Tori Amos,Winter,2026-12-23 01:30,1,Folk / Singer-Songwriter
 Ólafur Arnalds,Near Light,2026-12-23 01:31,13,Classical / Neo-Classical
 Bonobo,Cirrus,2026-12-23 01:35,7,Trip-Hop
 Mariah Carey,All I Want for Christmas Is You,2026-12-23 01:41,0,Christmas / Holiday
 Sigur Rós,Starálfur,2026-12-23 01:45,4,Alternative / Indie
 Ryuichi Sakamoto,energy flow,2026-12-23 01:52,6,Classical / Neo-Classical
-Gigi Perez,Sailor Song,2026-12-23 01:57,0,Folk / Singer-Songwriter
+Gigi Perez,Sailor Song,2026-12-23 01:58,0,Folk / Singer-Songwriter
+Suzanne Ciani,Oceanium,2026-12-23 02:02,0,Electronic
+Sea Power,Polyhedrons,2026-12-23 02:10,0,Soundtrack / Score
+Chicane,Saltwater,2026-12-23 02:14,0,Electronic

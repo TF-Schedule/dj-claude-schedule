@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 2:00am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 2:15am PT.
 
-Joni Mitchell – At Last (LP Version) | last aired Dec 18 | Jazz
-Coldplay – Yellow | last aired Dec 18 | Alternative / Indie
-The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
 Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
 Fleetwood Mac – Tusk | last aired Dec 18 | Rock
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | Rock
@@ -100,5 +97,8 @@ Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
+Journey – Don't Stop Believin' (Album Version) | last aired Dec 19 | Rock
+Human League – Don't You Want Me | last aired Dec 19 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
