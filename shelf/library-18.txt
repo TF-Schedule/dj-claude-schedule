@@ -1,9 +1,5 @@
-Your whole library in one list – 2023 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 3:00pm PT.
+Your whole library in one list – 2023 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 3:15pm PT.
 
-Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
-The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
-The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
-Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 22 | Christmas / Holiday
 Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
@@ -100,5 +96,9 @@ Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 22 | Pop
 Richard O Brien – The Time Warp | last aired Dec 22 | Rock
+Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 22 | Rock
+John Williams – Theme From Superman (Concert Version) | last aired Dec 22 | Soundtrack / Score
+Henry Mancini – Moon River (Remastered) | last aired Dec 22 | Soundtrack / Score
+Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

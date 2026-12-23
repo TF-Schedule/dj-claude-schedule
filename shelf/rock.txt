@@ -1,4 +1,4 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 3:00pm PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 3:15pm PT.
 
 Rock appetizers – Child in Time (Special Version) | last aired Sep 22 | 2x
 Weird Al Yankovic – Perform This Way (Parody of "Born This Way" by Lady Gaga) | last aired Nov 9 | 3x
@@ -41,7 +41,6 @@ P!nk – Who Knew (Main Version) | last aired Nov 29 | 2x
 Sugadaisy – Apple of My Eye | last aired Nov 29 | 1x
 Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Nov 30 | 3x
 Sui Generis – Rasguña Las Piedras (Album Version) | last aired Nov 30 | 5x
-Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Nov 30 | 30x
 The Tragically Hip – New Orleans Is Sinking | last aired Nov 30 | 22x
 Bloodhound Gang – Mope (Album Version) | last aired Nov 30 | 3x
 Andrew W.K. – Party Hard (Album Version) | last aired Dec 1 | 16x
@@ -100,5 +99,6 @@ Electric Light Orchestra – Evil Woman | last aired Dec 6 | 29x
 City – Am Fenster | last aired Dec 6 | 7x
 Fleetwood Mac – The Ledge | last aired Dec 6 | 23x
 The Moody Blues – A Simple Game | last aired Dec 6 | 3x
+Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 6 | 27x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-2.txt
