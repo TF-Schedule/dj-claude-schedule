@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 3:30am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 3:45am PT.
 
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
-Leon Bridges – Coming Home | last aired Dec 22 | Soul / R&B
-John Denver – Take Me Home, Country Roads | last aired Dec 22 | Country / Americana
 Gregory Alan Isakov – Big Black Car | last aired Dec 22 | Folk / Singer-Songwriter
 Jim White – Static on the Radio | last aired Dec 22 | Country / Americana
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 22 | Rock
@@ -100,5 +97,8 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 22 | Rock
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 22 | Soul / R&B
 Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
 The Staple Singers – I'll Take You There | last aired Dec 22 | Soul / R&B
+Al Green – Let's Stay Together | last aired Dec 22 | Soul / R&B
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
+Norah Jones – The Christmas Waltz | last aired Dec 22 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
