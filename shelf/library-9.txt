@@ -1,7 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 801-900). Updated Dec 23, 10:45am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 801-900). Updated Dec 23, 11:00am PT.
 
-Noah Kahan – Stick Season | last aired Dec 6 | Folk / Singer-Songwriter
-Reba McEntire – Fancy | last aired Dec 6 | Country / Americana
 Hank Williams – I'm So Lonesome I Could Cry (Single Version) | last aired Dec 6 | Country / Americana
 Patsy Cline – Crazy (Single Version) | last aired Dec 6 | Country / Americana
 Björk – Unravel | last aired Dec 6 | Alternative / Indie
@@ -71,7 +69,6 @@ Jockstrap – Concrete Over Water | last aired Dec 7 | Alternative / Indie
 Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 7 | Blues
 Hayley Williams – Simmer (Acoustic) | last aired Dec 7 | Folk / Singer-Songwriter
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 7 | Rock
-Chuck Mangione – Feels So Good | last aired Dec 7 | Jazz
 Julian Lage – Emily | last aired Dec 7 | Jazz
 Sting – Shape Of My Heart (My Songs Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Helado Negro – Brown Fluorescence | last aired Dec 7 | Electronic
@@ -100,5 +97,8 @@ Whitesnake – Still Of The Night (2018 Remaster) | last aired Dec 7 | Rock
 Guns N' Roses – Paradise City | last aired Dec 7 | Rock
 Turnstile – BLACKOUT | last aired Dec 7 | Alternative / Indie
 Bruce Springsteen – No Surrender | last aired Dec 7 | Country / Americana
+Disturbed – Won't Back Down | last aired Dec 7 | Metal
+Supercell – The World Is Mine (feat. Hatsune Miku) | last aired Dec 7 | World / Global
+Queen – Somebody To Love | last aired Dec 7 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

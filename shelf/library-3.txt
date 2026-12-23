@@ -1,6 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 201-300). Updated Dec 23, 10:45am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 201-300). Updated Dec 23, 11:00am PT.
 
-Deftones – Change (In the House of Flies) | last aired Nov 25 | Metal
 Beats by Luca – 52 CHICKEN NUGGET (McRave) | last aired Nov 25 | Electronic
 Never Get Used To People – Life Letters (Slowed+Reverb) | last aired Nov 25 | Electronic
 Bruno Battisti D'Amario – Omaggio a giuliani | last aired Nov 25 | Classical / Neo-Classical
@@ -66,7 +65,6 @@ Megan Moroney – Tennessee Orange | last aired Nov 28 | Country / Americana
 Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Nov 28 | Classical / Neo-Classical
 Arcadia – The Promise (2010 Remaster) | last aired Nov 29 | Pop
 Alexi Murdoch – Orange Sky | last aired Nov 29 | Soul / R&B
-Mike Oldfield – Moonlight Shadow | last aired Nov 29 | Rock
 Erik Wøllo – Computerlove | last aired Nov 29 | Electronic
 Jesse Cook – Breathing Below Surface (Rerecorded) | last aired Nov 29 | Latin / Brasil
 Camille – Ta douleur | last aired Nov 29 | Electronic
@@ -100,5 +98,7 @@ Berliner Philharmoniker – Boléro, M. 81 | last aired Nov 29 | Classical / Neo
 Sun's Signature – Underwater | last aired Nov 29 | Alternative / Indie
 Elvis Presley – Can't Help Falling in Love | last aired Nov 30 | Folk / Singer-Songwriter
 Sigur Rós – Untitled #3 (Samskeyti) | last aired Nov 30 | Classical / Neo-Classical
+Oasis – Live Forever | last aired Nov 30 | Alternative / Indie
+John Lee Hooker – I Cover the Waterfront | last aired Nov 30 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-4.txt
