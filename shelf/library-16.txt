@@ -1,6 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 12:15pm PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 12:30pm PT.
 
-Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 20 | Soundtrack / Score
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 20 | Soundtrack / Score
 Joe Hisaishi – Asian Dream Song | last aired Dec 20 | Soundtrack / Score
@@ -19,7 +18,6 @@ Claire Chevallier – Je te veux | last aired Dec 20 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 20 | Classical / Neo-Classical
 John Coltrane – My Favorite Things | last aired Dec 20 | Jazz
 Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwriter
-Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 20 | Jazz
 Bob Dylan – Girl from the North Country | last aired Dec 20 | Country / Americana
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 20 | Soundtrack / Score
@@ -100,5 +98,7 @@ Billy Joel – Vienna (Album Version) | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Willie Nelson – On the Road Again | last aired Dec 21 | Country / Americana
+Stevie Wonder – Go Home | last aired Dec 21 | Soul / R&B
+Kate Bush – Coffee Homeground | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
