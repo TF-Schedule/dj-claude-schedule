@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 12:30am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 12:45am PT.
 
-Tenacious D – Tribute | last aired Dec 22 | Rock
-David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
-Nina Simone – Wild Is The Wind | last aired Dec 22 | Jazz
 Chuck Berry – Johnny B. Goode | last aired Dec 22 | Rock
 Buena Vista Social Club – Chan Chan | last aired Dec 22 | World / Global
 Cesária Evora – Petit pays | last aired Dec 22 | World / Global
@@ -100,5 +97,8 @@ Kate Bush – Under The Ivy | last aired Dec 22 | Pop
 Zaz – Champs-Elysées | last aired Dec 22 | Jazz
 The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-Songwriter
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
+Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 22 | Classical / Neo-Classical
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 22 | Classical / Neo-Classical
+Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 22 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

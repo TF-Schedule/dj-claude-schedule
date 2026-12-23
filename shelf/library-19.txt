@@ -1,7 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 12:30am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 12:45am PT.
 
-Fleet Foxes – White Winter Hymnal | last aired Dec 22 | Country / Americana
-Sufjan Stevens – Should Have Known Better | last aired Dec 22 | Folk / Singer-Songwriter
 Khruangbin – Friday Morning | last aired Dec 22 | Soul / R&B
 Beach House – Bluebird | last aired Dec 22 | Alternative / Indie
 Leonard Cohen – Bird on the Wire | last aired Dec 22 | Folk / Singer-Songwriter
@@ -56,7 +54,6 @@ Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 22 | Christmas / Holiday
 Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
-Geowulf – Saltwater | last aired Dec 22 | Alternative / Indie
 Diana Krall – How Deep Is The Ocean | last aired Dec 22 | Jazz
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
 Vangelis – La petite fille de la mer | last aired Dec 22 | Soundtrack / Score
@@ -100,5 +97,8 @@ Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 22 | Christmas / Holiday
 Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 22 | Soul / R&B
+Tenacious D – Tribute | last aired Dec 22 | Rock
+David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
+Nina Simone – Wild Is The Wind | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
