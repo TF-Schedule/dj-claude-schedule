@@ -1,4 +1,4 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 23, 7:45am PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 23, 8:00am PT.
 
 City – Am Fenster | last aired Dec 6 | 7x
 Fleetwood Mac – The Ledge | last aired Dec 6 | 23x
@@ -88,7 +88,6 @@ Nine Inch Nails – Hurt | last aired Dec 17 | 34x
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | 34x
 Fleetwood Mac – Tusk | last aired Dec 18 | 34x
 Fleetwood Mac – Sara | last aired Dec 18 | 37x
-Little River Band – Cool Change | last aired Dec 18 | 23x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | 44x
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | 37x
 David Bowie – Rebel Rebel | last aired Dec 19 | 31x
@@ -100,5 +99,6 @@ Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | 49x
 The Doobie Brothers – What a Fool Believes | last aired Dec 19 | 97x
 Dire Straits – Your Latest Trick | last aired Dec 19 | 28x
 Lindsey Buckingham – Trouble | last aired Dec 19 | 26x
+Supertramp – Even In The Quietest Moments | last aired Dec 19 | 30x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
