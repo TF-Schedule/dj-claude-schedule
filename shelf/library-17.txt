@@ -1,6 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 11:00am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 11:15am PT.
 
-Carole King – It's Too Late | last aired Dec 21 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 21 | Soul / R&B
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
@@ -15,7 +14,6 @@ Stevie Wonder – Go Home | last aired Dec 21 | Soul / R&B
 Kate Bush – Coffee Homeground | last aired Dec 21 | Alternative / Indie
 Portishead – Roads | last aired Dec 21 | Trip-Hop
 Piotr Musial – Some Place We Called Home | last aired Dec 21 | Soundtrack / Score
-Santana – Put Your Lights On | last aired Dec 21 | Blues
 Burial – Near Dark | last aired Dec 21 | Electronic
 Wax Tailor – Just a Candle | last aired Dec 21 | Trip-Hop
 Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
@@ -100,5 +98,7 @@ Sufjan Stevens – Should Have Known Better | last aired Dec 22 | Folk / Singer-
 Khruangbin – Friday Morning | last aired Dec 22 | Soul / R&B
 Beach House – Bluebird | last aired Dec 22 | Alternative / Indie
 Leonard Cohen – Bird on the Wire | last aired Dec 22 | Folk / Singer-Songwriter
+Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 22 | Alternative / Indie
+The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
