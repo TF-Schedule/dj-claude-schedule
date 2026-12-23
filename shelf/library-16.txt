@@ -1,8 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 11:30am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 11:45am PT.
 
-Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 20 | Folk / Singer-Songwriter
-Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Songwriter
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 20 | Jazz
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 20 | Country / Americana
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
@@ -100,5 +97,8 @@ Carole King – It's Too Late | last aired Dec 21 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 21 | Soul / R&B
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
+Eagles – Take It Easy | last aired Dec 21 | Country / Americana
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | Jazz
+The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
