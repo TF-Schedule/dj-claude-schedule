@@ -1,6 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 9:30pm PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 22, 9:45pm PT.
 
-Aretha Franklin – I Say a Little Prayer | last aired Dec 21 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 21 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 21 | Disco / Dance
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 21 | Soul / R&B
@@ -43,7 +42,6 @@ Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
 Miles Davis – So What | last aired Dec 21 | Jazz
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 21 | Jazz
-Leonard Cohen – Anthem | last aired Dec 21 | Folk / Singer-Songwriter
 Nils Frahm – Ambre | last aired Dec 21 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
 The Civil Wars – Poison & Wine | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Arvo Pärt – Spiegel im spiegel | last aired Dec 22 | Classical / Neo-Classica
 Laufey – Madwoman | last aired Dec 22 | Jazz
 Blur – The Universal | last aired Dec 22 | Alternative / Indie
 The La's – There She Goes | last aired Dec 22 | Pop
+The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
+The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 22 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
