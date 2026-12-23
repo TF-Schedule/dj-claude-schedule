@@ -1,6 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1601-1700). Updated Dec 22, 8:15pm PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1601-1700). Updated Dec 22, 8:30pm PT.
 
-Claire Chevallier – Je te veux | last aired Dec 20 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 20 | Classical / Neo-Classical
 John Coltrane – My Favorite Things | last aired Dec 20 | Jazz
 Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwriter
@@ -77,7 +76,6 @@ Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album
 JJ – Wasted Love | last aired Dec 21 | Pop
 KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
 Paul Simon – Further to Fly | last aired Dec 21 | Country / Americana
-Train – Drops of Jupiter (Tell Me) | last aired Dec 21 | Rock
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 21 | Soul / R&B
 The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Bon Iver – Skinny Love | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Nat King Cole – Nature Boy | last aired Dec 21 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 21 | Pop
 Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
 Dean Martin – Everybody Loves Somebody | last aired Dec 21 | Pop
+Sam Cooke – A Change Is Gonna Come | last aired Dec 21 | Soul / R&B
+Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
