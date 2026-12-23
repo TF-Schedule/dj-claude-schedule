@@ -1,7 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 12:45pm PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 1:00pm PT.
 
-Wax Tailor – Just a Candle | last aired Dec 21 | Trip-Hop
-Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
 Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
 Pink Floyd – Breathe (In the Air) | last aired Dec 21 | Rock
 MGMT – Little Dark Age | last aired Dec 21 | Alternative / Indie
@@ -13,7 +11,6 @@ Anita Baker – Sweet Love | last aired Dec 21 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
 Miles Davis – So What | last aired Dec 21 | Jazz
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 21 | Jazz
 Nils Frahm – Ambre | last aired Dec 21 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
 The Civil Wars – Poison & Wine | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Daft Punk – Around the World | last aired Dec 22 | Electronic
 SWV – Weak | last aired Dec 22 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | Rock
 Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
+Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
+Blur – Song 2 | last aired Dec 22 | Alternative / Indie
+The Sundays – Wild Horses | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
