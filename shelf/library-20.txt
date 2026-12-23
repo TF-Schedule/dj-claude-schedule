@@ -1,7 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 12:00am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 12:15am PT.
 
-Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
-Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 22 | Christmas / Holiday
 Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 22 | Soul / R&B
@@ -21,7 +19,6 @@ Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 22 | Electronic
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 22 | World / Global
 Gipsy Kings – Bamboleo | last aired Dec 22 | Latin / Brasil
 David Bowie – Starman (2012 Remaster) | last aired Dec 22 | Rock
-Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 22 | Jazz
 Diana Krall – Christmas Time Is Here | last aired Dec 22 | Christmas / Holiday
 Neil Young – Harvest Moon (Album Version) | last aired Dec 22 | Country / Americana
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 22 | Folk / Singer-Songwriter
@@ -43,7 +40,6 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 22 | Rock
 Bing Crosby – White Christmas | last aired Dec 22 | Christmas / Holiday
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 22 | Soul / R&B
 Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
-Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 22 | Christmas / Holiday
 The Staple Singers – I'll Take You There | last aired Dec 22 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 22 | Soul / R&B
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
@@ -100,5 +96,9 @@ Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwrite
 Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
+Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
+Ella Fitzgerald – Sleigh Ride | last aired Dec 22 | Christmas / Holiday
+Peggy Gou – Starry Night | last aired Dec 22 | Electronic
+Kate Bush – Under The Ivy | last aired Dec 22 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
