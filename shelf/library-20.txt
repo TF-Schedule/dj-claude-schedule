@@ -1,8 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 8:00am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 8:15am PT.
 
-Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
-Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
-Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
 Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
 Ella Fitzgerald – Sleigh Ride | last aired Dec 22 | Christmas / Holiday
@@ -64,7 +61,6 @@ Sea Power – Instrument of Surrender | last aired Dec 23 | Soundtrack / Score
 Phoebe Bridgers – Moon Song | last aired Dec 23 | Folk / Singer-Songwriter
 Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 David Bowie – Space Oddity | last aired Dec 23 | Rock
-Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 23 | Christmas / Holiday
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
 Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
@@ -100,5 +96,9 @@ Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 23 | Folk / Singer-Songwriter
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
+Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
+The Cinematic Orchestra – To Build A Home | last aired Dec 23 | Trip-Hop
+Steely Dan – Home At Last | last aired Dec 23 | Jazz
+Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 23 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
