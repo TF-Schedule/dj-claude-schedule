@@ -1,9 +1,5 @@
-Your whole library in one list – 2020 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 6:00pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 6:15pm PT.
 
-Joe Hisaishi – a Wish to the Moon | last aired Dec 21 | Jazz
-Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
-Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 21 | Country / Americana
 John Mayer – New Light | last aired Dec 21 | Rock
 The Weeknd – Blinding Lights | last aired Dec 21 | Disco / Dance
 Massive Attack – Teardrop | last aired Dec 21 | Trip-Hop
@@ -100,5 +96,9 @@ Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 22 | Christmas / Holiday
 Bruce Springsteen – Thunder Road | last aired Dec 22 | Country / Americana
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 22 | Folk / Singer-Songwriter
+Canned Heat – On The Road Again | last aired Dec 22 | Blues
+Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
+John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
+Leon Bridges – Coming Home | last aired Dec 22 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

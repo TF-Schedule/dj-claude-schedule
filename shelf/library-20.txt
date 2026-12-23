@@ -1,9 +1,5 @@
-Your whole library in one list – 2020 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 6:00pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1901-2000). Updated Dec 22, 6:15pm PT.
 
-Canned Heat – On The Road Again | last aired Dec 22 | Blues
-Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
-Leon Bridges – Coming Home | last aired Dec 22 | Soul / R&B
 John Denver – Take Me Home, Country Roads | last aired Dec 22 | Country / Americana
 Gregory Alan Isakov – Big Black Car | last aired Dec 22 | Folk / Singer-Songwriter
 Jim White – Static on the Radio | last aired Dec 22 | Country / Americana
@@ -100,5 +96,9 @@ Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 22 | Jazz
 Diana Krall – Christmas Time Is Here | last aired Dec 22 | Christmas / Holiday
 Neil Young – Harvest Moon (Album Version) | last aired Dec 22 | Country / Americana
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 22 | Folk / Singer-Songwriter
+Jill Scott – Golden | last aired Dec 22 | Soul / R&B
+Okkervil River – Lost Coastlines | last aired Dec 22 | Folk / Singer-Songwriter
+Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
+Joni Mitchell – River | last aired Dec 22 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
