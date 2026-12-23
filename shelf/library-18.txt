@@ -1,7 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 3:00am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 3:15am PT.
 
-Duke Ellington – In A Sentimental Mood | last aired Dec 21 | Jazz
-Anita Baker – Sweet Love | last aired Dec 21 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
 Miles Davis – So What | last aired Dec 21 | Jazz
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
@@ -17,7 +15,6 @@ Tom Waits – House Where Nobody Lives | last aired Dec 21 | Blues
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 21 | Folk / Singer-Songwriter
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
 Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
-David Bowie – Space Oddity | last aired Dec 21 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
@@ -100,5 +97,8 @@ Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
 Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
 Blur – Song 2 | last aired Dec 22 | Alternative / Indie
 The Sundays – Wild Horses | last aired Dec 22 | Alternative / Indie
+Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
+Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 22 | Christmas / Holiday
+Bruce Springsteen – Thunder Road | last aired Dec 22 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

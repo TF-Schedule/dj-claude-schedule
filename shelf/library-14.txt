@@ -1,6 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 3:00am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 3:15am PT.
 
-Alicia Keys – Fallin' (Album Version) | last aired Dec 16 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 16 | Soul / R&B
 Frank Ocean – Pink + White | last aired Dec 16 | Soul / R&B
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | Jazz
@@ -100,5 +99,6 @@ Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
 Fleetwood Mac – Tusk | last aired Dec 18 | Rock
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | Rock
 Fleetwood Mac – Sara | last aired Dec 18 | Rock
+Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

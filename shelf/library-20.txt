@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 3:00am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 3:15am PT.
 
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
-Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
-Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 22 | Rock
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 22 | Soul / R&B
 Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
 The Staple Singers – I'll Take You There | last aired Dec 22 | Soul / R&B
@@ -100,5 +97,8 @@ Tangerine Dream – Love On A Real Train | last aired Dec 23 | Soundtrack / Scor
 Bing Crosby – White Christmas | last aired Dec 23 | Christmas / Holiday
 Sigur Rós – Sé Lest | last aired Dec 23 | Rock
 Khruangbin – A Calf Born In Winter | last aired Dec 23 | Soul / R&B
+Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
+Ólafur Arnalds – Near Light | last aired Dec 23 | Classical / Neo-Classical
+Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
