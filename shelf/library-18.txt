@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 3:15am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 3:30am PT.
 
-Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
-Miles Davis – So What | last aired Dec 21 | Jazz
-D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 21 | Jazz
 Nils Frahm – Ambre | last aired Dec 21 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ The Sundays – Wild Horses | last aired Dec 22 | Alternative / Indie
 Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 22 | Christmas / Holiday
 Bruce Springsteen – Thunder Road | last aired Dec 22 | Country / Americana
+Tracy Chapman – Fast Car (LP Version) | last aired Dec 22 | Folk / Singer-Songwriter
+Canned Heat – On The Road Again | last aired Dec 22 | Blues
+Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

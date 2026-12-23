@@ -1,4 +1,4 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 23, 3:15am PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 23, 3:30am PT.
 
 Thin Lizzy – Emerald | last aired Dec 6 | 31x
 Bon Jovi – You Give Love A Bad Name | last aired Dec 6 | 20x
@@ -91,7 +91,6 @@ David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | 32x
 Nine Inch Nails – Hurt | last aired Dec 17 | 34x
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | 34x
 Fleetwood Mac – Tusk | last aired Dec 18 | 34x
-The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 18 | 39x
 Fleetwood Mac – Sara | last aired Dec 18 | 37x
 Little River Band – Cool Change | last aired Dec 18 | 23x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | 44x
@@ -100,5 +99,6 @@ David Bowie – Rebel Rebel | last aired Dec 19 | 31x
 Pink Floyd – Wish You Were Here | last aired Dec 19 | 27x
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | 32x
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | 32x
+The Beatles – This Boy (Remastered) | last aired Dec 19 | 21x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
