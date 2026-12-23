@@ -1,6 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 1:30pm PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 1:45pm PT.
 
-The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
@@ -84,7 +83,6 @@ Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country
 Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / Americana
 Leonard Cohen – Hallelujah | last aired Dec 20 | Folk / Singer-Songwriter
 Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
-Leonard Cohen – So Long, Marianne | last aired Dec 20 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 20 | Folk / Singer-Songwriter
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 20 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | Jazz
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
 Stevie Wonder – Happy Birthday | last aired Dec 20 | Soul / R&B
 Nat King Cole – Autumn Leaves | last aired Dec 20 | Pop
+Al Green – Simply Beautiful | last aired Dec 20 | Soul / R&B
+Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
