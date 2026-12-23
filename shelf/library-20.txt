@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 7:30am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1901-2000). Updated Dec 23, 7:45am PT.
 
-Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
-José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
-Kings Of Convenience – Rocky Trail | last aired Dec 22 | Folk / Singer-Songwriter
 Leonard Cohen – Anthem | last aired Dec 22 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Leon Bridges – Coming Home | last aired Dec 23 | Soul / R&B
 John Denver – Take Me Home, Country Roads | last aired Dec 23 | Country / Americana
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
 Fleet Foxes – Helplessness Blues | last aired Dec 23 | Folk / Singer-Songwriter
+Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
+Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
