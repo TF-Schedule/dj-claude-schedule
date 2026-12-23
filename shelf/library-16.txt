@@ -1,7 +1,5 @@
-Your whole library in one list – 2023 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 3:15pm PT.
+Your whole library in one list – 2024 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 3:30pm PT.
 
-Hammock – Tape Recorder | last aired Dec 20 | Electronic
-Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
 Emmylou Harris – Mister Sandman | last aired Dec 21 | Country / Americana
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
 Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
@@ -79,7 +77,6 @@ Burial – Near Dark | last aired Dec 21 | Electronic
 Wax Tailor – Just a Candle | last aired Dec 21 | Trip-Hop
 Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
 Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
-Pink Floyd – Breathe (In the Air) | last aired Dec 21 | Rock
 MGMT – Little Dark Age | last aired Dec 21 | Alternative / Indie
 M83 – Midnight City | last aired Dec 21 | Alternative / Indie
 The Dave Brubeck Quartet – Take Five | last aired Dec 21 | Jazz
@@ -100,5 +97,8 @@ The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
 Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
+Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
+Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
+Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
