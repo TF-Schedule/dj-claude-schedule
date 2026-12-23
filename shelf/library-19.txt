@@ -1,7 +1,5 @@
-Your whole library in one list – 2022 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 10:00am PT.
+Your whole library in one list – 2022 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 10:15am PT.
 
-Buena Vista Social Club – Chan Chan | last aired Dec 22 | World / Global
-Cesária Evora – Petit pays | last aired Dec 22 | World / Global
 Ali Farka Touré – Soukora | last aired Dec 22 | Blues
 João Gilberto – Chega de Saudade | last aired Dec 22 | Latin / Brasil
 Mariza – Ó gente da minha terra | last aired Dec 22 | Folk / Singer-Songwriter
@@ -38,7 +36,6 @@ Chet Baker – My Funny Valentine | last aired Dec 22 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 22 | Jazz
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 22 | Soul / R&B
 Nina Simone – Feeling Good | last aired Dec 22 | Jazz
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 22 | Christmas / Holiday
 Marvin Gaye – What's Going On | last aired Dec 22 | Soul / R&B
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 22 | Soundtrack / Score
@@ -100,5 +97,8 @@ Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 22 | Elec
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 22 | Classical / Neo-Classical
 Nils Frahm – Says | last aired Dec 22 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 22 | Electronic
+Arvo Pärt – Spiegel im spiegel | last aired Dec 22 | Classical / Neo-Classical
+Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 22 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
