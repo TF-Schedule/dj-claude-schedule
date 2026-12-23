@@ -1,7 +1,5 @@
-Your whole library in one list – 2020 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 4:00pm PT.
+Your whole library in one list – 2020 titles, longest unplayed first (titles 1801-1900). Updated Dec 22, 4:15pm PT.
 
-Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21 | Folk / Singer-Songwriter
-Ryuichi Sakamoto – energy flow | last aired Dec 21 | Classical / Neo-Classical
 Ólafur Arnalds – Near Light | last aired Dec 21 | Classical / Neo-Classical
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 21 | Folk / Singer-Songwriter
 Dolly Parton – Coat of Many Colors | last aired Dec 21 | Country / Americana
@@ -43,8 +41,6 @@ Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 21 | Elec
 Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
 Marconi Union – Weightless | last aired Dec 21 | Electronic
 Beach House – Space Song | last aired Dec 22 | Alternative / Indie
-David Bowie – Starman (2012 Remaster) | last aired Dec 22 | Rock
-Neil Young – Harvest Moon (Album Version) | last aired Dec 22 | Country / Americana
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
 Sleeping At Last – Saturn | last aired Dec 22 | Folk / Singer-Songwriter
 Portishead – Wandering Star | last aired Dec 22 | Trip-Hop
@@ -100,5 +96,9 @@ Antonio Carlos Jobim – Wave | last aired Dec 22 | Latin / Brasil
 Kings Of Convenience – Rocky Trail | last aired Dec 22 | Folk / Singer-Songwriter
 Bill Evans – Peace Piece (Album Version) | last aired Dec 22 | Jazz
 Norah Jones – Summertime Blue | last aired Dec 22 | Jazz
+Gilberto Gil – Aquele Abraço | last aired Dec 22 | Latin / Brasil
+Grateful Dead – Eyes of the World | last aired Dec 22 | Rock
+Shakatak – Night Birds | last aired Dec 22 | Jazz
+Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
