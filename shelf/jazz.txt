@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 5:00am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 5:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -84,7 +84,6 @@ Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 Julie London – Cry Me A River | last aired Dec 17 | 91x
 Lianne La Havas – Unstoppable | last aired Dec 17 | 98x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | 115x
-Joni Mitchell – At Last (LP Version) | last aired Dec 18 | 20x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | 112x
 Steely Dan – Peg | last aired Dec 19 | 122x
 Steely Dan – Babylon Sisters | last aired Dec 19 | 66x
@@ -100,5 +99,6 @@ John Coltrane – My Favorite Things | last aired Dec 20 | 61x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 20 | 28x
 Miles Davis – Blue in Green | last aired Dec 21 | 131x
 John Coltrane – Lush Life | last aired Dec 21 | 58x
+Zaz – Sous le ciel de Paris | last aired Dec 21 | 8x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
