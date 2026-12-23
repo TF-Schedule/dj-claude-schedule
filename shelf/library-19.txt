@@ -1,8 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 4:30am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 4:45am PT.
 
-Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
-Erykah Badu – Window Seat | last aired Dec 22 | Soul / R&B
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 22 | Alternative / Indie
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 22 | Christmas / Holiday
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
@@ -100,5 +97,8 @@ Chet Baker – My Funny Valentine | last aired Dec 22 | Jazz
 Bill Evans – Peace Piece (Album Version) | last aired Dec 22 | Jazz
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 22 | Soul / R&B
 Nina Simone – Feeling Good | last aired Dec 22 | Jazz
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 22 | Christmas / Holiday
+Marvin Gaye – What's Going On | last aired Dec 22 | Soul / R&B
+Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
