@@ -1,9 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 7:00pm PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1401-1500). Updated Dec 22, 7:15pm PT.
 
-Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
-Mac DeMarco – Chamber Of Reflection | last aired Dec 17 | Pop
-Khruangbin – May Ninth | last aired Dec 17 | Soul / R&B
-Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
@@ -100,5 +96,9 @@ Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 19 | Soul / R&B
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 Aretha Franklin – Wholy Holy | last aired Dec 19 | Soul / R&B
+Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
+Ludovico Einaudi – Primavera | last aired Dec 19 | Classical / Neo-Classical
+John Williams – Theme From Superman (Concert Version) | last aired Dec 19 | Soundtrack / Score
+Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
