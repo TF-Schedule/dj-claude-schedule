@@ -1,7 +1,5 @@
-Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 7:00am PT.
+Your whole library in one list – 2021 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 7:15am PT.
 
-Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 22 | Classical / Neo-Classical
-Joe Hisaishi – Departures (from 'Departures') | last aired Dec 22 | Soundtrack / Score
 Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 22 | Alternative / Indie
 Yo-Yo Ma – Libertango | last aired Dec 22 | Latin / Brasil
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 22 | Classical / Neo-Classical
@@ -41,7 +39,6 @@ Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired
 Gipsy Kings – Bamboleo | last aired Dec 22 | Latin / Brasil
 David Bowie – Starman (2012 Remaster) | last aired Dec 22 | Rock
 Neil Young – Harvest Moon (Album Version) | last aired Dec 22 | Country / Americana
-The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 22 | Folk / Singer-Songwriter
 Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Okkervil River – Lost Coastlines | last aired Dec 22 | Folk / Singer-Songwriter
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
@@ -100,5 +97,8 @@ Betty Carter – Moonlight in Vermont | last aired Dec 22 | Jazz
 Björk – Venus As A Boy (Live) | last aired Dec 22 | Alternative / Indie
 Air – La femme d'argent | last aired Dec 22 | Trip-Hop
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
+Bon Iver – Skinny Love | last aired Dec 22 | Folk / Singer-Songwriter
+Iron & Wine – Naked as We Came | last aired Dec 22 | Folk / Singer-Songwriter
+Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 22 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
