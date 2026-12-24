@@ -962,7 +962,6 @@ Alexander Rybak,Fairytale,2026-12-08 12:09,0,Pop
 Duncan Laurence,Arcade (feat. FLETCHER),2026-12-08 12:20,0,Folk / Singer-Songwriter
 Måneskin,ZITTI E BUONI,2026-12-08 12:23,0,Rock
 ABBA,I Wonder (Departure),2026-12-08 12:30,1,Soundtrack / Score
-Cyndi Lauper,Time After Time,2026-12-08 12:41,0,Folk / Singer-Songwriter
 Cyndi Lauper,At Last (Album Version),2026-12-08 12:45,0,Pop
 The Verve,The Drugs Don't Work (Remastered 2016),2026-12-08 12:52,0,Folk / Singer-Songwriter
 Sting,Fields Of Gold (My Songs Version),2026-12-08 12:58,0,Folk / Singer-Songwriter
@@ -1346,7 +1345,6 @@ Santana,Black Magic Woman,2026-12-19 14:20,0,Latin / Brasil
 Caetano Veloso,Tropicália (Remastered 2006),2026-12-19 14:39,1,Latin / Brasil
 Sister Sledge,Lost in Music (1995 Remaster) (LP Version),2026-12-19 15:09,0,Disco / Dance
 Rufus,Ain't Nobody (Album Version),2026-12-19 15:14,4,Disco / Dance
-Bee Gees,"Night Fever (From ""Saturday Night Fever"" Soundtrack)",2026-12-19 15:18,1,Disco / Dance
 James Brown,I Got You (I Feel Good),2026-12-19 15:22,0,Soul / R&B
 Parliament,Give Up The Funk (Tear The Roof Off The Sucker),2026-12-19 15:37,0,Soul / R&B
 Chaka Khan,What Cha' Gonna Do for Me,2026-12-19 15:43,1,Disco / Dance
@@ -1568,7 +1566,6 @@ The Beach Boys,Good Vibrations (Stereo/Remastered 2012),2026-12-22 13:00,1,Rock
 Stevie Wonder,Golden Lady,2026-12-22 13:14,11,Soul / R&B
 Dire Straits,Sultans of Swing,2026-12-22 13:19,2,Rock
 Big Foot Mama,Led s severa,2026-12-22 13:26,0,Rock
-Jamiroquai,Cosmic Girl (Remastered 2013),2026-12-22 13:44,2,Disco / Dance
 Prince,Kiss (LP Version),2026-12-22 13:52,0,Soul / R&B
 Don McLean,Vincent,2026-12-22 14:01,1,Folk / Singer-Songwriter
 Dolly Parton,I Dreamed About Elvis,2026-12-22 14:06,0,Country / Americana
@@ -1594,7 +1591,6 @@ Jvke,golden hour,2026-12-22 16:41,0,Pop
 Groove Armada,At the River,2026-12-22 16:45,1,Electronic
 Bruce Kaphan,Clouds,2026-12-22 16:52,1,Electronic
 Dolly Parton,Jolene,2026-12-22 17:00,0,Country / Americana
-Toto,Africa,2026-12-22 17:03,1,Rock
 A-Ha,Take on Me (2015 Remaster),2026-12-22 17:09,0,Alternative / Indie
 David Bowie,"""Heroes"" (2017 Remaster)",2026-12-22 17:23,4,Rock
 Queen,Bohemian Rhapsody (Remastered 2011),2026-12-22 17:30,0,Rock
@@ -1986,53 +1982,57 @@ John Coltrane,My Favorite Things,2026-12-24 03:18,0,Jazz
 Ryuichi Sakamoto,Merry Christmas Mr. Lawrence,2026-12-24 03:32,4,Soundtrack / Score
 Nina Simone,Feeling Good,2026-12-24 03:37,23,Jazz
 Melody Gardot,Perhaps You'll Wonder Why (The Paris Sessions),2026-12-24 03:40,8,Jazz
-Diana Krall,How Deep Is The Ocean,2026-12-24 03:45,16,Jazz
-Paolo Conte,Via Con Me,2026-12-24 03:50,2,Jazz
-Alice Coltrane,Journey In Satchidananda,2026-12-24 03:53,2,Jazz
-Kraftwerk,Trans-Europe Express (2009 Remaster),2026-12-24 04:00,0,Pop
-The Tragically Hip,New Orleans Is Sinking,2026-12-24 04:07,0,Rock
-The Proclaimers,I'm Gonna Be (500 Miles),2026-12-24 04:12,0,World / Global
-Brenda Lee,Rockin' Around The Christmas Tree,2026-12-24 04:16,0,Christmas / Holiday
+Diana Krall,How Deep Is The Ocean,2026-12-24 03:50,16,Jazz
+Paolo Conte,Via Con Me,2026-12-24 03:51,2,Jazz
+Alice Coltrane,Journey In Satchidananda,2026-12-24 03:54,2,Jazz
+Kraftwerk,Trans-Europe Express (2009 Remaster),2026-12-24 04:01,0,Pop
+The Tragically Hip,New Orleans Is Sinking,2026-12-24 04:08,0,Rock
+The Proclaimers,I'm Gonna Be (500 Miles),2026-12-24 04:13,0,World / Global
+Brenda Lee,Rockin' Around The Christmas Tree,2026-12-24 04:17,0,Christmas / Holiday
 Willie Nelson,On the Road Again,2026-12-24 04:19,4,Country / Americana
 The Beatles,Golden Slumbers (Remastered),2026-12-24 04:22,0,Classical / Neo-Classical
 Jim White,Static on the Radio,2026-12-24 04:24,0,Country / Americana
 Simon & Garfunkel,Homeward Bound,2026-12-24 04:31,0,Pop
 David Byrne,Everybody's Coming to My House (Live),2026-12-24 04:34,0,Soul / R&B
 Dolly Parton,9 to 5,2026-12-24 04:38,0,Soundtrack / Score
-Robert Johnson,Cross Road Blues,2026-12-24 04:41,0,Blues
-Bachman-Turner Overdrive,Takin' Care Of Business,2026-12-24 04:44,0,Rock
+Robert Johnson,Cross Road Blues,2026-12-24 04:42,0,Blues
+Bachman-Turner Overdrive,Takin' Care Of Business,2026-12-24 04:45,0,Rock
 Peter Fox,Haus am See,2026-12-24 04:50,0,Reggae / Dub
 Boyz II Men,End Of The Road (Album Version),2026-12-24 04:54,0,Soul / R&B
 Keola Beamer,E Ku'u Morning Dew,2026-12-24 05:00,1,World / Global
-Dean Martin,Let It Snow! Let It Snow! Let It Snow!,2026-12-24 05:05,1,Christmas / Holiday
-Hector Villalobos,Bachianas Brasileiras No. 5: I Aria (Cantilena),2026-12-24 05:07,1,Latin / Brasil
-Bon Iver,Skinny Love,2026-12-24 05:14,15,Folk / Singer-Songwriter
+Dean Martin,Let It Snow! Let It Snow! Let It Snow!,2026-12-24 05:06,1,Christmas / Holiday
+Hector Villalobos,Bachianas Brasileiras No. 5: I Aria (Cantilena),2026-12-24 05:08,1,Latin / Brasil
+Bon Iver,Skinny Love,2026-12-24 05:15,15,Folk / Singer-Songwriter
 Enya,Caribbean Blue (2009 Remaster) (Remastered 2009),2026-12-24 05:19,1,Electronic
-Nat King Cole,L-O-V-E,2026-12-24 05:23,4,Pop
-Claude Debussy,Clair de Lune: I,2026-12-24 05:26,4,Classical / Neo-Classical
+Nat King Cole,L-O-V-E,2026-12-24 05:24,4,Pop
+Claude Debussy,Clair de Lune: I,2026-12-24 05:27,4,Classical / Neo-Classical
 Khruangbin,Friday Morning,2026-12-24 05:28,6,Soul / R&B
 Sufjan Stevens,Should Have Known Better,2026-12-24 05:35,7,Folk / Singer-Songwriter
-Queen,Thank God It's Christmas,2026-12-24 05:40,0,Christmas / Holiday
-Beatrice Rana,"Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro",2026-12-24 05:45,2,Classical / Neo-Classical
+Queen,Thank God It's Christmas,2026-12-24 05:41,0,Christmas / Holiday
+Beatrice Rana,"Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro",2026-12-24 05:46,2,Classical / Neo-Classical
 Mariah Carey,O Holy Night,2026-12-24 05:53,0,Christmas / Holiday
 Kings Of Convenience,Rocky Trail,2026-12-24 05:58,2,Folk / Singer-Songwriter
-Cesária Evora,Petit pays,2026-12-24 06:01,10,World / Global
+Cesária Evora,Petit pays,2026-12-24 06:02,10,World / Global
 Gipsy Kings,Bamboleo,2026-12-24 06:06,1,Latin / Brasil
-Darlene Love,Christmas (Baby Please Come Home),2026-12-24 06:10,0,Christmas / Holiday
-Stevie Wonder,I Wish,2026-12-24 06:13,4,Soul / R&B
+Darlene Love,Christmas (Baby Please Come Home),2026-12-24 06:11,0,Christmas / Holiday
+Stevie Wonder,I Wish,2026-12-24 06:14,4,Soul / R&B
 France Gall,"Ella, elle l'a (Remasterisé en 2004)",2026-12-24 06:18,0,Pop
 Jack Johnson,Upside Down,2026-12-24 06:23,2,Pop
 Buena Vista Social Club,Chan Chan,2026-12-24 06:27,11,World / Global
-Paul Simon,You Can Call Me Al,2026-12-24 06:31,9,Country / Americana
-Gilberto Gil,Aquele Abraço,2026-12-24 06:36,11,Latin / Brasil
-Jorge Ben Jor,"Mas, Que Nada!",2026-12-24 06:42,1,Latin / Brasil
+Paul Simon,You Can Call Me Al,2026-12-24 06:32,9,Country / Americana
+Gilberto Gil,Aquele Abraço,2026-12-24 06:37,11,Latin / Brasil
+Jorge Ben Jor,"Mas, Que Nada!",2026-12-24 06:43,1,Latin / Brasil
 Zaz,Champs-Elysées,2026-12-24 06:46,2,Jazz
 Lianne La Havas,Sour Flower,2026-12-24 06:49,1,Soul / R&B
 Marvin Gaye,What's Going On,2026-12-24 06:56,11,Soul / R&B
-The Beatles,Get Back (2021 Mix),2026-12-24 07:00,0,Country / Americana
+The Beatles,Get Back (2021 Mix),2026-12-24 07:01,0,Country / Americana
 Paul McCartney,Wonderful Christmastime [Full Length Version] (Remastered),2026-12-24 07:04,0,Christmas / Holiday
-Queen,Don't Stop Me Now (Remastered 2011),2026-12-24 07:08,0,Rock
-Elton John,"Rocket Man (I Think It's Going To Be A Long, Long Time)",2026-12-24 07:12,2,Rock
-Phoenix,Lisztomania,2026-12-24 07:17,0,Alternative / Indie
-MGMT,Electric Feel (Album Version),2026-12-24 07:21,0,Electronic
+Queen,Don't Stop Me Now (Remastered 2011),2026-12-24 07:09,0,Rock
+Elton John,"Rocket Man (I Think It's Going To Be A Long, Long Time)",2026-12-24 07:13,2,Rock
+Phoenix,Lisztomania,2026-12-24 07:18,0,Alternative / Indie
+MGMT,Electric Feel (Album Version),2026-12-24 07:22,0,Electronic
 Stevie Wonder,Superstition (Album Version),2026-12-24 07:26,12,Soul / R&B
+Toto,Africa,2026-12-24 07:31,1,Rock
+Bee Gees,"Night Fever (From ""Saturday Night Fever"" Soundtrack)",2026-12-24 07:36,1,Disco / Dance
+Jamiroquai,Cosmic Girl (Remastered 2013),2026-12-24 07:40,2,Disco / Dance
+Cyndi Lauper,Time After Time,2026-12-24 07:44,0,Folk / Singer-Songwriter
