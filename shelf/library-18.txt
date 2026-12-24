@@ -1,9 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 8:45pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 9:00pm PT.
 
-Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
-Toto – Africa | last aired Dec 22 | Rock
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
-Stevie Wonder – Superstition (Album Version) | last aired Dec 22 | Soul / R&B
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 22 | Soul / R&B
@@ -100,5 +96,9 @@ Hem – Betting on Trains (Remastered 2025) | last aired Dec 23 | Country / Amer
 Tangerine Dream – Love On A Real Train | last aired Dec 23 | Soundtrack / Score
 Sigur Rós – Sé Lest | last aired Dec 23 | Rock
 Khruangbin – A Calf Born In Winter | last aired Dec 23 | Soul / R&B
+Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
+Ólafur Arnalds – Near Light | last aired Dec 23 | Classical / Neo-Classical
+Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
+Mariah Carey – All I Want for Christmas Is You | last aired Dec 23 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

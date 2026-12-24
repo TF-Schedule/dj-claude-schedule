@@ -1,9 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 8:45pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 9:00pm PT.
 
-Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
-Ólafur Arnalds – Near Light | last aired Dec 23 | Classical / Neo-Classical
-Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
-Mariah Carey – All I Want for Christmas Is You | last aired Dec 23 | Christmas / Holiday
 Sigur Rós – Starálfur | last aired Dec 23 | Alternative / Indie
 Ryuichi Sakamoto – energy flow | last aired Dec 23 | Classical / Neo-Classical
 Gigi Perez – Sailor Song | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 23 | Rock
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
+Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 23 | Folk / Singer-Songwriter
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 23 | Christmas / Holiday
+The Doobie Brothers – What a Fool Believes | last aired Dec 23 | Rock
+Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
