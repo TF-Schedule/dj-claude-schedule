@@ -1,9 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 8:30pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 8:45pm PT.
 
-Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
-Tycho – Awake | last aired Dec 22 | Electronic
-Norah Jones – Summertime Blue | last aired Dec 22 | Jazz
-Gilberto Gil – Aquele Abraço | last aired Dec 22 | Latin / Brasil
 Grateful Dead – Eyes of the World | last aired Dec 22 | Rock
 Shakatak – Night Birds | last aired Dec 22 | Jazz
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 22 | Jazz
@@ -100,5 +96,9 @@ Neil Young – Harvest Moon (Album Version) | last aired Dec 22 | Country / Amer
 Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Okkervil River – Lost Coastlines | last aired Dec 22 | Folk / Singer-Songwriter
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
+Joni Mitchell – River | last aired Dec 22 | Christmas / Holiday
+Jvke – golden hour | last aired Dec 22 | Pop
+Groove Armada – At the River | last aired Dec 22 | Electronic
+Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
