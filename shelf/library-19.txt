@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:00am PT.
+Your whole library in one list – 2034 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:15am PT.
 
-Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
-Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
 Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
 The Cinematic Orchestra – To Build A Home | last aired Dec 23 | Trip-Hop
 Steely Dan – Home At Last | last aired Dec 23 | Jazz
@@ -100,5 +98,7 @@ Astor Piazzolla – Adiós Nonino | last aired Dec 23 | Latin / Brasil
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 23 | World / Global
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 23 | Soundtrack / Score
 Björk – Hyperballad | last aired Dec 23 | Electronic
+Khruangbin – August 10 | last aired Dec 23 | Soul / R&B
+Teresa Teng – 月亮代表我的心 | last aired Dec 23 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

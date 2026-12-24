@@ -1,4 +1,4 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 901-1000). Updated Dec 24, 1:00am PT.
+Your whole library in one list – 2034 titles, longest unplayed first (titles 901-1000). Updated Dec 24, 1:15am PT.
 
 Tom Konkle – Camouflage (Album Mix) | last aired Dec 7 | Rock
 Soundgarden – Holy Water (Album Version) | last aired Dec 7 | Alternative / Indie
@@ -40,7 +40,6 @@ Tom Konkle – One Last Time | last aired Dec 7 | Folk / Singer-Songwriter
 Marvin Gaye – Wholy Holy | last aired Dec 8 | Soul / R&B
 Melody Gardot – Moon River | last aired Dec 8 | Jazz
 Burna Boy – Last Last | last aired Dec 8 | Reggae / Dub
-Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 8 | World / Global
 Azawi – Make a Wish | last aired Dec 8 | Hip-Hop / Rap
 Angélique Kidjo – Malaika | last aired Dec 8 | World / Global
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 8 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ LeAnn Rimes – Blue | last aired Dec 8 | Country / Americana
 The Rolling Stones – Sweet Sounds Of Heaven | last aired Dec 8 | Soul / R&B
 Nickelback – How You Remind Me (- LP Mix) | last aired Dec 8 | Rock
 Wonder Girls – Rewind | last aired Dec 8 | World / Global
+Love and Rockets – Saudade | last aired Dec 8 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

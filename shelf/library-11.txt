@@ -1,6 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 1:00am PT.
+Your whole library in one list – 2034 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 1:15am PT.
 
-Love and Rockets – Saudade | last aired Dec 8 | Alternative / Indie
 Haute & Freddy – Dance The Pain Away | last aired Dec 8 | Electronic
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 8 | Rock
 The Velvet Underground – Sweet Jane (Full Length Version; 2015 Remaster) | last aired Dec 8 | Rock
@@ -48,7 +47,6 @@ The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 9 | Ro
 Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
 I Monster – Daydream In Blue | last aired Dec 9 | Trip-Hop
 Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
-Amadou & Mariam – M' Bife | last aired Dec 9 | World / Global
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
 Alestorm – Captain Morgan`s Revenge | last aired Dec 9 | Metal
@@ -100,5 +98,7 @@ Diana Ross – I'm Coming Out | last aired Dec 12 | Soul / R&B
 De La Soul – Me Myself and I | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Alright | last aired Dec 12 | Hip-Hop / Rap
 Beastie Boys – Sabotage | last aired Dec 12 | Hip-Hop / Rap
+Peter Fox – Haus am See | last aired Dec 12 | Reggae / Dub
+Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
