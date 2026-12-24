@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 11:45pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 12:00am PT.
 
-The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
-Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 22 | Christmas / Holiday
 Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
@@ -9,7 +7,6 @@ Diana Krall – How Deep Is The Ocean | last aired Dec 22 | Jazz
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
 Vangelis – La petite fille de la mer | last aired Dec 22 | Soundtrack / Score
 Peter Broderick – A Little Lost | last aired Dec 22 | Reggae / Dub
-Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 22 | Christmas / Holiday
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 22 | Rock
 Tom Petty – Runnin' Down A Dream | last aired Dec 22 | Country / Americana
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 22 | Electronic
@@ -100,5 +97,8 @@ Richard O Brien – The Time Warp | last aired Dec 22 | Rock
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 22 | Rock
 John Williams – Theme From Superman (Concert Version) | last aired Dec 22 | Soundtrack / Score
 Henry Mancini – Moon River (Remastered) | last aired Dec 22 | Soundtrack / Score
+Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
+Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

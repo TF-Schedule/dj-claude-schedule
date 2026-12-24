@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 11:45pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:00am PT.
 
-Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21 | Folk / Singer-Songwriter
-Dolly Parton – Coat of Many Colors | last aired Dec 21 | Country / Americana
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
 Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
@@ -100,5 +98,7 @@ The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 22 | Soundtrack / Score
 Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
+The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
+Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

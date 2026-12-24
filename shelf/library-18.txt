@@ -1,8 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 11:45pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 12:00am PT.
 
-Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
-Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 22 | Jazz
 Mariah Carey – O Holy Night | last aired Dec 22 | Christmas / Holiday
 The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 22 | Reggae / Dub
@@ -100,5 +97,8 @@ Moby – One of These Mornings | last aired Dec 23 | Electronic
 Big Thief – Mary | last aired Dec 23 | Folk / Singer-Songwriter
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 23 | Soul / R&B
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 23 | Jazz
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 23 | Folk / Singer-Songwriter
+Smoke City – Underwater Love | last aired Dec 23 | Trip-Hop
+Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 23 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
