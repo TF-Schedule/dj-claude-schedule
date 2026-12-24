@@ -1,6 +1,5 @@
-Your whole library in one list – 2037 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 7:45am PT.
+Your whole library in one list – 2038 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 8:00am PT.
 
-Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
 Alicia Keys – Fallin' (Album Version) | last aired Dec 16 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 16 | Soul / R&B
 Frank Ocean – Pink + White | last aired Dec 16 | Soul / R&B
@@ -21,7 +20,6 @@ Hozier – Take Me To Church | last aired Dec 17 | Blues
 Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
 Katy Perry – Roar | last aired Dec 17 | Rock
 Fred again.. – Victory Lap | last aired Dec 17 | Hip-Hop / Rap
-Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 17 | Electronic
 Michael Hutchence – Slide Away | last aired Dec 17 | Alternative / Indie
 Rhye – Open | last aired Dec 17 | Electronic
 Van Halen – Jump (2015 Remaster) | last aired Dec 17 | Rock
@@ -100,5 +98,7 @@ Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
 Queen – Flash (Remastered 2011) | last aired Dec 18 | Soundtrack / Score
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | Rock
 Minnie Riperton – Lovin' You | last aired Dec 18 | Soul / R&B
+Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
+Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

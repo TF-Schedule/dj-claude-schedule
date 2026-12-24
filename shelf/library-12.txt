@@ -1,6 +1,5 @@
-Your whole library in one list – 2037 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 7:45am PT.
+Your whole library in one list – 2038 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 8:00am PT.
 
-Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
@@ -100,5 +99,6 @@ Michael Jackson – Stranger in Moscow | last aired Dec 16 | Soul / R&B
 Lamb – Bonfire | last aired Dec 16 | Trip-Hop
 Maccabeats – Candlelight | last aired Dec 16 | Pop
 Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 16 | World / Global
+Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

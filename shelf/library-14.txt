@@ -1,7 +1,5 @@
-Your whole library in one list – 2037 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 7:45am PT.
+Your whole library in one list – 2038 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 8:00am PT.
 
-Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
-Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
 Stevie Wonder – As | last aired Dec 18 | Soul / R&B
 Tame Impala – The Less I Know The Better | last aired Dec 18 | Disco / Dance
 Röyksopp – Eple | last aired Dec 18 | Trip-Hop
@@ -100,5 +98,7 @@ Nat King Cole – Autumn Leaves | last aired Dec 20 | Pop
 Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Miles Davis – Flamenco Sketches | last aired Dec 20 | Jazz
+Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwriter
+Jeff Buckley – Lover, You Should've Come Over | last aired Dec 20 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
