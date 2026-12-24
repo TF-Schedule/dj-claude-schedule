@@ -1,6 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 9:00pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 9:15pm PT.
 
-Conchita Wurst – Rise Like a Phoenix | last aired Dec 18 | Folk / Singer-Songwriter
 ByeAlex – Kedvesem (Original) | last aired Dec 18 | Alternative / Indie
 Marija Šerifović – Molitva | last aired Dec 18 | World / Global
 Joker Out – Novi Val | last aired Dec 18 | Alternative / Indie
@@ -58,7 +57,6 @@ Madness – Our House | last aired Dec 19 | Reggae / Dub
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
-Cocteau Twins – Cherry-coloured Funk | last aired Dec 19 | Alternative / Indie
 Angus & Julia Stone – You're The One That I Want | last aired Dec 19 | Folk / Singer-Songwriter
 Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
@@ -100,5 +98,7 @@ Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
 Tears For Fears – Mad World | last aired Dec 19 | Pop
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
+A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
+Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,13 +1,10 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 9:00pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 9:15pm PT.
 
-A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
-Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
 The Isley Brothers – Between the Sheets | last aired Dec 19 | Soul / R&B
 Astor Piazzolla – Milonga Del Angel | last aired Dec 19 | Latin / Brasil
 Fela Kuti – Water No Get Enemy | last aired Dec 19 | World / Global
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
 Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | Jazz
-Cigarettes After Sex – Apocalypse | last aired Dec 19 | Electronic
 Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
 The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 19 | Trip-Hop
@@ -100,5 +97,8 @@ Sufjan Stevens – Fourth of July | last aired Dec 21 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 21 | Christmas / Holiday
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 21 | Christmas / Holiday
+Chet Baker – Almost Blue | last aired Dec 21 | Jazz
+Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
+Nat King Cole – L-O-V-E | last aired Dec 21 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
