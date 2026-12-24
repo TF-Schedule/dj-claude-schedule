@@ -1,8 +1,5 @@
-Your whole library in one list – 2037 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 7:15am PT.
+Your whole library in one list – 2037 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 7:30am PT.
 
-Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 23 | Jazz
-Joe Hisaishi – Asian Dream Song | last aired Dec 23 | Soundtrack / Score
-Jeff Buckley – Lilac Wine | last aired Dec 23 | Folk / Singer-Songwriter
 Ludovico Einaudi – Primavera | last aired Dec 23 | Classical / Neo-Classical
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 23 | Jazz
 Hozier – Cherry Wine (Live) | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Carole King – It's Too Late | last aired Dec 23 | Folk / Singer-Songwriter
 The Band – The Weight (Remastered 2000) | last aired Dec 23 | Country / Americana
 Bob Dylan – Girl from the North Country | last aired Dec 23 | Country / Americana
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 23 | Country / Americana
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 23 | Folk / Singer-Songwriter
+Tiny Habits – Right In Front Of Me | last aired Dec 23 | World / Global
+The Civil Wars – Poison & Wine | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
