@@ -1,7 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 2:00pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 2:15pm PT.
 
-JJ – Wasted Love | last aired Dec 21 | Pop
-KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
 The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 21 | Christmas / Holiday
@@ -100,5 +98,7 @@ The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
 Christopher Cross – Sailing | last aired Dec 22 | Rock
+Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
+Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

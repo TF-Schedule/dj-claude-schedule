@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 2:00pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 2:15pm PT.
 
-Hozier – Take Me To Church | last aired Dec 17 | Blues
 Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
 Katy Perry – Roar | last aired Dec 17 | Rock
 Fred again.. – Victory Lap | last aired Dec 17 | Hip-Hop / Rap
@@ -100,5 +99,6 @@ Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
 Madness – Our House | last aired Dec 19 | Reggae / Dub
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
+Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

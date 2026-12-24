@@ -1,8 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 2:00pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 2:15pm PT.
 
-Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 23 | Soul / R&B
-Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 23 | Soul / R&B
-Al Green – Simply Beautiful | last aired Dec 23 | Soul / R&B
 Mahalia Jackson – How I Got Over (Live) | last aired Dec 23 | Soul / R&B
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 23 | Soul / R&B
 Jim James – St. James Infirmary | last aired Dec 23 | Blues
@@ -100,5 +97,8 @@ James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Sing
 Norah Jones – The Christmas Waltz | last aired Dec 24 | Christmas / Holiday
 Sufjan Stevens – Mystery of Love | last aired Dec 24 | Folk / Singer-Songwriter
 Johnny Cash – Ring of Fire | last aired Dec 24 | Country / Americana
+Fleetwood Mac – Albatross | last aired Dec 24 | Blues
+Simon & Garfunkel – The Boxer | last aired Dec 24 | Folk / Singer-Songwriter
+Kate Bush – Under The Ivy | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

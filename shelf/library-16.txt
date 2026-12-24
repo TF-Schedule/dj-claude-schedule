@@ -1,7 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 2:00pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 2:15pm PT.
 
-Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
-Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
 Vangelis – La petite fille de la mer | last aired Dec 22 | Soundtrack / Score
 Peter Broderick – A Little Lost | last aired Dec 22 | Reggae / Dub
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 22 | Rock
@@ -82,7 +80,6 @@ Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R
 Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
 Nils Frahm – Says | last aired Dec 22 | Classical / Neo-Classical
-Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 22 | Christmas / Holiday
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 22 | Electronic
 Judy Collins – Bread and Roses | last aired Dec 23 | Folk / Singer-Songwriter
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 23 | Jazz
@@ -100,5 +97,8 @@ Tangerine Dream – Love On A Real Train | last aired Dec 23 | Soundtrack / Scor
 Sigur Rós – Sé Lest | last aired Dec 23 | Rock
 Khruangbin – A Calf Born In Winter | last aired Dec 23 | Soul / R&B
 Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
+Ólafur Arnalds – Near Light | last aired Dec 23 | Classical / Neo-Classical
+Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
+Mariah Carey – All I Want for Christmas Is You | last aired Dec 23 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

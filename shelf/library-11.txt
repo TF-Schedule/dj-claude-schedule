@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 2:00pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 2:15pm PT.
 
-Styx – Mr. Roboto | last aired Dec 8 | Rock
 Quad City DJ's – Space Jam | last aired Dec 8 | Hip-Hop / Rap
 Autechre – Clipper | last aired Dec 8 | Electronic
 Noisia – Pleasure Model (Rohaan Remix) | last aired Dec 8 | Soul / R&B
@@ -100,5 +99,6 @@ Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
 Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
+Lana Del Rey – Heroin | last aired Dec 13 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

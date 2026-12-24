@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 2:00pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 2:15pm PT.
 
-Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
 Jeff Buckley – Dream Brother | last aired Dec 13 | Alternative / Indie
@@ -100,5 +99,6 @@ Kylie Minogue – Spinning Around | last aired Dec 17 | Disco / Dance
 Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
+Hozier – Take Me To Church | last aired Dec 17 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
