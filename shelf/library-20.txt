@@ -1,8 +1,5 @@
-Your whole library in one list – 2036 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 6:30am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 6:45am PT.
 
-Marconi Union – Weightless | last aired Dec 23 | Electronic
-Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
-Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 23 | Christmas / Holiday
 Fleet Foxes – Mykonos | last aired Dec 23 | Classical / Neo-Classical
 Led Zeppelin – Going to California (Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 24 | Soundtra
 Nina Simone – Feeling Good | last aired Dec 24 | Jazz
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 24 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 24 | Jazz
+Paolo Conte – Via Con Me | last aired Dec 24 | Jazz
+Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | Jazz
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
