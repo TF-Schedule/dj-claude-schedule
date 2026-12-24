@@ -1,6 +1,5 @@
-Your whole library in one list – 2039 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 8:30am PT.
+Your whole library in one list – 2039 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 8:45am PT.
 
-Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 22 | Classical / Neo-Classical
 Explosions In The Sky – Your Hand in Mine | last aired Dec 22 | Rock
 Nils Frahm – All Melody | last aired Dec 22 | Classical / Neo-Classical
 Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
@@ -71,7 +70,6 @@ Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 22 | Soul / R&B
 Tenacious D – Tribute | last aired Dec 22 | Rock
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
-Nina Simone – Wild Is The Wind | last aired Dec 22 | Jazz
 Ali Farka Touré – Soukora | last aired Dec 22 | Blues
 Mariza – Ó gente da minha terra | last aired Dec 22 | Folk / Singer-Songwriter
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 22 | Electronic
@@ -100,5 +98,7 @@ Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 22 | 
 Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
 Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 22 | Pop
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 22 | Soul / R&B
+Survivor – Eye of the Tiger | last aired Dec 22 | Rock
+Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

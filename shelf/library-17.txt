@@ -1,7 +1,5 @@
-Your whole library in one list – 2039 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 8:30am PT.
+Your whole library in one list – 2039 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 8:45am PT.
 
-Survivor – Eye of the Tiger | last aired Dec 22 | Rock
-Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 22 | Pop
 Richard O Brien – The Time Warp | last aired Dec 22 | Rock
@@ -35,7 +33,6 @@ The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-So
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 22 | Classical / Neo-Classical
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 22 | Classical / Neo-Classical
-Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 22 | Classical / Neo-Classical
 Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 Sigur Rós – Hoppípolla | last aired Dec 22 | Alternative / Indie
 Enya – Journey of the Angels | last aired Dec 22 | Christmas / Holiday
@@ -100,5 +97,8 @@ Smoke City – Underwater Love | last aired Dec 23 | Trip-Hop
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 23 | Classical / Neo-Classical
 Andra Day – Carol of the Bells | last aired Dec 23 | Christmas / Holiday
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 23 | Trip-Hop
+Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
+The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
+Alison Krauss – Down To The River To Pray (Live) | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
