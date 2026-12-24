@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 9:30pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 9:45pm PT.
 
-The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Billy Joel – Vienna (Album Version) | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
@@ -19,7 +17,6 @@ MGMT – Little Dark Age | last aired Dec 21 | Alternative / Indie
 Anita Baker – Sweet Love | last aired Dec 21 | Jazz
 Miles Davis – So What | last aired Dec 21 | Jazz
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
-Nils Frahm – Ambre | last aired Dec 21 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 21 | Classical / Neo-Classical
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21 | Folk / Singer-Songwriter
 Dolly Parton – Coat of Many Colors | last aired Dec 21 | Country / Americana
@@ -100,5 +97,8 @@ Mazzy Star – Fade Into You | last aired Dec 22 | Pop
 Daft Punk – Around the World | last aired Dec 22 | Electronic
 SWV – Weak | last aired Dec 22 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | Rock
+Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
+Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
+Blur – Song 2 | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

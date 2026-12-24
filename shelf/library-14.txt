@@ -1,6 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 9:30pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 9:45pm PT.
 
-Joker Out – Novi Val | last aired Dec 18 | Alternative / Indie
 Dara – Bangaranga | last aired Dec 18 | Disco / Dance
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
 Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
@@ -55,7 +54,6 @@ Madness – Our House | last aired Dec 19 | Reggae / Dub
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
-Marvin Gaye – Distant Lover | last aired Dec 19 | Soul / R&B
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
@@ -100,5 +98,7 @@ Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
 The Isley Brothers – Between the Sheets | last aired Dec 19 | Soul / R&B
 Astor Piazzolla – Milonga Del Angel | last aired Dec 19 | Latin / Brasil
 Fela Kuti – Water No Get Enemy | last aired Dec 19 | World / Global
+Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
+Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
