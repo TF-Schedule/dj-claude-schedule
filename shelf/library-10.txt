@@ -1,6 +1,5 @@
-Your whole library in one list – 2028 titles, longest unplayed first (titles 901-1000). Updated Dec 23, 6:15pm PT.
+Your whole library in one list – 2029 titles, longest unplayed first (titles 901-1000). Updated Dec 23, 6:30pm PT.
 
-Fall Out Boy – Uma Thurman | last aired Dec 7 | Alternative / Indie
 Def Leppard – Photograph | last aired Dec 7 | Rock
 Smash Mouth – Walkin' On The Sun | last aired Dec 7 | Rock
 Sum 41 – In Too Deep (Album Version) | last aired Dec 7 | Alternative / Indie
@@ -100,5 +99,6 @@ Charli XCX – 360 | last aired Dec 8 | Disco / Dance
 AC/DC – Thunderstruck | last aired Dec 8 | Rock
 Ed Maverick – lagunas | last aired Dec 8 | Folk / Singer-Songwriter
 Breakbot – Baby I'm Yours | last aired Dec 8 | Disco / Dance
+Shaboozey – A Bar Song (Tipsy) | last aired Dec 8 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

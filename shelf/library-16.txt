@@ -1,9 +1,7 @@
-Your whole library in one list – 2028 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 6:15pm PT.
+Your whole library in one list – 2029 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 6:30pm PT.
 
-Cocteau Twins – Ivo | last aired Dec 21 | Alternative / Indie
 Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Etta James – I'd Rather Go Blind | last aired Dec 21 | Blues
-Ben E. King – Stand By Me | last aired Dec 21 | Soul / R&B
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 Ride – Vapour Trail | last aired Dec 21 | Alternative / Indie
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 22 | World / Global
 Boards of Canada – Dayvan Cowboy | last aired Dec 22 | Electronic
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 22 | Country / Americana
+The Cranberries – Dreams | last aired Dec 22 | Alternative / Indie
+Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2028 titles, longest unplayed first (titles 801-900). Updated Dec 23, 6:15pm PT.
+Your whole library in one list – 2029 titles, longest unplayed first (titles 801-900). Updated Dec 23, 6:30pm PT.
 
-Fleetwood Mac – The Ledge | last aired Dec 6 | Rock
 Amália Rodrigues – Barco negro | last aired Dec 6 | Folk / Singer-Songwriter
 Sarah McLachlan – Building a Mystery | last aired Dec 6 | Folk / Singer-Songwriter
 Billie Eilish – Lo Vas A Olvidar | last aired Dec 6 | Alternative / Indie
@@ -100,5 +99,6 @@ Shellac – The End of Radio | last aired Dec 7 | Alternative / Indie
 Fat Bard – The Tendraam | last aired Dec 7 | Soundtrack / Score
 Six13 – Chanukah (Shake It Off) | last aired Dec 7 | Pop
 Huey Lewis And The News – Hip To Be Square | last aired Dec 7 | Rock
+Fall Out Boy – Uma Thurman | last aired Dec 7 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
