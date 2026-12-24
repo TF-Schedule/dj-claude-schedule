@@ -1,8 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 10:15pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 10:30pm PT.
 
-Portishead – Roads | last aired Dec 21 | Trip-Hop
-Piotr Musial – Some Place We Called Home | last aired Dec 21 | Soundtrack / Score
-Burial – Near Dark | last aired Dec 21 | Electronic
 Wax Tailor – Just a Candle | last aired Dec 21 | Trip-Hop
 Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
 Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
@@ -26,7 +23,6 @@ Massive Attack – Teardrop | last aired Dec 21 | Trip-Hop
 Laibach – The Whistleblowers | last aired Dec 21 | Rock
 NMIXX – High Horse | last aired Dec 21 | Hip-Hop / Rap
 toe – Goodbye (Live) | last aired Dec 21 | Alternative / Indie
-Paco de Lucía – Entre Dos Aguas | last aired Dec 21 | Latin / Brasil
 Tarkan – Şımarık | last aired Dec 21 | World / Global
 ABBA – Don't Shut Me Down | last aired Dec 21 | Pop
 Daft Punk – Something About Us | last aired Dec 21 | Electronic
@@ -100,5 +96,9 @@ Bruce Springsteen – Thunder Road | last aired Dec 22 | Country / Americana
 Canned Heat – On The Road Again | last aired Dec 22 | Blues
 Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
+Gregory Alan Isakov – Big Black Car | last aired Dec 22 | Folk / Singer-Songwriter
+Jim White – Static on the Radio | last aired Dec 22 | Country / Americana
+Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 22 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

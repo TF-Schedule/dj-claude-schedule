@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 10:15pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 10:30pm PT.
 
-Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
-Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
 Hikaru Utada – First Love | last aired Dec 15 | World / Global
@@ -100,5 +98,7 @@ Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
 Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
 Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
+ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
+Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
