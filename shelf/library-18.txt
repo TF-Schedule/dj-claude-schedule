@@ -1,7 +1,5 @@
-Your whole library in one list – 2036 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 7:00am PT.
+Your whole library in one list – 2037 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 7:15am PT.
 
-Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
-The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 23 | Rock
 Mazzy Star – Halah | last aired Dec 23 | Alternative / Indie
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 23 | Classical / Neo-Classical
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
@@ -100,5 +98,7 @@ Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last air
 Hem – Half Acre (Remastered 2025) | last aired Dec 23 | Country / Americana
 Kris Kristofferson – Me and Bobby McGee | last aired Dec 23 | Country / Americana
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 23 | Folk / Singer-Songwriter
+Diana Krall – A Case Of You (Live) | last aired Dec 23 | Jazz
+Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 23 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2036 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 7:00am PT.
+Your whole library in one list – 2037 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 7:15am PT.
 
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
-Stevie Wonder – Superstition (Album Version) | last aired Dec 22 | Soul / R&B
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 22 | Soul / R&B
@@ -100,5 +98,7 @@ Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
+Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
