@@ -1,8 +1,5 @@
-Your whole library in one list – 2047 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 1:15pm PT.
+Your whole library in one list – 2047 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 1:30pm PT.
 
-The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 23 | Rock
-Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Edith Piaf – La Vie en rose | last aired Dec 23 | Folk / Singer-Songwriter
 The Impressions – People Get Ready (Single Version) | last aired Dec 23 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 23 | Soul / R&B
 Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 23 | Christmas / Holiday
+Al Green – The Lord Will Make a Way | last aired Dec 23 | Soul / R&B
+Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
+Booker T. & The M.G.'s – Green Onions | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

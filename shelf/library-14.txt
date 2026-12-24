@@ -1,8 +1,6 @@
-Your whole library in one list – 2047 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 1:15pm PT.
+Your whole library in one list – 2047 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 1:30pm PT.
 
-David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
-The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
@@ -100,5 +98,7 @@ Ride – Vapour Trail | last aired Dec 21 | Alternative / Indie
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 21 | Folk / Singer-Songwriter
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
 Nemo – The Code | last aired Dec 21 | Pop
+Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
+Johnny Logan – Hold Me Now (Album Version) | last aired Dec 21 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

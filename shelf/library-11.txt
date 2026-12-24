@@ -1,6 +1,5 @@
-Your whole library in one list – 2047 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 1:15pm PT.
+Your whole library in one list – 2047 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 1:30pm PT.
 
-Caifanes – La Negra Tomasa (Bilongo - Version Tropical) | last aired Dec 8 | Latin / Brasil
 Styx – Mr. Roboto | last aired Dec 8 | Rock
 Quad City DJ's – Space Jam | last aired Dec 8 | Hip-Hop / Rap
 Autechre – Clipper | last aired Dec 8 | Electronic
@@ -100,5 +99,6 @@ Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
+Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

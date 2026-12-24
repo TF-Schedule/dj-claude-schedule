@@ -1,8 +1,5 @@
-Your whole library in one list – 2047 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:15pm PT.
+Your whole library in one list – 2047 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:30pm PT.
 
-Al Green – The Lord Will Make a Way | last aired Dec 23 | Soul / R&B
-Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
-Booker T. & The M.G.'s – Green Onions | last aired Dec 23 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 23 | Soul / R&B
 Ben E. King – Stand By Me | last aired Dec 23 | Soul / R&B
 The O'Jays – Back Stabbers | last aired Dec 23 | Soul / R&B
@@ -100,5 +97,8 @@ Fela Kuti – Water No Get Enemy | last aired Dec 24 | World / Global
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 24 | World / Global
 Ella Fitzgerald – Sleigh Ride | last aired Dec 24 | Christmas / Holiday
 Golden Earring – Radar Love | last aired Dec 24 | Rock
+Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 24 | Christmas / Holiday
+Bon Iver – Holocene | last aired Dec 24 | Folk / Singer-Songwriter
+Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
