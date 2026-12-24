@@ -1,7 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:15am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:30am PT.
 
-Goldmund – Threnody | last aired Dec 21 | Classical / Neo-Classical
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 21 | Electronic
 Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
 Beach House – Space Song | last aired Dec 22 | Alternative / Indie
 Sleeping At Last – Saturn | last aired Dec 22 | Folk / Singer-Songwriter
@@ -55,7 +53,6 @@ Canned Heat – On The Road Again | last aired Dec 22 | Blues
 Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 22 | Folk / Singer-Songwriter
-Jim White – Static on the Radio | last aired Dec 22 | Country / Americana
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 22 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 22 | Rock
 Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
@@ -70,7 +67,6 @@ Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
-Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 22 | Christmas / Holiday
 Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
@@ -100,5 +96,9 @@ Big Foot Mama – Led s severa | last aired Dec 22 | Rock
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 22 | Pop
 Paul Simon – You Can Call Me Al | last aired Dec 22 | Country / Americana
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 22 | Disco / Dance
+Prince – Kiss (LP Version) | last aired Dec 22 | Soul / R&B
+Don McLean – Vincent | last aired Dec 22 | Folk / Singer-Songwriter
+Dolly Parton – I Dreamed About Elvis | last aired Dec 22 | Country / Americana
+David Bowie – Slip Away | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
