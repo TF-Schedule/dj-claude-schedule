@@ -1,8 +1,5 @@
-Your whole library in one list – 2044 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 10:15am PT.
+Your whole library in one list – 2044 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 10:30am PT.
 
-Björk – Venus As A Boy (Live) | last aired Dec 22 | Alternative / Indie
-Air – La femme d'argent | last aired Dec 22 | Trip-Hop
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 22 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Steely Dan – Home At Last | last aired Dec 23 | Jazz
 Boney M. – Gotta Go Home | last aired Dec 23 | Disco / Dance
 Luther Vandross – A House Is Not A Home | last aired Dec 23 | Soul / R&B
 Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Songwriter
+The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
+The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
+Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

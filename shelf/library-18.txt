@@ -1,8 +1,5 @@
-Your whole library in one list – 2044 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 10:15am PT.
+Your whole library in one list – 2044 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 10:30am PT.
 
-The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
-The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
-Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
 Milton Nascimento – Bridges (Travessia) | last aired Dec 23 | Latin / Brasil
 Tycho – A Walk | last aired Dec 23 | Electronic
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 23
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 Al Di Meola – Red Moon | last aired Dec 23 | Jazz
+Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
+FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
+Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
