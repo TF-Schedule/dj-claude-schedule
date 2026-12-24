@@ -1,6 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 4:00am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 4:15am PT.
 
-Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
@@ -80,7 +79,6 @@ Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
 The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 19 | Trip-Hop
 Depeche Mode – Policy of Truth | last aired Dec 19 | Alternative / Indie
-Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 19 | Pop
 Carlos Gardel – Por una Cabeza | last aired Dec 19 | Latin / Brasil
 Federico Aubele – Postales | last aired Dec 19 | Trip-Hop
 Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | Pop
@@ -100,5 +98,7 @@ Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / American
 Leonard Cohen – Hallelujah | last aired Dec 20 | Folk / Singer-Songwriter
 Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 Leonard Cohen – Suzanne | last aired Dec 20 | Folk / Singer-Songwriter
+Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
+Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 20 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

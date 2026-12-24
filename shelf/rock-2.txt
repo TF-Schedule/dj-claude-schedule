@@ -1,6 +1,5 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 24, 4:00am PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 24, 4:15am PT.
 
-John Lennon – Instant Karma! (We All Shine On) (Ultimate Mix) | last aired Dec 6 | 6x
 Willy DeVille – Heaven Stood Still | last aired Dec 7 | 17x
 Talk Talk – New Grass | last aired Dec 7 | 31x
 Boz Scaggs – JoJo (2023 Remaster) | last aired Dec 7 | 22x
@@ -100,5 +99,6 @@ Laibach – The Whistleblowers | last aired Dec 21 | 23x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | 1x
 Gerry Rafferty – Baker Street | last aired Dec 22 | 43x
 Explosions In The Sky – Your Hand in Mine | last aired Dec 22 | 34x
+Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

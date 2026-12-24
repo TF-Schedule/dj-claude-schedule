@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 4:00am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 4:15am PT.
 
-France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 22 | Pop
-Paul Simon – You Can Call Me Al | last aired Dec 22 | Country / Americana
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 22 | Disco / Dance
 Prince – Kiss (LP Version) | last aired Dec 22 | Soul / R&B
 Don McLean – Vincent | last aired Dec 22 | Folk / Singer-Songwriter
 Dolly Parton – I Dreamed About Elvis | last aired Dec 22 | Country / Americana
@@ -100,5 +97,8 @@ Max Richter – Dream 3 (in the midst of my life) | last aired Dec 22 | Classica
 Nils Frahm – Says | last aired Dec 22 | Classical / Neo-Classical
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 22 | Christmas / Holiday
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 22 | Electronic
+Judy Collins – Bread and Roses | last aired Dec 23 | Folk / Singer-Songwriter
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 23 | Jazz
+Fiona Apple – Slow Like Honey | last aired Dec 23 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

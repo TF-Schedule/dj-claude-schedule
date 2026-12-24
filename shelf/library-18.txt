@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 4:00am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 4:15am PT.
 
-Judy Collins – Bread and Roses | last aired Dec 23 | Folk / Singer-Songwriter
-Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 23 | Jazz
-Fiona Apple – Slow Like Honey | last aired Dec 23 | Jazz
 Cibo Matto – Sugar Water (Album Version) | last aired Dec 23 | Trip-Hop
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 23 | Jazz
 Dope Lemon – Honey Bones | last aired Dec 23 | Alternative / Indie
@@ -100,5 +97,8 @@ Aretha Franklin – Rock Steady (Album Version) | last aired Dec 23 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 23 | Soul / R&B
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 The Supremes – Automatically Sunshine | last aired Dec 23 | Soul / R&B
+Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 23 | Soul / R&B
+Michael Jackson – Rock with You (Single Version) | last aired Dec 23 | Disco / Dance
+Stevie Wonder – Master Blaster (Jammin') | last aired Dec 23 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
