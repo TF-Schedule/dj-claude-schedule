@@ -1,6 +1,5 @@
-Your whole library in one list – 2039 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 8:45am PT.
+Your whole library in one list – 2040 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 9:00am PT.
 
-Stevie Wonder – As | last aired Dec 18 | Soul / R&B
 Tame Impala – The Less I Know The Better | last aired Dec 18 | Disco / Dance
 Röyksopp – Eple | last aired Dec 18 | Trip-Hop
 Morcheeba – Trigger Hippie | last aired Dec 18 | Trip-Hop
@@ -24,7 +23,6 @@ Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Class
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | Rock
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
-The Beatles – This Boy (Remastered) | last aired Dec 19 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
 Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
@@ -100,5 +98,7 @@ Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwrite
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Hammock – Tape Recorder | last aired Dec 20 | Electronic
+Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
+Emmylou Harris – Mister Sandman | last aired Dec 21 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

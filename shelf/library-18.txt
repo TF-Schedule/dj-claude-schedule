@@ -1,8 +1,5 @@
-Your whole library in one list – 2039 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 8:45am PT.
+Your whole library in one list – 2040 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 9:00am PT.
 
-Ben Howard – Only Love | last aired Dec 23 | Folk / Singer-Songwriter
-Jack Johnson – Better Together | last aired Dec 23 | Folk / Singer-Songwriter
-Crowded House – Don't Dream It's Over | last aired Dec 23 | Rock
 Leon Bridges – Coming Home | last aired Dec 23 | Soul / R&B
 John Denver – Take Me Home, Country Roads | last aired Dec 23 | Country / Americana
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
@@ -100,5 +97,8 @@ Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Amer
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
 Cesária Evora – Sodade | last aired Dec 23 | World / Global
 José Feliciano – Feliz Navidad | last aired Dec 23 | Christmas / Holiday
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 23 | Jazz
+Zaz – Sous le ciel de Paris | last aired Dec 23 | Jazz
+Tinariwen – Sastanàqqàm | last aired Dec 23 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

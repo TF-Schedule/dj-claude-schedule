@@ -1,4 +1,4 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 24, 8:45am PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 24, 9:00am PT.
 
 Willy DeVille – Heaven Stood Still | last aired Dec 7 | 17x
 Talk Talk – New Grass | last aired Dec 7 | 31x
@@ -80,7 +80,6 @@ David Bowie – Rebel Rebel | last aired Dec 19 | 31x
 Pink Floyd – Wish You Were Here | last aired Dec 19 | 27x
 The Beatles – Strawberry Fields Forever | last aired Dec 19 | 32x
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | 32x
-The Beatles – This Boy (Remastered) | last aired Dec 19 | 21x
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | 49x
 Dire Straits – Your Latest Trick | last aired Dec 19 | 28x
 Lindsey Buckingham – Trouble | last aired Dec 19 | 26x
@@ -100,5 +99,6 @@ Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22
 Gerry Rafferty – Baker Street | last aired Dec 22 | 43x
 Explosions In The Sky – Your Hand in Mine | last aired Dec 22 | 34x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
+Grateful Dead – Eyes of the World | last aired Dec 22 | 38x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
