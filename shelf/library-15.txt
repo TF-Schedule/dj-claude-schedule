@@ -1,6 +1,5 @@
-Your whole library in one list – 2031 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 7:15pm PT.
+Your whole library in one list – 2031 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 7:30pm PT.
 
-Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
@@ -100,5 +99,6 @@ Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | R
 Ride – Vapour Trail | last aired Dec 21 | Alternative / Indie
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 21 | Folk / Singer-Songwriter
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
+Jack Johnson – Upside Down | last aired Dec 21 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
