@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 7:30pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 7:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -9,7 +9,6 @@ Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Nov 21 | 33x
 John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Donald Fagen – The Nightfly | last aired Nov 26 | 17x
-Sun Ra – Images | last aired Nov 27 | 31x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
 Bert Kaempfert – A Swingin' Safari | last aired Nov 29 | 15x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
@@ -100,5 +99,6 @@ Norah Jones – Summertime Blue | last aired Dec 22 | 63x
 Shakatak – Night Birds | last aired Dec 22 | 33x
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 22 | 25x
 Erykah Badu – On & On | last aired Dec 22 | 132x
+SWV – Weak | last aired Dec 22 | 25x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

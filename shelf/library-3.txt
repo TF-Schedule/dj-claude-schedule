@@ -1,6 +1,5 @@
-Your whole library in one list – 2031 titles, longest unplayed first (titles 201-300). Updated Dec 23, 7:30pm PT.
+Your whole library in one list – 2031 titles, longest unplayed first (titles 201-300). Updated Dec 23, 7:45pm PT.
 
-Charly García – Demoliendo Hoteles (Live) | last aired Nov 26 | Latin / Brasil
 La Fenice – Le Chant des oiseaux | last aired Nov 26 | Classical / Neo-Classical
 Pierre Monteux – The Fire Bird: IV. Infernal Dance of King Kastchei | last aired Nov 26 | Classical / Neo-Classical
 David Bowie – Breaking Glass (2017 Remaster) | last aired Nov 26 | Rock
@@ -14,7 +13,6 @@ Halestorm – Do Not Disturb | last aired Nov 26 | Rock
 The Judds – Grandpa (Tell Me 'Bout The Good Old Days) | last aired Nov 26 | Country / Americana
 Donald Fagen – The Nightfly | last aired Nov 26 | Jazz
 Thorsten Quaeschning – Rain On Dry Concrete | last aired Nov 27 | Electronic
-Sun Ra – Images | last aired Nov 27 | Jazz
 Olejniczak Janusz – Nocturne in C minor, Op. 48, No. 1 | last aired Nov 27 | Soundtrack / Score
 Vanilla Ice – Ninja Rap | last aired Nov 27 | Hip-Hop / Rap
 VAST – Thrown Away | last aired Nov 27 | Rock
@@ -100,5 +98,7 @@ Phosphorescent – Song for Zula | last aired Nov 30 | Country / Americana
 Cardiacs – Big Ship | last aired Nov 30 | Alternative / Indie
 Cascada – Everytime We Touch | last aired Nov 30 | Disco / Dance
 Patrick Watson – Sit Down Beside Me | last aired Nov 30 | Alternative / Indie
+Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Nov 30 | Jazz
+Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Nov 30 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-4.txt

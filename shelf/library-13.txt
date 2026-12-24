@@ -1,7 +1,5 @@
-Your whole library in one list – 2031 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 7:30pm PT.
+Your whole library in one list – 2031 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 7:45pm PT.
 
-The Doors – Riders on the Storm | last aired Dec 15 | Rock
-Santana – Samba Pa Ti | last aired Dec 15 | Latin / Brasil
 Santana – Oye Como Va | last aired Dec 15 | Latin / Brasil
 Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Electronic
@@ -100,5 +98,7 @@ Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
 Mac DeMarco – Chamber Of Reflection | last aired Dec 17 | Pop
 Khruangbin – May Ninth | last aired Dec 17 | Soul / R&B
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
+Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
+Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

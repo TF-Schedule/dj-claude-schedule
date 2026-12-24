@@ -1,12 +1,9 @@
-Your whole library in one list – 2031 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 7:30pm PT.
+Your whole library in one list – 2031 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 7:45pm PT.
 
-Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
-Lena – Satellite | last aired Dec 18 | Pop
 Abor & Tynna – Baller | last aired Dec 18 | Pop
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 18 | Folk / Singer-Songwriter
 ByeAlex – Kedvesem (Original) | last aired Dec 18 | Alternative / Indie
@@ -100,5 +97,8 @@ James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
+Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
+Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
