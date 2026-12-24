@@ -1,6 +1,5 @@
-Your whole library in one list – 2025 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 4:15pm PT.
+Your whole library in one list – 2025 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 4:30pm PT.
 
-Eric Clapton – Change the World | last aired Dec 19 | Blues
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 19 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 19 | Latin / Brasil
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
@@ -22,7 +21,6 @@ Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
 Tears For Fears – Mad World | last aired Dec 19 | Pop
-Toto – Rosanna (Album Version) | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
 Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
@@ -100,5 +98,7 @@ Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
 Pedro Infante – Amorcito corazón | last aired Dec 21 | Latin / Brasil
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
 Caifanes – Afuera | last aired Dec 21 | Rock
+Zoé – Vía Láctea | last aired Dec 21 | Pop
+Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

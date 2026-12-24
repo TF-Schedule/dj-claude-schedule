@@ -1,4 +1,4 @@
-Your whole library in one list – 2025 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 4:15pm PT.
+Your whole library in one list – 2025 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 4:30pm PT.
 
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 17 | Pop
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
@@ -33,7 +33,6 @@ ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Coldplay – Yellow | last aired Dec 18 | Alternative / Indie
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
-Tom Petty – I Won't Back Down | last aired Dec 18 | Country / Americana
 Fleetwood Mac – Tusk | last aired Dec 18 | Rock
 Fleetwood Mac – Sara | last aired Dec 18 | Rock
 Johnny Cash – Ring of Fire | last aired Dec 18 | Country / Americana
@@ -100,5 +99,6 @@ Steely Dan – Babylon Sisters | last aired Dec 19 | Jazz
 Dire Straits – Your Latest Trick | last aired Dec 19 | Rock
 Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
 Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
+Eric Clapton – Change the World | last aired Dec 19 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

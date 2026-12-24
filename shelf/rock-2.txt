@@ -1,4 +1,4 @@
-Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 23, 4:15pm PT.
+Rock – 256 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 23, 4:30pm PT.
 
 John Lennon – Instant Karma! (We All Shine On) (Ultimate Mix) | last aired Dec 6 | 6x
 Willy DeVille – Heaven Stood Still | last aired Dec 7 | 17x
@@ -89,7 +89,6 @@ Supertramp – Even In The Quietest Moments | last aired Dec 19 | 30x
 Neil Diamond – Sweet Caroline | last aired Dec 19 | 18x
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 19 | 32x
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | 156x
-Toto – Rosanna (Album Version) | last aired Dec 19 | 86x
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | 46x
 Caifanes – Afuera | last aired Dec 21 | 18x
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | 44x
@@ -100,5 +99,6 @@ Journey – Lights (Album Version) | last aired Dec 21 | 28x
 John Mayer – New Light | last aired Dec 21 | 198x
 Laibach – The Whistleblowers | last aired Dec 21 | 23x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | 1x
+Gerry Rafferty – Baker Street | last aired Dec 22 | 43x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
