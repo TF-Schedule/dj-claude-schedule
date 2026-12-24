@@ -1331,7 +1331,6 @@ Heathered Pearls,Pacific Summits (Pulse Version),2026-12-18 20:40,1,Electronic
 Daft Punk,Face to Face,2026-12-18 20:44,0,Disco / Dance
 Julien Baker,Hardline,2026-12-18 21:13,0,Alternative / Indie
 Grouper,Holding,2026-12-18 23:10,0,Folk / Singer-Songwriter
-Tim Hecker,In the Fog I,2026-12-18 23:32,0,Electronic
 Tim Hecker,Black Refraction,2026-12-18 23:37,0,Electronic
 Aphex Twin,Avril 14th,2026-12-18 23:41,0,Electronic
 Tim Hecker,Harmony in Blue I,2026-12-18 23:43,0,Electronic
@@ -1523,7 +1522,6 @@ ABBA,Don't Shut Me Down,2026-12-21 22:36,0,Pop
 Daft Punk,Something About Us,2026-12-21 22:40,4,Electronic
 Harris Jayaraj,"Adiyae Kolluthey (From ""Vaaranam Aayiram"")",2026-12-21 22:47,0,Soundtrack / Score
 Hania Rani,Eden,2026-12-21 22:52,0,Classical / Neo-Classical
-Harold Budd,A Stream With Bright Fish (2005 Digital Remaster),2026-12-21 23:02,1,Electronic
 Hammock,Maybe They Will Sing for Us Tomorrow,2026-12-21 23:06,5,Electronic
 Goldmund,Threnody,2026-12-21 23:11,2,Classical / Neo-Classical
 Nils Frahm,Familiar,2026-12-21 23:15,13,Classical / Neo-Classical
@@ -1747,7 +1745,6 @@ Buena Vista Social Club,Veinte Años (Remastered 2021),2026-12-22 22:43,1,Classi
 Neil Young,Heart of Gold,2026-12-22 22:47,5,Country / Americana
 Sigur Rós,Hoppípolla,2026-12-22 22:50,15,Alternative / Indie
 Enya,Journey of the Angels,2026-12-22 22:55,0,Christmas / Holiday
-Stars of the Lid,"Requiem for Dying Mothers, Pt. 1",2026-12-22 23:00,9,Electronic
 Brian Eno,Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004),2026-12-22 23:07,5,Electronic
 Max Richter,Dream 3 (in the midst of my life),2026-12-22 23:17,17,Classical / Neo-Classical
 Nils Frahm,Says,2026-12-22 23:27,14,Classical / Neo-Classical
@@ -1979,7 +1976,7 @@ Aretha Franklin,Precious Lord (Take My Hand) (Part One),2026-12-23 18:35,0,Soul 
 Al Green,Simply Beautiful,2026-12-23 18:39,13,Soul / R&B
 Mahalia Jackson,How I Got Over (Live),2026-12-23 18:43,0,Soul / R&B
 Stevie Wonder,Higher Ground (Album Version),2026-12-23 18:50,14,Soul / R&B
-Jim James,St. James Infirmary,2026-12-23 18:54,0,Blues
+Jim James,St. James Infirmary,2026-12-23 18:55,0,Blues
 The Waitresses,Christmas Wrapping,2026-12-23 19:00,0,Christmas / Holiday
 Glen Campbell,Wichita Lineman (Remastered 2001),2026-12-23 19:06,0,Country / Americana
 Daft Punk,Voyager,2026-12-23 19:09,0,Disco / Dance
@@ -1989,45 +1986,48 @@ Chuck Berry,Johnny B. Goode,2026-12-23 19:27,0,Rock
 Sun Ra,Images,2026-12-23 19:30,0,Jazz
 Peeping Tom,Your Neighborhood Spaceman,2026-12-23 19:37,0,Alternative / Indie
 Lena,Satellite,2026-12-23 19:43,0,Pop
-Marconi Union,Weightless,2026-12-23 19:46,0,Electronic
-Jon Hopkins,Open Eye Signal (Remaster 2023),2026-12-23 19:54,7,Electronic
+Marconi Union,Weightless,2026-12-23 19:47,0,Electronic
+Jon Hopkins,Open Eye Signal (Remaster 2023),2026-12-23 19:55,7,Electronic
 Sufjan Stevens,That Was the Worst Christmas Ever!,2026-12-23 20:03,0,Christmas / Holiday
-Fleet Foxes,Mykonos,2026-12-23 20:06,21,Classical / Neo-Classical
-Led Zeppelin,Going to California (Remaster),2026-12-23 20:11,0,Folk / Singer-Songwriter
-Carole King,It's Too Late,2026-12-23 20:15,9,Folk / Singer-Songwriter
-The Band,The Weight (Remastered 2000),2026-12-23 20:19,1,Country / Americana
-Bob Dylan,Girl from the North Country,2026-12-23 20:24,6,Country / Americana
-John Prine,Your Flag Decal Won't Get You into Heaven Anymore,2026-12-23 20:28,0,Country / Americana
-Leonard Cohen,Famous Blue Raincoat,2026-12-23 20:31,12,Folk / Singer-Songwriter
+Fleet Foxes,Mykonos,2026-12-23 20:07,21,Classical / Neo-Classical
+Led Zeppelin,Going to California (Remaster),2026-12-23 20:12,0,Folk / Singer-Songwriter
+Carole King,It's Too Late,2026-12-23 20:16,9,Folk / Singer-Songwriter
+The Band,The Weight (Remastered 2000),2026-12-23 20:20,1,Country / Americana
+Bob Dylan,Girl from the North Country,2026-12-23 20:25,6,Country / Americana
+John Prine,Your Flag Decal Won't Get You into Heaven Anymore,2026-12-23 20:29,0,Country / Americana
+Leonard Cohen,Famous Blue Raincoat,2026-12-23 20:32,12,Folk / Singer-Songwriter
 Tiny Habits,Right In Front Of Me,2026-12-23 20:37,0,World / Global
 The Civil Wars,Poison & Wine,2026-12-23 20:40,3,Folk / Singer-Songwriter
 Elliott Smith,Angeles,2026-12-23 20:44,11,Folk / Singer-Songwriter
-Adrianne Lenker,anything,2026-12-23 20:47,0,Folk / Singer-Songwriter
-Hozier,"Wasteland, Baby!",2026-12-23 20:51,0,Soul / R&B
+Adrianne Lenker,anything,2026-12-23 20:48,0,Folk / Singer-Songwriter
+Hozier,"Wasteland, Baby!",2026-12-23 20:52,0,Soul / R&B
 Etta James,I'd Rather Go Blind,2026-12-23 20:56,6,Blues
 Tom Waits,House Where Nobody Lives,2026-12-23 20:59,2,Blues
-Cigarettes After Sex,Apocalypse,2026-12-23 21:03,1,Electronic
+Cigarettes After Sex,Apocalypse,2026-12-23 21:04,1,Electronic
 Cocteau Twins,Cherry-coloured Funk,2026-12-23 21:09,1,Alternative / Indie
-Portishead,It Could Be Sweet,2026-12-23 21:12,0,Trip-Hop
+Portishead,It Could Be Sweet,2026-12-23 21:13,0,Trip-Hop
 The National,About Today (2021 Remaster),2026-12-23 21:17,0,Alternative / Indie
-Angus & Julia Stone,You're The One That I Want,2026-12-23 21:21,0,Folk / Singer-Songwriter
-Massive Attack,Protection,2026-12-23 21:25,1,Trip-Hop
-Jeff Buckley,Calling You (Live),2026-12-23 21:33,0,Alternative / Indie
-Marvin Gaye,Distant Lover,2026-12-23 21:39,4,Soul / R&B
+Angus & Julia Stone,You're The One That I Want,2026-12-23 21:22,0,Folk / Singer-Songwriter
+Massive Attack,Protection,2026-12-23 21:26,1,Trip-Hop
+Jeff Buckley,Calling You (Live),2026-12-23 21:34,0,Alternative / Indie
+Marvin Gaye,Distant Lover,2026-12-23 21:40,4,Soul / R&B
 Nils Frahm,Ambre,2026-12-23 21:44,3,Classical / Neo-Classical
-Sister Rosetta Tharpe,Up Above My Head There's Music In The Air,2026-12-23 21:48,0,Blues
+Sister Rosetta Tharpe,Up Above My Head There's Music In The Air,2026-12-23 21:49,0,Blues
 Radiohead,Weird Fishes / Arpeggi,2026-12-23 21:51,5,Alternative / Indie
 Elis Regina,Águas De Marco,2026-12-23 21:57,0,Latin / Brasil
 Gustavo Cerati,Crimen,2026-12-23 22:00,0,Latin / Brasil
-Amália Rodrigues,Barco negro,2026-12-23 22:04,0,Folk / Singer-Songwriter
+Amália Rodrigues,Barco negro,2026-12-23 22:05,0,Folk / Singer-Songwriter
 Mulatu Astatke,Yègellé Tezeta,2026-12-23 22:09,2,Jazz
-Split Enz,I Got You,2026-12-23 22:12,0,Alternative / Indie
+Split Enz,I Got You,2026-12-23 22:13,0,Alternative / Indie
 Sukhwinder Singh,Chaiyya Chaiyya,2026-12-23 22:16,0,Soundtrack / Score
 Barbara Pravi,Voilà,2026-12-23 22:23,0,Folk / Singer-Songwriter
-Bob Marley & The Wailers,"Get Up, Stand Up",2026-12-23 22:26,0,Reggae / Dub
+Bob Marley & The Wailers,"Get Up, Stand Up",2026-12-23 22:27,0,Reggae / Dub
 Paco de Lucía,Entre Dos Aguas,2026-12-23 22:30,0,Latin / Brasil
 Ólafur Arnalds,saman,2026-12-23 22:37,4,Classical / Neo-Classical
-Ryuichi Sakamoto,energy flow,2026-12-23 22:39,7,Classical / Neo-Classical
-ABBA,Dancing Queen,2026-12-23 22:44,4,Disco / Dance
-U2,Where The Streets Have No Name (Remastered 2007),2026-12-23 22:48,0,Alternative / Indie
-Astor Piazzolla,Milonga Del Angel,2026-12-23 22:54,2,Latin / Brasil
+Ryuichi Sakamoto,energy flow,2026-12-23 22:40,7,Classical / Neo-Classical
+ABBA,Dancing Queen,2026-12-23 22:45,4,Disco / Dance
+U2,Where The Streets Have No Name (Remastered 2007),2026-12-23 22:49,0,Alternative / Indie
+Astor Piazzolla,Milonga Del Angel,2026-12-23 22:55,2,Latin / Brasil
+Stars of the Lid,"Requiem for Dying Mothers, Pt. 1",2026-12-23 23:01,9,Electronic
+Tim Hecker,In the Fog I,2026-12-23 23:08,0,Electronic
+Harold Budd,A Stream With Bright Fish (2005 Digital Remaster),2026-12-23 23:12,1,Electronic

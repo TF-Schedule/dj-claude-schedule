@@ -1,4 +1,4 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 11:00pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 11:15pm PT.
 
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 18 | Folk / Singer-Songwriter
 Fleetwood Mac – Tusk | last aired Dec 18 | Rock
@@ -32,7 +32,6 @@ Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | Elect
 Daft Punk – Face to Face | last aired Dec 18 | Disco / Dance
 Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
-Tim Hecker – In the Fog I | last aired Dec 18 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 18 | Electronic
 Aphex Twin – Avril 14th | last aired Dec 18 | Electronic
 Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
@@ -100,5 +99,6 @@ Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | Pop
 Cocteau Twins – Whales Tails | last aired Dec 20 | Electronic
 Slowdive – Erik's Song (Album Version) | last aired Dec 20 | Electronic
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 20 | Pop
+Prince – Sometimes It Snows in April (LP Version) | last aired Dec 20 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
