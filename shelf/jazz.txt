@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 4:45pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 23, 5:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -75,7 +75,6 @@ Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | 123x
 Katharine McPhee – Night and Day | last aired Dec 16 | 1x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | 26x
 Horace Silver Quintet – Peace | last aired Dec 16 | 35x
-Julie London – Cry Me A River | last aired Dec 17 | 91x
 Lianne La Havas – Unstoppable | last aired Dec 17 | 98x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | 115x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | 112x
@@ -100,5 +99,6 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | 61x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | 49x
 The Dave Brubeck Quartet – Take Five | last aired Dec 21 | 73x
 Blossom Dearie – It Amazes Me | last aired Dec 21 | 32x
+Duke Ellington – In A Sentimental Mood | last aired Dec 21 | 139x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

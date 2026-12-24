@@ -1,8 +1,5 @@
-Your whole library in one list – 2025 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 4:45pm PT.
+Your whole library in one list – 2026 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 5:00pm PT.
 
-Simon & Garfunkel – The Boxer | last aired Dec 22 | Folk / Singer-Songwriter
-Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
-José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
 Kings Of Convenience – Rocky Trail | last aired Dec 22 | Folk / Singer-Songwriter
 Leonard Cohen – Anthem | last aired Dec 22 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ John Denver – Take Me Home, Country Roads | last aired Dec 23 | Country / Amer
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
 Fleet Foxes – Helplessness Blues | last aired Dec 23 | Folk / Singer-Songwriter
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
+Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
+Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
+Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
