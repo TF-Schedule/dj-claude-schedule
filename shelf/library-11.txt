@@ -1,7 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 3:30pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 3:45pm PT.
 
-Autechre – Clipper | last aired Dec 8 | Electronic
-Noisia – Pleasure Model (Rohaan Remix) | last aired Dec 8 | Soul / R&B
 Bikini Kill – Rebel Girl | last aired Dec 8 | Alternative / Indie
 Martin Garrix – Carry You | last aired Dec 8 | Electronic
 Nekrogoblikon – No One Survives | last aired Dec 8 | Metal
@@ -20,7 +18,6 @@ Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 9 | Rock
 Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
-I Monster – Daydream In Blue | last aired Dec 9 | Trip-Hop
 Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
@@ -100,5 +97,8 @@ Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Class
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
+Jeff Buckley – Dream Brother | last aired Dec 13 | Alternative / Indie
+Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
+Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
