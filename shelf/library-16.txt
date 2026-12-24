@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:00am PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:15am PT.
 
-The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
-Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
@@ -53,7 +51,6 @@ Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 Fleetwood Mac – Albatross | last aired Dec 22 | Blues
 Sufjan Stevens – Mystery of Love | last aired Dec 22 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 22 | Folk / Singer-Songwriter
-Fleet Foxes – White Winter Hymnal | last aired Dec 22 | Country / Americana
 Sufjan Stevens – Should Have Known Better | last aired Dec 22 | Folk / Singer-Songwriter
 Khruangbin – Friday Morning | last aired Dec 22 | Soul / R&B
 Beach House – Bluebird | last aired Dec 22 | Alternative / Indie
@@ -100,5 +97,8 @@ Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
+Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 22 | Christmas / Holiday
+Christopher Cross – Sailing | last aired Dec 22 | Rock
+Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 12:00am PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 12:15am PT.
 
-Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 22 | Christmas / Holiday
-Christopher Cross – Sailing | last aired Dec 22 | Rock
-Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
 Diana Krall – How Deep Is The Ocean | last aired Dec 22 | Jazz
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
 Vangelis – La petite fille de la mer | last aired Dec 22 | Soundtrack / Score
@@ -100,5 +97,8 @@ Henry Mancini – Moon River (Remastered) | last aired Dec 22 | Soundtrack / Sco
 Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 22 | Jazz
+Mariah Carey – O Holy Night | last aired Dec 22 | Christmas / Holiday
+The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
+The Police – Walking On The Moon (Remastered 2003) | last aired Dec 22 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
