@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 24, 3:45am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 24, 4:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -71,7 +71,6 @@ Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | 63x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | 84x
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | 123x
 Katharine McPhee – Night and Day | last aired Dec 16 | 1x
-Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | 26x
 Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 Lianne La Havas – Unstoppable | last aired Dec 17 | 98x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | 115x
@@ -98,7 +97,8 @@ SWV – Weak | last aired Dec 22 | 25x
 Bobby Darin – Beyond the Sea | last aired Dec 22 | 37x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | 135x
 Acker Bilk – Stranger On The Shore | last aired Dec 22 | 20x
-Diana Krall – How Deep Is The Ocean | last aired Dec 22 | 37x
-Paolo Conte – Via Con Me | last aired Dec 22 | 34x
+Elvis Costello – Almost Blue | last aired Dec 22 | 23x
+Nina Simone – Wild Is The Wind | last aired Dec 22 | 65x
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | 61x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
