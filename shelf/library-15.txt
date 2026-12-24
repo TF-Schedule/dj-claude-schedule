@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 2:15pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 2:30pm PT.
 
-The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 21 | Christmas / Holiday
 Chet Baker – Almost Blue | last aired Dec 21 | Jazz
@@ -62,7 +61,6 @@ Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
 Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 22 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 22 | Classical / Neo-Classical
-Explosions In The Sky – Your Hand in Mine | last aired Dec 22 | Rock
 Nils Frahm – All Melody | last aired Dec 22 | Classical / Neo-Classical
 Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
 Ryuichi Sakamoto – andata | last aired Dec 22 | Classical / Neo-Classical
@@ -85,7 +83,6 @@ Blur – Song 2 | last aired Dec 22 | Alternative / Indie
 The Sundays – Wild Horses | last aired Dec 22 | Alternative / Indie
 Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
 Canned Heat – On The Road Again | last aired Dec 22 | Blues
-Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
 Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
@@ -100,5 +97,8 @@ Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
 Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
+Vangelis – La petite fille de la mer | last aired Dec 22 | Soundtrack / Score
+Peter Broderick – A Little Lost | last aired Dec 22 | Reggae / Dub
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

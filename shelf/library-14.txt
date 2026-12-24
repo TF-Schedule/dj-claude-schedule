@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 2:15pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 2:30pm PT.
 
-Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
 Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
@@ -100,5 +99,6 @@ Dana International – Diva (English Version) | last aired Dec 21 | Pop
 Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
 JJ – Wasted Love | last aired Dec 21 | Pop
 KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
+The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
