@@ -1,6 +1,5 @@
-Your whole library in one list – 2029 titles, longest unplayed first (titles 1001-1100). Updated Dec 23, 6:30pm PT.
+Your whole library in one list – 2029 titles, longest unplayed first (titles 1001-1100). Updated Dec 23, 6:45pm PT.
 
-David Soul – Silver Lady | last aired Dec 8 | Rock
 George Michael Duet with Mary J. Blige – As (Album Version) | last aired Dec 8 | Soul / R&B
 The Crystal Method – Busy Child | last aired Dec 8 | Electronic
 Deftones – Cherry Waves | last aired Dec 8 | Metal
@@ -100,5 +99,6 @@ Supertramp – School (Remastered 2010) | last aired Dec 11 | Rock
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 11 | Soul / R&B
 Donna Summer – I Feel Love | last aired Dec 11 | Disco / Dance
 Justice – D.A.N.C.E. | last aired Dec 11 | Electronic
+Hans Zimmer – S.T.A.Y. | last aired Dec 11 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

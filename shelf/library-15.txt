@@ -1,7 +1,5 @@
-Your whole library in one list – 2029 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 6:30pm PT.
+Your whole library in one list – 2029 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 6:45pm PT.
 
-Rufus – Ain't Nobody (Album Version) | last aired Dec 19 | Disco / Dance
-Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 19 | Disco / Dance
 James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
@@ -64,7 +62,6 @@ Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | Jazz
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
 Stevie Wonder – Happy Birthday | last aired Dec 20 | Soul / R&B
 Nat King Cole – Autumn Leaves | last aired Dec 20 | Pop
-Al Green – Simply Beautiful | last aired Dec 20 | Soul / R&B
 Herbie Hancock – Court And Spark | last aired Dec 20 | Jazz
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Miles Davis – Flamenco Sketches | last aired Dec 20 | Jazz
@@ -100,5 +97,8 @@ Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
 Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Cocteau Twins – Ivo | last aired Dec 21 | Alternative / Indie
+Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
+Etta James – I'd Rather Go Blind | last aired Dec 21 | Blues
+Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
