@@ -1,7 +1,5 @@
-Your whole library in one list – 2027 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 5:45pm PT.
+Your whole library in one list – 2027 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 5:54pm PT.
 
-Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
-Dead Can Dance – Bird | last aired Dec 21 | World / Global
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
 Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
 Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
@@ -15,7 +13,6 @@ Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | R
 Ride – Vapour Trail | last aired Dec 21 | Alternative / Indie
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 21 | Folk / Singer-Songwriter
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
-Edith Piaf – La Vie en rose | last aired Dec 21 | Folk / Singer-Songwriter
 Jack Johnson – Upside Down | last aired Dec 21 | Pop
 Nemo – The Code | last aired Dec 21 | Pop
 Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
@@ -100,5 +97,8 @@ Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22
 Björk – Pagan Poetry | last aired Dec 22 | Alternative / Indie
 A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 22 | Folk / Singer-Songwriter
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
+Auringon Lapset – Etäpäivä | last aired Dec 22 | Disco / Dance
+Laufey – Madwoman | last aired Dec 22 | Jazz
+Blur – The Universal | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
