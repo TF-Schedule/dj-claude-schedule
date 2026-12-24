@@ -1,7 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 3:00am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 3:15am PT.
 
-Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 22 | Latin / Brasil
-Hania Rani – Glass | last aired Dec 22 | Classical / Neo-Classical
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 22 | Rock
 Stevie Wonder – Golden Lady | last aired Dec 22 | Soul / R&B
 Dire Straits – Sultans of Swing | last aired Dec 22 | Rock
@@ -52,7 +50,6 @@ Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jaz
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 22 | Soul / R&B
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 22 | Soul / R&B
 Etta James – At Last | last aired Dec 22 | Blues
-Chet Baker – My Funny Valentine | last aired Dec 22 | Jazz
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 22 | Soul / R&B
 Nina Simone – Feeling Good | last aired Dec 22 | Jazz
 Marvin Gaye – What's Going On | last aired Dec 22 | Soul / R&B
@@ -100,5 +97,8 @@ Zaz – Champs-Elysées | last aired Dec 22 | Jazz
 The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-Songwriter
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 22 | Classical / Neo-Classical
+Ludovico Einaudi – Nuvole Bianche | last aired Dec 22 | Classical / Neo-Classical
+Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 22 | Classical / Neo-Classical
+Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
