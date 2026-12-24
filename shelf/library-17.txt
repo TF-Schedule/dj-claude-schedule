@@ -1,7 +1,5 @@
-Your whole library in one list – 2029 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 6:45pm PT.
+Your whole library in one list – 2030 titles, longest unplayed first (titles 1601-1700). Updated Dec 23, 7:00pm PT.
 
-Explosions In The Sky – Your Hand in Mine | last aired Dec 22 | Rock
-Nils Frahm – All Melody | last aired Dec 22 | Classical / Neo-Classical
 Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
 Max Richter – On the Nature of Daylight | last aired Dec 22 | Classical / Neo-Classical
 Ryuichi Sakamoto – andata | last aired Dec 22 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 22 | Soul / R&B
 Tenacious D – Tribute | last aired Dec 22 | Rock
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
+Nina Simone – Wild Is The Wind | last aired Dec 22 | Jazz
+Chuck Berry – Johnny B. Goode | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
