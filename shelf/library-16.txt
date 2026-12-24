@@ -1,4 +1,4 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:45am PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:46am PT.
 
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
@@ -52,7 +52,6 @@ Bon Iver – Holocene | last aired Dec 22 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 22 | Folk / Singer-Songwriter
 Khruangbin – Friday Morning | last aired Dec 22 | Soul / R&B
 Beach House – Bluebird | last aired Dec 22 | Alternative / Indie
-Leonard Cohen – Bird on the Wire | last aired Dec 22 | Folk / Singer-Songwriter
 Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 22 | Alternative / Indie
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
@@ -100,5 +99,6 @@ Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
 Diana Krall – How Deep Is The Ocean | last aired Dec 22 | Jazz
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
+Vangelis – La petite fille de la mer | last aired Dec 22 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
