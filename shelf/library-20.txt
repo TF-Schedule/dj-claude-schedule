@@ -1,8 +1,5 @@
-Your whole library in one list – 2042 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 9:30am PT.
+Your whole library in one list – 2042 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 9:45am PT.
 
-Ólafur Arnalds – saman | last aired Dec 23 | Classical / Neo-Classical
-Ryuichi Sakamoto – energy flow | last aired Dec 23 | Classical / Neo-Classical
-ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
 U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 23 | Alternative / Indie
 Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 23 | Electronic
@@ -100,5 +97,8 @@ Jack Johnson – Upside Down | last aired Dec 24 | Pop
 Buena Vista Social Club – Chan Chan | last aired Dec 24 | World / Global
 Paul Simon – You Can Call Me Al | last aired Dec 24 | Country / Americana
 Gilberto Gil – Aquele Abraço | last aired Dec 24 | Latin / Brasil
+Jorge Ben Jor – Mas, Que Nada! | last aired Dec 24 | Latin / Brasil
+Zaz – Champs-Elysées | last aired Dec 24 | Jazz
+Lianne La Havas – Sour Flower | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
