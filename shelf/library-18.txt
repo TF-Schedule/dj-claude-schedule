@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 10:30pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 10:45pm PT.
 
-Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 22 | Pop
-Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 22 | Soul / R&B
 Survivor – Eye of the Tiger | last aired Dec 22 | Rock
 Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
@@ -81,7 +79,6 @@ Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
 Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 23 | Christmas / Holiday
 Sigur Rós – Starálfur | last aired Dec 23 | Alternative / Indie
-Ryuichi Sakamoto – energy flow | last aired Dec 23 | Classical / Neo-Classical
 Gigi Perez – Sailor Song | last aired Dec 23 | Folk / Singer-Songwriter
 Suzanne Ciani – Oceanium | last aired Dec 23 | Electronic
 Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
@@ -100,5 +97,8 @@ Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
+Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 23 | Rock
+Mazzy Star – Halah | last aired Dec 23 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
