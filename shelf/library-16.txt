@@ -1,7 +1,5 @@
-Your whole library in one list – 2046 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 1:00pm PT.
+Your whole library in one list – 2047 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 1:15pm PT.
 
-The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
-Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 22 | Soundtrack / Score
 Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
@@ -37,7 +35,6 @@ David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
 Ali Farka Touré – Soukora | last aired Dec 22 | Blues
 Mariza – Ó gente da minha terra | last aired Dec 22 | Folk / Singer-Songwriter
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 22 | Electronic
-David Bowie – Starman (2012 Remaster) | last aired Dec 22 | Rock
 Neil Young – Harvest Moon (Album Version) | last aired Dec 22 | Country / Americana
 Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Okkervil River – Lost Coastlines | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Fiona Apple – Slow Like Honey | last aired Dec 23 | Jazz
 Cibo Matto – Sugar Water (Album Version) | last aired Dec 23 | Trip-Hop
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 23 | Jazz
 Dope Lemon – Honey Bones | last aired Dec 23 | Alternative / Indie
+Geowulf – Saltwater | last aired Dec 23 | Alternative / Indie
+Maria McKee – Life Is Sweet | last aired Dec 23 | Alternative / Indie
+Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

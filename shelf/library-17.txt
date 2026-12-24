@@ -1,8 +1,5 @@
-Your whole library in one list – 2046 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 1:00pm PT.
+Your whole library in one list – 2047 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 1:15pm PT.
 
-Geowulf – Saltwater | last aired Dec 23 | Alternative / Indie
-Maria McKee – Life Is Sweet | last aired Dec 23 | Alternative / Indie
-Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Iron & Wine – Such Great Heights | last aired Dec 23 | Folk / Singer-Songwriter
 The Magnetic Fields – Born on a Train | last aired Dec 23 | Alternative / Indie
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 23 | Country / Americana
@@ -100,5 +97,8 @@ Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Vers
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 23 | Folk / Singer-Songwriter
+Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 23 | Christmas / Holiday
+David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 23 | Pop
+Paul Simon – Further to Fly | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

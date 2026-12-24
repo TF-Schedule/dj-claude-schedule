@@ -1,8 +1,5 @@
-Your whole library in one list – 2046 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 1:00pm PT.
+Your whole library in one list – 2047 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 1:15pm PT.
 
-Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 23 | Christmas / Holiday
-David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 23 | Pop
-Paul Simon – Further to Fly | last aired Dec 23 | Country / Americana
 The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 23 | Rock
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
@@ -100,5 +97,8 @@ Nat King Cole – Nature Boy | last aired Dec 23 | Jazz
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 23 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 23 | Folk / Singer-Songwriter
+The Impressions – People Get Ready (Single Version) | last aired Dec 23 | Soul / R&B
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 23 | Soul / R&B
+Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 23 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
