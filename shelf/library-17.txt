@@ -1,9 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 4:30am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 4:45am PT.
 
-Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
-Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
-Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 22 | Christmas / Holiday
-Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 22 | Soul / R&B
 Tenacious D – Tribute | last aired Dec 22 | Rock
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
@@ -100,5 +96,9 @@ Cibo Matto – Sugar Water (Album Version) | last aired Dec 23 | Trip-Hop
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 23 | Jazz
 Dope Lemon – Honey Bones | last aired Dec 23 | Alternative / Indie
 Geowulf – Saltwater | last aired Dec 23 | Alternative / Indie
+Keola Beamer – E Ku'u Morning Dew | last aired Dec 23 | World / Global
+Maria McKee – Life Is Sweet | last aired Dec 23 | Alternative / Indie
+Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 23 | Folk / Singer-Songwriter
+Iron & Wine – Such Great Heights | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

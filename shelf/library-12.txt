@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 4:30am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 4:45am PT.
 
-Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
-Cunninlynguists – My Habit (I Haven't Changed) | last aired Dec 12 | Hip-Hop / Rap
-Tyler, The Creator – Ring Ring Ring | last aired Dec 12 | Hip-Hop / Rap
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 12 | Soul / R&B
 Alvvays – Belinda Says | last aired Dec 12 | Alternative / Indie
 Wild Nothing – Chinatown | last aired Dec 12 | Alternative / Indie
@@ -100,5 +97,8 @@ Patti Smith – People Have the Power | last aired Dec 16 | Rock
 Kraftwerk – Das Model | last aired Dec 16 | Pop
 Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
+Bonobo – Kiara | last aired Dec 16 | Trip-Hop
+Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
+Khruangbin – Time (You and I) | last aired Dec 16 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

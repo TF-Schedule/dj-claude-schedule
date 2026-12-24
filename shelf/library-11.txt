@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 4:30am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 4:45am PT.
 
-Alice In Chains – Man in the Box | last aired Dec 8 | Metal
-Tubeway Army – Are 'Friends' Electric? (1998 Remaster) | last aired Dec 8 | Electronic
-Al Di Meola – Libertango | last aired Dec 8 | Latin / Brasil
 Limp Bizkit – Rollin' (Air Raid Vehicle) | last aired Dec 8 | Hip-Hop / Rap
 Burial – Etched Headplate | last aired Dec 8 | Electronic
 The Good, The Bad & The Queen – History Song | last aired Dec 8 | Alternative / Indie
@@ -100,5 +97,8 @@ Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 Phoenix – Lisztomania | last aired Dec 12 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 12 | Electronic
 MGMT – Time to Pretend (Album Version) | last aired Dec 12 | Electronic
+Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
+Cunninlynguists – My Habit (I Haven't Changed) | last aired Dec 12 | Hip-Hop / Rap
+Tyler, The Creator – Ring Ring Ring | last aired Dec 12 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

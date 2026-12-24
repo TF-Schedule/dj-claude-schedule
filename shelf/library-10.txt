@@ -1,7 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 901-1000). Updated Dec 24, 4:30am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 901-1000). Updated Dec 24, 4:45am PT.
 
-U2 – Angel Of Harlem | last aired Dec 7 | Soul / R&B
-Metallica – Enter Sandman | last aired Dec 7 | Metal
 AWOLNATION – Burn It Down | last aired Dec 7 | Alternative / Indie
 Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 7 | Rock
 T. Rex – Children Of The Revolution | last aired Dec 7 | Rock
@@ -55,7 +53,6 @@ OneRepublic – I Lived | last aired Dec 8 | Rock
 Dua Lipa – Future Nostalgia | last aired Dec 8 | Disco / Dance
 Men I Trust – Show Me How | last aired Dec 8 | Alternative / Indie
 Creedence Clearwater Revival – Cotton Fields | last aired Dec 8 | Country / Americana
-Dolly Parton – 9 to 5 | last aired Dec 8 | Soundtrack / Score
 Prince – Nothing Compares 2 U | last aired Dec 8 | Soul / R&B
 Harry Styles – Watermelon Sugar | last aired Dec 8 | Pop
 Beyoncé – TEXAS HOLD 'EM | last aired Dec 8 | Country / Americana
@@ -100,5 +97,8 @@ Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 8 | Rock
 The Velvet Underground – Sweet Jane (Full Length Version; 2015 Remaster) | last aired Dec 8 | Rock
 The Beatles – Get Back (2021 Mix) | last aired Dec 8 | Country / Americana
 Lyres – Help You Ann | last aired Dec 8 | Rock
+Alice In Chains – Man in the Box | last aired Dec 8 | Metal
+Tubeway Army – Are 'Friends' Electric? (1998 Remaster) | last aired Dec 8 | Electronic
+Al Di Meola – Libertango | last aired Dec 8 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

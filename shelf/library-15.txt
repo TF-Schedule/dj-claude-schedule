@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 4:30am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 4:45am PT.
 
-Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 20 | Jazz
-Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
-Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 20 | Soundtrack / Score
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 20 | Soundtrack / Score
 Stevie Wonder – Summer Soft | last aired Dec 20 | Soul / R&B
@@ -100,5 +97,8 @@ Harris Jayaraj – Adiyae Kolluthey (From "Vaaranam Aayiram") | last aired Dec 2
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 21 | Electronic
 Goldmund – Threnody | last aired Dec 21 | Classical / Neo-Classical
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 21 | Electronic
+Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
+Beach House – Space Song | last aired Dec 22 | Alternative / Indie
+Sleeping At Last – Saturn | last aired Dec 22 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:30am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:45am PT.
 
-Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
-Beach House – Space Song | last aired Dec 22 | Alternative / Indie
-Sleeping At Last – Saturn | last aired Dec 22 | Folk / Singer-Songwriter
 Portishead – Wandering Star | last aired Dec 22 | Trip-Hop
 Petra Haden – Moon River | last aired Dec 22 | Pop
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | Rock
@@ -53,7 +50,6 @@ Canned Heat – On The Road Again | last aired Dec 22 | Blues
 Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
 Gregory Alan Isakov – Big Black Car | last aired Dec 22 | Folk / Singer-Songwriter
-Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 22 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 22 | Rock
 Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
@@ -100,5 +96,9 @@ Prince – Kiss (LP Version) | last aired Dec 22 | Soul / R&B
 Don McLean – Vincent | last aired Dec 22 | Folk / Singer-Songwriter
 Dolly Parton – I Dreamed About Elvis | last aired Dec 22 | Country / Americana
 David Bowie – Slip Away | last aired Dec 22 | Alternative / Indie
+Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
+Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
+Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 22 | Christmas / Holiday
+Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
