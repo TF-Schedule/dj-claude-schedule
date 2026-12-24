@@ -1,7 +1,5 @@
-Your whole library in one list – 2030 titles, longest unplayed first (titles 801-900). Updated Dec 23, 7:00pm PT.
+Your whole library in one list – 2031 titles, longest unplayed first (titles 801-900). Updated Dec 23, 7:15pm PT.
 
-Sarah McLachlan – Building a Mystery | last aired Dec 6 | Folk / Singer-Songwriter
-Billie Eilish – Lo Vas A Olvidar | last aired Dec 6 | Alternative / Indie
 Sting – Desert Rose (Album Version) | last aired Dec 6 | World / Global
 Zero 7 – In The Waiting Line | last aired Dec 6 | Trip-Hop
 The Moody Blues – A Simple Game | last aired Dec 6 | Rock
@@ -100,5 +98,7 @@ Six13 – Chanukah (Shake It Off) | last aired Dec 7 | Pop
 Huey Lewis And The News – Hip To Be Square | last aired Dec 7 | Rock
 Fall Out Boy – Uma Thurman | last aired Dec 7 | Alternative / Indie
 Def Leppard – Photograph | last aired Dec 7 | Rock
+Smash Mouth – Walkin' On The Sun | last aired Dec 7 | Rock
+Sum 41 – In Too Deep (Album Version) | last aired Dec 7 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
