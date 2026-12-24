@@ -1,6 +1,5 @@
-Your whole library in one list – 2038 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 8:00am PT.
+Your whole library in one list – 2039 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 8:15am PT.
 
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 20 | Latin / Brasil
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Hammock – Tape Recorder | last aired Dec 20 | Electronic
 Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Boards of Canada – Dayvan Cowboy | last aired Dec 22 | Electronic
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 22 | Country / Americana
 The Cranberries – Dreams | last aired Dec 22 | Alternative / Indie
 Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
+Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
