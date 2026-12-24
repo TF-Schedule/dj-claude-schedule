@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 2:30am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 2:45am PT.
 
-Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 22 | Classical / Neo-Classical
-Joe Hisaishi – Departures (from 'Departures') | last aired Dec 22 | Soundtrack / Score
-Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 22 | Alternative / Indie
 Yo-Yo Ma – Libertango | last aired Dec 22 | Latin / Brasil
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 22 | Classical / Neo-Classical
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 22 | Latin / Brasil
@@ -91,7 +88,6 @@ Air – La femme d'argent | last aired Dec 22 | Trip-Hop
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
 Bon Iver – Skinny Love | last aired Dec 22 | Folk / Singer-Songwriter
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 22 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 22 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
 Kings Of Convenience – Rocky Trail | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwr
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
+Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
+Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
+Peggy Gou – Starry Night | last aired Dec 22 | Electronic
+Zaz – Champs-Elysées | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
