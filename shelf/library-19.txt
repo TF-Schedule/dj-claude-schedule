@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 12:46am PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:00am PT.
 
-Fleet Foxes – Helplessness Blues | last aired Dec 23 | Folk / Singer-Songwriter
-Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
 Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
 Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
@@ -100,5 +98,7 @@ Tinariwen – Sastanàqqàm | last aired Dec 23 | Blues
 Bebel Gilberto – Samba Da Benção | last aired Dec 23 | Latin / Brasil
 Astor Piazzolla – Adiós Nonino | last aired Dec 23 | Latin / Brasil
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 23 | World / Global
+Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 23 | Soundtrack / Score
+Björk – Hyperballad | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

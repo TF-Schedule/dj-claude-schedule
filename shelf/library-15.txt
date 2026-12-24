@@ -1,4 +1,4 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 12:46am PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 1:00am PT.
 
 Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
 Brian Eno – Capsule | last aired Dec 20 | Electronic
@@ -67,7 +67,6 @@ JJ – Wasted Love | last aired Dec 21 | Pop
 KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 21 | Soul / R&B
 The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
-Sufjan Stevens – Fourth of July | last aired Dec 21 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 21 | Christmas / Holiday
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 21 | Christmas / Holiday
@@ -100,5 +99,6 @@ Dolly Parton – Coat of Many Colors | last aired Dec 21 | Country / Americana
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
 Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
+Journey – Lights (Album Version) | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
