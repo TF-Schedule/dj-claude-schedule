@@ -1,7 +1,5 @@
-Your whole library in one list – 2036 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 6:45am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 7:00am PT.
 
-Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
-Toto – Africa | last aired Dec 22 | Rock
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 Stevie Wonder – Superstition (Album Version) | last aired Dec 22 | Soul / R&B
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
@@ -15,7 +13,6 @@ Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 22 | Soul / R&B
 Etta James – At Last | last aired Dec 22 | Blues
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 22 | Soul / R&B
-Marvin Gaye – What's Going On | last aired Dec 22 | Soul / R&B
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 22 | Soundtrack / Score
 Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
@@ -52,7 +49,6 @@ Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
 Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
-Zaz – Champs-Elysées | last aired Dec 22 | Jazz
 The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-Songwriter
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 22 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Antonio Carlos Jobim – Wave | last aired Dec 23 | Latin / Brasil
 Nick Drake – Northern Sky | last aired Dec 23 | Folk / Singer-Songwriter
 Sea Power – Instrument of Surrender | last aired Dec 23 | Soundtrack / Score
 Phoebe Bridgers – Moon Song | last aired Dec 23 | Folk / Singer-Songwriter
+Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
+David Bowie – Space Oddity | last aired Dec 23 | Rock
+Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
+Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
