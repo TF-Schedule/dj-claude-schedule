@@ -1,9 +1,5 @@
-Your whole library in one list – 2026 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 5:00pm PT.
+Your whole library in one list – 2026 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 5:15pm PT.
 
-Kings Of Convenience – Rocky Trail | last aired Dec 22 | Folk / Singer-Songwriter
-Leonard Cohen – Anthem | last aired Dec 22 | Folk / Singer-Songwriter
-Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
-Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
@@ -100,5 +96,9 @@ Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
 Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
 Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
+The Cinematic Orchestra – To Build A Home | last aired Dec 23 | Trip-Hop
+Steely Dan – Home At Last | last aired Dec 23 | Jazz
+Boney M. – Gotta Go Home | last aired Dec 23 | Disco / Dance
+Luther Vandross – A House Is Not A Home | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
