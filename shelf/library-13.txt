@@ -1,7 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 2:30pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 2:45pm PT.
 
-Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
-Katy Perry – Roar | last aired Dec 17 | Rock
 Fred again.. – Victory Lap | last aired Dec 17 | Hip-Hop / Rap
 Michael Hutchence – Slide Away | last aired Dec 17 | Alternative / Indie
 Rhye – Open | last aired Dec 17 | Electronic
@@ -100,5 +98,7 @@ The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 19 | Country / Americana
+Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

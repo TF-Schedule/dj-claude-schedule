@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 2:30pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 2:45pm PT.
 
-Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
 Jeff Buckley – Dream Brother | last aired Dec 13 | Alternative / Indie
 Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
@@ -58,7 +57,6 @@ Dire Straits – Brothers in Arms | last aired Dec 15 | Folk / Singer-Songwriter
 Dire Straits – Money for Nothing | last aired Dec 15 | Rock
 The Doors – Riders on the Storm | last aired Dec 15 | Rock
 Santana – Oye Como Va | last aired Dec 15 | Latin / Brasil
-Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Electronic
 Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
@@ -100,5 +98,7 @@ Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
 Hozier – Take Me To Church | last aired Dec 17 | Blues
+Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
+Katy Perry – Roar | last aired Dec 17 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

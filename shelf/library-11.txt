@@ -1,4 +1,4 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 2:30pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 2:45pm PT.
 
 Quad City DJ's – Space Jam | last aired Dec 8 | Hip-Hop / Rap
 Autechre – Clipper | last aired Dec 8 | Electronic
@@ -80,7 +80,6 @@ MGMT – Time to Pretend (Album Version) | last aired Dec 12 | Electronic
 Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
 Cunninlynguists – My Habit (I Haven't Changed) | last aired Dec 12 | Hip-Hop / Rap
 Tyler, The Creator – Ring Ring Ring | last aired Dec 12 | Hip-Hop / Rap
-The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 12 | Soul / R&B
 Alvvays – Belinda Says | last aired Dec 12 | Alternative / Indie
 Wild Nothing – Chinatown | last aired Dec 12 | Alternative / Indie
 Cage The Elephant – What I'm Becoming | last aired Dec 12 | Alternative / Indie
@@ -100,5 +99,6 @@ Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
 Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
+Marisa Monte – Beija Eu | last aired Dec 13 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
