@@ -1,7 +1,5 @@
-Your whole library in one list – 2027 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 6:00pm PT.
+Your whole library in one list – 2028 titles, longest unplayed first (titles 1401-1500). Updated Dec 23, 6:15pm PT.
 
-João Gilberto – Garota de Ipanema (Live) | last aired Dec 19 | Latin / Brasil
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 19 | Latin / Brasil
 Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 19 | Disco / Dance
 Rufus – Ain't Nobody (Album Version) | last aired Dec 19 | Disco / Dance
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 19 | Disco / Dance
@@ -44,9 +42,7 @@ Tycho – Dive | last aired Dec 20 | Electronic
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 20 | Electronic
 Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
 Brian Eno – Capsule | last aired Dec 20 | Electronic
-Donny Hathaway – A Song for You | last aired Dec 20 | Soul / R&B
 Donny Hathaway – Jealous Guy (Live) | last aired Dec 20 | Soul / R&B
-Al Green – The Lord Will Make a Way | last aired Dec 20 | Soul / R&B
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 20 | Reggae / Dub
 Stevie Wonder – I Wish | last aired Dec 20 | Soul / R&B
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 20 | Country / Americana
@@ -100,5 +96,9 @@ A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired De
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 21 | Electronic
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
 Dead Can Dance – Bird | last aired Dec 21 | World / Global
+William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
+Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
+Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

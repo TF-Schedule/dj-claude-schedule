@@ -1,6 +1,5 @@
-Your whole library in one list – 2027 titles, longest unplayed first (titles 401-500). Updated Dec 23, 6:00pm PT.
+Your whole library in one list – 2028 titles, longest unplayed first (titles 401-500). Updated Dec 23, 6:15pm PT.
 
-Ana Sofia Varela – Fado Vadio (Má Fama) | last aired Dec 2 | World / Global
 Cartola – As Rosas Não Falam | last aired Dec 2 | Latin / Brasil
 Wir Sind Helden – Denkmal | last aired Dec 2 | Rock
 Silverchair – Ana's Song (Open Fire) | last aired Dec 2 | Alternative / Indie
@@ -100,5 +99,6 @@ Chappell Roan – Good Luck, Babe! | last aired Dec 3 | Pop
 Taylor Swift – Cruel Summer | last aired Dec 3 | Pop
 Amy Macdonald – This Is The Life | last aired Dec 3 | Folk / Singer-Songwriter
 The Click Five – Just the Girl (Album Version) | last aired Dec 3 | Alternative / Indie
+Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 3 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-6.txt

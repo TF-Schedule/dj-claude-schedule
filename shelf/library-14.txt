@@ -1,7 +1,5 @@
-Your whole library in one list – 2027 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 6:00pm PT.
+Your whole library in one list – 2028 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 6:15pm PT.
 
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 17 | Soul / R&B
-Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Electronic
 Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
@@ -100,5 +98,7 @@ Jorge Ben Jor – Mas, Que Nada! | last aired Dec 19 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 19 | Latin / Brasil
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 Santana – Black Magic Woman | last aired Dec 19 | Latin / Brasil
+João Gilberto – Garota de Ipanema (Live) | last aired Dec 19 | Latin / Brasil
+Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 19 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

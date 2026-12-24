@@ -1,9 +1,5 @@
-Your whole library in one list – 2027 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 6:00pm PT.
+Your whole library in one list – 2028 titles, longest unplayed first (titles 1801-1900). Updated Dec 23, 6:15pm PT.
 
-Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 22 | Classical / Neo-Classical
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 22 | Classical / Neo-Classical
-Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 22 | Classical / Neo-Classical
 Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 Sigur Rós – Hoppípolla | last aired Dec 22 | Alternative / Indie
 Enya – Journey of the Angels | last aired Dec 22 | Christmas / Holiday
@@ -100,5 +96,9 @@ Tycho – A Walk | last aired Dec 23 | Electronic
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 23 | Folk / Singer-Songwriter
 Wham! – Last Christmas (Single Version) | last aired Dec 23 | Christmas / Holiday
 Bear McCreary – Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired Dec 23 | Soundtrack / Score
+Mark Knopfler – The Long Road | last aired Dec 23 | Country / Americana
+Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 23 | Rock
+Johnny Cash – Folsom Prison Blues | last aired Dec 23 | Blues
+Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
