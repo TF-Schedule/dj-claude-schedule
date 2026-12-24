@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 2:00am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 2:15am PT.
 
-Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
-FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
-Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 M83 – Midnight City | last aired Dec 23 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
@@ -100,5 +97,8 @@ U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 23 | Al
 Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 23 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
+Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 23 | Electronic
+Nils Frahm – Familiar | last aired Dec 23 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

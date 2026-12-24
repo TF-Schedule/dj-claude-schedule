@@ -1,4 +1,4 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 2:00am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 2:15am PT.
 
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 18 | Latin / Brasil
@@ -77,7 +77,6 @@ Whitney Houston – I Have Nothing | last aired Dec 19 | Soul / R&B
 Tears For Fears – Mad World | last aired Dec 19 | Pop
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
-Cyndi Lauper – All Through the Night | last aired Dec 19 | Alternative / Indie
 The Isley Brothers – Between the Sheets | last aired Dec 19 | Soul / R&B
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
 Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | Jazz
@@ -100,5 +99,6 @@ Brian Eno – Capsule | last aired Dec 20 | Electronic
 Donny Hathaway – Jealous Guy (Live) | last aired Dec 20 | Soul / R&B
 Stevie Wonder – I Wish | last aired Dec 20 | Soul / R&B
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
