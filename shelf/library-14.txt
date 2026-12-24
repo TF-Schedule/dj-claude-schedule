@@ -1,7 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 9:45pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1301-1400). Updated Dec 23, 10:00pm PT.
 
-Dara – Bangaranga | last aired Dec 18 | Disco / Dance
-Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
 Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
 Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
@@ -73,7 +71,6 @@ Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
 Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
 Eric Clapton – Change the World | last aired Dec 19 | Blues
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 19 | Latin / Brasil
-Elis Regina – Águas De Marco | last aired Dec 19 | Latin / Brasil
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 Santana – Black Magic Woman | last aired Dec 19 | Latin / Brasil
 João Gilberto – Garota de Ipanema (Live) | last aired Dec 19 | Latin / Brasil
@@ -100,5 +97,8 @@ Astor Piazzolla – Milonga Del Angel | last aired Dec 19 | Latin / Brasil
 Fela Kuti – Water No Get Enemy | last aired Dec 19 | World / Global
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
 Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | Jazz
+Portishead – Glory Box (Album Version) | last aired Dec 19 | Trip-Hop
+The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
+Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 19 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

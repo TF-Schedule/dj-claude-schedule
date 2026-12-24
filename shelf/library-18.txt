@@ -1,9 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 9:45pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 10:00pm PT.
 
-Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 22 | Soul / R&B
-Etta James – At Last | last aired Dec 22 | Blues
-Chet Baker – My Funny Valentine | last aired Dec 22 | Jazz
-Bill Evans – Peace Piece (Album Version) | last aired Dec 22 | Jazz
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 22 | Soul / R&B
 Nina Simone – Feeling Good | last aired Dec 22 | Jazz
 Marvin Gaye – What's Going On | last aired Dec 22 | Soul / R&B
@@ -100,5 +96,9 @@ Chicane – Saltwater | last aired Dec 23 | Electronic
 Clannad – Theme From Harry's Game | last aired Dec 23 | Pop
 Bobby Helms – Jingle Bell Rock | last aired Dec 23 | Christmas / Holiday
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 23 | Soundtrack / Score
+Helios – First Dream Called Ocean | last aired Dec 23 | Electronic
+Patricia Kaas – La mer | last aired Dec 23 | Jazz
+Chris Snelling – Le onde | last aired Dec 23 | Classical / Neo-Classical
+Antonio Carlos Jobim – Wave | last aired Dec 23 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
