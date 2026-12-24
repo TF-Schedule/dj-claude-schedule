@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 2:45pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 3:00pm PT.
 
-Mike Oldfield – Moonlight Shadow | last aired Dec 23 | Rock
 Richard Ashcroft – Break The Night With Colour | last aired Dec 23 | Classical / Neo-Classical
 Soundgarden – Black Hole Sun | last aired Dec 23 | Alternative / Indie
 Bing Crosby – White Christmas | last aired Dec 23 | Christmas / Holiday
@@ -100,5 +99,6 @@ Stevie Wonder – Higher Ground (Album Version) | last aired Dec 23 | Soul / R&B
 Jim James – St. James Infirmary | last aired Dec 23 | Blues
 The Waitresses – Christmas Wrapping | last aired Dec 23 | Christmas / Holiday
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 23 | Country / Americana
+Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

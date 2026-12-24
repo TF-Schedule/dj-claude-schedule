@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 2:45pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 3:00pm PT.
 
-Little People – Start Shootin' | last aired Dec 22 | Trip-Hop
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 22 | Classical / Neo-Classical
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 22 | Soundtrack / Score
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 22 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Gigi Perez – Sailor Song | last aired Dec 23 | Folk / Singer-Songwriter
 Suzanne Ciani – Oceanium | last aired Dec 23 | Electronic
 Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
 Chicane – Saltwater | last aired Dec 23 | Electronic
+Clannad – Theme From Harry's Game | last aired Dec 23 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

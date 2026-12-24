@@ -1,6 +1,5 @@
-Your whole library in one list – 2048 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 2:45pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 3:00pm PT.
 
-Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Ashra – Midnight On Mars | last aired Dec 23 | Electronic
 Hans Zimmer – S.T.A.Y. | last aired Dec 23 | Soundtrack / Score
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
@@ -100,5 +99,6 @@ Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 Home – We're Finally Landing | last aired Dec 24 | Electronic
 João Gilberto – Chega de Saudade | last aired Dec 24 | Latin / Brasil
 Chet Baker – My Funny Valentine | last aired Dec 24 | Jazz
+Miles Davis – So What | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
