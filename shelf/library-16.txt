@@ -1,4 +1,4 @@
-Your whole library in one list – 2026 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 5:30pm PT.
+Your whole library in one list – 2027 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 5:45pm PT.
 
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
 Dead Can Dance – Bird | last aired Dec 21 | World / Global
@@ -33,7 +33,6 @@ Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last 
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 21 | Christmas / Holiday
 Chet Baker – Almost Blue | last aired Dec 21 | Jazz
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
-Nat King Cole – Nature Boy | last aired Dec 21 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 21 | Pop
 Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
 Dean Martin – Everybody Loves Somebody | last aired Dec 21 | Pop
@@ -42,7 +41,6 @@ Carole King – It's Too Late | last aired Dec 21 | Folk / Singer-Songwriter
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 21 | Soul / R&B
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 21 | Jazz
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Billy Joel – Vienna (Album Version) | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
@@ -57,7 +55,6 @@ Wax Tailor – Just a Candle | last aired Dec 21 | Trip-Hop
 Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
 Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
 MGMT – Little Dark Age | last aired Dec 21 | Alternative / Indie
-The Dave Brubeck Quartet – Take Five | last aired Dec 21 | Jazz
 Anita Baker – Sweet Love | last aired Dec 21 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 21 | Soul / R&B
 Miles Davis – So What | last aired Dec 21 | Jazz
@@ -100,5 +97,8 @@ Sleeping At Last – Saturn | last aired Dec 22 | Folk / Singer-Songwriter
 Portishead – Wandering Star | last aired Dec 22 | Trip-Hop
 Petra Haden – Moon River | last aired Dec 22 | Pop
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | Rock
+Björk – Pagan Poetry | last aired Dec 22 | Alternative / Indie
+A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 22 | Folk / Singer-Songwriter
+Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
