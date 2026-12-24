@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 1:30am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 1:45am PT.
 
-Earth, Wind & Fire – Shining Star | last aired Dec 22 | Soul / R&B
-Evergrey – In Orbit | last aired Dec 22 | Metal
-Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 22 | Electronic
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 22 | Rock
 Little People – Start Shootin' | last aired Dec 22 | Trip-Hop
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 22 | Electronic
@@ -100,5 +97,8 @@ Air – La femme d'argent | last aired Dec 22 | Trip-Hop
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
 Bon Iver – Skinny Love | last aired Dec 22 | Folk / Singer-Songwriter
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 22 | Folk / Singer-Songwriter
+Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 22 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Boxer | last aired Dec 22 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

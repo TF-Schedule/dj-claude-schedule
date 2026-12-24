@@ -1,8 +1,5 @@
-Your whole library in one list – 2035 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:30am PT.
+Your whole library in one list – 2035 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:45am PT.
 
-The Cinematic Orchestra – To Build A Home | last aired Dec 23 | Trip-Hop
-Steely Dan – Home At Last | last aired Dec 23 | Jazz
-Boney M. – Gotta Go Home | last aired Dec 23 | Disco / Dance
 Luther Vandross – A House Is Not A Home | last aired Dec 23 | Soul / R&B
 Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Songwriter
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
@@ -100,5 +97,8 @@ Björk – Hyperballad | last aired Dec 23 | Electronic
 Khruangbin – August 10 | last aired Dec 23 | Soul / R&B
 Teresa Teng – 月亮代表我的心 | last aired Dec 23 | World / Global
 Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 | Country / Americana
+Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
+Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 23 | Christmas / Holiday
+Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
