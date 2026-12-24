@@ -1,11 +1,9 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 10:00pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 10:15pm PT.
 
-Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
-Mulatu Astatke – Yègellé Tezeta | last aired Dec 15 | Jazz
 Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 15 | Soul / R&B
 Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
@@ -31,7 +29,6 @@ Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
 Four Tet – Two Thousand and Seventeen | last aired Dec 16 | Electronic
 Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
 Joe Hisaishi – Symphonic Suite “Princess Mononoke”2021 : V. Mononoke Hime (Live) | last aired Dec 17 | Soundtrack / Score
-Split Enz – I Got You | last aired Dec 17 | Alternative / Indie
 Olivia Foa'i – Aulelei | last aired Dec 17 | World / Global
 Apo Hiking Society – When I Met You | last aired Dec 17 | Pop
 Ledward Kaapana – Salomila (Live) | last aired Dec 17 | World / Global
@@ -100,5 +97,8 @@ Marija Šerifović – Molitva | last aired Dec 18 | World / Global
 Joker Out – Novi Val | last aired Dec 18 | Alternative / Indie
 Dara – Bangaranga | last aired Dec 18 | Disco / Dance
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
+Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
+Loreen – Euphoria | last aired Dec 18 | Disco / Dance
+Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 18 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
