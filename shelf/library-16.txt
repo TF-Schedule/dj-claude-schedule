@@ -1,6 +1,5 @@
-Your whole library in one list – 2047 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 1:45pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 2:00pm PT.
 
-Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
 Vangelis – La petite fille de la mer | last aired Dec 22 | Soundtrack / Score
@@ -14,7 +13,6 @@ Joe Hisaishi – Departures (from 'Departures') | last aired Dec 22 | Soundtrack
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 22 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 22 | Classical / Neo-Classical
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 22 | Rock
-Stevie Wonder – Golden Lady | last aired Dec 22 | Soul / R&B
 Dire Straits – Sultans of Swing | last aired Dec 22 | Rock
 Big Foot Mama – Led s severa | last aired Dec 22 | Rock
 Prince – Kiss (LP Version) | last aired Dec 22 | Soul / R&B
@@ -100,5 +98,7 @@ The Magnetic Fields – Born on a Train | last aired Dec 23 | Alternative / Indi
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 23 | Country / Americana
 Tangerine Dream – Love On A Real Train | last aired Dec 23 | Soundtrack / Score
 Sigur Rós – Sé Lest | last aired Dec 23 | Rock
+Khruangbin – A Calf Born In Winter | last aired Dec 23 | Soul / R&B
+Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2047 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:45pm PT.
+Your whole library in one list – 2048 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 2:00pm PT.
 
-The O'Jays – Back Stabbers | last aired Dec 23 | Soul / R&B
-DannyLux – SIRENA | last aired Dec 23 | Latin / Brasil
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 23 | Soul / R&B
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 23 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 23 | Soul / R&B
@@ -100,5 +98,7 @@ Bon Iver – Holocene | last aired Dec 24 | Folk / Singer-Songwriter
 Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Singer-Songwriter
 Norah Jones – The Christmas Waltz | last aired Dec 24 | Christmas / Holiday
+Sufjan Stevens – Mystery of Love | last aired Dec 24 | Folk / Singer-Songwriter
+Johnny Cash – Ring of Fire | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
