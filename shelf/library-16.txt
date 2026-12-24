@@ -1,6 +1,5 @@
-Your whole library in one list – 2046 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:15pm PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:30pm PT.
 
-Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 22 | Alternative / Indie
@@ -84,7 +83,6 @@ Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Ro
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 22 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
-Leonard Cohen – Anthem | last aired Dec 22 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 Sigur Rós – Hoppípolla | last aired Dec 22 | Alternative / Indie
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
 Nils Frahm – Says | last aired Dec 22 | Classical / Neo-Classical
+Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 22 | Christmas / Holiday
+Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 22 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
