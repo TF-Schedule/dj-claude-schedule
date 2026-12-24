@@ -1,8 +1,5 @@
-Your whole library in one list – 2036 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 5:45am PT.
+Your whole library in one list – 2036 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 6:00am PT.
 
-Jim James – St. James Infirmary | last aired Dec 23 | Blues
-The Waitresses – Christmas Wrapping | last aired Dec 23 | Christmas / Holiday
-Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 23 | Country / Americana
 Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Ashra – Midnight On Mars | last aired Dec 23 | Electronic
 Hans Zimmer – S.T.A.Y. | last aired Dec 23 | Soundtrack / Score
@@ -100,5 +97,8 @@ Simon & Garfunkel – The Boxer | last aired Dec 24 | Folk / Singer-Songwriter
 Kate Bush – Under The Ivy | last aired Dec 24 | Pop
 Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
+Home – We're Finally Landing | last aired Dec 24 | Electronic
+João Gilberto – Chega de Saudade | last aired Dec 24 | Latin / Brasil
+Chet Baker – My Funny Valentine | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
