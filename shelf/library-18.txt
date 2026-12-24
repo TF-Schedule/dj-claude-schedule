@@ -1,8 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 9:15pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1701-1800). Updated Dec 23, 9:30pm PT.
 
-Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
-The Staple Singers – I'll Take You There | last aired Dec 22 | Soul / R&B
-Al Green – Let's Stay Together | last aired Dec 22 | Soul / R&B
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
 Norah Jones – The Christmas Waltz | last aired Dec 22 | Christmas / Holiday
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 22 | Soul / R&B
@@ -100,5 +97,8 @@ Mariah Carey – All I Want for Christmas Is You | last aired Dec 23 | Christmas
 Sigur Rós – Starálfur | last aired Dec 23 | Alternative / Indie
 Ryuichi Sakamoto – energy flow | last aired Dec 23 | Classical / Neo-Classical
 Gigi Perez – Sailor Song | last aired Dec 23 | Folk / Singer-Songwriter
+Suzanne Ciani – Oceanium | last aired Dec 23 | Electronic
+Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
+Chicane – Saltwater | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
