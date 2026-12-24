@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 24, 12:30pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 24, 12:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -87,7 +87,6 @@ Ella Fitzgerald – Summertime | last aired Dec 21 | 130x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | 61x
 Yussef Kamaal – Strings of Light | last aired Dec 21 | 114x
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | 23x
-Laufey – Madwoman | last aired Dec 22 | 54x
 Shakatak – Night Birds | last aired Dec 22 | 33x
 Erykah Badu – On & On | last aired Dec 22 | 132x
 SWV – Weak | last aired Dec 22 | 25x
@@ -100,5 +99,6 @@ Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 22 | 91x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 22 | 51x
 Betty Carter – Moonlight in Vermont | last aired Dec 22 | 36x
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 23 | 32x
+Fiona Apple – Slow Like Honey | last aired Dec 23 | 33x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

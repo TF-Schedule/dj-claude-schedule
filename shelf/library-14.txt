@@ -1,6 +1,5 @@
-Your whole library in one list – 2046 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 12:30pm PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 12:45pm PT.
 
-Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
 Madness – Our House | last aired Dec 19 | Reggae / Dub
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
@@ -100,5 +99,6 @@ Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R
 Cocteau Twins – Ivo | last aired Dec 21 | Alternative / Indie
 Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
+Ride – Vapour Trail | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
