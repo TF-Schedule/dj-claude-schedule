@@ -1,9 +1,5 @@
-Your whole library in one list – 2044 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 10:30am PT.
+Your whole library in one list – 2044 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 10:45am PT.
 
-Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 22 | Folk / Singer-Songwriter
-Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
-José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
-Leonard Cohen – Anthem | last aired Dec 22 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Son
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
 Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
+Milton Nascimento – Bridges (Travessia) | last aired Dec 23 | Latin / Brasil
+Tycho – A Walk | last aired Dec 23 | Electronic
+The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 23 | Folk / Singer-Songwriter
+Wham! – Last Christmas (Single Version) | last aired Dec 23 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
