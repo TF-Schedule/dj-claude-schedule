@@ -1,6 +1,5 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:30am PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:45am PT.
 
-Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Journey – Lights (Album Version) | last aired Dec 21 | Rock
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
 Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
@@ -15,7 +14,6 @@ Tarkan – Şımarık | last aired Dec 21 | World / Global
 ABBA – Don't Shut Me Down | last aired Dec 21 | Pop
 Daft Punk – Something About Us | last aired Dec 21 | Electronic
 Harris Jayaraj – Adiyae Kolluthey (From "Vaaranam Aayiram") | last aired Dec 21 | Soundtrack / Score
-Hania Rani – Eden | last aired Dec 21 | Classical / Neo-Classical
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 21 | Electronic
 Goldmund – Threnody | last aired Dec 21 | Classical / Neo-Classical
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 21 | Electronic
@@ -100,5 +98,7 @@ Electric Light Orchestra – Mr. Blue Sky | last aired Dec 22 | Rock
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 22 | Christmas / Holiday
 Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
+Diana Krall – How Deep Is The Ocean | last aired Dec 22 | Jazz
+Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
