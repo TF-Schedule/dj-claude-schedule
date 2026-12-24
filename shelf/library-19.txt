@@ -1,8 +1,5 @@
-Your whole library in one list – 2045 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 11:45am PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 12:00pm PT.
 
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 23 | Latin / Brasil
-Blossom Dearie – It Amazes Me | last aired Dec 23 | Jazz
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 23 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 23 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 23 | Jazz
 Miles Davis – Blue in Green | last aired Dec 23 | Jazz
@@ -100,5 +97,8 @@ Iron & Wine – Naked as We Came | last aired Dec 24 | Folk / Singer-Songwriter
 Arvo Pärt – Spiegel im spiegel | last aired Dec 24 | Classical / Neo-Classical
 Kate Bush – Coffee Homeground | last aired Dec 24 | Alternative / Indie
 Hania Rani – Eden | last aired Dec 24 | Classical / Neo-Classical
+Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwriter
+Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-Classical
+Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

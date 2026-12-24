@@ -1,7 +1,5 @@
-Your whole library in one list – 2045 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 11:45am PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 12:00pm PT.
 
-The Clash – London Calling | last aired Dec 19 | Alternative / Indie
-Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
 Madness – Our House | last aired Dec 19 | Reggae / Dub
@@ -100,5 +98,7 @@ William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastere
 Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
 Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
+Cocteau Twins – Ivo | last aired Dec 21 | Alternative / Indie
+Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

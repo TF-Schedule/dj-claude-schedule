@@ -1,7 +1,5 @@
-Your whole library in one list – 2045 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 11:45am PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 12:00pm PT.
 
-Cocteau Twins – Ivo | last aired Dec 21 | Alternative / Indie
-Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 Ride – Vapour Trail | last aired Dec 21 | Alternative / Indie
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 21 | Folk / Singer-Songwriter
@@ -83,7 +81,6 @@ Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
 Ryuichi Sakamoto – andata | last aired Dec 22 | Classical / Neo-Classical
 Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 Beach House – Bluebird | last aired Dec 22 | Alternative / Indie
-Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 22 | Alternative / Indie
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
 Tycho – Awake | last aired Dec 22 | Electronic
@@ -100,5 +97,8 @@ Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
 Blur – Song 2 | last aired Dec 22 | Alternative / Indie
 The Sundays – Wild Horses | last aired Dec 22 | Alternative / Indie
 Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
+Canned Heat – On The Road Again | last aired Dec 22 | Blues
+Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
+John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

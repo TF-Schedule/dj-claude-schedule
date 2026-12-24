@@ -1,8 +1,5 @@
-Your whole library in one list – 2045 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 11:45am PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 12:00pm PT.
 
-Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwriter
-Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-Classical
-Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
 Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
@@ -100,5 +97,8 @@ Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwr
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 24 | Latin / Brasil
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 24 | Latin / Brasil
 Nat King Cole – Autumn Leaves | last aired Dec 24 | Pop
+Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
+Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 24 | Classical / Neo-Classical
+Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

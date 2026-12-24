@@ -1,8 +1,5 @@
-Your whole library in one list – 2045 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 11:45am PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 12:00pm PT.
 
-Canned Heat – On The Road Again | last aired Dec 22 | Blues
-Santana – Maria Maria | last aired Dec 22 | Latin / Brasil
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
 Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
@@ -100,5 +97,8 @@ Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 22 | Classical / Neo-Classical
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 22 | Classical / Neo-Classical
 Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
+Sigur Rós – Hoppípolla | last aired Dec 22 | Alternative / Indie
+Enya – Journey of the Angels | last aired Dec 22 | Christmas / Holiday
+Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
