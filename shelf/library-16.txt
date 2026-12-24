@@ -1,6 +1,5 @@
-Your whole library in one list – 2044 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 11:00am PT.
+Your whole library in one list – 2045 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 11:15am PT.
 
-Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | Rock
 Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
 Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
 Blur – Song 2 | last aired Dec 22 | Alternative / Indie
@@ -32,8 +31,6 @@ Little People – Start Shootin' | last aired Dec 22 | Trip-Hop
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 22 | Electronic
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 22 | Classical / Neo-Classical
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 22 | Soundtrack / Score
-Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 22 | Alternative / Indie
-Yo-Yo Ma – Libertango | last aired Dec 22 | Latin / Brasil
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 22 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 22 | Classical / Neo-Classical
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 22 | Rock
@@ -100,5 +97,8 @@ Leonard Cohen – Anthem | last aired Dec 22 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
+Ben Harper – Yard Sale | last aired Dec 22 | Blues
+Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
+Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
