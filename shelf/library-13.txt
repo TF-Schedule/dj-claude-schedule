@@ -1,4 +1,4 @@
-Your whole library in one list – 2032 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 8:15pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1201-1300). Updated Dec 23, 8:30pm PT.
 
 Wings – Goodnight Tonight (Single Version) | last aired Dec 15 | Disco / Dance
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Electronic
@@ -33,7 +33,6 @@ Alicia Keys – Fallin' (Album Version) | last aired Dec 16 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 16 | Soul / R&B
 Frank Ocean – Pink + White | last aired Dec 16 | Soul / R&B
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | Jazz
-The Band – The Weight (Remastered 2000) | last aired Dec 16 | Country / Americana
 Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 16 | Jazz
 Four Tet – Two Thousand and Seventeen | last aired Dec 16 | Electronic
@@ -100,5 +99,6 @@ Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 17 | Country / Americana
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
+Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
