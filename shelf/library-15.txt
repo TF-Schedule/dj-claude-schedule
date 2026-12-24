@@ -1,6 +1,5 @@
-Your whole library in one list – 2044 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 10:45am PT.
+Your whole library in one list – 2044 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 11:00am PT.
 
-A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 21 | Electronic
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
 Dead Can Dance – Bird | last aired Dec 21 | World / Global
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
@@ -32,7 +31,6 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jaz
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
-Billy Joel – Vienna (Album Version) | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Stevie Wonder – Go Home | last aired Dec 21 | Soul / R&B
@@ -100,5 +98,7 @@ Shakatak – Night Birds | last aired Dec 22 | Jazz
 Sneaker Pimps – 6 Underground | last aired Dec 22 | Trip-Hop
 Erykah Badu – On & On | last aired Dec 22 | Jazz
 Mazzy Star – Fade Into You | last aired Dec 22 | Pop
+Daft Punk – Around the World | last aired Dec 22 | Electronic
+SWV – Weak | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

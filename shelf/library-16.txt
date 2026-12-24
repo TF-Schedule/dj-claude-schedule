@@ -1,7 +1,5 @@
-Your whole library in one list – 2044 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 10:45am PT.
+Your whole library in one list – 2044 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 11:00am PT.
 
-Daft Punk – Around the World | last aired Dec 22 | Electronic
-SWV – Weak | last aired Dec 22 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | Rock
 Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
 Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
@@ -68,7 +66,6 @@ Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
-Roberta Flack – Killing Me Softly With His Song | last aired Dec 22 | Soul / R&B
 Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
 Etta James – At Last | last aired Dec 22 | Blues
@@ -100,5 +97,8 @@ Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired
 Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
 Leonard Cohen – Anthem | last aired Dec 22 | Folk / Singer-Songwriter
+Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
+Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
+Josh Rouse – Street Lights | last aired Dec 22 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
