@@ -1,8 +1,5 @@
-Your whole library in one list – 2046 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 12:45pm PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 1:00pm PT.
 
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 23 | Jazz
-Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
-Edith Piaf – La Vie en rose | last aired Dec 23 | Folk / Singer-Songwriter
 The Impressions – People Get Ready (Single Version) | last aired Dec 23 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 23 | Soul / R&B
 Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 23 | Christmas / Holiday
@@ -100,5 +97,8 @@ Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Globa
 Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 24 | Other
 Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
 Angélique Kidjo – Agolo | last aired Dec 24 | World / Global
+Burna Boy – Last Last | last aired Dec 24 | Reggae / Dub
+Wizkid – Essence | last aired Dec 24 | Soul / R&B
+Fela Kuti – Water No Get Enemy | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

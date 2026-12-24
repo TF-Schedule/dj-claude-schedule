@@ -1,8 +1,5 @@
-Your whole library in one list – 2046 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 12:45pm PT.
+Your whole library in one list – 2046 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 1:00pm PT.
 
-Burna Boy – Last Last | last aired Dec 24 | Reggae / Dub
-Wizkid – Essence | last aired Dec 24 | Soul / R&B
-Fela Kuti – Water No Get Enemy | last aired Dec 24 | World / Global
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 24 | World / Global
 Ella Fitzgerald – Sleigh Ride | last aired Dec 24 | Christmas / Holiday
 Golden Earring – Radar Love | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 24 | Christm
 Chet Atkins – Silent Night | last aired Dec 24 | Christmas / Holiday
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
+The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
+Petra Haden – Moon River | last aired Dec 24 | Pop
+Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
