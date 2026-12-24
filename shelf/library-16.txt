@@ -1,13 +1,11 @@
-Your whole library in one list – 2031 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 8:00pm PT.
+Your whole library in one list – 2032 titles, longest unplayed first (titles 1501-1600). Updated Dec 23, 8:15pm PT.
 
-Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
 JJ – Wasted Love | last aired Dec 21 | Pop
 KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 21 | Soul / R&B
 The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Sufjan Stevens – Fourth of July | last aired Dec 21 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
-Fleet Foxes – Mykonos | last aired Dec 21 | Classical / Neo-Classical
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 21 | Christmas / Holiday
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 21 | Christmas / Holiday
 Chet Baker – Almost Blue | last aired Dec 21 | Jazz
@@ -100,5 +98,7 @@ Fleetwood Mac – Albatross | last aired Dec 22 | Blues
 Sufjan Stevens – Mystery of Love | last aired Dec 22 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 22 | Folk / Singer-Songwriter
 Fleet Foxes – White Winter Hymnal | last aired Dec 22 | Country / Americana
+Sufjan Stevens – Should Have Known Better | last aired Dec 22 | Folk / Singer-Songwriter
+Khruangbin – Friday Morning | last aired Dec 22 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
