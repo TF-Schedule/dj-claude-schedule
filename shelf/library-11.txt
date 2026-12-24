@@ -1,7 +1,5 @@
-Your whole library in one list – 2045 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 11:30am PT.
+Your whole library in one list – 2045 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 11:45am PT.
 
-Rozen – Voice of NO Return | last aired Dec 8 | Soundtrack / Score
-Susumu Yokota – Saku | last aired Dec 8 | Classical / Neo-Classical
 Groove Armada – My Friend (Album Version) | last aired Dec 8 | Electronic
 The Civil Wars – The One That Got Away | last aired Dec 8 | Folk / Singer-Songwriter
 Prince Fatty – The Beat Goes On | last aired Dec 8 | Reggae / Dub
@@ -100,5 +98,7 @@ The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 12 | Alternative / Indie
 The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 Pink Floyd – Money | last aired Dec 12 | Rock
+Pink Floyd – Coming Back to Life | last aired Dec 12 | Rock
+Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
