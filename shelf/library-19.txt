@@ -1,7 +1,5 @@
-Your whole library in one list – 2042 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 9:45am PT.
+Your whole library in one list – 2043 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 10:00am PT.
 
-Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 23 | Christmas / Holiday
-Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 Al Di Meola – Red Moon | last aired Dec 23 | Jazz
 Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
@@ -100,5 +98,7 @@ Paco de Lucía – Entre Dos Aguas | last aired Dec 23 | Latin / Brasil
 Ólafur Arnalds – saman | last aired Dec 23 | Classical / Neo-Classical
 Ryuichi Sakamoto – energy flow | last aired Dec 23 | Classical / Neo-Classical
 ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
+U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 23 | Alternative / Indie
+Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
