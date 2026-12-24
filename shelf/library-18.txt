@@ -1,8 +1,5 @@
-Your whole library in one list – 2040 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 9:00am PT.
+Your whole library in one list – 2041 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 9:15am PT.
 
-Leon Bridges – Coming Home | last aired Dec 23 | Soul / R&B
-John Denver – Take Me Home, Country Roads | last aired Dec 23 | Country / Americana
-Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
 Fleet Foxes – Helplessness Blues | last aired Dec 23 | Folk / Singer-Songwriter
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
 Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ José Feliciano – Feliz Navidad | last aired Dec 23 | Christmas / Holiday
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 23 | Jazz
 Zaz – Sous le ciel de Paris | last aired Dec 23 | Jazz
 Tinariwen – Sastanàqqàm | last aired Dec 23 | Blues
+Bebel Gilberto – Samba Da Benção | last aired Dec 23 | Latin / Brasil
+Astor Piazzolla – Adiós Nonino | last aired Dec 23 | Latin / Brasil
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 23 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

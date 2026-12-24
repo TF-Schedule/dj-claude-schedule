@@ -1,8 +1,5 @@
-Your whole library in one list – 2040 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 9:00am PT.
+Your whole library in one list – 2041 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 9:15am PT.
 
-Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
-Ryuichi Sakamoto – andata | last aired Dec 22 | Classical / Neo-Classical
-Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 Beach House – Bluebird | last aired Dec 22 | Alternative / Indie
 Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 22 | Alternative / Indie
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
@@ -100,5 +97,8 @@ Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 22 | Pop
 Richard O Brien – The Time Warp | last aired Dec 22 | Rock
+Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 22 | Rock
+John Williams – Theme From Superman (Concert Version) | last aired Dec 22 | Soundtrack / Score
+Henry Mancini – Moon River (Remastered) | last aired Dec 22 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2040 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 9:00am PT.
+Your whole library in one list – 2041 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 9:15am PT.
 
-Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
-Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
-Pedro Infante – Amorcito corazón | last aired Dec 21 | Latin / Brasil
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
 Caifanes – Afuera | last aired Dec 21 | Rock
 Zoé – Vía Láctea | last aired Dec 21 | Pop
@@ -100,5 +97,8 @@ Hozier – From Eden | last aired Dec 22 | Soul / R&B
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 22 | Classical / Neo-Classical
 Explosions In The Sky – Your Hand in Mine | last aired Dec 22 | Rock
 Nils Frahm – All Melody | last aired Dec 22 | Classical / Neo-Classical
+Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
+Ryuichi Sakamoto – andata | last aired Dec 22 | Classical / Neo-Classical
+Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
