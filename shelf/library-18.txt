@@ -1,8 +1,5 @@
-Your whole library in one list – 2045 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 11:15am PT.
+Your whole library in one list – 2045 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 11:30am PT.
 
-Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
-Earth, Wind & Fire – September | last aired Dec 23 | Disco / Dance
-Stevie Wonder – Sir Duke | last aired Dec 23 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 23 | Soul / R&B
 Al Green – Love and Happiness | last aired Dec 23 | Soul / R&B
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 23 | Soul / R&B
@@ -100,5 +97,8 @@ Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
+Kavinsky – Nightcall | last aired Dec 23 | Electronic
+Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
