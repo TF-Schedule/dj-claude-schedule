@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 7:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 7:30am PT.
 
-Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
-Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
-Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
 Wham! – Last Christmas (Single Version) | last aired Dec 24 | Christmas / Holiday
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Lati
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Ryuichi Sakamoto – energy flow | last aired Dec 25 | Classical / Neo-Classical
 Tinariwen – Sastanàqqàm | last aired Dec 25 | Blues
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
+Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
+Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
