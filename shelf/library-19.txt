@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:30pm PT.
 
-Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
-Crowded House – Weather With You | last aired Dec 24 | Rock
 Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 24 | Classical / Neo-Classical
@@ -55,7 +53,6 @@ Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
 Neil Young – Harvest Moon (Album Version) | last aired Dec 24 | Country / Americana
 Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
-Bing Crosby – White Christmas | last aired Dec 24 | Christmas / Holiday
 Mariya Takeuchi – Plastic Love | last aired Dec 24 | Pop
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
@@ -100,5 +97,8 @@ The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Conce
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
+Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
+José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
+Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
