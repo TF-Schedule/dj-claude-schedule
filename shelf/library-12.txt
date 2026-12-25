@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 8:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 9:00am PT.
 
-Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
 Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
@@ -10,7 +9,6 @@ Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
 Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
-Kraftwerk – Das Model | last aired Dec 16 | Pop
 Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
 Bonobo – Kiara | last aired Dec 16 | Trip-Hop
@@ -100,5 +98,7 @@ Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
+Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
+Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
