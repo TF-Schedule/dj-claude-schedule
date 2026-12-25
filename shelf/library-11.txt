@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 8:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 9:00pm PT.
 
-Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
-The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 9 | Rock
 Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
 Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Floating Points – Birth4000 | last aired Dec 14 | Electronic
 Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
 Manal – MORAK | last aired Dec 14 | Hip-Hop / Rap
 Hailu Mergia – Tezeta | last aired Dec 14 | Jazz
+Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 14 | Soul / R&B
+Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

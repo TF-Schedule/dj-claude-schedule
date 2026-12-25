@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 8:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 9:00pm PT.
 
-Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
-José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
-Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
@@ -64,7 +61,6 @@ Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 23 | So
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 23 | Jazz
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Smoke City – Underwater Love | last aired Dec 23 | Trip-Hop
-Andra Day – Carol of the Bells | last aired Dec 23 | Christmas / Holiday
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 23 | Trip-Hop
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
 The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Little River Band – Cool Change | last aired Dec 23 | Rock
 Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 Earth, Wind & Fire – September | last aired Dec 23 | Disco / Dance
 Stevie Wonder – Sir Duke | last aired Dec 23 | Soul / R&B
+Aretha Franklin – I Say a Little Prayer | last aired Dec 23 | Soul / R&B
+Al Green – Love and Happiness | last aired Dec 23 | Soul / R&B
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 23 | Soul / R&B
+Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 23 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

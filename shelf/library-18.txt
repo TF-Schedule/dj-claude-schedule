@@ -1,9 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 8:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 9:00pm PT.
 
-Julie London – Cry Me A River | last aired Dec 23 | Jazz
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 23 | Latin / Brasil
-Blossom Dearie – It Amazes Me | last aired Dec 23 | Jazz
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 23 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 23 | Jazz
 Duke Ellington – In A Sentimental Mood | last aired Dec 23 | Jazz
 Miles Davis – Blue in Green | last aired Dec 23 | Jazz
@@ -100,5 +96,9 @@ Arvo Pärt – Spiegel im spiegel | last aired Dec 24 | Classical / Neo-Classica
 Kate Bush – Coffee Homeground | last aired Dec 24 | Alternative / Indie
 Hania Rani – Eden | last aired Dec 24 | Classical / Neo-Classical
 Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwriter
+Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-Classical
+Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
+Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
+Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

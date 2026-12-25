@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 8:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 9:00pm PT.
 
-Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 14 | Soul / R&B
-Djivan Gasparyan – Take My Heart | last aired Dec 14 | World / Global
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
 Djivan Gasparyan – Together Forever | last aired Dec 14 | World / Global
@@ -17,7 +15,6 @@ Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
 Thievery Corporation – Le Coeur | last aired Dec 14 | Latin / Brasil
 Moloko – Being Is Bewildering | last aired Dec 14 | Trip-Hop
 Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
-Howlin' Wolf – Smokestack Lightnin' | last aired Dec 15 | Blues
 Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
@@ -100,5 +97,8 @@ Bonobo – Terrapin | last aired Dec 17 | Trip-Hop
 Jungle – Keep Moving | last aired Dec 17 | Electronic
 Mac DeMarco – My Kind of Woman | last aired Dec 17 | Alternative / Indie
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Electronic
+Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
+Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
+Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
