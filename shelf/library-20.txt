@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 6:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 6:45am PT.
 
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 24 | Soul / R&B
-Nils Frahm – Says | last aired Dec 24 | Classical / Neo-Classical
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 John Coltrane – Lush Life | last aired Dec 24 | Jazz
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
@@ -100,5 +97,8 @@ Paul Simon – Further to Fly | last aired Dec 25 | Country / Americana
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 25 | Soul / R&B
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 25 | Alternative / Indie
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 25 | Folk / Singer-Songwriter
+Crowded House – Don't Dream It's Over | last aired Dec 25 | Rock
+Khruangbin – People Everywhere ii | last aired Dec 25 | Soul / R&B
+Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
