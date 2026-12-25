@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 12:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 12:30pm PT.
 
-Radiohead – Weird Fishes / Arpeggi | last aired Dec 23 | Alternative / Indie
-Gustavo Cerati – Crimen | last aired Dec 23 | Latin / Brasil
 Amália Rodrigues – Barco negro | last aired Dec 23 | Folk / Singer-Songwriter
 Split Enz – I Got You | last aired Dec 23 | Alternative / Indie
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 23 | Soundtrack / Score
@@ -17,7 +15,6 @@ Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 23 | Elec
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 23 | Electronic
 Alexander Malter – Pärt: Für Alina | last aired Dec 23 | Classical / Neo-Classical
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 23 | Electronic
-Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 23 | Christmas / Holiday
 Claire Chevallier – Je te veux | last aired Dec 24 | Classical / Neo-Classical
 Cocteau Twins – Whales Tails | last aired Dec 24 | Electronic
 Nick Drake – Pink Moon | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 24 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 24 | Rock
 Phoenix – Lisztomania | last aired Dec 24 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
+Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
+Toto – Africa | last aired Dec 24 | Rock
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
