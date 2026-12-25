@@ -1,8 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 4:45pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 5:00pm PT.
 
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 19 | Latin / Brasil
-Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 19 | Disco / Dance
-Rufus – Ain't Nobody (Album Version) | last aired Dec 19 | Disco / Dance
 James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
@@ -100,5 +97,8 @@ Stevie Wonder – Go Home | last aired Dec 21 | Soul / R&B
 Portishead – Roads | last aired Dec 21 | Trip-Hop
 Piotr Musial – Some Place We Called Home | last aired Dec 21 | Soundtrack / Score
 Burial – Near Dark | last aired Dec 21 | Electronic
+Wax Tailor – Just a Candle | last aired Dec 21 | Trip-Hop
+Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
+Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

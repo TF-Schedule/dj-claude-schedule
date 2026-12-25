@@ -1,6 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 901-1000). Updated Dec 24, 4:45pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 901-1000). Updated Dec 24, 5:00pm PT.
 
-Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | Rock
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 7 | Folk / Singer-Songwriter
 Evanescence – Bring Me To Life | last aired Dec 7 | Metal
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | Jazz
@@ -15,7 +14,6 @@ Tom Konkle – One Last Time | last aired Dec 7 | Folk / Singer-Songwriter
 Marvin Gaye – Wholy Holy | last aired Dec 8 | Soul / R&B
 Melody Gardot – Moon River | last aired Dec 8 | Jazz
 Azawi – Make a Wish | last aired Dec 8 | Hip-Hop / Rap
-Angélique Kidjo – Malaika | last aired Dec 8 | World / Global
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 8 | Classical / Neo-Classical
 Wax Tailor – Seize The Day | last aired Dec 8 | Trip-Hop
 Lemon Jelly – Ramblin' Man | last aired Dec 8 | Trip-Hop
@@ -100,5 +98,7 @@ Nekrogoblikon – No One Survives | last aired Dec 8 | Metal
 Eric B. & Rakim – Paid In Full | last aired Dec 8 | Hip-Hop / Rap
 Tim Cappello – I Still Believe | last aired Dec 8 | Rock
 Scorpions – Still Loving You (2011 Version) | last aired Dec 8 | Folk / Singer-Songwriter
+Sabrina Carpenter – Taste | last aired Dec 8 | Pop
+John Carpenter – Halloween Theme | last aired Dec 8 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

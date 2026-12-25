@@ -1,7 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 4:45pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1001-1100). Updated Dec 24, 5:00pm PT.
 
-Sabrina Carpenter – Taste | last aired Dec 8 | Pop
-John Carpenter – Halloween Theme | last aired Dec 8 | Soundtrack / Score
 The Brian Setzer Orchestra – Jump Jive An' Wail (Album Version) | last aired Dec 8 | Blues
 Filippo Beck Peccoz – Until Death Do Us Part | last aired Dec 8 | Soundtrack / Score
 Niko B – Who's That What's That | last aired Dec 8 | Hip-Hop / Rap
@@ -100,5 +98,7 @@ Richard Sanderson – Reality (Extrait de "La boum") | last aired Dec 13 | Sound
 Moloko – Over & Over | last aired Dec 13 | Trip-Hop
 Gotan Project – Queremos paz | last aired Dec 13 | Latin / Brasil
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 13 | Jazz
+Thievery Corporation – Omid | last aired Dec 13 | Trip-Hop
+Vinicius Cantuaria – Lua e Estrela | last aired Dec 13 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
