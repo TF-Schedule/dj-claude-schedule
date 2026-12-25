@@ -1,9 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 3:00am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 3:15am PT.
 
-Zaz – Champs-Elysées | last aired Dec 24 | Jazz
-Lianne La Havas – Sour Flower | last aired Dec 24 | Soul / R&B
-Marvin Gaye – What's Going On | last aired Dec 24 | Soul / R&B
-The Beatles – Get Back (2021 Mix) | last aired Dec 24 | Country / Americana
 Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 24 | Christmas / Holiday
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 24 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 24 | Rock
@@ -100,5 +96,9 @@ The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 
 Coldplay – Christmas Lights | last aired Dec 24 | Christmas / Holiday
 Chet Baker – Almost Blue | last aired Dec 24 | Jazz
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Country / Americana
+Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
+Groove Armada – At the River | last aired Dec 24 | Electronic
+Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
+Ali Farka Touré – Soukora | last aired Dec 24 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
