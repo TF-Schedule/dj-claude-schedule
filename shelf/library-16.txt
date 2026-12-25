@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 7:30pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 7:45pm PT.
 
-John Williams – Theme From Superman (Concert Version) | last aired Dec 22 | Soundtrack / Score
-Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
-Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 22 | Reggae / Dub
 Train – Drops of Jupiter (Tell Me) | last aired Dec 22 | Rock
@@ -22,7 +19,6 @@ Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
 The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-Songwriter
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
-Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 22 | Electronic
 Judy Collins – Bread and Roses | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Boney M. – Gotta Go Home | last aired Dec 23 | Disco / Dance
 Luther Vandross – A House Is Not A Home | last aired Dec 23 | Soul / R&B
 Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Songwriter
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
+The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
+Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
+Milton Nascimento – Bridges (Travessia) | last aired Dec 23 | Latin / Brasil
+Tycho – A Walk | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
