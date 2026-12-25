@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:45am PT.
 
-Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 24 | Electronic
-Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
-Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
 Sufjan Stevens – Should Have Known Better | last aired Dec 24 | Folk / Singer-Songwriter
 Queen – Thank God It's Christmas | last aired Dec 24 | Christmas / Holiday
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
@@ -33,7 +30,6 @@ Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired D
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
 Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 24 | Electronic
-Eartha Kitt – Santa Baby | last aired Dec 24 | Christmas / Holiday
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
 The Staple Singers – I'll Take You There | last aired Dec 24 | Soul / R&B
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 24 | Soul / R&B
@@ -100,5 +96,9 @@ Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in 
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 24 | Pop
 David Bowie – Starman (2012 Remaster) | last aired Dec 24 | Rock
 The Korgis – Everybody's Got To Learn Sometime | last aired Dec 24 | Pop
+Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 24 | Blues
+Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 24 | Blues
+The Beatles – Strawberry Fields Forever | last aired Dec 24 | Rock
+Tom Petty – Runnin' Down A Dream | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

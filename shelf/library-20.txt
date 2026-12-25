@@ -1,9 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 1:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 1:45am PT.
 
-Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 24 | Blues
-Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 24 | Blues
-The Beatles – Strawberry Fields Forever | last aired Dec 24 | Rock
-Tom Petty – Runnin' Down A Dream | last aired Dec 24 | Country / Americana
 Miles Davis – Flamenco Sketches | last aired Dec 24 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
 David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
@@ -100,5 +96,9 @@ Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 24 | Classical
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
 Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 24 | Electronic
+Dire Straits – Brothers in Arms | last aired Dec 24 | Folk / Singer-Songwriter
+Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
+Neil Young – Harvest Moon (Album Version) | last aired Dec 24 | Country / Americana
+Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
