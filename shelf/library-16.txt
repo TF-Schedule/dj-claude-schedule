@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 11:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 11:15am PT.
 
-Stevie Wonder – Master Blaster (Jammin') | last aired Dec 23 | Reggae / Dub
-Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 23 | Folk / Singer-Songwriter
 The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
@@ -46,7 +44,6 @@ Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Amer
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 23 | World / Global
 Björk – Hyperballad | last aired Dec 23 | Electronic
-Khruangbin – August 10 | last aired Dec 23 | Soul / R&B
 Teresa Teng – 月亮代表我的心 | last aired Dec 23 | World / Global
 Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 | Country / Americana
 Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
@@ -100,5 +97,8 @@ Bob Dylan – Girl from the North Country | last aired Dec 23 | Country / Americ
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 23 | Country / Americana
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 23 | Folk / Singer-Songwriter
 Tiny Habits – Right In Front Of Me | last aired Dec 23 | World / Global
+The Civil Wars – Poison & Wine | last aired Dec 23 | Folk / Singer-Songwriter
+Elliott Smith – Angeles | last aired Dec 23 | Folk / Singer-Songwriter
+Adrianne Lenker – anything | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
