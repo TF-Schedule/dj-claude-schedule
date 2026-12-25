@@ -1,7 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 3:45pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 4:00pm PT.
 
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
-The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Stevie Wonder – Go Home | last aired Dec 21 | Soul / R&B
@@ -100,5 +98,7 @@ Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The
 Hania Rani – Glass | last aired Dec 22 | Classical / Neo-Classical
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 22 | Rock
 Dire Straits – Sultans of Swing | last aired Dec 22 | Rock
+Big Foot Mama – Led s severa | last aired Dec 22 | Rock
+Prince – Kiss (LP Version) | last aired Dec 22 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

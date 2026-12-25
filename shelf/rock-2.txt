@@ -1,4 +1,4 @@
-Rock – 257 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 24, 3:45pm PT.
+Rock – 257 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 24, 4:00pm PT.
 
 Willy DeVille – Heaven Stood Still | last aired Dec 7 | 17x
 Talk Talk – New Grass | last aired Dec 7 | 31x
@@ -28,7 +28,6 @@ Kiss – Rock And Roll All Nite | last aired Dec 7 | 13x
 The Rolling Stones – Street Fighting Man | last aired Dec 7 | 31x
 Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | 3x
 Gianna Nannini – La differenza (Gold) | last aired Dec 7 | 3x
-Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 7 | 32x
 Erik Grönwall – House of the Rising Sun | last aired Dec 7 | 9x
 OneRepublic – I Lived | last aired Dec 8 | 189x
 Lordi – Hard Rock Hallelujah | last aired Dec 8 | 23x
@@ -100,5 +99,6 @@ Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
 Grateful Dead – Eyes of the World | last aired Dec 22 | 38x
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | 39x
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | 1x
+The Beatles – Rain (Remastered) | last aired Dec 22 | 27x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
