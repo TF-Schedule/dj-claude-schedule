@@ -1,6 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 6:30pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 6:45pm PT.
 
-Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
 Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 Tears For Fears – Mad World | last aired Dec 19 | Pop
@@ -100,5 +99,6 @@ Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
 Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
+Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
