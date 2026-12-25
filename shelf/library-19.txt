@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 11:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 12:00pm PT.
 
-Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
-Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 24 | Rock
-Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 24 | Pop
 Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
 Betty Carter – Moonlight in Vermont | last aired Dec 24 | Jazz
 Mazzy Star – Fade Into You | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
+Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
+The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
+Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

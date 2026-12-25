@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 11:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 12:00pm PT.
 
-Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
-The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
-Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alt
 Creedence Clearwater Revival – Cotton Fields | last aired Dec 25 | Country / Americana
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
+Chet Baker – You Don't Know What Love Is | last aired Dec 25 | Jazz
+Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
+Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
