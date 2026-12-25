@@ -251,7 +251,6 @@ Claudio Constantini,Noctilune No. 1 (Bandoneon Solo),2026-11-28 21:45,0,Latin / 
 Megan Moroney,Tennessee Orange,2026-11-28 22:30,0,Country / Americana
 Lisa Gerrard,"Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo",2026-11-28 22:58,0,Classical / Neo-Classical
 Arcadia,The Promise (2010 Remaster),2026-11-29 01:25,0,Pop
-Alexi Murdoch,Orange Sky,2026-11-29 01:37,0,Soul / R&B
 Erik Wøllo,Computerlove,2026-11-29 03:29,0,Electronic
 Jesse Cook,Breathing Below Surface (Rerecorded),2026-11-29 03:38,0,Latin / Brasil
 Camille,Ta douleur,2026-11-29 06:00,0,Electronic
@@ -274,7 +273,6 @@ Moby,In My Heart,2026-11-29 20:30,0,Soul / R&B
 Sugadaisy,Apple of My Eye,2026-11-29 20:35,0,Rock
 Béla Fleck,My Home's Across The Blue Ridge Mountains,2026-11-29 21:21,0,Blues
 The Beatles,Yesterday (Remastered),2026-11-29 21:45,0,Folk / Singer-Songwriter
-Bert Kaempfert,A Swingin' Safari,2026-11-29 22:02,0,Jazz
 Beyoncé,Crazy In Love,2026-11-29 22:05,0,Hip-Hop / Rap
 Ben Allison,D.A.V.E.,2026-11-29 22:26,0,Jazz
 Berliner Philharmoniker,"Boléro, M. 81",2026-11-29 22:32,0,Classical / Neo-Classical
@@ -1286,7 +1284,6 @@ Boards of Canada,Blood In The Labyrinth,2026-12-20 02:33,0,Electronic
 Brian Eno,Capsule,2026-12-20 02:38,2,Electronic
 "Crosby, Stills, Nash & Young",Helpless,2026-12-20 06:31,0,Folk / Singer-Songwriter
 Bob Dylan,The Lonesome Death of Hattie Carroll,2026-12-20 06:45,0,Country / Americana
-Dolly Parton,I Will Always Love You,2026-12-20 06:51,0,Country / Americana
 Lana Del Rey,Young And Beautiful,2026-12-20 07:15,4,Pop
 Leonard Cohen,Suzanne,2026-12-20 07:25,5,Folk / Singer-Songwriter
 Sade,Kiss of Life (Remastered Version),2026-12-20 07:29,0,Jazz
@@ -1503,7 +1500,6 @@ The Orb,Spanish Castles In Space,2026-12-23 03:41,0,Electronic
 Stevie Wonder,Living For The City (Album Version),2026-12-23 04:01,2,Soul / R&B
 Gerry Rafferty,Right Down the Line,2026-12-23 04:09,0,Rock
 "10,000 Maniacs",Can't Ignore the Train (LP Version),2026-12-23 04:18,0,Rock
-Big Thief,Mary,2026-12-23 04:23,3,Folk / Singer-Songwriter
 Marvin Gaye,Inner City Blues (Make Me Wanna Holler),2026-12-23 04:27,2,Soul / R&B
 Charles Lloyd & The Marvels,You Are So Beautiful,2026-12-23 04:33,17,Jazz
 Simon & Garfunkel,The Sound of Silence (Acoustic Version),2026-12-23 04:39,7,Folk / Singer-Songwriter
@@ -1994,59 +1990,63 @@ Chuck Berry,Run Rudolph Run,2026-12-25 01:09,0,Christmas / Holiday
 The Waitresses,Christmas Wrapping,2026-12-25 01:12,0,Christmas / Holiday
 Dresdner Kreuzchor,"Stille Nacht, heilige Nacht",2026-12-25 01:18,1,Christmas / Holiday
 The English Concert,"Concerto grosso in G Minor, Op. 6 No. 8 ""Christmas Concerto"" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 ""Christmas Concerto"": VI. Largo. Pastorale",2026-12-25 01:21,1,Christmas / Holiday
-Simon & Garfunkel,7 O'clock News / Silent Night,2026-12-25 01:25,1,Christmas / Holiday
+Simon & Garfunkel,7 O'clock News / Silent Night,2026-12-25 01:26,1,Christmas / Holiday
 John Lennon,Happy Xmas (War Is Over) (Ultimate Mix),2026-12-25 01:28,1,Christmas / Holiday
-Eartha Kitt,Santa Baby,2026-12-25 01:31,1,Christmas / Holiday
-Louis Armstrong,"'Zat You, Santa Claus? (Single Version)",2026-12-25 01:35,0,Christmas / Holiday
+Eartha Kitt,Santa Baby,2026-12-25 01:32,1,Christmas / Holiday
+Louis Armstrong,"'Zat You, Santa Claus? (Single Version)",2026-12-25 01:36,0,Christmas / Holiday
 José Feliciano,Feliz Navidad,2026-12-25 01:39,0,Christmas / Holiday
 Sufjan Stevens,That Was the Worst Christmas Ever!,2026-12-25 01:42,0,Christmas / Holiday
 The Mamas & The Papas,California Dreamin' (Single Version),2026-12-25 01:46,0,Folk / Singer-Songwriter
 Ludovico Einaudi,Primavera,2026-12-25 01:49,1,Classical / Neo-Classical
 Otis Redding,(Sittin' On) the Dock of the Bay,2026-12-25 01:57,20,Soul / R&B
-The Beach Boys,God Only Knows (Stereo),2026-12-25 02:00,0,Pop
+The Beach Boys,God Only Knows (Stereo),2026-12-25 02:03,0,Pop
 The Band,The Weight (Remastered 2000),2026-12-25 02:03,1,Country / Americana
 Zaz,Sous le ciel de Paris,2026-12-25 02:08,0,Jazz
-Belle and Sebastian,The Boy with the Arab Strap,2026-12-25 02:11,0,Alternative / Indie
-Stevie Wonder,Happy Birthday,2026-12-25 02:17,0,Soul / R&B
-Jack Johnson,Better Together,2026-12-25 02:23,12,Folk / Singer-Songwriter
-Paul Simon,Further to Fly,2026-12-25 02:27,10,Country / Americana
-Stevie Wonder,Higher Ground (Album Version),2026-12-25 02:33,14,Soul / R&B
-Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),2026-12-25 02:37,3,Alternative / Indie
-Tracy Chapman,Fast Car (LP Version),2026-12-25 02:42,0,Folk / Singer-Songwriter
+Belle and Sebastian,The Boy with the Arab Strap,2026-12-25 02:13,0,Alternative / Indie
+Stevie Wonder,Happy Birthday,2026-12-25 02:18,0,Soul / R&B
+Jack Johnson,Better Together,2026-12-25 02:24,12,Folk / Singer-Songwriter
+Paul Simon,Further to Fly,2026-12-25 02:28,10,Country / Americana
+Stevie Wonder,Higher Ground (Album Version),2026-12-25 02:34,14,Soul / R&B
+Talking Heads,This Must Be the Place (Naive Melody) (2005 Remastered LP Version),2026-12-25 02:38,3,Alternative / Indie
+Tracy Chapman,Fast Car (LP Version),2026-12-25 02:43,0,Folk / Singer-Songwriter
 Crowded House,Don't Dream It's Over,2026-12-25 02:48,0,Rock
 Khruangbin,People Everywhere ii,2026-12-25 02:52,0,Soul / R&B
-Brenda Lee,Rockin' Around The Christmas Tree,2026-12-25 03:00,1,Christmas / Holiday
+Brenda Lee,Rockin' Around The Christmas Tree,2026-12-25 03:01,1,Christmas / Holiday
 Cesária Evora,Sodade,2026-12-25 03:03,2,World / Global
-Mulatu Astatqe,Yèkèrmo Sèw (A Man of Experience and Wisdom),2026-12-25 03:08,0,Jazz
+Mulatu Astatqe,Yèkèrmo Sèw (A Man of Experience and Wisdom),2026-12-25 03:09,0,Jazz
 Stan Getz,Corcovado (Quiet Nights Of Quiet Stars),2026-12-25 03:13,22,Latin / Brasil
-Ella Fitzgerald,Sleigh Ride,2026-12-25 03:17,3,Christmas / Holiday
+Ella Fitzgerald,Sleigh Ride,2026-12-25 03:18,3,Christmas / Holiday
 Ryuichi Sakamoto,energy flow,2026-12-25 03:21,7,Classical / Neo-Classical
 Tinariwen,Sastanàqqàm,2026-12-25 03:26,3,Blues
-Abdullah Ibrahim,Water From An Ancient Well,2026-12-25 03:29,1,Jazz
-Edith Piaf,La Vie en rose,2026-12-25 03:35,1,Folk / Singer-Songwriter
+Abdullah Ibrahim,Water From An Ancient Well,2026-12-25 03:30,1,Jazz
+Edith Piaf,La Vie en rose,2026-12-25 03:36,1,Folk / Singer-Songwriter
 Nek,Fatti avanti amore (feat. Jovanotti) (5030 version),2026-12-25 03:39,0,Disco / Dance
 Sigur Rós,Starálfur,2026-12-25 03:43,4,Alternative / Indie
 Mulatu Astatke,Yègellé Tezeta,2026-12-25 03:50,2,Jazz
-Antonio Carlos Jobim,Wave,2026-12-25 03:53,12,Latin / Brasil
-Al Green,Love and Happiness,2026-12-25 03:56,0,Soul / R&B
+Antonio Carlos Jobim,Wave,2026-12-25 03:54,12,Latin / Brasil
+Al Green,Love and Happiness,2026-12-25 03:57,0,Soul / R&B
 Diana Krall,Christmas Time Is Here,2026-12-25 04:02,3,Christmas / Holiday
 Aretha Franklin,Day Dreaming (Album Version),2026-12-25 04:06,8,Soul / R&B
-Fleetwood Mac,Go Your Own Way (2004 Remaster),2026-12-25 04:10,2,Rock
-Ben Howard,Only Love,2026-12-25 04:14,3,Folk / Singer-Songwriter
+Fleetwood Mac,Go Your Own Way (2004 Remaster),2026-12-25 04:11,2,Rock
+Ben Howard,Only Love,2026-12-25 04:15,3,Folk / Singer-Songwriter
 Peter Gabriel,Sledgehammer,2026-12-25 04:19,0,Rock
-David Bowie,Sound and Vision (2017 Remaster),2026-12-25 04:25,0,Pop
+David Bowie,Sound and Vision (2017 Remaster),2026-12-25 04:26,0,Pop
 Bebel Gilberto,Samba Da Benção,2026-12-25 04:29,10,Latin / Brasil
 Hozier,"Wasteland, Baby!",2026-12-25 04:34,0,Soul / R&B
 Boney M.,Sunny,2026-12-25 04:39,0,Disco / Dance
-Tears For Fears,Everybody Wants To Rule The World,2026-12-25 04:43,1,Pop
+Tears For Fears,Everybody Wants To Rule The World,2026-12-25 04:44,1,Pop
 Paco de Lucía,Entre Dos Aguas,2026-12-25 04:48,0,Latin / Brasil
-Marvin Gaye,I Heard It Through The Grapevine (SACD Stereo),2026-12-25 04:54,5,Soul / R&B
+Marvin Gaye,I Heard It Through The Grapevine (SACD Stereo),2026-12-25 04:55,5,Soul / R&B
 Nat King Cole,The Christmas Song (Merry Christmas To You),2026-12-25 04:58,5,Christmas / Holiday
-La Zarra,Santa Baby,2026-12-25 05:01,0,Christmas / Holiday
-Joe Hisaishi,The Path of the Wind (from 'My Neighbor Totoro'),2026-12-25 05:05,0,Soundtrack / Score
+La Zarra,Santa Baby,2026-12-25 05:02,0,Christmas / Holiday
+Joe Hisaishi,The Path of the Wind (from 'My Neighbor Totoro'),2026-12-25 05:06,0,Soundtrack / Score
 Moby,One of These Mornings,2026-12-25 05:07,0,Electronic
 Mazzy Star,Halah,2026-12-25 05:10,4,Alternative / Indie
 Duke Ellington,In A Sentimental Mood,2026-12-25 05:14,13,Jazz
-Grace George,Driving Home for Christmas (Acoustic),2026-12-25 05:18,0,Christmas / Holiday
+Grace George,Driving Home for Christmas (Acoustic),2026-12-25 05:19,0,Christmas / Holiday
 Santana,Put Your Lights On,2026-12-25 05:22,0,Blues
 Sheryl Crow,The First Cut Is The Deepest,2026-12-25 05:27,0,Country / Americana
+Dolly Parton,I Will Always Love You,2026-12-25 05:31,0,Country / Americana
+Alexi Murdoch,Orange Sky,2026-12-25 05:35,0,Soul / R&B
+Bert Kaempfert,A Swingin' Safari,2026-12-25 05:41,0,Jazz
+Big Thief,Mary,2026-12-25 05:44,3,Folk / Singer-Songwriter

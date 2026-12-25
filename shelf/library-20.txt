@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 5:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 5:45am PT.
 
-Cat Power – The Greatest | last aired Dec 24 | Folk / Singer-Songwriter
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 24 | Jazz
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 24 | Christmas / Holiday
-Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
 Beach House – Space Song | last aired Dec 24 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 24 | Classical / Neo-Classical
 Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
@@ -100,5 +96,9 @@ John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Ch
 Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
 Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
 José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
+Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
+The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 25 | Folk / Singer-Songwriter
+Ludovico Einaudi – Primavera | last aired Dec 25 | Classical / Neo-Classical
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

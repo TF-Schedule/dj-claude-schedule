@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 5:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 5:45am PT.
 
-Hammock – Tape Recorder | last aired Dec 20 | Electronic
-Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
-Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
 Pedro Infante – Amorcito corazón | last aired Dec 21 | Latin / Brasil
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
 Caifanes – Afuera | last aired Dec 21 | Rock
@@ -100,5 +97,8 @@ Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 22 | Alternative / Indie
+The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
+Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 22 | Soundtrack / Score
+Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

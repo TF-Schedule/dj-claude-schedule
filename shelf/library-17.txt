@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 5:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 5:45am PT.
 
-Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
-FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
-Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
-M83 – Midnight City | last aired Dec 23 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
 Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
@@ -100,5 +96,9 @@ Hania Rani – Eden | last aired Dec 24 | Classical / Neo-Classical
 Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-Classical
 Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
+Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
+Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
+Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 24 | Other
+Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
