@@ -1,4 +1,4 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 6:00pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 6:15pm PT.
 
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
@@ -16,7 +16,6 @@ Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 21 | Electroni
 Goldmund – Threnody | last aired Dec 21 | Classical / Neo-Classical
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 21 | Electronic
 Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
-Beach House – Space Song | last aired Dec 22 | Alternative / Indie
 Sleeping At Last – Saturn | last aired Dec 22 | Folk / Singer-Songwriter
 Portishead – Wandering Star | last aired Dec 22 | Trip-Hop
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | Rock
@@ -33,7 +32,6 @@ The Cranberries – Dreams | last aired Dec 22 | Alternative / Indie
 Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
 Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 22 | Alternative / Indie
-Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 22 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 22 | Classical / Neo-Classical
 Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
 Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
@@ -100,5 +98,7 @@ Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
 Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
+Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
+Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

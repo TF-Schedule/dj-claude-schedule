@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 6:00pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 6:15pm PT.
 
-Mulatu Astatke – Yègellé Tezeta | last aired Dec 23 | Jazz
-Split Enz – I Got You | last aired Dec 23 | Alternative / Indie
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 23 | Soundtrack / Score
 Barbara Pravi – Voilà | last aired Dec 23 | Folk / Singer-Songwriter
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 23 | Reggae / Dub
@@ -36,7 +34,6 @@ Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwrite
 Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-Classical
 Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
-Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
 Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 24 | Other
 Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
@@ -100,5 +97,8 @@ Cesária Evora – Petit pays | last aired Dec 24 | World / Global
 Gipsy Kings – Bamboleo | last aired Dec 24 | Latin / Brasil
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 24 | Christmas / Holiday
 Stevie Wonder – I Wish | last aired Dec 24 | Soul / R&B
+France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
+Jack Johnson – Upside Down | last aired Dec 24 | Pop
+Buena Vista Social Club – Chan Chan | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
