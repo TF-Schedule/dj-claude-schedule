@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 10:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 11:00am PT.
 
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jazz
@@ -100,5 +99,6 @@ Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
 Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

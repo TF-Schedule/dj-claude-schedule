@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 10:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 11:00am PT.
 
-Michael Jackson – Rock with You (Single Version) | last aired Dec 23 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 23 | Reggae / Dub
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
@@ -46,7 +45,6 @@ Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Americana
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 23 | World / Global
-Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 23 | Soundtrack / Score
 Björk – Hyperballad | last aired Dec 23 | Electronic
 Khruangbin – August 10 | last aired Dec 23 | Soul / R&B
 Teresa Teng – 月亮代表我的心 | last aired Dec 23 | World / Global
@@ -98,7 +96,9 @@ Marconi Union – Weightless | last aired Dec 23 | Electronic
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
 Fleet Foxes – Mykonos | last aired Dec 23 | Classical / Neo-Classical
 Led Zeppelin – Going to California (Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
-Carole King – It's Too Late | last aired Dec 23 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 23 | Country / Americana
+John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 23 | Country / Americana
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 23 | Folk / Singer-Songwriter
+Tiny Habits – Right In Front Of Me | last aired Dec 23 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

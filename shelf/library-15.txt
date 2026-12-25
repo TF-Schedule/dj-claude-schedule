@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 10:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 11:00am PT.
 
-Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
 Etta James – At Last | last aired Dec 22 | Blues
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
@@ -100,5 +99,6 @@ Aretha Franklin – Rock Steady (Album Version) | last aired Dec 23 | Soul / R&B
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 The Supremes – Automatically Sunshine | last aired Dec 23 | Soul / R&B
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 23 | Soul / R&B
+Michael Jackson – Rock with You (Single Version) | last aired Dec 23 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
