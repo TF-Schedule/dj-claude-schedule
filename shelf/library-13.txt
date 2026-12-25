@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 10:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 10:30pm PT.
 
-Nine Inch Nails – Hurt | last aired Dec 17 | Rock
-Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Electronic
 Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
 Mac DeMarco – Chamber Of Reflection | last aired Dec 17 | Pop
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
@@ -100,5 +98,7 @@ Prince – Sometimes It Snows in April (LP Version) | last aired Dec 20 | Soul /
 Boards of Canada – Roygbiv | last aired Dec 20 | Electronic
 Tycho – Dive | last aired Dec 20 | Electronic
 Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
+Brian Eno – Capsule | last aired Dec 20 | Electronic
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

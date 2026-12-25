@@ -1,9 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 10:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 10:30pm PT.
 
-Cibo Matto – Sugar Water (Album Version) | last aired Dec 23 | Trip-Hop
-Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 23 | Jazz
-Dope Lemon – Honey Bones | last aired Dec 23 | Alternative / Indie
-Geowulf – Saltwater | last aired Dec 23 | Alternative / Indie
 Maria McKee – Life Is Sweet | last aired Dec 23 | Alternative / Indie
 Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Iron & Wine – Such Great Heights | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-S
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 23 | Folk / Singer-Songwriter
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 23 | Pop
+Paul Simon – Further to Fly | last aired Dec 23 | Country / Americana
+The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
+Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 23 | Rock
+Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
