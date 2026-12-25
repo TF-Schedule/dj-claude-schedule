@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 5:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 24, 5:30pm PT.
 
-Jeff Buckley – Calling You (Live) | last aired Dec 23 | Alternative / Indie
-Marvin Gaye – Distant Lover | last aired Dec 23 | Soul / R&B
-Nils Frahm – Ambre | last aired Dec 23 | Classical / Neo-Classical
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 23 | Blues
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 23 | Alternative / Indie
 Elis Regina – Águas De Marco | last aired Dec 23 | Latin / Brasil
@@ -100,5 +97,8 @@ Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 24 | 
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
 Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
 Sufjan Stevens – Should Have Known Better | last aired Dec 24 | Folk / Singer-Songwriter
+Queen – Thank God It's Christmas | last aired Dec 24 | Christmas / Holiday
+Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
+Mariah Carey – O Holy Night | last aired Dec 24 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

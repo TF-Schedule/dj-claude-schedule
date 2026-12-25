@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 5:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 5:30pm PT.
 
-Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
-Jvke – golden hour | last aired Dec 22 | Pop
-Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
 Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
@@ -100,5 +97,8 @@ Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 23 | So
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 23 | Jazz
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Smoke City – Underwater Love | last aired Dec 23 | Trip-Hop
+Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 23 | Classical / Neo-Classical
+Andra Day – Carol of the Bells | last aired Dec 23 | Christmas / Holiday
+Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 23 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

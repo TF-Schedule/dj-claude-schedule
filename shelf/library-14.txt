@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 5:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 5:30pm PT.
 
-Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
-Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
-Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 19 | Alternative / Indie
@@ -100,5 +97,8 @@ Wax Tailor – Just a Candle | last aired Dec 21 | Trip-Hop
 Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
 Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
 MGMT – Little Dark Age | last aired Dec 21 | Alternative / Indie
+D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
+Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21 | Folk / Singer-Songwriter
+The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
