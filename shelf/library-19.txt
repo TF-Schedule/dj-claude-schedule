@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 7:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 7:45am PT.
 
-Yo-Yo Ma – Libertango | last aired Dec 24 | Latin / Brasil
-Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 24 | Alternative / Indie
-Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | Jazz
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
 Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 24 | Classical / Neo-Classical
@@ -77,7 +74,6 @@ ABBA – Don't Shut Me Down | last aired Dec 24 | Pop
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 24 | Classical / Neo-Classical
 Cat Power – The Greatest | last aired Dec 24 | Folk / Singer-Songwriter
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 24 | Jazz
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 24 | Christmas / Holiday
 Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
 Beach House – Space Song | last aired Dec 24 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 24 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Khruangbin – White Gloves | last aired Dec 24 | Soul / R&B
 Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
+Wham! – Last Christmas (Single Version) | last aired Dec 24 | Christmas / Holiday
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
+Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
+U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

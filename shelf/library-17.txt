@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 7:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 7:45am PT.
 
-Miles Davis – Blue in Green | last aired Dec 23 | Jazz
-The Dave Brubeck Quartet – Take Five | last aired Dec 23 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
 Al Green – The Lord Will Make a Way | last aired Dec 23 | Soul / R&B
 Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
@@ -35,7 +33,6 @@ The Civil Wars – Poison & Wine | last aired Dec 23 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 23 | Folk / Singer-Songwriter
 Adrianne Lenker – anything | last aired Dec 23 | Folk / Singer-Songwriter
 Etta James – I'd Rather Go Blind | last aired Dec 23 | Blues
-Tom Waits – House Where Nobody Lives | last aired Dec 23 | Blues
 Cigarettes After Sex – Apocalypse | last aired Dec 23 | Electronic
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 23 | Alternative / Indie
 Portishead – It Could Be Sweet | last aired Dec 23 | Trip-Hop
@@ -100,5 +97,8 @@ Simon & Garfunkel – The Boxer | last aired Dec 24 | Folk / Singer-Songwriter
 Kate Bush – Under The Ivy | last aired Dec 24 | Pop
 Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
+Home – We're Finally Landing | last aired Dec 24 | Electronic
+João Gilberto – Chega de Saudade | last aired Dec 24 | Latin / Brasil
+Chet Baker – My Funny Valentine | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
