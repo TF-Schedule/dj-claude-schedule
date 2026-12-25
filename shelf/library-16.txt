@@ -1,8 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:30pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:45pm PT.
 
-David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 22 | Soul / R&B
-Tenacious D – Tribute | last aired Dec 22 | Rock
-David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
 Mariza – Ó gente da minha terra | last aired Dec 22 | Folk / Singer-Songwriter
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 22 | Electronic
 Neil Young – Harvest Moon (Album Version) | last aired Dec 22 | Country / Americana
@@ -100,5 +97,8 @@ Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No.
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
 Diana Krall – Christmas Time Is Here | last aired Dec 23 | Christmas / Holiday
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 23 | Soul / R&B
+Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
+Moby – One of These Mornings | last aired Dec 23 | Electronic
+10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
