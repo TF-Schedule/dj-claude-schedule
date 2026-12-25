@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 12:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 12:15pm PT.
 
-Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 23 | Folk / Singer-Songwriter
@@ -23,7 +22,6 @@ Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last air
 Hem – Half Acre (Remastered 2025) | last aired Dec 23 | Country / Americana
 Kris Kristofferson – Me and Bobby McGee | last aired Dec 23 | Country / Americana
 Diana Krall – A Case Of You (Live) | last aired Dec 23 | Jazz
-Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 23 | Classical / Neo-Classical
 Joe Hisaishi – Asian Dream Song | last aired Dec 23 | Soundtrack / Score
 Jeff Buckley – Lilac Wine | last aired Dec 23 | Folk / Singer-Songwriter
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 23 | Jazz
@@ -100,5 +98,7 @@ The National – About Today (2021 Remaster) | last aired Dec 23 | Alternative /
 Angus & Julia Stone – You're The One That I Want | last aired Dec 23 | Folk / Singer-Songwriter
 Massive Attack – Protection | last aired Dec 23 | Trip-Hop
 Jeff Buckley – Calling You (Live) | last aired Dec 23 | Alternative / Indie
+Marvin Gaye – Distant Lover | last aired Dec 23 | Soul / R&B
+Nils Frahm – Ambre | last aired Dec 23 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

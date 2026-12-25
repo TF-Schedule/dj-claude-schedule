@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 12:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 12:15pm PT.
 
-Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 24 | Rock
-Phoenix – Lisztomania | last aired Dec 24 | Alternative / Indie
-MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
 Toto – Africa | last aired Dec 24 | Rock
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
@@ -100,5 +97,8 @@ I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
 Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 24 | Rock
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 24 | Pop
+Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
+Betty Carter – Moonlight in Vermont | last aired Dec 24 | Jazz
+Mazzy Star – Fade Into You | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 12:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 12:15pm PT.
 
-Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
-Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
-Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
 Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Al Green – Simply Beautiful | last aired Dec 25 | Soul / R&B
@@ -100,5 +97,8 @@ Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
 Chet Baker – You Don't Know What Love Is | last aired Dec 25 | Jazz
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
+Fabrizio De Andrè – Bocca di rosa | last aired Dec 25 | Folk / Singer-Songwriter
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
+Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

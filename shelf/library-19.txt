@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 12:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 12:15pm PT.
 
-Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
-Betty Carter – Moonlight in Vermont | last aired Dec 24 | Jazz
-Mazzy Star – Fade Into You | last aired Dec 24 | Pop
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 24 | Folk / Singer-Songwriter
 Melody Gardot – La chanson des vieux amants | last aired Dec 24 | Jazz
@@ -100,5 +97,8 @@ Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last 
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
+Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
+Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
