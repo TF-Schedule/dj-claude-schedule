@@ -1542,7 +1542,6 @@ Kris Kristofferson,Me and Bobby McGee,2026-12-23 11:54,0,Country / Americana
 Leonard Cohen,Dance Me to the End of Love,2026-12-23 11:59,2,Folk / Singer-Songwriter
 Diana Krall,A Case Of You (Live),2026-12-23 12:04,4,Jazz
 Tim Hugh,"Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante",2026-12-23 12:15,0,Classical / Neo-Classical
-Ella Fitzgerald,"Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered)",2026-12-23 12:25,1,Jazz
 Joe Hisaishi,Asian Dream Song,2026-12-23 12:32,0,Soundtrack / Score
 Jeff Buckley,Lilac Wine,2026-12-23 12:38,0,Folk / Singer-Songwriter
 Melody Gardot,Worrisome Heart (Album Version),2026-12-23 12:51,10,Jazz
@@ -1711,7 +1710,6 @@ Nat King Cole,L-O-V-E,2026-12-24 05:24,4,Pop
 Khruangbin,Friday Morning,2026-12-24 05:28,6,Soul / R&B
 Sufjan Stevens,Should Have Known Better,2026-12-24 05:35,7,Folk / Singer-Songwriter
 Beatrice Rana,"Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro",2026-12-24 05:46,2,Classical / Neo-Classical
-Mariah Carey,O Holy Night,2026-12-24 05:53,0,Christmas / Holiday
 Kings Of Convenience,Rocky Trail,2026-12-24 05:58,2,Folk / Singer-Songwriter
 Cesária Evora,Petit pays,2026-12-24 06:02,10,World / Global
 Gipsy Kings,Bamboleo,2026-12-24 06:06,1,Latin / Brasil
@@ -1999,54 +1997,56 @@ Sheryl Crow,The First Cut Is The Deepest,2026-12-25 05:27,0,Country / Americana
 Dolly Parton,I Will Always Love You,2026-12-25 05:31,0,Country / Americana
 Alexi Murdoch,Orange Sky,2026-12-25 05:35,0,Soul / R&B
 Bert Kaempfert,A Swingin' Safari,2026-12-25 05:41,0,Jazz
-Big Thief,Mary,2026-12-25 05:44,3,Folk / Singer-Songwriter
-Zucchero,Senza Una Donna (Remastered 2007),2026-12-25 05:50,0,Rock
-Donny Hathaway,This Christmas (LP Version),2026-12-25 05:55,1,Christmas / Holiday
-The Beatles,Lucy In The Sky With Diamonds (Remastered 2009),2026-12-25 05:59,0,Rock
-Norah Jones,The Christmas Waltz,2026-12-25 06:03,8,Christmas / Holiday
+Big Thief,Mary,2026-12-25 05:45,3,Folk / Singer-Songwriter
+Zucchero,Senza Una Donna (Remastered 2007),2026-12-25 05:51,0,Rock
+Donny Hathaway,This Christmas (LP Version),2026-12-25 05:56,1,Christmas / Holiday
+The Beatles,Lucy In The Sky With Diamonds (Remastered 2009),2026-12-25 06:00,0,Rock
+Norah Jones,The Christmas Waltz,2026-12-25 06:04,8,Christmas / Holiday
 Soft Cell,Tainted Love,2026-12-25 06:07,0,Alternative / Indie
 Otis Redding,Merry Christmas Baby (LP Version),2026-12-25 06:10,1,Christmas / Holiday
 Portishead,Roads,2026-12-25 06:13,8,Trip-Hop
-Erykah Badu,On & On,2026-12-25 06:18,0,Jazz
-Bonnie Tyler,"Holding Out for a Hero (From ""Footloose"" Soundtrack)",2026-12-25 06:22,0,Folk / Singer-Songwriter
+Erykah Badu,On & On,2026-12-25 06:19,0,Jazz
+Bonnie Tyler,"Holding Out for a Hero (From ""Footloose"" Soundtrack)",2026-12-25 06:23,0,Folk / Singer-Songwriter
 Alexander Rybak,Fairytale,2026-12-25 06:29,0,Pop
 Vitamin String Quartet,Kiss From a Rose,2026-12-25 06:32,0,Pop
-Nusantara Beat,Sifat Manusia,2026-12-25 06:37,0,World / Global
+Nusantara Beat,Sifat Manusia,2026-12-25 06:38,0,World / Global
 Queen,Thank God It's Christmas,2026-12-25 06:43,0,Christmas / Holiday
 INXS,Don't Change,2026-12-25 06:48,0,Alternative / Indie
 Journey,Lights (Album Version),2026-12-25 06:53,1,Rock
-Boz Scaggs,Lowdown (2023 Remaster),2026-12-25 06:56,0,Soul / R&B
+Boz Scaggs,Lowdown (2023 Remaster),2026-12-25 06:57,0,Soul / R&B
 Vince Guaraldi Trio,Christmas Time Is Here (Instrumental),2026-12-25 07:02,2,Christmas / Holiday
-Steve Miller Band,The Joker,2026-12-25 07:08,0,Blues
+Steve Miller Band,The Joker,2026-12-25 07:09,0,Blues
 Janis Joplin,Me and Bobby McGee,2026-12-25 07:13,0,Blues
 Tony Bennett & Faith Hill,The Way You Look Tonight,2026-12-25 07:18,0,Jazz
-Grateful Dead,Eyes of the World,2026-12-25 07:22,0,Rock
+Grateful Dead,Eyes of the World,2026-12-25 07:23,0,Rock
 Huey Lewis And The News,The Power Of Love,2026-12-25 07:28,0,Rock
-Chris Isaak,Wicked Game (Remastered Album Version),2026-12-25 07:32,0,Alternative / Indie
+Chris Isaak,Wicked Game (Remastered Album Version),2026-12-25 07:33,0,Alternative / Indie
 Creedence Clearwater Revival,Cotton Fields,2026-12-25 07:38,0,Country / Americana
 Frank Sinatra,Have Yourself A Merry Little Christmas (Remastered 1999),2026-12-25 07:41,3,Christmas / Holiday
 Tom Waits,House Where Nobody Lives,2026-12-25 07:45,2,Blues
-Chet Baker,You Don't Know What Love Is,2026-12-25 07:49,12,Jazz
+Chet Baker,You Don't Know What Love Is,2026-12-25 07:50,12,Jazz
 Coldplay,Christmas Lights,2026-12-25 07:55,1,Christmas / Holiday
-Omara Portuondo,Guantanamera (feat. Angelique Kidjo),2026-12-25 07:59,0,World / Global
-Fabrizio De Andrè,Bocca di rosa,2026-12-25 08:04,0,Folk / Singer-Songwriter
+Omara Portuondo,Guantanamera (feat. Angelique Kidjo),2026-12-25 08:00,0,World / Global
+Fabrizio De Andrè,Bocca di rosa,2026-12-25 08:05,0,Folk / Singer-Songwriter
 Antonio Carlos Jobim,The Girl From Ipanema,2026-12-25 08:08,7,Latin / Brasil
-Dresdner Kreuzchor,"Stille Nacht, heilige Nacht",2026-12-25 08:11,2,Christmas / Holiday
+Dresdner Kreuzchor,"Stille Nacht, heilige Nacht",2026-12-25 08:12,2,Christmas / Holiday
 Chico Buarque,Construção,2026-12-25 08:15,0,Folk / Singer-Songwriter
-Yann Tiersen,"Comptine d'un autre été, l'après-midi",2026-12-25 08:21,0,Soundtrack / Score
-ROSALÍA,MALAMENTE (Cap.1: Augurio),2026-12-25 08:24,0,Pop
+Yann Tiersen,"Comptine d'un autre été, l'après-midi",2026-12-25 08:22,0,Soundtrack / Score
+ROSALÍA,MALAMENTE (Cap.1: Augurio),2026-12-25 08:25,0,Pop
 Astor Piazzolla,Adiós Nonino,2026-12-25 08:27,1,Latin / Brasil
 Elis Regina,Águas De Marco,2026-12-25 08:37,0,Latin / Brasil
 Ryuichi Sakamoto,Bibo no Aozora,2026-12-25 08:40,1,Classical / Neo-Classical
-Kraftwerk,Das Model,2026-12-25 08:46,0,Pop
-Cocteau Twins,Cherry-coloured Funk,2026-12-25 08:50,1,Alternative / Indie
+Kraftwerk,Das Model,2026-12-25 08:47,0,Pop
+Cocteau Twins,Cherry-coloured Funk,2026-12-25 08:51,1,Alternative / Indie
 Marisa Monte,Beija Eu,2026-12-25 08:54,0,Latin / Brasil
 Wham!,Last Christmas (Single Version),2026-12-25 08:58,3,Christmas / Holiday
 The Cranberries,Dreams,2026-12-25 09:03,0,Alternative / Indie
 Gary Numan,Cars,2026-12-25 09:08,0,Pop
-Bobby Helms,Jingle Bell Rock,2026-12-25 09:12,3,Christmas / Holiday
+Bobby Helms,Jingle Bell Rock,2026-12-25 09:13,3,Christmas / Holiday
 Natalie Imbruglia,Torn,2026-12-25 09:15,0,Rock
-Andra Day,Carol of the Bells,2026-12-25 09:19,2,Christmas / Holiday
+Andra Day,Carol of the Bells,2026-12-25 09:20,2,Christmas / Holiday
 Paul McCartney,Wonderful Christmastime [Full Length Version] (Remastered),2026-12-25 09:23,0,Christmas / Holiday
-Dean Martin,Let It Snow! Let It Snow! Let It Snow!,2026-12-25 09:27,1,Christmas / Holiday
+Dean Martin,Let It Snow! Let It Snow! Let It Snow!,2026-12-25 09:28,1,Christmas / Holiday
 AC/DC,Thunderstruck,2026-12-25 09:30,0,Rock
+Mariah Carey,O Holy Night,2026-12-25 09:36,0,Christmas / Holiday
+Ella Fitzgerald,"Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered)",2026-12-25 09:40,1,Jazz
