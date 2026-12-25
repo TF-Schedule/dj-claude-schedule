@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 1:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 1:15pm PT.
 
-Ólafur Arnalds – saman | last aired Dec 23 | Classical / Neo-Classical
-ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
-U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 23 | Alternative / Indie
 Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 23 | Electronic
@@ -100,5 +97,8 @@ Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 24 | Electronic
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
 The Staple Singers – I'll Take You There | last aired Dec 24 | Soul / R&B
+The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 24 | Soul / R&B
+Aretha Franklin – Wholy Holy | last aired Dec 24 | Soul / R&B
+Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

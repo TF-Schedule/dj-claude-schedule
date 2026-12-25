@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 1:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 1:15pm PT.
 
-Marvin Gaye – Save The Children | last aired Dec 23 | Soul / R&B
-Haddaway – What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired Dec 23 | Disco / Dance
-Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 23 | Rock
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 23 | Rock
 Chuck Mangione – Feels So Good | last aired Dec 23 | Jazz
 Mike Oldfield – Moonlight Shadow | last aired Dec 23 | Rock
@@ -100,5 +97,8 @@ Amália Rodrigues – Barco negro | last aired Dec 23 | Folk / Singer-Songwriter
 Split Enz – I Got You | last aired Dec 23 | Alternative / Indie
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 23 | Soundtrack / Score
 Barbara Pravi – Voilà | last aired Dec 23 | Folk / Singer-Songwriter
+Ólafur Arnalds – saman | last aired Dec 23 | Classical / Neo-Classical
+ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
+U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 23 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

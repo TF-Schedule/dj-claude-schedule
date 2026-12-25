@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:15pm PT.
 
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
-Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
-Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
 Crowded House – Weather With You | last aired Dec 24 | Rock
 Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
@@ -100,5 +97,8 @@ Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
 The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
+Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
+John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
+Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
