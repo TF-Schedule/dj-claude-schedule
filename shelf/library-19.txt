@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 5:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 5:30am PT.
 
-Chet Atkins – Silent Night | last aired Dec 24 | Christmas / Holiday
-Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
-John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Petra Haden – Moon River | last aired Dec 24 | Pop
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
@@ -100,5 +97,8 @@ Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
 Crowded House – Weather With You | last aired Dec 24 | Rock
 Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
+Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 24 | Classical / Neo-Classical
+ABBA – Don't Shut Me Down | last aired Dec 24 | Pop
+Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 24 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
