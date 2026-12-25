@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 9:00pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 9:15pm PT.
 
-Chet Baker – You Don't Know What Love Is | last aired Dec 23 | Jazz
-Duke Ellington – In A Sentimental Mood | last aired Dec 23 | Jazz
 Miles Davis – Blue in Green | last aired Dec 23 | Jazz
 Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 23 | Christmas / Holiday
 The Dave Brubeck Quartet – Take Five | last aired Dec 23 | Jazz
@@ -9,7 +7,6 @@ Nat King Cole – Nature Boy | last aired Dec 23 | Jazz
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 23 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 23 | Folk / Singer-Songwriter
-The Impressions – People Get Ready (Single Version) | last aired Dec 23 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 23 | Soul / R&B
 Al Green – The Lord Will Make a Way | last aired Dec 23 | Soul / R&B
 Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
@@ -100,5 +97,8 @@ Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-
 Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
+Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 24 | Other
+Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
+Angélique Kidjo – Agolo | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

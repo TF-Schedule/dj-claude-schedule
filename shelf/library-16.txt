@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 9:00pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 9:15pm PT.
 
-Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
-Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
 Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
@@ -100,5 +98,7 @@ Aretha Franklin – I Say a Little Prayer | last aired Dec 23 | Soul / R&B
 Al Green – Love and Happiness | last aired Dec 23 | Soul / R&B
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 23 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 23 | Disco / Dance
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 23 | Soul / R&B
+Stevie Wonder – Isn't She Lovely | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

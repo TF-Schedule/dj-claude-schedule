@@ -1,6 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 9:00pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 9:15pm PT.
 
-Blur – The Universal | last aired Dec 22 | Alternative / Indie
 The La's – There She Goes | last aired Dec 22 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
 Boards of Canada – Dayvan Cowboy | last aired Dec 22 | Electronic
@@ -91,7 +90,6 @@ Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 22 | Reggae / Dub
-Train – Drops of Jupiter (Tell Me) | last aired Dec 22 | Rock
 Joe Hisaishi – a Wish to the Moon | last aired Dec 22 | Jazz
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 22 | Country / Americana
 Björk – Venus As A Boy (Live) | last aired Dec 22 | Alternative / Indie
@@ -100,5 +98,7 @@ Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Ro
 Joni Mitchell – A Case of You | last aired Dec 22 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Dec 22 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 22 | Folk / Singer-Songwriter
+Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
+Ben Harper – Yard Sale | last aired Dec 22 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
