@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 8:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 8:30pm PT.
 
-Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
-Little River Band – Cool Change | last aired Dec 23 | Rock
 Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 Earth, Wind & Fire – September | last aired Dec 23 | Disco / Dance
 Stevie Wonder – Sir Duke | last aired Dec 23 | Soul / R&B
@@ -100,5 +98,7 @@ Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
+Kavinsky – Nightcall | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
