@@ -1,4 +1,4 @@
-Rock – 258 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 25, 9:15am PT.
+Rock – 258 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 25, 9:30am PT.
 
 Guns N' Roses – Paradise City | last aired Dec 7 | 14x
 Queen – Under Pressure (Remastered 2011) | last aired Dec 7 | 38x
@@ -23,7 +23,6 @@ Erik Grönwall – House of the Rising Sun | last aired Dec 7 | 9x
 OneRepublic – I Lived | last aired Dec 8 | 189x
 Lordi – Hard Rock Hallelujah | last aired Dec 8 | 23x
 Måneskin – ZITTI E BUONI | last aired Dec 8 | 29x
-AC/DC – Thunderstruck | last aired Dec 8 | 12x
 David Soul – Silver Lady | last aired Dec 8 | 4x
 Nickelback – How You Remind Me (- LP Mix) | last aired Dec 8 | 10x
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 8 | 26x
@@ -100,5 +99,6 @@ Sigur Rós – Sé Lest | last aired Dec 23 | 75x
 David Bowie – Space Oddity | last aired Dec 23 | 123x
 Peter Gabriel – Sky Blue | last aired Dec 23 | 42x
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | 27x
+10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 23 | 14x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
