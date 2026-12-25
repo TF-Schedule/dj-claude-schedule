@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 8:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 8:15am PT.
 
-Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 24 | Blues
-Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 24 | Rock
-Jeff Buckley – Lover, You Should've Come Over | last aired Dec 24 | Folk / Singer-Songwriter
 Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired Dec 24 | Classical / Neo-Classical
 Al Stewart – Year of the Cat | last aired Dec 24 | Rock
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 24 | Blues
@@ -60,7 +57,6 @@ Fleetwood Mac – Sara | last aired Dec 25 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
-Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +96,9 @@ Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
+Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
+Peter Gabriel – Sledgehammer | last aired Dec 25 | Rock
+David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
+Bebel Gilberto – Samba Da Benção | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
