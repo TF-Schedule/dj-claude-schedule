@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 10:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 10:15am PT.
 
-Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
-Sun Ra – Images | last aired Dec 23 | Jazz
-Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
-Lena – Satellite | last aired Dec 23 | Pop
 Marconi Union – Weightless | last aired Dec 23 | Electronic
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
 Fleet Foxes – Mykonos | last aired Dec 23 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Dolly Parton – 9 to 5 | last aired Dec 24 | Soundtrack / Score
 Robert Johnson – Cross Road Blues | last aired Dec 24 | Blues
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | Rock
 Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
+Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
+Keola Beamer – E Ku'u Morning Dew | last aired Dec 24 | World / Global
+Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 24 | Latin / Brasil
+Bon Iver – Skinny Love | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

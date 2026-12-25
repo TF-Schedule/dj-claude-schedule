@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 10:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 10:15am PT.
 
-Johnny Cash – Folsom Prison Blues | last aired Dec 23 | Blues
-Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
-Little River Band – Cool Change | last aired Dec 23 | Rock
-Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 Earth, Wind & Fire – September | last aired Dec 23 | Disco / Dance
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 23 | Disco / Dance
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 23 | Soul / R&B
@@ -100,5 +96,9 @@ Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 23 | Countr
 Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Ashra – Midnight On Mars | last aired Dec 23 | Electronic
 Hans Zimmer – S.T.A.Y. | last aired Dec 23 | Soundtrack / Score
+Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
+Sun Ra – Images | last aired Dec 23 | Jazz
+Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
+Lena – Satellite | last aired Dec 23 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 10:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 10:15am PT.
 
-Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
-Jvke – golden hour | last aired Dec 22 | Pop
 Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
 Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
@@ -10,7 +8,6 @@ Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jaz
 Etta James – At Last | last aired Dec 22 | Blues
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
-Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 22 | Pop
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 22 | Soul / R&B
 Survivor – Eye of the Tiger | last aired Dec 22 | Rock
 Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
@@ -18,7 +15,6 @@ Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the 
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 22 | Pop
 Richard O Brien – The Time Warp | last aired Dec 22 | Rock
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 22 | Rock
-John Williams – Theme From Superman (Concert Version) | last aired Dec 22 | Soundtrack / Score
 Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
@@ -100,5 +96,9 @@ Tycho – A Walk | last aired Dec 23 | Electronic
 Bear McCreary – Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired Dec 23 | Soundtrack / Score
 Mark Knopfler – The Long Road | last aired Dec 23 | Country / Americana
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 23 | Rock
+Johnny Cash – Folsom Prison Blues | last aired Dec 23 | Blues
+Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
+Little River Band – Cool Change | last aired Dec 23 | Rock
+Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
