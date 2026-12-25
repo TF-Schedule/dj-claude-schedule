@@ -1,8 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:00pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 4:15pm PT.
 
-Don McLean – Vincent | last aired Dec 22 | Folk / Singer-Songwriter
-Dolly Parton – I Dreamed About Elvis | last aired Dec 22 | Country / Americana
-David Bowie – Slip Away | last aired Dec 22 | Alternative / Indie
 Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
 Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
@@ -44,7 +41,6 @@ The Police – Walking On The Moon (Remastered 2003) | last aired Dec 22 | Regga
 Train – Drops of Jupiter (Tell Me) | last aired Dec 22 | Rock
 Joe Hisaishi – a Wish to the Moon | last aired Dec 22 | Jazz
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 22 | Country / Americana
-Betty Carter – Moonlight in Vermont | last aired Dec 22 | Jazz
 Björk – Venus As A Boy (Live) | last aired Dec 22 | Alternative / Indie
 Air – La femme d'argent | last aired Dec 22 | Trip-Hop
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
@@ -100,5 +96,9 @@ Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
+Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 23 | Rock
+Mazzy Star – Halah | last aired Dec 23 | Alternative / Indie
+Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 23 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
