@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 10:30pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 10:45pm PT.
 
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
-Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / Americana
 Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 Leonard Cohen – Suzanne | last aired Dec 20 | Folk / Singer-Songwriter
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
@@ -100,5 +98,7 @@ Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
 Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 22 | Alternative / Indie
 Nils Frahm – All Melody | last aired Dec 22 | Classical / Neo-Classical
+Shida Shahabi – Futō | last aired Dec 22 | Classical / Neo-Classical
+Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
