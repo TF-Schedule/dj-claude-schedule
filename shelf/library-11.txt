@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 8:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 8:30am PT.
 
-R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
 Nation of Language – Weak In Your Light | last aired Dec 11 | Pop
@@ -100,5 +99,6 @@ Dire Straits – Money for Nothing | last aired Dec 15 | Rock
 The Doors – Riders on the Storm | last aired Dec 15 | Rock
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Electronic
 Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
+Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
