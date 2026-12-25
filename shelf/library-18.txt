@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 3:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 3:45am PT.
 
-Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
-Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
-Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 23 | Electronic
 Nils Frahm – Familiar | last aired Dec 23 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 23 | Electronic
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 23 | Electronic
@@ -100,5 +97,8 @@ Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | 
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 24 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 24 | Rock
 Phoenix – Lisztomania | last aired Dec 24 | Alternative / Indie
+MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
+Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
+Toto – Africa | last aired Dec 24 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

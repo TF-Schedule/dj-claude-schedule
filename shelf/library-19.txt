@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 3:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 3:45am PT.
 
-MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
-Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
-Toto – Africa | last aired Dec 24 | Rock
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
 Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ John Lee Hooker – I Cover the Waterfront | last aired Dec 24 | Blues
 Bobby Vinton – Blue Velvet | last aired Dec 24 | Folk / Singer-Songwriter
 I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
 Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
+Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 24 | Rock
+Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 24 | Pop
+Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

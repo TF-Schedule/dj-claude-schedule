@@ -1,6 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 3:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 3:45am PT.
 
-Canned Heat – On The Road Again | last aired Dec 22 | Blues
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
 Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
@@ -88,7 +87,6 @@ Khruangbin – A Calf Born In Winter | last aired Dec 23 | Soul / R&B
 Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
 Ólafur Arnalds – Near Light | last aired Dec 23 | Classical / Neo-Classical
 Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
-Sigur Rós – Starálfur | last aired Dec 23 | Alternative / Indie
 Gigi Perez – Sailor Song | last aired Dec 23 | Folk / Singer-Songwriter
 Suzanne Ciani – Oceanium | last aired Dec 23 | Electronic
 Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
@@ -100,5 +98,7 @@ Patricia Kaas – La mer | last aired Dec 23 | Jazz
 Chris Snelling – Le onde | last aired Dec 23 | Classical / Neo-Classical
 Antonio Carlos Jobim – Wave | last aired Dec 23 | Latin / Brasil
 Sea Power – Instrument of Surrender | last aired Dec 23 | Soundtrack / Score
+Phoebe Bridgers – Moon Song | last aired Dec 23 | Folk / Singer-Songwriter
+Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 25, 3:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 25, 3:45am PT.
 
-Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Abor & Tynna – Baller | last aired Dec 18 | Pop
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Song
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
 Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 20 | Soundtrack / Score
+Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 20 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
