@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 1:45am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 2:00am PT.
 
-Clannad – Theme From Harry's Game | last aired Dec 23 | Pop
-Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 23 | Soundtrack / Score
 Helios – First Dream Called Ocean | last aired Dec 23 | Electronic
 Patricia Kaas – La mer | last aired Dec 23 | Jazz
 Chris Snelling – Le onde | last aired Dec 23 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last air
 Hem – Half Acre (Remastered 2025) | last aired Dec 23 | Country / Americana
 Kris Kristofferson – Me and Bobby McGee | last aired Dec 23 | Country / Americana
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 23 | Folk / Singer-Songwriter
+Diana Krall – A Case Of You (Live) | last aired Dec 23 | Jazz
+Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 23 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
