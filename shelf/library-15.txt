@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 4:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 4:45am PT.
 
-Bobby Darin – Beyond the Sea | last aired Dec 22 | Jazz
-Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 22 | Alternative / Indie
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
@@ -100,5 +98,7 @@ Phoebe Bridgers – Moon Song | last aired Dec 23 | Folk / Singer-Songwriter
 Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
+Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
+Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

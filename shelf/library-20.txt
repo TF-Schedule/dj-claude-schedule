@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 4:30am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 4:45am PT.
 
-Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
-Yann Tiersen – La valse d'Amélie | last aired Dec 24 | Soundtrack / Score
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
 Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 24 | Christmas / Holiday
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
@@ -100,5 +97,8 @@ Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
+Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
+Al Green – Simply Beautiful | last aired Dec 25 | Soul / R&B
+Fleetwood Mac – Sara | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
