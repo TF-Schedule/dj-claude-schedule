@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 4:45am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 5:00am PT.
 
-Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
-Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 24 | Christmas / Holiday
-Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
 Crowded House – Weather With You | last aired Dec 24 | Rock
 Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
@@ -100,5 +97,8 @@ Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
 Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Al Green – Simply Beautiful | last aired Dec 25 | Soul / R&B
 Fleetwood Mac – Sara | last aired Dec 25 | Rock
+Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
+Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
+The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
