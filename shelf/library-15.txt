@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 7:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 8:00am PT.
 
-Dolly Parton – I Dreamed About Elvis | last aired Dec 22 | Country / Americana
 David Bowie – Slip Away | last aired Dec 22 | Alternative / Indie
 Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
 Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
@@ -100,5 +99,6 @@ Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
 Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
 The Cinematic Orchestra – To Build A Home | last aired Dec 23 | Trip-Hop
+Steely Dan – Home At Last | last aired Dec 23 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
