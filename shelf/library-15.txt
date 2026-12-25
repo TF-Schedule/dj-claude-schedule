@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 9:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 9:15am PT.
 
-Tenacious D – Tribute | last aired Dec 22 | Rock
-David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
-Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Okkervil River – Lost Coastlines | last aired Dec 22 | Folk / Singer-Songwriter
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
 Jvke – golden hour | last aired Dec 22 | Pop
@@ -100,5 +97,8 @@ Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Son
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
 Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
+Milton Nascimento – Bridges (Travessia) | last aired Dec 23 | Latin / Brasil
+Tycho – A Walk | last aired Dec 23 | Electronic
+Bear McCreary – Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired Dec 23 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

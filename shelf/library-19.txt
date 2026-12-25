@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 9:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 9:15am PT.
 
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 24 | Classical / Neo-Classical
-Laufey – Madwoman | last aired Dec 24 | Jazz
-Santana – Samba Pa Ti | last aired Dec 24 | Latin / Brasil
 Sigur Rós – Hoppípolla | last aired Dec 24 | Alternative / Indie
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 24 | Classical / Neo-Classical
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 24 | Classical / Neo-Classical
@@ -37,7 +34,6 @@ Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 24 | Rock
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 24 | Pop
 Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
-Bobby Helms – Jingle Bell Rock | last aired Dec 24 | Christmas / Holiday
 Betty Carter – Moonlight in Vermont | last aired Dec 24 | Jazz
 Mazzy Star – Fade Into You | last aired Dec 24 | Pop
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
@@ -100,5 +96,9 @@ Train – Drops of Jupiter (Tell Me) | last aired Dec 24 | Rock
 The Impressions – People Get Ready (Single Version) | last aired Dec 24 | Soul / R&B
 Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 24 | Classical / Neo-Classical
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
+Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
+Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 24 | Electronic
+Dire Straits – Brothers in Arms | last aired Dec 24 | Folk / Singer-Songwriter
+Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

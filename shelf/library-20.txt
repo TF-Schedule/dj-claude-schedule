@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 9:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 9:15am PT.
 
-Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
-Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 24 | Electronic
-Dire Straits – Brothers in Arms | last aired Dec 24 | Folk / Singer-Songwriter
-Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
 Neil Young – Harvest Moon (Album Version) | last aired Dec 24 | Country / Americana
 Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
@@ -100,5 +96,9 @@ Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 2
 La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
 Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired Dec 25 | Soundtrack / Score
 Moby – One of These Mornings | last aired Dec 25 | Electronic
+Mazzy Star – Halah | last aired Dec 25 | Alternative / Indie
+Duke Ellington – In A Sentimental Mood | last aired Dec 25 | Jazz
+Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
+Santana – Put Your Lights On | last aired Dec 25 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

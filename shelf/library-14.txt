@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 9:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 9:15am PT.
 
-Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
-Johnny Logan – Hold Me Now (Album Version) | last aired Dec 21 | Pop
 Dana International – Diva (English Version) | last aired Dec 21 | Pop
 Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
 JJ – Wasted Love | last aired Dec 21 | Pop
@@ -51,7 +49,6 @@ The La's – There She Goes | last aired Dec 22 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
 Boards of Canada – Dayvan Cowboy | last aired Dec 22 | Electronic
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 22 | Country / Americana
-The Cranberries – Dreams | last aired Dec 22 | Alternative / Indie
 Gerry Rafferty – Baker Street | last aired Dec 22 | Rock
 Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
 Nils Frahm – All Melody | last aired Dec 22 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
 Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 22 | Pop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 22 | Soul / R&B
+Tenacious D – Tribute | last aired Dec 22 | Rock
+David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 22 | Pop
+Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
