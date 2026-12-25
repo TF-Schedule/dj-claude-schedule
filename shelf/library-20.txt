@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 11:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 11:45am PT.
 
-Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
-Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
-Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
@@ -100,5 +97,8 @@ Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 25 | Jaz
 Grateful Dead – Eyes of the World | last aired Dec 25 | Rock
 Huey Lewis And The News – The Power Of Love | last aired Dec 25 | Rock
 Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
+Creedence Clearwater Revival – Cotton Fields | last aired Dec 25 | Country / Americana
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
+Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

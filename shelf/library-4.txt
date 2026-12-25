@@ -1,4 +1,4 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 301-400). Updated Dec 25, 11:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 301-400). Updated Dec 25, 11:45am PT.
 
 Bloodhound Gang – Mope (Album Version) | last aired Nov 30 | Rock
 Eiffel 65 – Blue (Flume Remix) | last aired Nov 30 | Electronic
@@ -86,7 +86,6 @@ The Weeknd – Secrets | last aired Dec 2 | Soul / R&B
 The Ink Spots – Maybe | last aired Dec 2 | Soul / R&B
 Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 2 | Latin / Brasil
 Breakestra – Back At The Boathouse | last aired Dec 2 | Soul / R&B
-Natalie Cole – At Last | last aired Dec 2 | Jazz
 Ferrante & Teicher – Exodus | last aired Dec 2 | Classical / Neo-Classical
 Ashra – Sunrain | last aired Dec 2 | Electronic
 Darude – Sandstorm | last aired Dec 2 | Electronic
@@ -100,5 +99,6 @@ Saindra – Mil Besos | last aired Dec 2 | Latin / Brasil
 DEEN – Ride On Time | last aired Dec 2 | Pop
 Kali Uchis – For: You | last aired Dec 2 | Soul / R&B
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 2 | Rock
+Sabaton – The Last Stand | last aired Dec 2 | Metal
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-5.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 11:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 11:45am PT.
 
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jazz
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
@@ -100,5 +99,6 @@ Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
 Etta James – At Last | last aired Dec 22 | Blues
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
+Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
