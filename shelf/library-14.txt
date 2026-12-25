@@ -1,6 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 11:30pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 11:45pm PT.
 
-Leonard Cohen – Suzanne | last aired Dec 20 | Folk / Singer-Songwriter
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
 Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Songwriter
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
@@ -22,7 +21,6 @@ Caifanes – Afuera | last aired Dec 21 | Rock
 Zoé – Vía Láctea | last aired Dec 21 | Pop
 Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
 Mana – Rayando el Sol | last aired Dec 21 | Latin / Brasil
-A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 21 | Electronic
 Tim Hecker – In the Fog II | last aired Dec 21 | Electronic
 Dead Can Dance – Bird | last aired Dec 21 | World / Global
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
 Tycho – Awake | last aired Dec 22 | Electronic
 Grateful Dead – Eyes of the World | last aired Dec 22 | Rock
+Shakatak – Night Birds | last aired Dec 22 | Jazz
+Sneaker Pimps – 6 Underground | last aired Dec 22 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

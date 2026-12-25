@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 11:30pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1601-1700). Updated Dec 24, 11:45pm PT.
 
-Chuck Mangione – Feels So Good | last aired Dec 23 | Jazz
-Mike Oldfield – Moonlight Shadow | last aired Dec 23 | Rock
-Richard Ashcroft – Break The Night With Colour | last aired Dec 23 | Classical / Neo-Classical
 Soundgarden – Black Hole Sun | last aired Dec 23 | Alternative / Indie
 Santana – Put Your Lights On | last aired Dec 23 | Blues
 Fireboy DML – GODDESS | last aired Dec 23 | Soul / R&B
@@ -100,5 +97,8 @@ Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 23 | Countr
 Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Ashra – Midnight On Mars | last aired Dec 23 | Electronic
 Hans Zimmer – S.T.A.Y. | last aired Dec 23 | Soundtrack / Score
+Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
+Sun Ra – Images | last aired Dec 23 | Jazz
+Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
