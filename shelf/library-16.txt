@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 6:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 6:15am PT.
 
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 23 | Jazz
-Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Smoke City – Underwater Love | last aired Dec 23 | Trip-Hop
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 23 | Trip-Hop
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
@@ -100,5 +98,7 @@ Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 M83 – Midnight City | last aired Dec 23 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
+Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
+Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

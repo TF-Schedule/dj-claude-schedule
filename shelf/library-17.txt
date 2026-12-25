@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 6:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 6:15am PT.
 
-Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
-Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
@@ -100,5 +98,7 @@ Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 24 | Other
 Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
 Angélique Kidjo – Agolo | last aired Dec 24 | World / Global
 Burna Boy – Last Last | last aired Dec 24 | Reggae / Dub
+Wizkid – Essence | last aired Dec 24 | Soul / R&B
+Fela Kuti – Water No Get Enemy | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
