@@ -1,9 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 5:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 5:15am PT.
 
-Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
-Crowded House – Weather With You | last aired Dec 24 | Rock
-Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
--M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 24 | Classical / Neo-Classical
 ABBA – Don't Shut Me Down | last aired Dec 24 | Pop
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 24 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Fleetwood Mac – Sara | last aired Dec 25 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
+Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
+The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
+Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
+John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

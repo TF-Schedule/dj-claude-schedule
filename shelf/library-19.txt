@@ -1,9 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 5:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 5:15am PT.
 
-Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
-Al Green – Let's Stay Together | last aired Dec 24 | Soul / R&B
-Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
-The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
 Chet Atkins – Silent Night | last aired Dec 24 | Christmas / Holiday
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Yann Tiersen – La valse d'Amélie | last aired Dec 24 | Soundtrack / Score
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
 Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
+Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
+Crowded House – Weather With You | last aired Dec 24 | Rock
+Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
+-M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
