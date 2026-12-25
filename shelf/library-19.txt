@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:00am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:15am PT.
 
-Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 24 | Latin / Brasil
-Bon Iver – Skinny Love | last aired Dec 24 | Folk / Singer-Songwriter
 Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 24 | Electronic
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
 Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
@@ -100,5 +98,7 @@ Leonard Cohen – Anthem | last aired Dec 24 | Folk / Singer-Songwriter
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 24 | Classical / Neo-Classical
 Laufey – Madwoman | last aired Dec 24 | Jazz
 Santana – Samba Pa Ti | last aired Dec 24 | Latin / Brasil
+Sigur Rós – Hoppípolla | last aired Dec 24 | Alternative / Indie
+Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 24 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

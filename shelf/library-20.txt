@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 1:00am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 1:15am PT.
 
-Sigur Rós – Hoppípolla | last aired Dec 24 | Alternative / Indie
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 24 | Classical / Neo-Classical
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 24 | Classical / Neo-Classical
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 24 | Pop
 David Bowie – Starman (2012 Remaster) | last aired Dec 24 | Rock
@@ -20,7 +18,6 @@ Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 2
 Os Mutantes – A Minha Menina | last aired Dec 24 | Pop
 Khruangbin – May Ninth | last aired Dec 24 | Soul / R&B
 Santana – Maria Maria | last aired Dec 24 | Latin / Brasil
-Explosions In The Sky – Your Hand in Mine | last aired Dec 24 | Rock
 Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
 Coldplay – Christmas Lights | last aired Dec 24 | Christmas / Holiday
@@ -100,5 +97,8 @@ Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No.
 Al Stewart – Year of the Cat | last aired Dec 24 | Rock
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 24 | Blues
 Andra Day – Carol of the Bells | last aired Dec 24 | Christmas / Holiday
+Johnny Cash – Redemption Day (Album Version) | last aired Dec 24 | Country / Americana
+Train – Drops of Jupiter (Tell Me) | last aired Dec 24 | Rock
+The Impressions – People Get Ready (Single Version) | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
