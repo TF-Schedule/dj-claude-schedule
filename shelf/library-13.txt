@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 6:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 6:30pm PT.
 
-Beck – Loser | last aired Dec 17 | Hip-Hop / Rap
-Tate McRae – Miss possessive | last aired Dec 17 | Disco / Dance
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 17 | Alternative / Indie
 Camille Thomas – Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra ) | last aired Dec 17 | Classical / Neo-Classical
 Bonobo – Terrapin | last aired Dec 17 | Trip-Hop
@@ -100,5 +98,7 @@ James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
+Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
+Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

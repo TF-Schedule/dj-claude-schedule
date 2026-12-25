@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 6:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 6:30pm PT.
 
-Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
-Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
-Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
 Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
 John Mayer – New Light | last aired Dec 21 | Rock
 Massive Attack – Teardrop | last aired Dec 21 | Trip-Hop
@@ -100,5 +97,8 @@ A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 22 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
 Miriam Makeba – Pata Pata | last aired Dec 22 | World / Global
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
+Etta James – At Last | last aired Dec 22 | Blues
+Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
