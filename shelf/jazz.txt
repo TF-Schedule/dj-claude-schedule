@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 24, 7:15pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 24, 7:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -76,7 +76,6 @@ Steely Dan – Babylon Sisters | last aired Dec 19 | 66x
 Nusrat Fateh Ali Khan – Longing | last aired Dec 19 | 39x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | 103x
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | 13x
-John Coltrane – Lush Life | last aired Dec 21 | 58x
 Ella Fitzgerald – Summertime | last aired Dec 21 | 130x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | 61x
 Yussef Kamaal – Strings of Light | last aired Dec 21 | 114x
@@ -100,5 +99,6 @@ Steely Dan – Home At Last | last aired Dec 23 | 43x
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | 35x
 Chuck Mangione – Feels So Good | last aired Dec 23 | 34x
 Melody Gardot – Over The Rainbow (Live) | last aired Dec 23 | 18x
+Diana Krall – A Case Of You (Live) | last aired Dec 23 | 12x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

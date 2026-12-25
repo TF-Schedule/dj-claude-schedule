@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 7:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 7:30pm PT.
 
-Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
-Toto – Africa | last aired Dec 24 | Rock
-Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
 Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 24 | Electronic
@@ -100,5 +97,8 @@ Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Coun
 Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
 Groove Armada – At the River | last aired Dec 24 | Electronic
 Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
+Ali Farka Touré – Soukora | last aired Dec 24 | Blues
+John Lee Hooker – I Cover the Waterfront | last aired Dec 24 | Blues
+Bobby Vinton – Blue Velvet | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
