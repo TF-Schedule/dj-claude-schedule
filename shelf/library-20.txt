@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 7:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 7:15am PT.
 
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
-Vangelis – La petite fille de la mer | last aired Dec 24 | Soundtrack / Score
-Khruangbin – White Gloves | last aired Dec 24 | Soul / R&B
 Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas
 Cesária Evora – Sodade | last aired Dec 25 | World / Global
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 25 | Jazz
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
+Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
+Ryuichi Sakamoto – energy flow | last aired Dec 25 | Classical / Neo-Classical
+Tinariwen – Sastanàqqàm | last aired Dec 25 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

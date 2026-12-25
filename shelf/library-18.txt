@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 7:00am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 7:15am PT.
 
-Fleetwood Mac – Albatross | last aired Dec 24 | Blues
-Simon & Garfunkel – The Boxer | last aired Dec 24 | Folk / Singer-Songwriter
 Kate Bush – Under The Ivy | last aired Dec 24 | Pop
 Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
@@ -100,5 +98,7 @@ Stevie Wonder – Summer Soft | last aired Dec 24 | Soul / R&B
 Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
 Earth, Wind & Fire – Shining Star | last aired Dec 24 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 24 | Soul / R&B
+Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
+Billy Joel – Vienna (Album Version) | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
