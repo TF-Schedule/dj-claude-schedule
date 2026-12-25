@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 9:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 10:00am PT.
 
-Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
-Air – La femme d'argent | last aired Dec 24 | Trip-Hop
 José González – Heartbeats | last aired Dec 24 | Folk / Singer-Songwriter
 Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Alexi Murdoch – Orange Sky | last aired Dec 25 | Soul / R&B
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
+Donny Hathaway – This Christmas (LP Version) | last aired Dec 25 | Christmas / Holiday
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
