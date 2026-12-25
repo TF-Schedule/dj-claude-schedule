@@ -1,6 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 11:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1201-1300). Updated Dec 24, 11:30pm PT.
 
-Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Portishead – Sour Times | last aired Dec 17 | Trip-Hop
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | Rock
@@ -100,5 +99,6 @@ Brian Eno – Capsule | last aired Dec 20 | Electronic
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 20 | Folk / Singer-Songwriter
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Dec 20 | Country / Americana
+Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
