@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 9:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 9:30pm PT.
 
-Mariya Takeuchi – Plastic Love | last aired Dec 22 | Pop
-Annenmaykantereit – Oft gefragt | last aired Dec 22 | Folk / Singer-Songwriter
-Peggy Gou – Starry Night | last aired Dec 22 | Electronic
 The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-Songwriter
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
@@ -100,5 +97,8 @@ Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 23 | Disco / Dance
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 23 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 23 | Soul / R&B
+The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
+The Supremes – Automatically Sunshine | last aired Dec 23 | Soul / R&B
+Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

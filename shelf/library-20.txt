@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 9:15pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 9:30pm PT.
 
-The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
-Petra Haden – Moon River | last aired Dec 24 | Pop
-Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 24 | Christmas / Holiday
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 24 | Classical / Neo-Classical
 Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
@@ -100,5 +97,8 @@ Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 2
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
 Crowded House – Weather With You | last aired Dec 24 | Rock
+Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
+-M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
+Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 24 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
