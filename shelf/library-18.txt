@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 3:45am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 4:00am PT.
 
-Nils Frahm – Familiar | last aired Dec 23 | Classical / Neo-Classical
-Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 23 | Electronic
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 23 | Electronic
 Alexander Malter – Pärt: Für Alina | last aired Dec 23 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 23 | Classical / Neo-Classical
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 23 | Electronic
@@ -100,5 +97,8 @@ Phoenix – Lisztomania | last aired Dec 24 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
 Toto – Africa | last aired Dec 24 | Rock
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
+Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
+Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
