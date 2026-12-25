@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 6:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 7:00pm PT.
 
-Human League – Don't You Want Me | last aired Dec 19 | Pop
-Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 Tears For Fears – Mad World | last aired Dec 19 | Pop
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
@@ -100,5 +98,7 @@ Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
 Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
 Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
+John Mayer – New Light | last aired Dec 21 | Rock
+Massive Attack – Teardrop | last aired Dec 21 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

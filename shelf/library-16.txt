@@ -1,7 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 6:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1501-1600). Updated Dec 24, 7:00pm PT.
 
-Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 22 | Soul / R&B
-Survivor – Eye of the Tiger | last aired Dec 22 | Rock
 Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 22 | Pop
@@ -31,7 +29,6 @@ The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-So
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 22 | Soul / R&B
 Neil Young – Heart of Gold | last aired Dec 22 | Country / Americana
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 22 | Electronic
-Nils Frahm – Says | last aired Dec 22 | Classical / Neo-Classical
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 22 | Electronic
 Judy Collins – Bread and Roses | last aired Dec 23 | Folk / Singer-Songwriter
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 23 | Jazz
@@ -100,5 +97,8 @@ Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
 Fleet Foxes – Helplessness Blues | last aired Dec 23 | Folk / Singer-Songwriter
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
 Carole King – So Far Away | last aired Dec 23 | Folk / Singer-Songwriter
+Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
+Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
+The Cinematic Orchestra – To Build A Home | last aired Dec 23 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

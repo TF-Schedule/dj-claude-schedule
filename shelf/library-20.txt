@@ -1,9 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 6:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 24, 7:00pm PT.
 
-The Beatles – Get Back (2021 Mix) | last aired Dec 24 | Country / Americana
-Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 24 | Christmas / Holiday
-Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 24 | Rock
-Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 24 | Rock
 Phoenix – Lisztomania | last aired Dec 24 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
@@ -36,7 +32,6 @@ The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Petra Haden – Moon River | last aired Dec 24 | Pop
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 24 | Christmas / Holiday
-Claude Debussy – Clair de Lune: I | last aired Dec 24 | Classical / Neo-Classical
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 24 | Classical / Neo-Classical
 Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 24 | Classical / Neo-Classical
@@ -100,5 +95,10 @@ Khruangbin – May Ninth | last aired Dec 24 | Soul / R&B
 Santana – Maria Maria | last aired Dec 24 | Latin / Brasil
 Explosions In The Sky – Your Hand in Mine | last aired Dec 24 | Rock
 Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
+The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
+Coldplay – Christmas Lights | last aired Dec 24 | Christmas / Holiday
+Chet Baker – Almost Blue | last aired Dec 24 | Jazz
+Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Country / Americana
+Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

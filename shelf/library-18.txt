@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 6:45pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1701-1800). Updated Dec 24, 7:00pm PT.
 
-Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
-Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 23 | Christmas / Holiday
-Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 Al Di Meola – Red Moon | last aired Dec 23 | Jazz
 Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
@@ -38,7 +35,6 @@ Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 23 | Folk / Singer-Songwriter
 The Impressions – People Get Ready (Single Version) | last aired Dec 23 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 23 | Soul / R&B
-Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 23 | Christmas / Holiday
 Al Green – The Lord Will Make a Way | last aired Dec 23 | Soul / R&B
 Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
 Booker T. & The M.G.'s – Green Onions | last aired Dec 23 | Soul / R&B
@@ -100,5 +96,9 @@ Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 23 | Reggae / Dub
 Paco de Lucía – Entre Dos Aguas | last aired Dec 23 | Latin / Brasil
 Ólafur Arnalds – saman | last aired Dec 23 | Classical / Neo-Classical
 Ryuichi Sakamoto – energy flow | last aired Dec 23 | Classical / Neo-Classical
+ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
+U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 23 | Alternative / Indie
+Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
+Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
