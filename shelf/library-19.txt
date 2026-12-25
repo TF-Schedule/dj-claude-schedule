@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 8:31am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 8:45am PT.
 
-Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 24 | Christmas / Holiday
-Enya – Journey of the Angels | last aired Dec 24 | Christmas / Holiday
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 24 | Jazz
 Angèle Dubeau – The Mission – Buona Fortuna Jack (Live) | last aired Dec 24 | Classical / Neo-Classical
 Leonard Cohen – Anthem | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Jeff Buckley – Lover, You Should've Come Over | last aired Dec 24 | Folk / Sin
 Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired Dec 24 | Classical / Neo-Classical
 Al Stewart – Year of the Cat | last aired Dec 24 | Rock
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 24 | Blues
+Andra Day – Carol of the Bells | last aired Dec 24 | Christmas / Holiday
+Johnny Cash – Redemption Day (Album Version) | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
