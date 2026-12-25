@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:36pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:45pm PT.
 
--M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
-Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 24 | Classical / Neo-Classical
 ABBA – Don't Shut Me Down | last aired Dec 24 | Pop
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 24 | Classical / Neo-Classical
 Cat Power – The Greatest | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 
 José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 25 | Folk / Singer-Songwriter
+Ludovico Einaudi – Primavera | last aired Dec 25 | Classical / Neo-Classical
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
