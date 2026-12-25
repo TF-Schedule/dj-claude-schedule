@@ -1,4 +1,4 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 5:00pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1101-1200). Updated Dec 24, 5:15pm PT.
 
 Rodrigo y Gabriela – Libertango | last aired Dec 13 | Latin / Brasil
 Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 13 | Blues
@@ -24,7 +24,6 @@ Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
 Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
 Thievery Corporation – Le Coeur | last aired Dec 14 | Latin / Brasil
 Moloko – Being Is Bewildering | last aired Dec 14 | Trip-Hop
-Gotan Project – Santa María (del Buen Ayre) | last aired Dec 14 | Latin / Brasil
 Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 15 | Blues
 Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
@@ -100,5 +99,6 @@ Soul Coughing – Screenwriter's Blues | last aired Dec 17 | Trip-Hop
 Tate McRae – TIT FOR TAT | last aired Dec 17 | Disco / Dance
 The Killers – Mr. Brightside | last aired Dec 17 | Alternative / Indie
 Moloko – The Time Is Now | last aired Dec 17 | Trip-Hop
+Roxette – See Me | last aired Dec 17 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
