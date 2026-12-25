@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 6:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 6:30am PT.
 
-The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
 Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
@@ -79,7 +78,6 @@ The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Ele
 Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
 Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
-Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 17 | Folk / Singer-Songwriter
 Moby – Natural Blues | last aired Dec 17 | Electronic
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 17 | Pop
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
@@ -100,5 +98,7 @@ ByeAlex – Kedvesem (Original) | last aired Dec 18 | Alternative / Indie
 Marija Šerifović – Molitva | last aired Dec 18 | World / Global
 Joker Out – Novi Val | last aired Dec 18 | Alternative / Indie
 Dara – Bangaranga | last aired Dec 18 | Disco / Dance
+Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
+Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 6:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 6:30am PT.
 
-Miriam Makeba – Pata Pata | last aired Dec 24 | World / Global
-Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
-Santana – Black Magic Woman | last aired Dec 24 | Latin / Brasil
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 24 | Soul / R&B
 Nils Frahm – Says | last aired Dec 24 | Classical / Neo-Classical
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Altern
 Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
 Jack Johnson – Better Together | last aired Dec 25 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 25 | Country / Americana
+Stevie Wonder – Higher Ground (Album Version) | last aired Dec 25 | Soul / R&B
+Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 25 | Alternative / Indie
+Tracy Chapman – Fast Car (LP Version) | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
