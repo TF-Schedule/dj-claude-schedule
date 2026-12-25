@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 5:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 6:00am PT.
 
-Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
-Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 24 | Classical / Neo-Classical
-Hozier – From Eden | last aired Dec 24 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 24 | Soul / R&B
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 24 | Soul / R&B
 Marvin Gaye – I Want To Come Home For Christmas (Long Version) | last aired Dec 24 | Christmas / Holiday
@@ -100,5 +97,8 @@ Cat Power – The Greatest | last aired Dec 24 | Folk / Singer-Songwriter
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 24 | Jazz
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 24 | Christmas / Holiday
 Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
+Beach House – Space Song | last aired Dec 24 | Alternative / Indie
+Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 24 | Classical / Neo-Classical
+Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

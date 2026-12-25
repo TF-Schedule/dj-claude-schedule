@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 801-900). Updated Dec 25, 5:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 801-900). Updated Dec 25, 6:00am PT.
 
-Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 7 | Pop
 Solarstone – Evensong | last aired Dec 7 | Electronic
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | Jazz
 Remi Wolf – Disco Man | last aired Dec 7 | Soul / R&B
@@ -100,5 +99,6 @@ Melody Gardot – If You Love Me | last aired Dec 8 | Jazz
 Melody Gardot – If I Tell You I Love You | last aired Dec 8 | Jazz
 Bobby McFerrin – Common Threads | last aired Dec 8 | Jazz
 Fanfare Ciocarlia – Asfalt Tango | last aired Dec 8 | World / Global
+Luis Fonsi – Despacito | last aired Dec 8 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
