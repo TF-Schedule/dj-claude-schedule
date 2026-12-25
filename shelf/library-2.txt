@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 101-200). Updated Dec 25, 12:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 101-200). Updated Dec 25, 12:45pm PT.
 
-Michael Jackson – Morphine (Album Version) | last aired Nov 19 | Alternative / Indie
 Backyard Babies – Minus Celsius | last aired Nov 19 | Alternative / Indie
 Ron Gallo – Young Lady, You're Scaring Me | last aired Nov 19 | Rock
 Tom Konkle – Fail Upward For A Change | last aired Nov 19 | Rock
@@ -11,7 +10,6 @@ Halo – Halo Theme Mjolnir Mix | last aired Nov 19 | Soundtrack / Score
 Scorpions – Holiday (Remastered 2015) | last aired Nov 19 | Folk / Singer-Songwriter
 Roxy Music – Bitter Sweet (Remastered 1999) | last aired Nov 19 | Rock
 Tom Konkle – Camouflage (Acoustic Mix) | last aired Nov 19 | Rock
-Tilda Swinton – Richter: Shadow Journal | last aired Nov 20 | Classical / Neo-Classical
 Tina Turner – The Best | last aired Nov 20 | Rock
 Beenie Man – Feel It Boy | last aired Nov 20 | Reggae / Dub
 Filippo Beck Peccoz – Desperados III Main Theme | last aired Nov 20 | Soundtrack / Score
@@ -100,5 +98,7 @@ David Bowie – Breaking Glass (2017 Remaster) | last aired Nov 26 | Rock
 Nine Inch Nails – Less Than | last aired Nov 26 | Rock
 Queen – The March of the Black Queen (2026 Mix) | last aired Nov 26 | Rock
 Dasha – Austin (Boots Stop Workin') | last aired Nov 26 | Country / Americana
+John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | Jazz
+Madonna – Holiday | last aired Nov 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-3.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 12:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 12:45pm PT.
 
-Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
-Richard O Brien – The Time Warp | last aired Dec 22 | Rock
-Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 22 | Rock
 Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
@@ -100,5 +97,8 @@ The War On Drugs – Under The Pressure | last aired Dec 23 | Country / American
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 23 | Rock
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
+Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
+Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 23 | Folk / Singer-Songwriter
+The Doobie Brothers – What a Fool Believes | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

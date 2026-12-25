@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 12:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 12:45pm PT.
 
-Amália Rodrigues – Barco negro | last aired Dec 23 | Folk / Singer-Songwriter
-Split Enz – I Got You | last aired Dec 23 | Alternative / Indie
-Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 23 | Soundtrack / Score
 Barbara Pravi – Voilà | last aired Dec 23 | Folk / Singer-Songwriter
 Ólafur Arnalds – saman | last aired Dec 23 | Classical / Neo-Classical
 ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
@@ -100,5 +97,8 @@ MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
 Toto – Africa | last aired Dec 24 | Rock
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
+Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
+Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
+Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 24 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
