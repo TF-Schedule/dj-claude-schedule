@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 11:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 11:30am PT.
 
-Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 22 | Soul / R&B
 Survivor – Eye of the Tiger | last aired Dec 22 | Rock
@@ -61,7 +60,6 @@ Stevie Wonder – Living For The City (Album Version) | last aired Dec 23 | Soul
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 23 | Rock
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 23 | Soul / R&B
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 23 | Jazz
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Smoke City – Underwater Love | last aired Dec 23 | Trip-Hop
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 23 | Trip-Hop
@@ -100,5 +98,7 @@ Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 
 Michael Jackson – Rock with You (Single Version) | last aired Dec 23 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 23 | Reggae / Dub
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
+Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
