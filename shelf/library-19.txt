@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 1:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 2:00pm PT.
 
-ABBA – Don't Shut Me Down | last aired Dec 24 | Pop
-Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 24 | Classical / Neo-Classical
 Cat Power – The Greatest | last aired Dec 24 | Folk / Singer-Songwriter
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 24 | Jazz
 Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
@@ -90,7 +88,6 @@ Fleetwood Mac – Sara | last aired Dec 25 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
-The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Chri
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 25 | Folk / Singer-Songwriter
 Ludovico Einaudi – Primavera | last aired Dec 25 | Classical / Neo-Classical
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
+The Beach Boys – God Only Knows (Stereo) | last aired Dec 25 | Pop
+The Band – The Weight (Remastered 2000) | last aired Dec 25 | Country / Americana
+Zaz – Sous le ciel de Paris | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
