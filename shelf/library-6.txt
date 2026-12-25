@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 501-600). Updated Dec 25, 3:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 501-600). Updated Dec 25, 3:45pm PT.
 
-Gilbert Bécaud – Nathalie | last aired Dec 3 | Folk / Singer-Songwriter
-Robin Packalen – Kesärenkaat | last aired Dec 3 | Pop
-Miley Cyrus – Party In The U.S.A. | last aired Dec 3 | Disco / Dance
 Luis Miguel – La Mentira | last aired Dec 3 | Latin / Brasil
 Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 3 | Alternative / Indie
 Grace Jones – I've Seen That Face Before (Libertango) | last aired Dec 3 | Latin / Brasil
@@ -44,7 +41,6 @@ Mr. President – Don't You Ever Stop | last aired Dec 4 | Disco / Dance
 Christina Aguilera – Genie In a Bottle | last aired Dec 4 | Disco / Dance
 Tenacious D – ...Baby One More Time (from Kung Fu Panda 4) | last aired Dec 4 | Soundtrack / Score
 Alabama 3 – Woke Up This Morning | last aired Dec 4 | Blues
-Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 4 | Folk / Singer-Songwriter
 Luca Di Sabatino – Switched-on Wendy | last aired Dec 4 | Jazz
 Joywave – Rumors | last aired Dec 4 | Alternative / Indie
 Kenshi Yonezu – Lemon | last aired Dec 4 | World / Global
@@ -100,5 +96,9 @@ Martha And The Muffins – Echo Beach | last aired Dec 5 | Alternative / Indie
 Bobby Caldwell – What You Won't Do for Love | last aired Dec 5 | Soul / R&B
 ANNIE – Heartbeat | last aired Dec 5 | Electronic
 TV Girl – Loving Machine | last aired Dec 5 | Electronic
+Kate Bush – Delius (2018 Remaster) | last aired Dec 5 | Electronic
+DJ Cam Quartet – Boss Guitar | last aired Dec 5 | Hip-Hop / Rap
+A Tribe Called Quest – Scenario (LP Mix) | last aired Dec 5 | Hip-Hop / Rap
+Taeko Onuki – 4:00 A.M. | last aired Dec 5 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-7.txt

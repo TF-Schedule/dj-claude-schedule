@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 3:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 3:45pm PT.
 
-Kendrick Lamar – Alright | last aired Dec 12 | Hip-Hop / Rap
-Beastie Boys – Sabotage | last aired Dec 12 | Hip-Hop / Rap
-Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
-Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 MGMT – Time to Pretend (Album Version) | last aired Dec 12 | Electronic
 Tame Impala – Is It True | last aired Dec 12 | Soul / R&B
@@ -100,5 +96,9 @@ Maccabeats – Candlelight | last aired Dec 16 | Pop
 Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 16 | World / Global
 Iron Maiden – Dance Of Death | last aired Dec 16 | Metal
 Frank Ocean – Pink + White | last aired Dec 16 | Soul / R&B
+Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | Jazz
+Katharine McPhee – Night and Day | last aired Dec 16 | Jazz
+Four Tet – Two Thousand and Seventeen | last aired Dec 16 | Electronic
+Horace Silver Quintet – Peace | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

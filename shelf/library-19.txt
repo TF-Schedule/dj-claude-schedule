@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 3:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 3:45pm PT.
 
-John Coltrane – Lush Life | last aired Dec 24 | Jazz
-Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
-Vangelis – La petite fille de la mer | last aired Dec 24 | Soundtrack / Score
 Khruangbin – White Gloves | last aired Dec 24 | Soul / R&B
 Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
@@ -100,5 +96,9 @@ Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Lati
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Ryuichi Sakamoto – energy flow | last aired Dec 25 | Classical / Neo-Classical
 Tinariwen – Sastanàqqàm | last aired Dec 25 | Blues
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
+Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
+Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
+Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

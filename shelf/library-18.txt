@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 3:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 3:45pm PT.
 
-Anita Baker – Sweet Love | last aired Dec 24 | Jazz
-Lauryn Hill – Ex-Factor | last aired Dec 24 | Soul / R&B
-Erykah Badu – Window Seat | last aired Dec 24 | Soul / R&B
-Stevie Wonder – Summer Soft | last aired Dec 24 | Soul / R&B
 Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
 Earth, Wind & Fire – Shining Star | last aired Dec 24 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 24 | Soul / R&B
@@ -100,5 +96,9 @@ Billy Joel – The River of Dreams (Album Version) | last aired Dec 24 | Soul / 
 Nils Frahm – Says | last aired Dec 24 | Classical / Neo-Classical
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
+John Coltrane – Lush Life | last aired Dec 24 | Jazz
+Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
+Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
+Vangelis – La petite fille de la mer | last aired Dec 24 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
