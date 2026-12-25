@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 6:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 7:00am PT.
 
-Leon Bridges – Coming Home | last aired Dec 23 | Soul / R&B
-John Denver – Take Me Home, Country Roads | last aired Dec 23 | Country / Americana
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
 Fleet Foxes – Helplessness Blues | last aired Dec 23 | Folk / Singer-Songwriter
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
@@ -100,5 +98,7 @@ Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 Kavinsky – Nightcall | last aired Dec 23 | Electronic
+Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
+Julie London – Cry Me A River | last aired Dec 23 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

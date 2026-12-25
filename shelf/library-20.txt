@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 6:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 7:00am PT.
 
-Röyksopp – Eple | last aired Dec 24 | Trip-Hop
-John Coltrane – Lush Life | last aired Dec 24 | Jazz
-Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Vangelis – La petite fille de la mer | last aired Dec 24 | Soundtrack / Score
 Khruangbin – White Gloves | last aired Dec 24 | Soul / R&B
@@ -100,5 +97,8 @@ Tracy Chapman – Fast Car (LP Version) | last aired Dec 25 | Folk / Singer-Song
 Crowded House – Don't Dream It's Over | last aired Dec 25 | Rock
 Khruangbin – People Everywhere ii | last aired Dec 25 | Soul / R&B
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
+Cesária Evora – Sodade | last aired Dec 25 | World / Global
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 25 | Jazz
+Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

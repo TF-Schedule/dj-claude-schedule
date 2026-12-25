@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 6:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 7:00am PT.
 
-Earth, Wind & Fire – Shining Star | last aired Dec 24 | Soul / R&B
-Diana Ross – I'm Coming Out | last aired Dec 24 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Billy Joel – Vienna (Album Version) | last aired Dec 24 | Pop
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 24 | Soul / R&B
@@ -63,7 +61,6 @@ Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 24 | 
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 24 | Pop
 Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
 Bobby Helms – Jingle Bell Rock | last aired Dec 24 | Christmas / Holiday
-Journey – Lights (Album Version) | last aired Dec 24 | Rock
 Betty Carter – Moonlight in Vermont | last aired Dec 24 | Jazz
 Mazzy Star – Fade Into You | last aired Dec 24 | Pop
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
@@ -100,5 +97,8 @@ Santana – Black Magic Woman | last aired Dec 24 | Latin / Brasil
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 24 | Soul / R&B
 Nils Frahm – Says | last aired Dec 24 | Classical / Neo-Classical
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
+Röyksopp – Eple | last aired Dec 24 | Trip-Hop
+John Coltrane – Lush Life | last aired Dec 24 | Jazz
+Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
