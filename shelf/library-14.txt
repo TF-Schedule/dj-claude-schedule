@@ -1,4 +1,4 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 5:49pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 6:00pm PT.
 
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
@@ -46,7 +46,6 @@ Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwrite
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Hammock – Tape Recorder | last aired Dec 20 | Electronic
-Cat Power – The Greatest | last aired Dec 21 | Folk / Singer-Songwriter
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
 Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
 Pedro Infante – Amorcito corazón | last aired Dec 21 | Latin / Brasil
@@ -100,5 +99,6 @@ MGMT – Little Dark Age | last aired Dec 21 | Alternative / Indie
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21 | Folk / Singer-Songwriter
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 21 | Rock
+Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
