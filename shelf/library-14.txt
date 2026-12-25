@@ -1,8 +1,5 @@
-Your whole library in one list – 2049 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 4:15pm PT.
+Your whole library in one list – 2049 titles, longest unplayed first (titles 1301-1400). Updated Dec 24, 4:30pm PT.
 
-Dire Straits – Your Latest Trick | last aired Dec 19 | Rock
-Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
-Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
 Eric Clapton – Change the World | last aired Dec 19 | Blues
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 Santana – Black Magic Woman | last aired Dec 19 | Latin / Brasil
@@ -100,5 +97,8 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jaz
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 21 | Pop
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 21 | Rock
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
+Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
+Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
+Stevie Wonder – Go Home | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
