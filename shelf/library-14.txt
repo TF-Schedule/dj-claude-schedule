@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 10:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 10:45am PT.
 
-The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
@@ -69,7 +68,6 @@ Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 22 | Alternative / Indie
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
-Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 22 | Soundtrack / Score
 Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 
 Jvke – golden hour | last aired Dec 22 | Pop
 Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
 Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
+A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
+Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

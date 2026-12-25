@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 10:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 10:45am PT.
 
-Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
 Ideal – Blaue Augen | last aired Dec 16 | Rock
@@ -100,5 +99,6 @@ Queens Of The Stone Age – No One Knows | last aired Dec 18 | Rock
 Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | Jazz
 Stevie Wonder – As | last aired Dec 18 | Soul / R&B
+Tame Impala – The Less I Know The Better | last aired Dec 18 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
