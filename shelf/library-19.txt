@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 10:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 10:30am PT.
 
-Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
-David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
-Frizzy P & Mr Cole – Christmas Time | last aired Dec 24 | Christmas / Holiday
 Stevie Wonder – Golden Lady | last aired Dec 24 | Soul / R&B
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 24 | Jazz
 Os Mutantes – A Minha Menina | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ José González – Heartbeats | last aired Dec 24 | Folk / Singer-Songwriter
 Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
 Djivan Gasparyan – Together Forever | last aired Dec 24 | World / Global
+Mariza – Ó gente da minha terra | last aired Dec 24 | Folk / Singer-Songwriter
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 24 | Rock
+Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 24 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 10:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 10:30am PT.
 
-Marconi Union – Weightless | last aired Dec 23 | Electronic
-Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
-Fleet Foxes – Mykonos | last aired Dec 23 | Classical / Neo-Classical
 Led Zeppelin – Going to California (Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 23 | Folk / Singer-Songwriter
 Bob Dylan – Girl from the North Country | last aired Dec 23 | Country / Americana
@@ -100,5 +97,8 @@ Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 24 | World / Global
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 24 | Latin / Brasil
 Bon Iver – Skinny Love | last aired Dec 24 | Folk / Singer-Songwriter
+Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 24 | Electronic
+Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
+Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
