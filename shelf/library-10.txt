@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 901-1000). Updated Dec 25, 3:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 901-1000). Updated Dec 25, 3:30pm PT.
 
-George Michael Duet with Mary J. Blige – As (Album Version) | last aired Dec 8 | Soul / R&B
-The Crystal Method – Busy Child | last aired Dec 8 | Electronic
 Deftones – Cherry Waves | last aired Dec 8 | Metal
 Fraunhofer Diffraction – Kvrt in Space | last aired Dec 8 | Electronic
 Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 8 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Frank Ocean – Pyramids | last aired Dec 11 | Soul / R&B
 Glass Animals – Life Itself | last aired Dec 12 | Pop
 New Order – True Faith | last aired Dec 12 | Pop
 Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 12 | Alternative / Indie
+USA for Africa – We Are The World | last aired Dec 12 | Soul / R&B
+De La Soul – Me Myself and I | last aired Dec 12 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

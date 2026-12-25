@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 601-700). Updated Dec 25, 3:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 601-700). Updated Dec 25, 3:30pm PT.
 
-TV Girl – Loving Machine | last aired Dec 5 | Electronic
 Kate Bush – Delius (2018 Remaster) | last aired Dec 5 | Electronic
 DJ Cam Quartet – Boss Guitar | last aired Dec 5 | Hip-Hop / Rap
 A Tribe Called Quest – Scenario (LP Mix) | last aired Dec 5 | Hip-Hop / Rap
@@ -55,7 +54,6 @@ Aerosmith – Dream On | last aired Dec 5 | Rock
 Djivan Gasparyan – They Took My Love Away | last aired Dec 5 | World / Global
 Burial – Ghost Hardware | last aired Dec 5 | Electronic
 10,000 Maniacs – Like the Weather | last aired Dec 5 | Alternative / Indie
-U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 5 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 5 | Disco / Dance
 Royal Blood – Boilermaker | last aired Dec 5 | Rock
 Faith No More – Surprise! You're Dead! | last aired Dec 5 | Metal
@@ -100,5 +98,7 @@ U2 – One (Remastered 2011) | last aired Dec 6 | Folk / Singer-Songwriter
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | Jazz
 GoGo Penguin – Hopopono | last aired Dec 6 | Jazz
 Lou Rawls – At Last | last aired Dec 6 | Soul / R&B
+Kat Edmonson – All The Way | last aired Dec 6 | Pop
+Patti LaBelle – If Only You Knew | last aired Dec 6 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-8.txt

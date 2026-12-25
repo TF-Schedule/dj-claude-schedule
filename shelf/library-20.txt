@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 3:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 3:30pm PT.
 
-Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
-Ryuichi Sakamoto – energy flow | last aired Dec 25 | Classical / Neo-Classical
-Tinariwen – Sastanàqqàm | last aired Dec 25 | Blues
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
@@ -100,5 +97,8 @@ Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | la
 Berlin – Take My Breath Away | last aired Dec 25 | Soundtrack / Score
 Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 25 | Soundtrack / Score
+John T. Williams – Anything Goes | last aired Dec 25 | Jazz
+Carole King – It's Too Late | last aired Dec 25 | Folk / Singer-Songwriter
+Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
