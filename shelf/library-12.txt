@@ -1,4 +1,4 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 2:45am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 3:00am PT.
 
 Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
 Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
@@ -15,7 +15,6 @@ Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
 Hiatus Kaiyote – By Fire | last aired Dec 15 | Jazz
 Tom Misch – Disco Yes | last aired Dec 15 | Disco / Dance
-Khruangbin – People Everywhere ii | last aired Dec 15 | Soul / R&B
 Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
 Dire Straits – Money for Nothing | last aired Dec 15 | Rock
@@ -100,5 +99,6 @@ Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Ele
 Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
 Mac DeMarco – Chamber Of Reflection | last aired Dec 17 | Pop
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
+Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
