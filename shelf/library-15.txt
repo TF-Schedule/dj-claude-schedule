@@ -1,4 +1,4 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 5:30pm PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1401-1500). Updated Dec 24, 5:45pm PT.
 
 Bruce Springsteen – The River | last aired Dec 21 | Country / Americana
 Johnny Cash – Hurt (Album Version) | last aired Dec 21 | Blues
@@ -11,7 +11,6 @@ Laibach – The Whistleblowers | last aired Dec 21 | Rock
 NMIXX – High Horse | last aired Dec 21 | Hip-Hop / Rap
 toe – Goodbye (Live) | last aired Dec 21 | Alternative / Indie
 Tarkan – Şımarık | last aired Dec 21 | World / Global
-ABBA – Don't Shut Me Down | last aired Dec 21 | Pop
 Daft Punk – Something About Us | last aired Dec 21 | Electronic
 Harris Jayaraj – Adiyae Kolluthey (From "Vaaranam Aayiram") | last aired Dec 21 | Soundtrack / Score
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 21 | Electronic
@@ -100,5 +99,6 @@ Okkervil River – Lost Coastlines | last aired Dec 22 | Folk / Singer-Songwrite
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
 Jvke – golden hour | last aired Dec 22 | Pop
 Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
+Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
