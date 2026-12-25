@@ -1,4 +1,4 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 12:00am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 12:15am PT.
 
 Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Songwriter
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 20 | Country / Americana
@@ -41,7 +41,6 @@ JJ – Wasted Love | last aired Dec 21 | Pop
 KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
 The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 21 | Folk / Singer-Songwriter
-Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 21 | Christmas / Holiday
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 Ella Fitzgerald – Summertime | last aired Dec 21 | Jazz
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 21 | Jazz
@@ -100,5 +99,6 @@ Grateful Dead – Eyes of the World | last aired Dec 22 | Rock
 Shakatak – Night Birds | last aired Dec 22 | Jazz
 Sneaker Pimps – 6 Underground | last aired Dec 22 | Trip-Hop
 Erykah Badu – On & On | last aired Dec 22 | Jazz
+Daft Punk – Around the World | last aired Dec 22 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
