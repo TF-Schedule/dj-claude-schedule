@@ -1,8 +1,5 @@
-Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 4:15am PT.
+Your whole library in one list – 2050 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 4:30am PT.
 
-Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
-Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
-Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 Yann Tiersen – La valse d'Amélie | last aired Dec 24 | Soundtrack / Score
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
@@ -100,5 +97,8 @@ Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
+Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
+Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
