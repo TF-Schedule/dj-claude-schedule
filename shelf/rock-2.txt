@@ -1,4 +1,4 @@
-Rock – 258 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 25, 12:45am PT.
+Rock – 258 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 25, 12:57am PT.
 
 Michael Damian – Rock On | last aired Dec 7 | 11x
 Lou Reed – Goodnight Ladies | last aired Dec 7 | 21x
@@ -66,7 +66,6 @@ David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | 32x
 Nine Inch Nails – Hurt | last aired Dec 17 | 34x
 Roy Orbison – Oh, Pretty Woman | last aired Dec 18 | 34x
 Fleetwood Mac – Tusk | last aired Dec 18 | 34x
-Fleetwood Mac – Sara | last aired Dec 18 | 37x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | 44x
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | 37x
 David Bowie – Rebel Rebel | last aired Dec 19 | 31x
@@ -100,5 +99,6 @@ Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | 106x
 Survivor – Eye of the Tiger | last aired Dec 22 | 29x
 Richard O Brien – The Time Warp | last aired Dec 22 | 8x
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 22 | 16x
+Tim Curry – Sweet Transvestite | last aired Dec 22 | 5x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
