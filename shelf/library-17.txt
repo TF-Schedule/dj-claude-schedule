@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 4:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 4:30pm PT.
 
-Bon Iver – Holocene | last aired Dec 24 | Folk / Singer-Songwriter
-Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
-James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 24 | Folk / Singer-Songwriter
 Johnny Cash – Ring of Fire | last aired Dec 24 | Country / Americana
 Fleetwood Mac – Albatross | last aired Dec 24 | Blues
@@ -100,5 +97,8 @@ Earth, Wind & Fire – Shining Star | last aired Dec 24 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 24 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Billy Joel – Vienna (Album Version) | last aired Dec 24 | Pop
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 24 | Soul / R&B
+Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
+Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
