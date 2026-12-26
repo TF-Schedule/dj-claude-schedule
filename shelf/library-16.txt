@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 6:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 6:15pm PT.
 
-M83 – Midnight City | last aired Dec 23 | Alternative / Indie
-Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
 Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
@@ -100,5 +98,7 @@ John Coltrane – My Favorite Things | last aired Dec 24 | Jazz
 Nina Simone – Feeling Good | last aired Dec 24 | Jazz
 Diana Krall – How Deep Is The Ocean | last aired Dec 24 | Jazz
 Paolo Conte – Via Con Me | last aired Dec 24 | Jazz
+Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | Jazz
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
