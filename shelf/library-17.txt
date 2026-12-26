@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 9:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 9:15am PT.
 
-Röyksopp – Eple | last aired Dec 24 | Trip-Hop
-John Coltrane – Lush Life | last aired Dec 24 | Jazz
-Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Vangelis – La petite fille de la mer | last aired Dec 24 | Soundtrack / Score
 Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
@@ -100,5 +97,8 @@ Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
+Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
+Peter Gabriel – Sledgehammer | last aired Dec 25 | Rock
+David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
