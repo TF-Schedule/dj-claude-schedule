@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 9:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 9:45pm PT.
 
-SWV – Weak | last aired Dec 22 | Jazz
-Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 22 | Rock
 Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
 Fugees – Killing Me Softly | last aired Dec 22 | Hip-Hop / Rap
 Blur – Song 2 | last aired Dec 22 | Alternative / Indie
@@ -9,7 +7,6 @@ The Sundays – Wild Horses | last aired Dec 22 | Alternative / Indie
 Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
 Canned Heat – On The Road Again | last aired Dec 22 | Blues
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
-Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 22 | Alternative / Indie
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
@@ -100,5 +97,8 @@ Robert Plant – Please Read The Letter | last aired Dec 23 | Country / American
 Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Songwriter
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
+Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
+Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 23 | Rock
+Johnny Cash – Folsom Prison Blues | last aired Dec 23 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 901-1000). Updated Dec 25, 9:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 901-1000). Updated Dec 25, 9:45pm PT.
 
-Alice In Chains – Man in the Box | last aired Dec 8 | Metal
-Tubeway Army – Are 'Friends' Electric? (1998 Remaster) | last aired Dec 8 | Electronic
 Al Di Meola – Libertango | last aired Dec 8 | Latin / Brasil
 Limp Bizkit – Rollin' (Air Raid Vehicle) | last aired Dec 8 | Hip-Hop / Rap
 Burial – Etched Headplate | last aired Dec 8 | Electronic
@@ -100,5 +98,7 @@ Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 12 | Alternative / Indie
+The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
+Pink Floyd – Money | last aired Dec 12 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

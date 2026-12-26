@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 9:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 9:45pm PT.
 
-Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
-Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
-Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
 AC/DC – Thunderstruck | last aired Dec 25 | Rock
 Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
@@ -100,5 +97,8 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 25 | Country / Americana
 Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Leonard Cohen – So Long, Marianne | last aired Dec 25 | Folk / Singer-Songwriter
 Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
+Enya – Journey of the Angels | last aired Dec 25 | Christmas / Holiday
+Santana – Samba Pa Ti | last aired Dec 25 | Latin / Brasil
+Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

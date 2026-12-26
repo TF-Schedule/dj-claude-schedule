@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 25, 9:30pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 25, 9:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -40,7 +40,6 @@ GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
 Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Dec 6 | 21x
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 7 | 13x
-George Benson – Affirmation (Album Version) | last aired Dec 7 | 19x
 Julian Lage – Emily | last aired Dec 7 | 15x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | 25x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 7 | 6x
@@ -100,5 +99,6 @@ Nina Simone – Feeling Good | last aired Dec 24 | 181x
 Diana Krall – How Deep Is The Ocean | last aired Dec 24 | 38x
 Paolo Conte – Via Con Me | last aired Dec 24 | 35x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | 27x
+Zaz – Champs-Elysées | last aired Dec 24 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
