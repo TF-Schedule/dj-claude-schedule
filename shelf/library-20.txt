@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 10:00am PT.
+Your whole library in one list – 2053 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 10:15am PT.
 
-Tori Amos – Rattlesnakes | last aired Dec 25 | Folk / Singer-Songwriter
-Jimi Hendrix – Hey Joe (Live At Winterland, San Francisco, CA) | last aired Dec 25 | Blues
-Patsy Cline – Crazy (Single Version) | last aired Dec 25 | Country / Americana
 Perrie – Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) | last aired Dec 25 | Pop
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 25 | Rock
 Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Zaz – Champs-Elysées | last aired Dec 26 | Jazz
 Yo-Yo Ma – Libertango | last aired Dec 26 | Latin / Brasil
 The Beatles – Strawberry Fields Forever | last aired Dec 26 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 26 | Folk / Singer-Songwriter
+Cocteau Twins – Whales Tails | last aired Dec 26 | Electronic
+Portishead – Glory Box (Album Version) | last aired Dec 26 | Trip-Hop
+Kate Bush – Coffee Homeground | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
