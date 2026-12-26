@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 5:46pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 6:00pm PT.
 
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 24 | Classical / Neo-Classical
-Laufey – Madwoman | last aired Dec 24 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 24 | Classical / Neo-Classical
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 24 | Classical / Neo-Classical
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 24 | Pop
@@ -33,7 +31,6 @@ Bobby Vinton – Blue Velvet | last aired Dec 24 | Folk / Singer-Songwriter
 I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
 Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 24 | Rock
-Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 24 | Pop
 Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
 Betty Carter – Moonlight in Vermont | last aired Dec 24 | Jazz
 Mazzy Star – Fade Into You | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 24 | Electronic
 Dire Straits – Brothers in Arms | last aired Dec 24 | Folk / Singer-Songwriter
 Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
 Neil Young – Harvest Moon (Album Version) | last aired Dec 24 | Country / Americana
+Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
+Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
+Mariya Takeuchi – Plastic Love | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
