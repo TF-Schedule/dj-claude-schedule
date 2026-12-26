@@ -1,9 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 5:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 6:00am PT.
 
-Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 25 | Christmas / Holiday
-Jeff Buckley – Lilac Wine | last aired Dec 25 | Folk / Singer-Songwriter
-Miles Davis – Blue in Green | last aired Dec 25 | Jazz
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 25 | Jazz
 Fleet Foxes – White Winter Hymnal | last aired Dec 25 | Country / Americana
 Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Leonard Cohen – So Long, Marianne | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 26 | Classical / Neo-Classica
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Country / Americana
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
+U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
+Hozier – Cherry Wine (Live) | last aired Dec 26 | Folk / Singer-Songwriter
+The Undertones – Teenage Kicks | last aired Dec 26 | Alternative / Indie
+Bicep – Apricots | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
