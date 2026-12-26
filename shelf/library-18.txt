@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 2:15am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 2:23am PT.
 
-Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
 Neil Young – Harvest Moon (Album Version) | last aired Dec 24 | Country / Americana
 Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
@@ -100,5 +99,6 @@ Santana – Put Your Lights On | last aired Dec 25 | Blues
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Dec 25 | Country / Americana
 Alexi Murdoch – Orange Sky | last aired Dec 25 | Soul / R&B
+Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
