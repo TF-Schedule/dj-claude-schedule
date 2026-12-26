@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 7:16am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 7:30am PT.
 
-Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
 Etta James – At Last | last aired Dec 22 | Blues
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 22 | Soundtrack / Score
 Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
@@ -100,5 +99,6 @@ Björk – Hyperballad | last aired Dec 23 | Electronic
 Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 | Country / Americana
 Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
+Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
