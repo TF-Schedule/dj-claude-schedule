@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 7:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 7:15pm PT.
 
-Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
-Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
-Keola Beamer – E Ku'u Morning Dew | last aired Dec 24 | World / Global
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 24 | Latin / Brasil
 Bon Iver – Skinny Love | last aired Dec 24 | Folk / Singer-Songwriter
 Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 24 | Electronic
@@ -100,5 +97,8 @@ Tom Petty – Runnin' Down A Dream | last aired Dec 24 | Country / Americana
 Miles Davis – Flamenco Sketches | last aired Dec 24 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
 David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
+Stevie Wonder – Golden Lady | last aired Dec 24 | Soul / R&B
+Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 24 | Jazz
+Os Mutantes – A Minha Menina | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
