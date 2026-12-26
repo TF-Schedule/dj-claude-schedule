@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 4:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 5:00pm PT.
 
-Tori Amos – Winter | last aired Dec 23 | Folk / Singer-Songwriter
-Ólafur Arnalds – Near Light | last aired Dec 23 | Classical / Neo-Classical
-Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
 Gigi Perez – Sailor Song | last aired Dec 23 | Folk / Singer-Songwriter
 Suzanne Ciani – Oceanium | last aired Dec 23 | Electronic
 Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
@@ -100,5 +97,8 @@ Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Amer
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 23 | World / Global
 Björk – Hyperballad | last aired Dec 23 | Electronic
+Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 | Country / Americana
+Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
+Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
