@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 9:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 9:45am PT.
 
-The Dave Brubeck Quartet – Take Five | last aired Dec 23 | Jazz
-Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
 Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
 Booker T. & The M.G.'s – Green Onions | last aired Dec 23 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 23 | Soul / R&B
@@ -52,7 +50,6 @@ Angélique Kidjo – Agolo | last aired Dec 24 | World / Global
 Burna Boy – Last Last | last aired Dec 24 | Reggae / Dub
 Wizkid – Essence | last aired Dec 24 | Soul / R&B
 Fela Kuti – Water No Get Enemy | last aired Dec 24 | World / Global
-Golden Earring – Radar Love | last aired Dec 24 | Rock
 Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Singer-Songwriter
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
@@ -100,5 +97,8 @@ Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwr
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 24 | Latin / Brasil
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 24 | Latin / Brasil
 Nat King Cole – Autumn Leaves | last aired Dec 24 | Pop
+Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
+Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 24 | World / Global
+Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

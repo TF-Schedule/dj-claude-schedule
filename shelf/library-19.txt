@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 9:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 9:45am PT.
 
-Tom Jones – Cwm Rhondda | last aired Dec 25 | Classical / Neo-Classical
-Melody Gardot – If You Love Me | last aired Dec 25 | Jazz
-Alexander Malter – Pärt: Für Alina | last aired Dec 25 | Classical / Neo-Classical
 Tycho – A Walk | last aired Dec 25 | Electronic
 Gerry Rafferty – Baker Street | last aired Dec 25 | Rock
 Annenmaykantereit – Oft gefragt | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
 The Chills – Pink Frost | last aired Dec 25 | Pop
 Echo And The Bunnymen – The Killing Moon | last aired Dec 25 | Alternative / Indie
 Djivan Gasparyan – Fallen Star | last aired Dec 25 | World / Global
+Luther Vandross – A House Is Not A Home | last aired Dec 25 | Soul / R&B
+Mike Oldfield – Moonlight Shadow | last aired Dec 25 | Rock
+Sophie Hunger – Supermoon | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 9:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 9:45am PT.
 
-Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
-Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 24 | World / Global
-Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 Al Green – Let's Stay Together | last aired Dec 24 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternati
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Vangelis – La petite fille de la mer | last aired Dec 24 | Soundtrack / Score
 Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
+Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
+Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
