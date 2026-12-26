@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 4:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 4:45am PT.
 
-The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 24 | World / Global
 Willie Nelson – On the Road Again | last aired Dec 24 | Country / Americana
 The Beatles – Golden Slumbers (Remastered) | last aired Dec 24 | Classical / Neo-Classical
 Jim White – Static on the Radio | last aired Dec 24 | Country / Americana
@@ -15,7 +14,6 @@ Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last air
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
 Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
-Kings Of Convenience – Rocky Trail | last aired Dec 24 | Folk / Singer-Songwriter
 Cesária Evora – Petit pays | last aired Dec 24 | World / Global
 Gipsy Kings – Bamboleo | last aired Dec 24 | Latin / Brasil
 Stevie Wonder – I Wish | last aired Dec 24 | Soul / R&B
@@ -78,7 +76,6 @@ Roberta Flack – Killing Me Softly With His Song | last aired Dec 24 | Soul / R
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Yo-Yo Ma – Libertango | last aired Dec 24 | Latin / Brasil
-Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 24 | Alternative / Indie
 Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | Jazz
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 24 | B
 Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 24 | Blues
 The Beatles – Strawberry Fields Forever | last aired Dec 24 | Rock
 Tom Petty – Runnin' Down A Dream | last aired Dec 24 | Country / Americana
+Miles Davis – Flamenco Sketches | last aired Dec 24 | Jazz
+Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
+David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
