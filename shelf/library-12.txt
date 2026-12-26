@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 12:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 12:15pm PT.
 
-ByeAlex – Kedvesem (Original) | last aired Dec 18 | Alternative / Indie
-Marija Šerifović – Molitva | last aired Dec 18 | World / Global
-Joker Out – Novi Val | last aired Dec 18 | Alternative / Indie
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
 Go_A – SHUM | last aired Dec 18 | Folk / Singer-Songwriter
 Loreen – Euphoria | last aired Dec 18 | Disco / Dance
@@ -100,5 +97,8 @@ Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
 Nemo – The Code | last aired Dec 21 | Pop
+Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
+Dana International – Diva (English Version) | last aired Dec 21 | Pop
+Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
