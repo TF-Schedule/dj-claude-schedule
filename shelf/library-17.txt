@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 8:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 9:00am PT.
 
-Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 24 | Soul / R&B
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 John Coltrane – Lush Life | last aired Dec 24 | Jazz
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
@@ -100,5 +97,8 @@ Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | Jazz
 Antonio Carlos Jobim – Wave | last aired Dec 25 | Latin / Brasil
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
+Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

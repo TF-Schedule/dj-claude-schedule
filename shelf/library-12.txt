@@ -1,4 +1,4 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 8:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 9:00am PT.
 
 Mac DeMarco – Chamber Of Reflection | last aired Dec 17 | Pop
 Radiohead – Paranoid Android | last aired Dec 17 | Alternative / Indie
@@ -57,7 +57,6 @@ Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
 Eric Clapton – Change the World | last aired Dec 19 | Blues
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 19 | Disco / Dance
-Rufus – Ain't Nobody (Album Version) | last aired Dec 19 | Disco / Dance
 James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 19 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 19 | Disco / Dance
@@ -100,5 +99,6 @@ Caifanes – Afuera | last aired Dec 21 | Rock
 Zoé – Vía Láctea | last aired Dec 21 | Pop
 Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
 Mana – Rayando el Sol | last aired Dec 21 | Latin / Brasil
+Dead Can Dance – Bird | last aired Dec 21 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
