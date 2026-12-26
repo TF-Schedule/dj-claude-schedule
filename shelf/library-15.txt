@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 7:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 7:45am PT.
 
-Al Di Meola – Red Moon | last aired Dec 23 | Jazz
-Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
 FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 M83 – Midnight City | last aired Dec 23 | Alternative / Indie
@@ -21,7 +19,6 @@ Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
 Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
 Booker T. & The M.G.'s – Green Onions | last aired Dec 23 | Soul / R&B
 Donny Hathaway – A Song for You | last aired Dec 23 | Soul / R&B
-Ben E. King – Stand By Me | last aired Dec 23 | Soul / R&B
 The O'Jays – Back Stabbers | last aired Dec 23 | Soul / R&B
 DannyLux – SIRENA | last aired Dec 23 | Latin / Brasil
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 23 | Soul / R&B
@@ -100,5 +97,8 @@ Cesária Evora – Petit pays | last aired Dec 24 | World / Global
 Gipsy Kings – Bamboleo | last aired Dec 24 | Latin / Brasil
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 Jack Johnson – Upside Down | last aired Dec 24 | Pop
+Buena Vista Social Club – Chan Chan | last aired Dec 24 | World / Global
+Gilberto Gil – Aquele Abraço | last aired Dec 24 | Latin / Brasil
+Jorge Ben Jor – Mas, Que Nada! | last aired Dec 24 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

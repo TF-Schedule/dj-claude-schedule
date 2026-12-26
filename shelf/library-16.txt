@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 7:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 7:45am PT.
 
-Buena Vista Social Club – Chan Chan | last aired Dec 24 | World / Global
-Gilberto Gil – Aquele Abraço | last aired Dec 24 | Latin / Brasil
-Jorge Ben Jor – Mas, Que Nada! | last aired Dec 24 | Latin / Brasil
 Lianne La Havas – Sour Flower | last aired Dec 24 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 24 | Soul / R&B
 The Beatles – Get Back (2021 Mix) | last aired Dec 24 | Country / Americana
@@ -100,5 +97,8 @@ Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 Yann Tiersen – La valse d'Amélie | last aired Dec 24 | Soundtrack / Score
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
 Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
+Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
+Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
+-M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
