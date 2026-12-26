@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 5:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 5:45pm PT.
 
-Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
-Dolly Parton – I Will Always Love You | last aired Dec 25 | Country / Americana
-Alexi Murdoch – Orange Sky | last aired Dec 25 | Soul / R&B
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ The Police – Walking On The Moon (Remastered 2003) | last aired Dec 25 | Regga
 John Denver – Take Me Home, Country Roads | last aired Dec 25 | Country / Americana
 Bing Crosby – White Christmas | last aired Dec 25 | Christmas / Holiday
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 25 | Trip-Hop
+Portishead – Wandering Star | last aired Dec 25 | Trip-Hop
+Smash Mouth – Walkin' On The Sun | last aired Dec 25 | Rock
+Lemon Jelly – Ramblin' Man | last aired Dec 25 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
