@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 2:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 3:00am PT.
 
-Mariya Takeuchi – Plastic Love | last aired Dec 24 | Pop
-Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
-Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
 Air – La femme d'argent | last aired Dec 24 | Trip-Hop
 José González – Heartbeats | last aired Dec 24 | Folk / Singer-Songwriter
 Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
@@ -100,5 +97,8 @@ Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
 Donny Hathaway – This Christmas (LP Version) | last aired Dec 25 | Christmas / Holiday
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 25 | Rock
+Norah Jones – The Christmas Waltz | last aired Dec 25 | Christmas / Holiday
+Soft Cell – Tainted Love | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
