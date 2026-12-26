@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 2:23am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 2:30am PT.
 
-Neil Young – Harvest Moon (Album Version) | last aired Dec 24 | Country / Americana
 Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Mariya Takeuchi – Plastic Love | last aired Dec 24 | Pop
@@ -100,5 +99,6 @@ Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Ame
 Dolly Parton – I Will Always Love You | last aired Dec 25 | Country / Americana
 Alexi Murdoch – Orange Sky | last aired Dec 25 | Soul / R&B
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
+Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

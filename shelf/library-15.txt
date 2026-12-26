@@ -1,4 +1,4 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 2:23am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 2:30am PT.
 
 Maria McKee – Absolutely Barking Stars | last aired Dec 23 | Alternative / Indie
 Missio – I See You | last aired Dec 23 | Alternative / Indie
@@ -80,7 +80,6 @@ Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
 Claire Chevallier – Je te veux | last aired Dec 24 | Classical / Neo-Classical
 Cocteau Twins – Whales Tails | last aired Dec 24 | Electronic
-Bill Evans – Peace Piece (Album Version) | last aired Dec 24 | Jazz
 Arvo Pärt – Spiegel im spiegel | last aired Dec 24 | Classical / Neo-Classical
 Kate Bush – Coffee Homeground | last aired Dec 24 | Alternative / Indie
 Hania Rani – Eden | last aired Dec 24 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Golden Earring – Radar Love | last aired Dec 24 | Rock
 Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Singer-Songwriter
 Johnny Cash – Ring of Fire | last aired Dec 24 | Country / Americana
+Fleetwood Mac – Albatross | last aired Dec 24 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 2:23am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 2:30am PT.
 
-Fleetwood Mac – Albatross | last aired Dec 24 | Blues
 Kate Bush – Under The Ivy | last aired Dec 24 | Pop
 Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
@@ -100,5 +99,6 @@ Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | l
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
 Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 24 | Classical / Neo-Classical
 The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
+Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 24 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
