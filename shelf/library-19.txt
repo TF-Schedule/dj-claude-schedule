@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 1:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 1:45am PT.
 
-Moby – One of These Mornings | last aired Dec 25 | Electronic
-Mazzy Star – Halah | last aired Dec 25 | Alternative / Indie
-Duke Ellington – In A Sentimental Mood | last aired Dec 25 | Jazz
-Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
 Santana – Put Your Lights On | last aired Dec 25 | Blues
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Dec 25 | Country / Americana
@@ -100,5 +96,9 @@ Melody Gardot – If You Love Me | last aired Dec 25 | Jazz
 Alexander Malter – Pärt: Für Alina | last aired Dec 25 | Classical / Neo-Classical
 Tycho – A Walk | last aired Dec 25 | Electronic
 Gerry Rafferty – Baker Street | last aired Dec 25 | Rock
+Annenmaykantereit – Oft gefragt | last aired Dec 25 | Folk / Singer-Songwriter
+The Police – Walking On The Moon (Remastered 2003) | last aired Dec 25 | Reggae / Dub
+John Denver – Take Me Home, Country Roads | last aired Dec 25 | Country / Americana
+Bing Crosby – White Christmas | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

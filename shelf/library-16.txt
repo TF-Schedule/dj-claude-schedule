@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 1:30am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 1:45am PT.
 
-Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 24 | World / Global
-Golden Earring – Radar Love | last aired Dec 24 | Rock
-Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Singer-Songwriter
 Johnny Cash – Ring of Fire | last aired Dec 24 | Country / Americana
 Fleetwood Mac – Albatross | last aired Dec 24 | Blues
@@ -100,5 +97,8 @@ Roberta Flack – Killing Me Softly With His Song | last aired Dec 24 | Soul / R
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Yo-Yo Ma – Libertango | last aired Dec 24 | Latin / Brasil
+Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 24 | Alternative / Indie
+Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
+Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
