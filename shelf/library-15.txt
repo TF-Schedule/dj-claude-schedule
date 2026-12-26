@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 6:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 6:45pm PT.
 
-Sea Power – Instrument of Surrender | last aired Dec 23 | Soundtrack / Score
-Phoebe Bridgers – Moon Song | last aired Dec 23 | Folk / Singer-Songwriter
 Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
@@ -22,7 +20,6 @@ Alison Krauss – Down To The River To Pray (Live) | last aired Dec 23 | Soul / 
 Leon Bridges – Coming Home | last aired Dec 23 | Soul / R&B
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
 Fleet Foxes – Helplessness Blues | last aired Dec 23 | Folk / Singer-Songwriter
-Eva Cassidy – Route 66 (Nightbird) | last aired Dec 23 | Blues
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 23 | Blues
 Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
 The Cinematic Orchestra – To Build A Home | last aired Dec 23 | Trip-Hop
@@ -100,5 +97,8 @@ Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
 Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
+Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
+Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

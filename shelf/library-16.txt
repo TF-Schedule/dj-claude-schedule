@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 6:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 6:45pm PT.
 
-Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
-Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 Kavinsky – Nightcall | last aired Dec 23 | Electronic
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
 Blossom Dearie – It Amazes Me | last aired Dec 23 | Jazz
@@ -100,5 +97,8 @@ The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | Rock
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 24 | World / Global
 Willie Nelson – On the Road Again | last aired Dec 24 | Country / Americana
 The Beatles – Golden Slumbers (Remastered) | last aired Dec 24 | Classical / Neo-Classical
+Jim White – Static on the Radio | last aired Dec 24 | Country / Americana
+Simon & Garfunkel – Homeward Bound | last aired Dec 24 | Pop
+David Byrne – Everybody's Coming to My House (Live) | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
