@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 7:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 8:00pm PT.
 
-Boards of Canada – Dayvan Cowboy | last aired Dec 22 | Electronic
-Echo And The Bunnymen – The Killing Moon | last aired Dec 22 | Alternative / Indie
 Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
@@ -65,7 +63,6 @@ Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired 
 Sophie Hunger – Supermoon | last aired Dec 22 | Alternative / Indie
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
-Joe Hisaishi – a Wish to the Moon | last aired Dec 22 | Jazz
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 22 | Country / Americana
 Björk – Venus As A Boy (Live) | last aired Dec 22 | Alternative / Indie
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
@@ -100,5 +97,8 @@ Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Sound
 Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 23 | Classical / Neo-Classical
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
+Stevie Wonder – Living For The City (Album Version) | last aired Dec 23 | Soul / R&B
+Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
