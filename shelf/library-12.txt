@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 7:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 8:00am PT.
 
-Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
 Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Electronic
@@ -28,7 +27,6 @@ Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classica
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
-ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 18 | Disco / Dance
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 18 | Soul / R&B
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
 Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
@@ -100,5 +98,7 @@ Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | Jazz
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwriter
+Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
+Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

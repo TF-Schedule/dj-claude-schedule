@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 7:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 8:00am PT.
 
-Hans Zimmer – Cornfield Chase | last aired Dec 22 | Soundtrack / Score
-Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 22 | Soul / R&B
-Survivor – Eye of the Tiger | last aired Dec 22 | Rock
 Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
 Richard O Brien – The Time Warp | last aired Dec 22 | Rock
@@ -73,7 +70,6 @@ Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 23 | Rock
 Marvin Gaye – Save The Children | last aired Dec 23 | Soul / R&B
 Haddaway – What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired Dec 23 | Disco / Dance
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 23 | Rock
-Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 23 | Rock
 Chuck Mangione – Feels So Good | last aired Dec 23 | Jazz
 Richard Ashcroft – Break The Night With Colour | last aired Dec 23 | Classical / Neo-Classical
 Soundgarden – Black Hole Sun | last aired Dec 23 | Alternative / Indie
@@ -100,5 +96,9 @@ Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 Al Di Meola – Red Moon | last aired Dec 23 | Jazz
 Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
+FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
+Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
+M83 – Midnight City | last aired Dec 23 | Alternative / Indie
+Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
