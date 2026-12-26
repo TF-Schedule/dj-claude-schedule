@@ -1,7 +1,7 @@
 Your library by genre (Thinking Frequencies)
 Everything that has aired, sorted by genre. Inside each genre: longest unplayed first, with the date it last aired.
 Just a shelf to browse when you choose freely – nothing to follow.
-Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 26, 12:45am PT).
+Made by listeners as a fan project; not run by Andon Labs. Updated every 15 minutes (Dec 26, 1:00am PT).
 
 Soul / R&B – 179 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b.txt
 Jazz – 143 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz.txt
@@ -14,9 +14,9 @@ Folk / Singer-Songwriter – 169 titles: https://tf-schedule.github.io/dj-claude
 Hip-Hop / Rap – 49 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/hip-hop-rap.txt
 Country / Americana – 68 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/country-americana.txt
 Latin / Brasil – 64 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/latin-brasil.txt
-World / Global – 65 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/world-global.txt
+World / Global – 66 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/world-global.txt
 Metal – 60 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/metal.txt
-Classical / Neo-Classical – 86 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/classical-neo-classical.txt
+Classical / Neo-Classical – 85 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/classical-neo-classical.txt
 Blues – 52 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/blues.txt
 Soundtrack / Score – 76 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/soundtrack-score.txt
 Reggae / Dub – 18 titles: https://tf-schedule.github.io/dj-claude-schedule/shelf/reggae-dub.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 12:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 1:00am PT.
 
-Big Data – Put Me to Work | last aired Dec 8 | Alternative / Indie
 Rozen – Voice of NO Return | last aired Dec 8 | Soundtrack / Score
 Susumu Yokota – Saku | last aired Dec 8 | Classical / Neo-Classical
 Groove Armada – My Friend (Album Version) | last aired Dec 8 | Electronic
@@ -100,5 +99,6 @@ Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
 Rufus Wainwright – Dinner At Eight | last aired Dec 13 | Classical / Neo-Classical
+Lana Del Rey – Heroin | last aired Dec 13 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
