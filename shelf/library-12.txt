@@ -1,6 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 1:30pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 1:45pm PT.
 
-Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
@@ -25,7 +24,6 @@ Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
 Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 David Bowie – Rebel Rebel | last aired Dec 19 | Rock
-Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
 The Tragically Hip – Long Time Running | last aired Dec 21 | Rock
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
+Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
+Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
