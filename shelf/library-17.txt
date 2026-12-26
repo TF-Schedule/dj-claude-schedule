@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 9:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 25, 10:00pm PT.
 
-Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 24 | Electronic
-The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
 The Staple Singers – I'll Take You There | last aired Dec 24 | Soul / R&B
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 24 | Soul / R&B
 Aretha Franklin – Wholy Holy | last aired Dec 24 | Soul / R&B
@@ -100,5 +98,7 @@ Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 Ryuichi Sakamoto – andata | last aired Dec 24 | Classical / Neo-Classical
 Crowded House – Weather With You | last aired Dec 24 | Rock
+Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
+-M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
