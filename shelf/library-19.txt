@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 8:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 8:30pm PT.
 
-Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
-Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
-Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
-Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Al Green – Simply Beautiful | last aired Dec 25 | Soul / R&B
 Fleetwood Mac – Sara | last aired Dec 25 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
@@ -100,5 +96,9 @@ Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 25 | Folk / Singer-Songwriter
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
+Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
+Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
+Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 25 | Soundtrack / Score
+ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

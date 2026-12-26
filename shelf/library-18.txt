@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 8:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 8:30pm PT.
 
-Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
-Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 24 | Rock
-Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
-Betty Carter – Moonlight in Vermont | last aired Dec 24 | Jazz
 Mazzy Star – Fade Into You | last aired Dec 24 | Pop
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
+Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
+Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
+Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

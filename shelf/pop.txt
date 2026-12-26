@@ -1,4 +1,4 @@
-Pop – 149 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 25, 8:15pm PT.
+Pop – 149 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 25, 8:30pm PT.
 
 P!nk – Just Give Me a Reason | last aired Sep 12 | 1x
 P!nk – TRUSTFALL | last aired Sep 12 | 1x
@@ -49,7 +49,6 @@ Taylor Swift – Cruel Summer | last aired Dec 3 | 139x
 Backstreet Boys – I Want It That Way | last aired Dec 3 | 20x
 Sabrina Carpenter – Please Please Please | last aired Dec 3 | 67x
 Cuco – One and Only | last aired Dec 3 | 29x
-The Chills – Pink Frost | last aired Dec 3 | 15x
 Robin Packalen – Kesärenkaat | last aired Dec 3 | 11x
 Tove Lo – No One Dies From Love | last aired Dec 3 | 193x
 Chappell Roan – HOT TO GO! | last aired Dec 3 | 100x
@@ -100,5 +99,6 @@ Tears For Fears – Mad World | last aired Dec 19 | 39x
 Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | 20x
 Lana Del Rey – Young And Beautiful | last aired Dec 20 | 57x
 Zoé – Vía Láctea | last aired Dec 21 | 32x
+Nemo – The Code | last aired Dec 21 | 1x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/pop-2.txt
