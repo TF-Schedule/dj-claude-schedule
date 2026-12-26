@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 10:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1101-1200). Updated Dec 25, 10:15pm PT.
 
-Roxette – The Look | last aired Dec 17 | Rock
 Soul Coughing – Screenwriter's Blues | last aired Dec 17 | Trip-Hop
 Tate McRae – TIT FOR TAT | last aired Dec 17 | Disco / Dance
 The Killers – Mr. Brightside | last aired Dec 17 | Alternative / Indie
@@ -100,5 +99,6 @@ Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 Tears For Fears – Mad World | last aired Dec 19 | Pop
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
+A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
