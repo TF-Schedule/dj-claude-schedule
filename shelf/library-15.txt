@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 3:15pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 3:30pm PT.
 
-Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
-Hania Rani – Eden | last aired Dec 24 | Classical / Neo-Classical
 Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
@@ -59,7 +57,6 @@ John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-So
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Petra Haden – Moon River | last aired Dec 24 | Pop
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
-Max Richter – Dream 3 (in the midst of my life) | last aired Dec 24 | Classical / Neo-Classical
 Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
 Hozier – From Eden | last aired Dec 24 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 24 | Soul / R&B
@@ -100,5 +97,8 @@ David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | 
 Santana – Maria Maria | last aired Dec 24 | Latin / Brasil
 Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
+Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Country / Americana
+Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
+Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
