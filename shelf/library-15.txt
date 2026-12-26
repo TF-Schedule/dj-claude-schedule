@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 2:30pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 2:45pm PT.
 
-Amália Rodrigues – Barco negro | last aired Dec 23 | Folk / Singer-Songwriter
-ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
 Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 24 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 24 | B
 Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 24 | Blues
 Tom Petty – Runnin' Down A Dream | last aired Dec 24 | Country / Americana
 Miles Davis – Flamenco Sketches | last aired Dec 24 | Jazz
+Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
+David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
