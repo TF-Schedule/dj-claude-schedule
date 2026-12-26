@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 8:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 9:00pm PT.
 
-Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
@@ -100,5 +99,6 @@ Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
 Hozier – Take Me To Church | last aired Dec 17 | Blues
 Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
+Katy Perry – Roar | last aired Dec 17 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
