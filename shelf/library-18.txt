@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 1:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 2:00am PT.
 
-The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
-Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
-Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 24 | Electronic
 Dire Straits – Brothers in Arms | last aired Dec 24 | Folk / Singer-Songwriter
 Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
 Neil Young – Harvest Moon (Album Version) | last aired Dec 24 | Country / Americana
@@ -100,5 +97,8 @@ Moby – One of These Mornings | last aired Dec 25 | Electronic
 Mazzy Star – Halah | last aired Dec 25 | Alternative / Indie
 Duke Ellington – In A Sentimental Mood | last aired Dec 25 | Jazz
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
+Santana – Put Your Lights On | last aired Dec 25 | Blues
+Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
+Dolly Parton – I Will Always Love You | last aired Dec 25 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

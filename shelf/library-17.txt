@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 1:45am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 2:00am PT.
 
-Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
-Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 24 | Classical / Neo-Classical
 The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 24 | Electronic
 Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 24 | Classical / Neo-Classical
@@ -88,7 +86,6 @@ Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 24 | Classical / Neo-Classical
-Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 24 | Soul / R&B
 Dean Martin – Everybody Loves Somebody | last aired Dec 24 | Pop
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 24 | Blues
 Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Johnny Cash – Redemption Day (Album Version) | last aired Dec 24 | Country / A
 Train – Drops of Jupiter (Tell Me) | last aired Dec 24 | Rock
 The Impressions – People Get Ready (Single Version) | last aired Dec 24 | Soul / R&B
 Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 24 | Classical / Neo-Classical
+The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
+Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
+Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 24 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
