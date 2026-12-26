@@ -1,4 +1,4 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 2:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 2:45am PT.
 
 Kate Bush – Under The Ivy | last aired Dec 24 | Pop
 Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
@@ -28,7 +28,6 @@ Keola Beamer – E Ku'u Morning Dew | last aired Dec 24 | World / Global
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 24 | Latin / Brasil
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
 Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
-Sufjan Stevens – Should Have Known Better | last aired Dec 24 | Folk / Singer-Songwriter
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
 Kings Of Convenience – Rocky Trail | last aired Dec 24 | Folk / Singer-Songwriter
 Cesária Evora – Petit pays | last aired Dec 24 | World / Global
@@ -100,5 +99,6 @@ Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
 Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 24 | Classical / Neo-Classical
 The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 24 | Electronic
+Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 24 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
