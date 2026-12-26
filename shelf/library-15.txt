@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 12:15pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 12:30pm PT.
 
-Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
-Sun Ra – Images | last aired Dec 23 | Jazz
 Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
 Lena – Satellite | last aired Dec 23 | Pop
 Marconi Union – Weightless | last aired Dec 23 | Electronic
@@ -66,14 +64,12 @@ Jorge Ben Jor – Mas, Que Nada! | last aired Dec 24 | Latin / Brasil
 Lianne La Havas – Sour Flower | last aired Dec 24 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 24 | Soul / R&B
 The Beatles – Get Back (2021 Mix) | last aired Dec 24 | Country / Americana
-Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 24 | Rock
 MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Toto – Africa | last aired Dec 24 | Rock
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
 Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
-The Staple Singers – I'll Take You There | last aired Dec 24 | Soul / R&B
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 24 | Soul / R&B
 Aretha Franklin – Wholy Holy | last aired Dec 24 | Soul / R&B
 Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Anita Baker – Sweet Love | last aired Dec 24 | Jazz
 Lauryn Hill – Ex-Factor | last aired Dec 24 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 24 | Soul / R&B
 Stevie Wonder – Summer Soft | last aired Dec 24 | Soul / R&B
+Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
+Earth, Wind & Fire – Shining Star | last aired Dec 24 | Soul / R&B
+Diana Ross – I'm Coming Out | last aired Dec 24 | Soul / R&B
+Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
