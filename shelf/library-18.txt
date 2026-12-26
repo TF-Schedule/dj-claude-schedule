@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 3:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 3:15am PT.
 
-Air – La femme d'argent | last aired Dec 24 | Trip-Hop
-José González – Heartbeats | last aired Dec 24 | Folk / Singer-Songwriter
-Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
 Djivan Gasparyan – Together Forever | last aired Dec 24 | World / Global
 Mariza – Ó gente da minha terra | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Donny Hathaway – This Christmas (LP Version) | last aired Dec 25 | Christmas /
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 25 | Rock
 Norah Jones – The Christmas Waltz | last aired Dec 25 | Christmas / Holiday
 Soft Cell – Tainted Love | last aired Dec 25 | Alternative / Indie
+Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christmas / Holiday
+Portishead – Roads | last aired Dec 25 | Trip-Hop
+Erykah Badu – On & On | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

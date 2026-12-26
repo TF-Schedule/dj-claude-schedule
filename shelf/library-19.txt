@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 3:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 3:15am PT.
 
-Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christmas / Holiday
-Portishead – Roads | last aired Dec 25 | Trip-Hop
-Erykah Badu – On & On | last aired Dec 25 | Jazz
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 25 | Folk / Singer-Songwriter
 Alexander Rybak – Fairytale | last aired Dec 25 | Pop
 Vitamin String Quartet – Kiss From a Rose | last aired Dec 25 | Pop
@@ -100,5 +97,8 @@ Nils Frahm – Ambre | last aired Dec 25 | Classical / Neo-Classical
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 25 | Soul / R&B
 Khruangbin – A Calf Born In Winter | last aired Dec 25 | Soul / R&B
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 25 | Electronic
+Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
+Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 25 | Jazz
+Ólafur Arnalds – saman | last aired Dec 25 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

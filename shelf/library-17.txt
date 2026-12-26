@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 3:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 3:15am PT.
 
-Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 24 | Jazz
-Angèle Dubeau – The Mission – Buona Fortuna Jack (Live) | last aired Dec 24 | Classical / Neo-Classical
 Leonard Cohen – Anthem | last aired Dec 24 | Folk / Singer-Songwriter
 Laufey – Madwoman | last aired Dec 24 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 24 | Classical / Neo-Classical
@@ -26,7 +24,6 @@ The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 
 Chet Baker – Almost Blue | last aired Dec 24 | Jazz
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Country / Americana
 Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
-Groove Armada – At the River | last aired Dec 24 | Electronic
 Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
 Ali Farka Touré – Soukora | last aired Dec 24 | Blues
 John Lee Hooker – I Cover the Waterfront | last aired Dec 24 | Blues
@@ -100,5 +97,8 @@ Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | R
 Mariya Takeuchi – Plastic Love | last aired Dec 24 | Pop
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
+Air – La femme d'argent | last aired Dec 24 | Trip-Hop
+José González – Heartbeats | last aired Dec 24 | Folk / Singer-Songwriter
+Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

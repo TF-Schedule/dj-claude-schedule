@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 3:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 3:15am PT.
 
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 25 | Jazz
-Ólafur Arnalds – saman | last aired Dec 25 | Classical / Neo-Classical
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 25 | Electronic
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 25 | Folk / Singer-Songwriter
 Tilda Swinton – Richter: Shadow Journal | last aired Dec 25 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christ
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
 Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / Singer-Songwriter
 Wonder Girls – Rewind | last aired Dec 25 | World / Global
+Laibach – The Whistleblowers | last aired Dec 25 | Rock
+Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 25 | Electronic
+Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

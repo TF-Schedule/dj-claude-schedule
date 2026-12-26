@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 3:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 3:15am PT.
 
-Missio – I See You | last aired Dec 23 | Alternative / Indie
-Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last aired Dec 23 | Electronic
 Hem – Half Acre (Remastered 2025) | last aired Dec 23 | Country / Americana
 Kris Kristofferson – Me and Bobby McGee | last aired Dec 23 | Country / Americana
 Diana Krall – A Case Of You (Live) | last aired Dec 23 | Jazz
@@ -100,5 +98,7 @@ James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Sing
 Johnny Cash – Ring of Fire | last aired Dec 24 | Country / Americana
 Fleetwood Mac – Albatross | last aired Dec 24 | Blues
 Kate Bush – Under The Ivy | last aired Dec 24 | Pop
+Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
+Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
