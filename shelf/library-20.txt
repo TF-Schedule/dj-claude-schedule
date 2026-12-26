@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 4:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 4:15pm PT.
 
-Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
-Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
 Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 Peter Gabriel – Sledgehammer | last aired Dec 25 | Rock
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
@@ -89,7 +86,6 @@ Joe Hisaishi – Departures (from 'Departures') | last aired Dec 25 | Soundtrack
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 25 | Soundtrack / Score
 Berlin – Take My Breath Away | last aired Dec 25 | Soundtrack / Score
 Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
-Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 25 | Soundtrack / Score
 John T. Williams – Anything Goes | last aired Dec 25 | Jazz
 Carole King – It's Too Late | last aired Dec 25 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Crosby, Stills, Nash & Young – Helpless | last aired Dec 25 | Folk / Singer-So
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 25 | Christmas / Holiday
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 25 | Jazz
 Julie London – Cry Me A River | last aired Dec 25 | Jazz
+Natalie Cole – At Last | last aired Dec 25 | Jazz
+Leonard Cohen – Dance Me to the End of Love | last aired Dec 25 | Folk / Singer-Songwriter
+Teresa Teng – 月亮代表我的心 | last aired Dec 25 | World / Global
+Dalida – Paroles paroles (Album Version) | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

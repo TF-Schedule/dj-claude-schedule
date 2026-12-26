@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 4:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 4:15pm PT.
 
-Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
-Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
-Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 24 | Classical / Neo-Classical
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 24 | Soul / R&B
@@ -100,5 +97,8 @@ Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | Jazz
 Antonio Carlos Jobim – Wave | last aired Dec 25 | Latin / Brasil
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
+Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
