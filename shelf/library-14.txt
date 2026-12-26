@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 11:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 11:45pm PT.
 
-The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
-The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
 Christopher Cross – Sailing | last aired Dec 22 | Rock
 Sea Power – La Revacholiere | last aired Dec 22 | Soundtrack / Score
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 22 | Electronic
@@ -100,5 +98,7 @@ Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 
 Michael Jackson – Rock with You (Single Version) | last aired Dec 23 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 23 | Reggae / Dub
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
+Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
