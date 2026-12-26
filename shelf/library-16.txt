@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 7:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 7:15am PT.
 
-Gipsy Kings – Bamboleo | last aired Dec 24 | Latin / Brasil
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 Jack Johnson – Upside Down | last aired Dec 24 | Pop
 Buena Vista Social Club – Chan Chan | last aired Dec 24 | World / Global
@@ -52,7 +51,6 @@ Earth, Wind & Fire – Shining Star | last aired Dec 24 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 24 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Billy Joel – Vienna (Album Version) | last aired Dec 24 | Pop
-Roberta Flack – Killing Me Softly With His Song | last aired Dec 24 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
@@ -100,5 +98,7 @@ Sting – Fields Of Gold (My Songs Version) | last aired Dec 24 | Folk / Singer-
 Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
 Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
 Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
+Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
+Yann Tiersen – La valse d'Amélie | last aired Dec 24 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
