@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 10:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 11:00pm PT.
 
-Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 25 | Soundtrack / Score
-Berlin – Take My Breath Away | last aired Dec 25 | Soundtrack / Score
-Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
-John T. Williams – Anything Goes | last aired Dec 25 | Jazz
 Carole King – It's Too Late | last aired Dec 25 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
 Khruangbin – August 10 | last aired Dec 25 | Soul / R&B
@@ -100,5 +96,9 @@ Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last
 Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
 Gigi Perez – Sailor Song | last aired Dec 25 | Folk / Singer-Songwriter
 The Doors – Riders on the Storm | last aired Dec 25 | Rock
+Eva Cassidy – Route 66 (Nightbird) | last aired Dec 25 | Blues
+Helios – First Dream Called Ocean | last aired Dec 25 | Electronic
+Bruce Springsteen – The River | last aired Dec 25 | Country / Americana
+The Magnetic Fields – Born on a Train | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
