@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 8:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 8:45am PT.
 
-Sabrina Carpenter – Taste | last aired Dec 8 | Pop
 John Carpenter – Halloween Theme | last aired Dec 8 | Soundtrack / Score
 The Brian Setzer Orchestra – Jump Jive An' Wail (Album Version) | last aired Dec 8 | Blues
 Filippo Beck Peccoz – Until Death Do Us Part | last aired Dec 8 | Soundtrack / Score
@@ -100,5 +99,6 @@ Floating Points – Birth4000 | last aired Dec 14 | Electronic
 Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
 Manal – MORAK | last aired Dec 14 | Hip-Hop / Rap
 Hailu Mergia – Tezeta | last aired Dec 14 | Jazz
+Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 14 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

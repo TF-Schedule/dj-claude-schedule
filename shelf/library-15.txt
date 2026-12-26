@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 8:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 8:45am PT.
 
-Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
-Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 Kavinsky – Nightcall | last aired Dec 23 | Electronic
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
 Blossom Dearie – It Amazes Me | last aired Dec 23 | Jazz
@@ -100,5 +97,8 @@ Phoenix – Lisztomania | last aired Dec 24 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Stevie Wonder – Superstition (Album Version) | last aired Dec 24 | Soul / R&B
 Toto – Africa | last aired Dec 24 | Rock
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
+Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
+Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

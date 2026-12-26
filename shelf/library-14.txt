@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 8:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 8:45am PT.
 
-Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
-The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 22 | Country / Americana
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | Rock
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
@@ -100,5 +97,8 @@ Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
 Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
+Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
+Queen – Another One Bites The Dust | last aired Dec 23 | Disco / Dance
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
