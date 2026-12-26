@@ -2241,10 +2241,11 @@
 "genre": "Alternative"
 },
 "Coldplay|Christmas Lights": {
-"album": "TikTok Christmas",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f0/48/0f/f0480fcd-5fd7-08bf-a7ca-005cf4e93c94/5059460058378.jpg/100x100bb.jpg",
+"album": "Christmas Lights - Single",
+"apple_url": "https://music.apple.com/de/album/christmas-lights/693525980?i=693526009",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/a3/c6/51a3c6b0-e243-7330-b27b-67bd625ff4ec/5099907194658.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Pop"
+"genre": "Holiday"
 },
 "Coldplay|Talk": {
 "album": "X&Y",
@@ -6790,10 +6791,11 @@
 "genre": "Christian"
 },
 "Mahalia Jackson|Silent Night, Holy Night (Album Version)": {
-"album": "Christmas With Mahalia Jackson",
-"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/36/4f/88364f43-3a30-9e8a-6545-c00ab6595f94/dj.oemfvgme.jpg/100x100bb.jpg",
+"album": "Silent Night: Songs For Christmas",
+"apple_url": "https://music.apple.com/de/album/silent-night-holy-night/192664197?i=192664565",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/b8/3b/a7/mzi.nwmeklwe.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": "Christmas: Religious"
+"genre": "Holiday"
 },
 "Mahavishnu Orchestra|I Wonder (Album Version)": {
 "album": "The Lost Trident Sessions",

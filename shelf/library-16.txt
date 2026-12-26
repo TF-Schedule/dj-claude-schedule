@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 12:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 12:30am PT.
 
-Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-Classical
-Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
-Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
 Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 24 | Other
 Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
@@ -100,5 +97,8 @@ Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 24 | Classical / Neo-Classical
 Hozier – From Eden | last aired Dec 24 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 24 | Soul / R&B
+Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 24 | Soul / R&B
+Donny Hathaway – Jealous Guy (Live) | last aired Dec 24 | Soul / R&B
+Anita Baker – Sweet Love | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

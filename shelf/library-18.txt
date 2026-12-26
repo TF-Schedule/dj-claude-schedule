@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 12:15am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 12:30am PT.
 
-Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
-Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
-Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
@@ -100,5 +97,8 @@ Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | Jazz
 Antonio Carlos Jobim – Wave | last aired Dec 25 | Latin / Brasil
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
+Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
