@@ -1,9 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 6:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 6:15am PT.
 
-John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
-Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
-Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
-José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 25 | Folk / Singer-Songwriter
 Ludovico Einaudi – Primavera | last aired Dec 25 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 25 | Classical / Neo-Classi
 Kraftwerk – Das Model | last aired Dec 25 | Pop
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 25 | Alternative / Indie
 Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
+Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
+The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
+Gary Numan – Cars | last aired Dec 25 | Pop
+Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

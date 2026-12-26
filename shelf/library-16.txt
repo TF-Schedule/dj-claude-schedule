@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 6:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 6:15am PT.
 
-Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
-Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
-Keola Beamer – E Ku'u Morning Dew | last aired Dec 24 | World / Global
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 24 | Latin / Brasil
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
 Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
@@ -100,5 +97,8 @@ Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
 Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
 Ali Farka Touré – Soukora | last aired Dec 24 | Blues
 John Lee Hooker – I Cover the Waterfront | last aired Dec 24 | Blues
+Bobby Vinton – Blue Velvet | last aired Dec 24 | Folk / Singer-Songwriter
+I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
+Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
