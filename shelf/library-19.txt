@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 3:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 4:00pm PT.
 
-Khruangbin – White Gloves | last aired Dec 24 | Soul / R&B
-Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
-Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
 Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | Jazz
+Antonio Carlos Jobim – Wave | last aired Dec 25 | Latin / Brasil
+Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

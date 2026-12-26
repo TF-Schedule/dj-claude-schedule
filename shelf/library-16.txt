@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 3:45pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 4:00pm PT.
 
-Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 23 | Folk / Singer-Songwriter
-The Avett Brothers – The Ballad of Love and Hate | last aired Dec 23 | Country / Americana
 Leonard Cohen – So Long, Marianne | last aired Dec 23 | Folk / Singer-Songwriter
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Americana
@@ -72,7 +70,6 @@ Marvin Gaye – Distant Lover | last aired Dec 23 | Soul / R&B
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 23 | Alternative / Indie
 Gustavo Cerati – Crimen | last aired Dec 23 | Latin / Brasil
 Amália Rodrigues – Barco negro | last aired Dec 23 | Folk / Singer-Songwriter
-Split Enz – I Got You | last aired Dec 23 | Alternative / Indie
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 23 | Soundtrack / Score
 Barbara Pravi – Voilà | last aired Dec 23 | Folk / Singer-Songwriter
 ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
@@ -100,5 +97,8 @@ Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 24 | Other
 Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
 Angélique Kidjo – Agolo | last aired Dec 24 | World / Global
 Burna Boy – Last Last | last aired Dec 24 | Reggae / Dub
+Wizkid – Essence | last aired Dec 24 | Soul / R&B
+Fela Kuti – Water No Get Enemy | last aired Dec 24 | World / Global
+Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
