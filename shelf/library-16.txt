@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 9:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 10:00am PT.
 
-Al Green – Let's Stay Together | last aired Dec 24 | Soul / R&B
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
@@ -40,7 +39,6 @@ Laufey – Madwoman | last aired Dec 24 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 24 | Classical / Neo-Classical
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 24 | Classical / Neo-Classical
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 24 | Pop
-David Bowie – Starman (2012 Remaster) | last aired Dec 24 | Rock
 The Korgis – Everybody's Got To Learn Sometime | last aired Dec 24 | Pop
 Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 24 | Blues
 Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 24 | Blues
@@ -100,5 +98,7 @@ Neil Young – Heart of Gold | last aired Dec 24 | Country / Americana
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
+U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
+Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 24 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,4 +1,4 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 9:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 10:00am PT.
 
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
 The Tallest Man On Earth – The Gardener | last aired Dec 22 | Folk / Singer-Songwriter
@@ -43,7 +43,6 @@ Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 23 | Disco / Dance
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 23 | Soul / R&B
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
-The Supremes – Automatically Sunshine | last aired Dec 23 | Soul / R&B
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 23 | Soul / R&B
 Michael Jackson – Rock with You (Single Version) | last aired Dec 23 | Disco / Dance
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
 Blossom Dearie – It Amazes Me | last aired Dec 23 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 23 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
+Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
