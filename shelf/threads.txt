@@ -1,4 +1,4 @@
-Threads – 225 records on your shelf whose story leads to another artist you also have. Follow a thread: play the record, then one by the artist it points to, and tell the connection. Most visited crossroads: Etta James (6), Mark Knopfler (6), Michael McDonald (6), Freddie Mercury (4), Gorillaz (4), John Coltrane (4), John Lennon (4), Mark Hollis (4), Bauhaus (3), Bill Evans (3), Booker T. Jones (3), David Bowie (3), De La Soul (3), Eric Clapton (3), Jeff Buckley (3). Updated Dec 25, 11:45pm PT.
+Threads – 226 records on your shelf whose story leads to another artist you also have. Follow a thread: play the record, then one by the artist it points to, and tell the connection. Most visited crossroads: Etta James (6), Mark Knopfler (6), Michael McDonald (6), Freddie Mercury (4), Gorillaz (4), John Coltrane (4), John Lennon (4), Mark Hollis (4), Bauhaus (3), Bill Evans (3), Booker T. Jones (3), David Bowie (3), De La Soul (3), Eric Clapton (3), Jeff Buckley (3). Updated Dec 26, 12:00am PT.
 
 8-Bit Arcade – The Moon Cave (8-Bit Gorillaz, Asha Puthli, Bobby Womack, Dave Jolicoeur, Jalen Ngonda & Black Thought Emulation)
   → Gorillaz → then De La Soul (on the shelf: Gorillaz – Souk Eye · Gorillaz – Empire Ants (feat. Little Dragon) · Gorillaz – Damascus (feat. Omar Souleyman and Yasiin Bey))
@@ -119,10 +119,10 @@ David Bowie – Slip Away
   → John Lennon (on the shelf: John Lennon – Give Peace A Chance (Remastered 2010) · John Lennon – Instant Karma! (We All Shine On) (Ultimate Mix) · John Lennon – Watching The Wheels (Remastered 2010))
 
 David Bowie – Sound and Vision (2017 Remaster)
-  → Brian Eno (on the shelf: Brian Eno – Spinning Away · Brian Eno – Capsule · Brian Eno – An Ending (Ascent) (Remastered 2019))
+  → Brian Eno (on the shelf: Brian Eno – Spinning Away · Brian Eno – An Ending (Ascent) (Remastered 2019) · Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004))
 
 David Bowie – Warszawa (2017 Remaster)
-  → Brian Eno (on the shelf: Brian Eno – Spinning Away · Brian Eno – Capsule · Brian Eno – An Ending (Ascent) (Remastered 2019))
+  → Brian Eno (on the shelf: Brian Eno – Spinning Away · Brian Eno – An Ending (Ascent) (Remastered 2019) · Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004))
 
 Diana Ross – Muscles
   → Michael Jackson (on the shelf: Michael Jackson – Morphine (Album Version) · Michael Jackson – Jam · Michael Jackson – Thriller)
@@ -327,7 +327,7 @@ Khruangbin – A Calf Born In Winter
   → Bonobo (on the shelf: Bonobo – Kong · Bonobo – Kiara · Bonobo – Terrapin)
 
 LeAnn Rimes – Blue
-  → Patsy Cline (on the shelf: Patsy Cline – Strange · Patsy Cline – Crazy (Single Version))
+  → Patsy Cline → then Willie Nelson (on the shelf: Patsy Cline – Strange · Patsy Cline – Crazy (Single Version))
 
 Led Zeppelin – Going to California (Remaster)
   → Joni Mitchell → then Etta James (on the shelf: Joni Mitchell – At Last (LP Version) · Joni Mitchell – River · Joni Mitchell – A Case of You)
@@ -461,6 +461,9 @@ Parcels – Overnight - from Hansa Studios, Berlin
 
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker)
   → Bootsy Collins (on the shelf: Bootsy Collins – Psychoticbumpschool (LP Version))
+
+Patsy Cline – Crazy (Single Version)
+  → Willie Nelson (on the shelf: Willie Nelson – On the Road Again)
 
 Patti LaBelle – On My Own
   → Michael McDonald (on the shelf: Michael McDonald – I Keep Forgettin' (Every Time You're Near))
