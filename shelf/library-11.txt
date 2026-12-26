@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 2:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 2:15pm PT.
 
-Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
-Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
-Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
 Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
 The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
+Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
+Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
+Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

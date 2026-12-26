@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 2:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 2:15pm PT.
 
-Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
-Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
-Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 18 | Classical / Neo-Classical
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
@@ -100,5 +97,8 @@ Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Lati
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
+Burial – Near Dark | last aired Dec 21 | Electronic
+Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
+Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

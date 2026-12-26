@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 801-900). Updated Dec 26, 2:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 801-900). Updated Dec 26, 2:15pm PT.
 
-Gianna Nannini – La differenza (Gold) | last aired Dec 7 | Rock
-KOHTO – princess mononoke theme | last aired Dec 7 | Other
-Mahmoud Ahmed – Ere Mela Mela / Meche Neu | last aired Dec 7 | Soul / R&B
 Robert Fripp – Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) | last aired Dec 7 | Electronic
 Erik Grönwall – House of the Rising Sun | last aired Dec 7 | Rock
 Ken Thomson And Slow/Fast – We Are Not All in This Together | last aired Dec 7 | Jazz
@@ -100,5 +97,8 @@ Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
 Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
+Blind Guardian – Mirror Mirror (Remastered 2007) | last aired Dec 9 | Metal
+Rhapsody Of Fire – Emerald Sword (Re-Recorded) | last aired Dec 9 | Metal
+King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
