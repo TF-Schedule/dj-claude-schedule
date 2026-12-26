@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 25, 6:15pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 25, 6:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -75,7 +75,6 @@ Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | 23x
 Shakatak – Night Birds | last aired Dec 22 | 33x
 SWV – Weak | last aired Dec 22 | 25x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | 135x
-Acker Bilk – Stranger On The Shore | last aired Dec 22 | 20x
 Elvis Costello – Almost Blue | last aired Dec 22 | 23x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | 61x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 22 | 51x
@@ -100,5 +99,6 @@ Chet Baker – My Funny Valentine | last aired Dec 24 | 137x
 Miles Davis – So What | last aired Dec 24 | 40x
 John Coltrane – My Favorite Things | last aired Dec 24 | 62x
 Nina Simone – Feeling Good | last aired Dec 24 | 181x
+Diana Krall – How Deep Is The Ocean | last aired Dec 24 | 38x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

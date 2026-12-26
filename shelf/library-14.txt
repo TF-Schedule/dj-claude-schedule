@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 6:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 6:30pm PT.
 
-Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
 Auringon Lapset – Etäpäivä | last aired Dec 22 | Disco / Dance
 Blur – The Universal | last aired Dec 22 | Alternative / Indie
 The La's – There She Goes | last aired Dec 22 | Pop
@@ -27,7 +26,6 @@ Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 22 | Rock
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 22 | Alternative / Indie
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
-Acker Bilk – Stranger On The Shore | last aired Dec 22 | Jazz
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
 Christopher Cross – Sailing | last aired Dec 22 | Rock
@@ -100,5 +98,7 @@ Suzanne Ciani – Oceanium | last aired Dec 23 | Electronic
 Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
 Chicane – Saltwater | last aired Dec 23 | Electronic
 Clannad – Theme From Harry's Game | last aired Dec 23 | Pop
+Helios – First Dream Called Ocean | last aired Dec 23 | Electronic
+Patricia Kaas – La mer | last aired Dec 23 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

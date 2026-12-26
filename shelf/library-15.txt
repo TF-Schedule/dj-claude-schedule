@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 6:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 6:30pm PT.
 
-Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 23 | Soundtrack / Score
-Helios – First Dream Called Ocean | last aired Dec 23 | Electronic
-Patricia Kaas – La mer | last aired Dec 23 | Jazz
 Sea Power – Instrument of Surrender | last aired Dec 23 | Soundtrack / Score
 Phoebe Bridgers – Moon Song | last aired Dec 23 | Folk / Singer-Songwriter
 Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
@@ -37,7 +34,6 @@ The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 2
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
 Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
 Milton Nascimento – Bridges (Travessia) | last aired Dec 23 | Latin / Brasil
-Bear McCreary – Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired Dec 23 | Soundtrack / Score
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 23 | Rock
 Johnny Cash – Folsom Prison Blues | last aired Dec 23 | Blues
 Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alterna
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 M83 – Midnight City | last aired Dec 23 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
+Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
+Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
+Eagles – Take It Easy | last aired Dec 23 | Country / Americana
+Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
