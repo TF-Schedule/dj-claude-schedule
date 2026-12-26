@@ -1,6 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 1:45pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 1:57pm PT.
 
-Laufey – Madwoman | last aired Dec 24 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 24 | Classical / Neo-Classical
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 24 | Classical / Neo-Classical
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 24 | Pop
@@ -11,7 +10,6 @@ Tom Petty – Runnin' Down A Dream | last aired Dec 24 | Country / Americana
 Miles Davis – Flamenco Sketches | last aired Dec 24 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
 David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
-Stevie Wonder – Golden Lady | last aired Dec 24 | Soul / R&B
 Santana – Maria Maria | last aired Dec 24 | Latin / Brasil
 Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
@@ -100,5 +98,7 @@ Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
+Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
+Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
