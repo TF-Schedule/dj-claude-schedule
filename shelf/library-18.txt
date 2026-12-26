@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 3:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 4:00am PT.
 
-Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 24 | Pop
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 24 | Electronic
-Shida Shahabi – Futō | last aired Dec 24 | Classical / Neo-Classical
 Grouper – Alien Observer | last aired Dec 24 | Folk / Singer-Songwriter
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 24 | Electronic
 Eluvium – Surrounded by Illusion | last aired Dec 24 | Electronic
@@ -100,5 +97,8 @@ Alexander Rybak – Fairytale | last aired Dec 25 | Pop
 Vitamin String Quartet – Kiss From a Rose | last aired Dec 25 | Pop
 Nusantara Beat – Sifat Manusia | last aired Dec 25 | World / Global
 Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
+INXS – Don't Change | last aired Dec 25 | Alternative / Indie
+Journey – Lights (Album Version) | last aired Dec 25 | Rock
+Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

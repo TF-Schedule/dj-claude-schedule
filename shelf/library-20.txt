@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 3:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 4:00am PT.
 
-Ike & Tina Turner – Proud Mary | last aired Dec 25 | Soul / R&B
-Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 25 | Alternative / Indie
-U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 25 | Rock
 Peter Broderick – A Little Lost | last aired Dec 25 | Reggae / Dub
 Benny Sings – Sailing | last aired Dec 25 | Rock
 Kim Carnes – More Love | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songw
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 25 | World / Global
 Clannad – Theme From Harry's Game | last aired Dec 25 | Pop
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
+Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 25 | Electronic
+Eluvium – Taken | last aired Dec 25 | Electronic
+Eluvium – Indoor Swimming At The Space Station | last aired Dec 25 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
