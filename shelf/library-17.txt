@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 6:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 7:00am PT.
 
-Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
-Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 Yann Tiersen – La valse d'Amélie | last aired Dec 24 | Soundtrack / Score
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
@@ -51,7 +49,6 @@ The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | R
 Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 24 | Electronic
 Dire Straits – Brothers in Arms | last aired Dec 24 | Folk / Singer-Songwriter
-Johnny Cash – Hurt (Album Version) | last aired Dec 24 | Blues
 Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ Ludovico Einaudi – Primavera | last aired Dec 25 | Classical / Neo-Classical
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 25 | Pop
 The Band – The Weight (Remastered 2000) | last aired Dec 25 | Country / Americana
+Zaz – Sous le ciel de Paris | last aired Dec 25 | Jazz
+Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
+Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

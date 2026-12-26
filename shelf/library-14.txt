@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 6:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 7:00am PT.
 
-Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 22 | Jazz
 Etta James – At Last | last aired Dec 22 | Blues
@@ -100,5 +98,7 @@ Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Americana
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
 Björk – Hyperballad | last aired Dec 23 | Electronic
+Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 | Country / Americana
+Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
