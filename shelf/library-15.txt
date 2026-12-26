@@ -1,10 +1,8 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 3:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 3:15pm PT.
 
 Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
-Arvo Pärt – Spiegel im spiegel | last aired Dec 24 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 24 | Classical / Neo-Classical
 Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwriter
-Max Richter – On the Nature of Daylight | last aired Dec 24 | Classical / Neo-Classical
 Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
@@ -100,5 +98,7 @@ Miles Davis – Flamenco Sketches | last aired Dec 24 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
 David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
 Santana – Maria Maria | last aired Dec 24 | Latin / Brasil
+Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
+The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
