@@ -1,13 +1,10 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 11:15am PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 11:30am PT.
 
-Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
-Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
 Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
 Djivan Gasparyan – Together Forever | last aired Dec 24 | World / Global
-Mariza – Ó gente da minha terra | last aired Dec 24 | Folk / Singer-Songwriter
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 24 | Electronic
 Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 24 | Pop
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 24 | Electronic
@@ -100,5 +97,8 @@ Donny Hathaway – This Christmas (LP Version) | last aired Dec 25 | Christmas /
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 25 | Rock
 Norah Jones – The Christmas Waltz | last aired Dec 25 | Christmas / Holiday
 Soft Cell – Tainted Love | last aired Dec 25 | Alternative / Indie
+Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christmas / Holiday
+Portishead – Roads | last aired Dec 25 | Trip-Hop
+Erykah Badu – On & On | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
