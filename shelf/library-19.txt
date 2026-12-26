@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 6:15am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 6:30am PT.
 
-Natalie Imbruglia – Torn | last aired Dec 25 | Rock
-Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
 Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
 AC/DC – Thunderstruck | last aired Dec 25 | Rock
@@ -100,5 +98,7 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 25 | Country / Americana
 Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Leonard Cohen – So Long, Marianne | last aired Dec 25 | Folk / Singer-Songwriter
 Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
+Enya – Journey of the Angels | last aired Dec 25 | Christmas / Holiday
+Santana – Samba Pa Ti | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
