@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 5:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 5:30pm PT.
 
-Al Di Meola – Red Moon | last aired Dec 23 | Jazz
-Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
 FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 M83 – Midnight City | last aired Dec 23 | Alternative / Indie
@@ -16,7 +14,6 @@ Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / 
 Kavinsky – Nightcall | last aired Dec 23 | Electronic
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
 Blossom Dearie – It Amazes Me | last aired Dec 23 | Jazz
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 23 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 23 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | Jazz
 Al Green – The Lord Will Make a Way | last aired Dec 23 | Soul / R&B
@@ -69,7 +66,6 @@ Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 23 | Elec
 Claire Chevallier – Je te veux | last aired Dec 24 | Classical / Neo-Classical
 Cocteau Twins – Whales Tails | last aired Dec 24 | Electronic
 Nick Drake – Pink Moon | last aired Dec 24 | Folk / Singer-Songwriter
-Fleet Foxes – White Winter Hymnal | last aired Dec 24 | Country / Americana
 Bill Evans – Peace Piece (Album Version) | last aired Dec 24 | Jazz
 Iron & Wine – Naked as We Came | last aired Dec 24 | Folk / Singer-Songwriter
 Arvo Pärt – Spiegel im spiegel | last aired Dec 24 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 Home – We're Finally Landing | last aired Dec 24 | Electronic
 João Gilberto – Chega de Saudade | last aired Dec 24 | Latin / Brasil
+Chet Baker – My Funny Valentine | last aired Dec 24 | Jazz
+Miles Davis – So What | last aired Dec 24 | Jazz
+João Gilberto – Garota de Ipanema (Live) | last aired Dec 24 | Latin / Brasil
+John Coltrane – My Favorite Things | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

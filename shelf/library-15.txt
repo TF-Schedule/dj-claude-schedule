@@ -1,6 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 5:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1401-1500). Updated Dec 25, 5:30pm PT.
 
-Gigi Perez – Sailor Song | last aired Dec 23 | Folk / Singer-Songwriter
 Suzanne Ciani – Oceanium | last aired Dec 23 | Electronic
 Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
 Chicane – Saltwater | last aired Dec 23 | Electronic
@@ -90,7 +89,6 @@ Kenny Rogers – The Gambler | last aired Dec 23 | Country / Americana
 The Magnetic Fields – Papa Was a Rodeo | last aired Dec 23 | Alternative / Indie
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 23 | Folk / Singer-Songwriter
 The Avett Brothers – The Ballad of Love and Hate | last aired Dec 23 | Country / Americana
-Leonard Cohen – So Long, Marianne | last aired Dec 23 | Folk / Singer-Songwriter
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Americana
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
@@ -100,5 +98,7 @@ Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 
 Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
+Al Di Meola – Red Moon | last aired Dec 23 | Jazz
+Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
