@@ -1,4 +1,4 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 10:45am PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 11:00am PT.
 
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Abor & Tynna – Baller | last aired Dec 18 | Pop
@@ -36,7 +36,6 @@ Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 Pink Floyd – Wish You Were Here | last aired Dec 19 | Rock
-Madness – Our House | last aired Dec 19 | Reggae / Dub
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
 Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
+Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
