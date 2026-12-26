@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 9:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1501-1600). Updated Dec 25, 9:15pm PT.
 
-Led Zeppelin – Going to California (Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
-Bob Dylan – Girl from the North Country | last aired Dec 23 | Country / Americana
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 23 | Country / Americana
 Tiny Habits – Right In Front Of Me | last aired Dec 23 | World / Global
 The Civil Wars – Poison & Wine | last aired Dec 23 | Folk / Singer-Songwriter
@@ -12,7 +10,6 @@ Portishead – It Could Be Sweet | last aired Dec 23 | Trip-Hop
 The National – About Today (2021 Remaster) | last aired Dec 23 | Alternative / Indie
 Angus & Julia Stone – You're The One That I Want | last aired Dec 23 | Folk / Singer-Songwriter
 Massive Attack – Protection | last aired Dec 23 | Trip-Hop
-Jeff Buckley – Calling You (Live) | last aired Dec 23 | Alternative / Indie
 Marvin Gaye – Distant Lover | last aired Dec 23 | Soul / R&B
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 23 | Alternative / Indie
 Gustavo Cerati – Crimen | last aired Dec 23 | Latin / Brasil
@@ -100,5 +97,8 @@ Zaz – Champs-Elysées | last aired Dec 24 | Jazz
 Lianne La Havas – Sour Flower | last aired Dec 24 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 24 | Soul / R&B
 The Beatles – Get Back (2021 Mix) | last aired Dec 24 | Country / Americana
+Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 24 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 24 | Rock
+Phoenix – Lisztomania | last aired Dec 24 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

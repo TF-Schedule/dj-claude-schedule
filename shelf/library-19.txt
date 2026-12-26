@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 9:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 9:15pm PT.
 
-Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
-John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
-Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
 Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
 José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 25 | Classical / Neo-Classical
 Kraftwerk – Das Model | last aired Dec 25 | Pop
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 25 | Alternative / Indie
+Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
+Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
+The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
