@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 6:30am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 6:45am PT.
 
-Bruce Kaphan – Clouds | last aired Dec 22 | Electronic
 Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 22 | Rock
@@ -100,5 +99,6 @@ The Avett Brothers – The Ballad of Love and Hate | last aired Dec 23 | Country
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 23 | Country / Americana
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
+Björk – Hyperballad | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
