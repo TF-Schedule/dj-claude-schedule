@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 11:00am PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 11:15am PT.
 
-Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 23 | Soul / R&B
-Mahalia Jackson – How I Got Over (Live) | last aired Dec 23 | Soul / R&B
 Jim James – St. James Infirmary | last aired Dec 23 | Blues
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 23 | Country / Americana
 Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
@@ -67,7 +65,6 @@ Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last air
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
 Khruangbin – Friday Morning | last aired Dec 24 | Soul / R&B
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
-Cesária Evora – Petit pays | last aired Dec 24 | World / Global
 Gipsy Kings – Bamboleo | last aired Dec 24 | Latin / Brasil
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 Jack Johnson – Upside Down | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Petra Haden – Moon River | last aired Dec 24 | Pop
+Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
+Max Richter – Dream 3 (in the midst of my life) | last aired Dec 24 | Classical / Neo-Classical
+Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
