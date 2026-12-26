@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 12:36am PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 12:45am PT.
 
-U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
-Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 24 | Classical / Neo-Classical
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 24 | Soul / R&B
 Dean Martin – Everybody Loves Somebody | last aired Dec 24 | Pop
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 24 | Blues
@@ -100,5 +98,7 @@ Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
 Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 Peter Gabriel – Sledgehammer | last aired Dec 25 | Rock
+David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
+Bebel Gilberto – Samba Da Benção | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
