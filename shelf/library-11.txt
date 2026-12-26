@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 9:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1001-1100). Updated Dec 25, 9:30pm PT.
 
-Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
-The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
-Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 12 | Alternative / Indie
 The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 Pink Floyd – Money | last aired Dec 12 | Rock
 Pink Floyd – Coming Back to Life | last aired Dec 12 | Rock
@@ -100,5 +97,8 @@ Hozier – Take Me To Church | last aired Dec 17 | Blues
 Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
 Katy Perry – Roar | last aired Dec 17 | Rock
 Fred again.. – Victory Lap | last aired Dec 17 | Hip-Hop / Rap
+Michael Hutchence – Slide Away | last aired Dec 17 | Alternative / Indie
+Rhye – Open | last aired Dec 17 | Electronic
+Van Halen – Jump (2015 Remaster) | last aired Dec 17 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

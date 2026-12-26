@@ -1,8 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 9:15pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 9:30pm PT.
 
-Gary Numan – Cars | last aired Dec 25 | Pop
-Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
-Natalie Imbruglia – Torn | last aired Dec 25 | Rock
 Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
 Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Jeff Buckley – Lilac Wine | last aired Dec 25 | Folk / Singer-Songwriter
 Miles Davis – Blue in Green | last aired Dec 25 | Jazz
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 25 | Jazz
 Fleet Foxes – White Winter Hymnal | last aired Dec 25 | Country / Americana
+Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
+Leonard Cohen – So Long, Marianne | last aired Dec 25 | Folk / Singer-Songwriter
+Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
