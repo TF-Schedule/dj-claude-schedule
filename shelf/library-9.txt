@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 801-900). Updated Dec 26, 12:45pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 801-900). Updated Dec 26, 1:00pm PT.
 
-Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 7 | Rock
-Guns N' Roses – Sweet Child O' Mine | last aired Dec 7 | Folk / Singer-Songwriter
 Evanescence – Bring Me To Life | last aired Dec 7 | Metal
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | Jazz
 Gianna Nannini – La differenza (Gold) | last aired Dec 7 | Rock
@@ -100,5 +98,7 @@ Alvin Lucier – I Am Sitting in a Room | last aired Dec 8 | Electronic
 Tangerine Dream – Stratosfear (Digital Remastered) | last aired Dec 8 | Electronic
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
+Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
+Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

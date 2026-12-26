@@ -1,9 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 12:45pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 1:00pm PT.
 
-Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
-Patricia Kaas – La mer | last aired Dec 23 | Jazz
-Sea Power – Instrument of Surrender | last aired Dec 23 | Soundtrack / Score
-David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
 Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
@@ -100,5 +96,9 @@ Hans Zimmer – S.T.A.Y. | last aired Dec 23 | Soundtrack / Score
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
 Sun Ra – Images | last aired Dec 23 | Jazz
 Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
+Lena – Satellite | last aired Dec 23 | Pop
+Marconi Union – Weightless | last aired Dec 23 | Electronic
+Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
+Bob Dylan – Girl from the North Country | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
