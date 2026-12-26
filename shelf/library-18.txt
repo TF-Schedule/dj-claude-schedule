@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 8:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 8:15am PT.
 
-Tinariwen – Sastanàqqàm | last aired Dec 25 | Blues
-Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
-Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
 Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | Jazz
@@ -100,5 +97,8 @@ Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
 John T. Williams – Anything Goes | last aired Dec 25 | Jazz
 Carole King – It's Too Late | last aired Dec 25 | Folk / Singer-Songwriter
 Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
+Khruangbin – August 10 | last aired Dec 25 | Soul / R&B
+Joni Mitchell – A Case of You | last aired Dec 25 | Folk / Singer-Songwriter
+Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 25 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

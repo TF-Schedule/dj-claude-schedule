@@ -1,8 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 8:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 8:15am PT.
 
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 24 | Jazz
-Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
-Beach House – Space Song | last aired Dec 24 | Alternative / Indie
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 24 | Classical / Neo-Classical
 Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
 Lou Reed – Perfect Day | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired 
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Ryuichi Sakamoto – energy flow | last aired Dec 25 | Classical / Neo-Classical
+Tinariwen – Sastanàqqàm | last aired Dec 25 | Blues
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
+Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

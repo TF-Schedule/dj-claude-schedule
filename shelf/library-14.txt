@@ -1,7 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 8:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 8:15am PT.
 
-Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
-Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 22 | Soundtrack / Score
 Richard O Brien – The Time Warp | last aired Dec 22 | Rock
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 22 | Rock
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
@@ -100,5 +98,7 @@ FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alterna
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 M83 – Midnight City | last aired Dec 23 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
+Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
+Tom Petty – I Won't Back Down | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

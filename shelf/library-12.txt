@@ -1,6 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 8:00am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1101-1200). Updated Dec 26, 8:15am PT.
 
-Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 17 | Electronic
 Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
@@ -52,7 +51,6 @@ David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 19 | Country / Americana
-Chic – Good Times (2018 Remaster) | last aired Dec 19 | Disco / Dance
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Steely Dan – Peg | last aired Dec 19 | Jazz
@@ -100,5 +98,7 @@ The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aire
 Elliott Smith – Independence Day | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
+Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
+Pedro Infante – Amorcito corazón | last aired Dec 21 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
