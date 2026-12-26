@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 26, 4:45am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 26, 5:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -89,7 +89,6 @@ Blossom Dearie – It Amazes Me | last aired Dec 23 | 33x
 The Dave Brubeck Quartet – Take Five | last aired Dec 23 | 74x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | 111x
 Sun Ra – Images | last aired Dec 23 | 32x
-Norah Jones – Summertime Blue | last aired Dec 24 | 64x
 Chet Baker – My Funny Valentine | last aired Dec 24 | 137x
 Miles Davis – So What | last aired Dec 24 | 40x
 John Coltrane – My Favorite Things | last aired Dec 24 | 62x
@@ -100,5 +99,6 @@ Nina Simone – Wild Is The Wind | last aired Dec 24 | 66x
 Lianne La Havas – Unstoppable | last aired Dec 24 | 99x
 Anita Baker – Sweet Love | last aired Dec 24 | 134x
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | 27x
+Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 24 | 27x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

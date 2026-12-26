@@ -1,9 +1,5 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 4:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1901-2000). Updated Dec 26, 5:00am PT.
 
-Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
-Sigur Rós – Hoppípolla | last aired Dec 25 | Alternative / Indie
-Miriam Makeba – Pata Pata | last aired Dec 25 | World / Global
-The Clash – London Calling | last aired Dec 25 | Alternative / Indie
 Chris Snelling – Le onde | last aired Dec 25 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 25 | Classical / Neo-Classical
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 26 | Fol
 Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
+Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 26 | Folk / Singer-Songwriter
+Nick Drake – Pink Moon | last aired Dec 26 | Folk / Singer-Songwriter
+Iron & Wine – Naked as We Came | last aired Dec 26 | Folk / Singer-Songwriter
+Bon Iver – Holocene | last aired Dec 26 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

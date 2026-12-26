@@ -1,4 +1,4 @@
-Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 4:45am PT.
+Your whole library in one list – 2052 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 5:00am PT.
 
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 23 | Folk / Singer-Songwriter
 The Avett Brothers – The Ballad of Love and Hate | last aired Dec 23 | Country / Americana
@@ -66,7 +66,6 @@ Barbara Pravi – Voilà | last aired Dec 23 | Folk / Singer-Songwriter
 ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
 Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
-Claire Chevallier – Je te veux | last aired Dec 24 | Classical / Neo-Classical
 Cocteau Twins – Whales Tails | last aired Dec 24 | Electronic
 Arvo Pärt – Spiegel im spiegel | last aired Dec 24 | Classical / Neo-Classical
 Kate Bush – Coffee Homeground | last aired Dec 24 | Alternative / Indie
@@ -88,7 +87,6 @@ Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 24 | Folk / Singer-Songwriter
 Johnny Cash – Ring of Fire | last aired Dec 24 | Country / Americana
 Kate Bush – Under The Ivy | last aired Dec 24 | Pop
-Norah Jones – Summertime Blue | last aired Dec 24 | Jazz
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 João Gilberto – Chega de Saudade | last aired Dec 24 | Latin / Brasil
 Chet Baker – My Funny Valentine | last aired Dec 24 | Jazz
@@ -100,5 +98,7 @@ Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | Jazz
 Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 24 | Pop
 The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | Rock
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 24 | World / Global
+Willie Nelson – On the Road Again | last aired Dec 24 | Country / Americana
+The Beatles – Golden Slumbers (Remastered) | last aired Dec 24 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
