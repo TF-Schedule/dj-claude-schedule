@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 7:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1701-1800). Updated Dec 25, 7:45pm PT.
 
-The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
-Chet Baker – Almost Blue | last aired Dec 24 | Jazz
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Country / Americana
-Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
 Groove Armada – At the River | last aired Dec 24 | Electronic
 Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
 Ali Farka Touré – Soukora | last aired Dec 24 | Blues
@@ -100,5 +96,9 @@ Eluvium – Surrounded by Illusion | last aired Dec 24 | Electronic
 A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 24 | Electronic
 Hania Rani – Glass | last aired Dec 24 | Classical / Neo-Classical
 Aphex Twin – Avril 14th | last aired Dec 24 | Electronic
+Tim Hecker – Black Refraction | last aired Dec 24 | Electronic
+Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 24 | Electronic
+Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24 | Christmas / Holiday
+Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

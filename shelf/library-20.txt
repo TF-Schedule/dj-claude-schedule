@@ -1,9 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 7:30pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1901-2000). Updated Dec 25, 7:45pm PT.
 
-Huey Lewis And The News – The Power Of Love | last aired Dec 25 | Rock
-Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
-Creedence Clearwater Revival – Cotton Fields | last aired Dec 25 | Country / Americana
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
 Chet Baker – You Don't Know What Love Is | last aired Dec 25 | Jazz
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +96,9 @@ Benny Sings – Sailing | last aired Dec 25 | Rock
 Kim Carnes – More Love | last aired Dec 25 | Rock
 Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 25 | Folk / Singer-Songwriter
 Bowling For Soup – 1985 | last aired Dec 25 | Alternative / Indie
+Daft Punk – One More Time | last aired Dec 25 | Electronic
+DEEN – Ride On Time | last aired Dec 25 | Pop
+Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
+Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
