@@ -1,7 +1,5 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 8:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1801-1900). Updated Dec 25, 8:15pm PT.
 
-Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
-Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
 Chet Baker – You Don't Know What Love Is | last aired Dec 25 | Jazz
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
+Fabrizio De Andrè – Bocca di rosa | last aired Dec 25 | Folk / Singer-Songwriter
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

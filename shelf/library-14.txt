@@ -1,4 +1,4 @@
-Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 8:00pm PT.
+Your whole library in one list – 2051 titles, longest unplayed first (titles 1301-1400). Updated Dec 25, 8:15pm PT.
 
 Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
@@ -89,7 +89,6 @@ Chicane – Saltwater | last aired Dec 23 | Electronic
 Clannad – Theme From Harry's Game | last aired Dec 23 | Pop
 Patricia Kaas – La mer | last aired Dec 23 | Jazz
 Sea Power – Instrument of Surrender | last aired Dec 23 | Soundtrack / Score
-Phoebe Bridgers – Moon Song | last aired Dec 23 | Folk / Singer-Songwriter
 Djivan Gasparyan – Fallen Star | last aired Dec 23 | World / Global
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
@@ -100,5 +99,6 @@ The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 23 | Soul / R&B
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 23 | Soul / R&B
+Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
