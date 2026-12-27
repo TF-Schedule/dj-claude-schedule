@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 6:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 6:45am PT.
 
-Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
-Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
-Stevie Wonder – Living For The City (Album Version) | last aired Dec 26 | Soul / R&B
 Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 26 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 26 | Soul / R&B
@@ -100,5 +97,8 @@ Bobby Darin – Beyond the Sea | last aired Dec 27 | Jazz
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 27 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 27 | Electronic
 Antonio Carlos Jobim – Wave | last aired Dec 27 | Latin / Brasil
+Christopher Cross – Sailing | last aired Dec 27 | Rock
+Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 27 | Soundtrack / Score
+Sea Power – Instrument of Surrender | last aired Dec 27 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
