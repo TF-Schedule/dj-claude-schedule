@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 6:15am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 6:23am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -85,7 +85,6 @@ Miles Davis – So What | last aired Dec 24 | 40x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | 27x
 Nina Simone – Wild Is The Wind | last aired Dec 24 | 66x
 Lianne La Havas – Unstoppable | last aired Dec 24 | 99x
-Anita Baker – Sweet Love | last aired Dec 24 | 134x
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | 27x
 Miles Davis – Flamenco Sketches | last aired Dec 24 | 26x
 Herbie Hancock – Court And Spark | last aired Dec 24 | 4x
@@ -100,5 +99,6 @@ Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 25 | 51x
 Chet Baker – You Don't Know What Love Is | last aired Dec 25 | 54x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | 30x
 John T. Williams – Anything Goes | last aired Dec 25 | 10x
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 25 | 35x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
