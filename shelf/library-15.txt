@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 3:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 3:45am PT.
 
-I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
-Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
 Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
+Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

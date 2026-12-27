@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 3:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 3:45am PT.
 
-Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
-Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / Singer-Songwriter
-Wonder Girls – Rewind | last aired Dec 25 | World / Global
 Laibach – The Whistleblowers | last aired Dec 25 | Rock
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 25 | Electronic
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
@@ -100,5 +97,8 @@ Fleetwood Mac – Tusk | last aired Dec 26 | Rock
 Paul Simon – You Can Call Me Al | last aired Dec 26 | Country / Americana
 Stevie Wonder – I Wish | last aired Dec 26 | Soul / R&B
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 26 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 26 | Rock
+Massive Attack – Teardrop | last aired Dec 26 | Trip-Hop
+David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
