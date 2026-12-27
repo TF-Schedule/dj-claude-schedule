@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 27, 7:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 27, 7:45am PT.
 
-Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 23 | Classical / Neo-Classical
-The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
 The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
@@ -49,7 +47,6 @@ Al Di Meola – Red Moon | last aired Dec 23 | Jazz
 Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
 FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
-M83 – Midnight City | last aired Dec 23 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
@@ -100,5 +97,8 @@ Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 João Gilberto – Chega de Saudade | last aired Dec 24 | Latin / Brasil
 Miles Davis – So What | last aired Dec 24 | Jazz
+João Gilberto – Garota de Ipanema (Live) | last aired Dec 24 | Latin / Brasil
+Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | Jazz
+The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
