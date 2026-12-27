@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 10:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 10:45am PT.
 
-The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
 Gary Numan – Cars | last aired Dec 25 | Pop
 Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
@@ -11,7 +10,6 @@ Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
 Sigur Rós – Sé Lest | last aired Dec 25 | Rock
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 25 | Soundtrack / Score
-Joe Hisaishi – Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired Dec 25 | Soundtrack / Score
 Vangelis – Conquest of Paradise | last aired Dec 25 | Soundtrack / Score
 John Williams – Theme From Superman (Concert Version) | last aired Dec 25 | Soundtrack / Score
 Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 25 | Pop
@@ -52,7 +50,6 @@ Prince – Sometimes It Snows in April (LP Version) | last aired Dec 25 | Soul /
 Khruangbin – A Calf Born In Winter | last aired Dec 25 | Soul / R&B
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 25 | Jazz
-Ólafur Arnalds – saman | last aired Dec 25 | Classical / Neo-Classical
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 25 | Folk / Singer-Songwriter
 Iron & Wine – Such Great Heights | last aired Dec 25 | Folk / Singer-Songwriter
 Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 25 | Alternative / Indie
@@ -100,5 +97,8 @@ Stevie Wonder – Go Home | last aired Dec 25 | Soul / R&B
 Boney M. – Gotta Go Home | last aired Dec 25 | Disco / Dance
 Milton Nascimento – Bridges (Travessia) | last aired Dec 25 | Latin / Brasil
 Rival Consoles – Untravel | last aired Dec 25 | Electronic
+Piotr Musial – Some Place We Called Home | last aired Dec 25 | Soundtrack / Score
+Joe Hisaishi – a Wish to the Moon | last aired Dec 25 | Jazz
+Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
