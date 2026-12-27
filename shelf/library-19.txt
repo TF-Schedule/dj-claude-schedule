@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 9:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 9:45am PT.
 
-Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
-Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
-U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | Jazz
 Van Halen – Jump (2015 Remaster) | last aired Dec 26 | Rock
 John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 26 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
 Daft Punk – Face to Face | last aired Dec 26 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 26 | Rock
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
+Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
+The Rolling Stones – Paint It, Black | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

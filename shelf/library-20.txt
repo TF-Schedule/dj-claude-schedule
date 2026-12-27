@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 9:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 9:45am PT.
 
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
-Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
-The Rolling Stones – Paint It, Black | last aired Dec 26 | Rock
 Pink Floyd – Money | last aired Dec 26 | Rock
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Globa
 Mac DeMarco – Chamber Of Reflection | last aired Dec 27 | Pop
 Sigur Rós – Starálfur | last aired Dec 27 | Alternative / Indie
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 27 | Jazz
+Keola Beamer – E Ku'u Morning Dew | last aired Dec 27 | World / Global
+Moby – One of These Mornings | last aired Dec 27 | Electronic
+Creedence Clearwater Revival – Cotton Fields | last aired Dec 27 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
