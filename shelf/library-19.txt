@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 1:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 1:45am PT.
 
-Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
-Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
-Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
 Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative /
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
 The Staple Singers – I'll Take You There | last aired Dec 26 | Soul / R&B
+Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
+Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
+U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

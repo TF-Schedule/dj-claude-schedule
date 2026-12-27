@@ -1,14 +1,11 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 1:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 1:45am PT.
 
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
-Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Ryuichi Sakamoto – energy flow | last aired Dec 25 | Classical / Neo-Classical
 Tinariwen – Sastanàqqàm | last aired Dec 25 | Blues
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
 Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
-Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | Jazz
 Antonio Carlos Jobim – Wave | last aired Dec 25 | Latin / Brasil
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Berlin – Take My Breath Away | last aired Dec 25 | Soundtrack / Score
 Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
 John T. Williams – Anything Goes | last aired Dec 25 | Jazz
 Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
+Khruangbin – August 10 | last aired Dec 25 | Soul / R&B
+Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 25 | Reggae / Dub
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
