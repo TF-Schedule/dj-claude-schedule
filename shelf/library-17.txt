@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 5:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 5:45am PT.
 
-Nils Frahm – Ambre | last aired Dec 25 | Classical / Neo-Classical
-Prince – Sometimes It Snows in April (LP Version) | last aired Dec 25 | Soul / R&B
-Khruangbin – A Calf Born In Winter | last aired Dec 25 | Soul / R&B
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 25 | Jazz
 Ólafur Arnalds – saman | last aired Dec 25 | Classical / Neo-Classical
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwrite
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 26 | Folk / Singer-Songwriter
+Nick Drake – Pink Moon | last aired Dec 26 | Folk / Singer-Songwriter
+Iron & Wine – Naked as We Came | last aired Dec 26 | Folk / Singer-Songwriter
+Bon Iver – Holocene | last aired Dec 26 | Folk / Singer-Songwriter
+Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

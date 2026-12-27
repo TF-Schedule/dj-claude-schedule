@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 5:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 5:45am PT.
 
-Tycho – Dive | last aired Dec 20 | Electronic
-Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
-Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
 Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Songwriter
 Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
@@ -100,5 +96,9 @@ Richard O Brien – The Time Warp | last aired Dec 22 | Rock
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 22 | Country / Americana
+Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
+Ben Harper – Yard Sale | last aired Dec 22 | Blues
+Peggy Gou – Starry Night | last aired Dec 22 | Electronic
+Judy Collins – Bread and Roses | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
