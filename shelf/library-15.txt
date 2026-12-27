@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 10:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 10:30pm PT.
 
-Stevie Wonder – Summer Soft | last aired Dec 24 | Soul / R&B
-Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
@@ -51,7 +49,6 @@ Cat Power – The Greatest | last aired Dec 24 | Folk / Singer-Songwriter
 Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 24 | Classical / Neo-Classical
 Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
-Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 24 | Pop
 Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
@@ -79,7 +76,6 @@ Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
-Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
 Djivan Gasparyan – Together Forever | last aired Dec 24 | World / Global
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 24 | Electronic
@@ -100,5 +96,9 @@ Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last 
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
+Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
+Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
+Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
