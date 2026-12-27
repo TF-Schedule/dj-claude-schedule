@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 5:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 5:15am PT.
 
-Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 26 | Electronic
-Cibo Matto – Sugar Water (Album Version) | last aired Dec 26 | Trip-Hop
-Vangelis – La petite fille de la mer | last aired Dec 26 | Soundtrack / Score
-Martha And The Muffins – Echo Beach | last aired Dec 26 | Alternative / Indie
 Patricia Kaas – La mer | last aired Dec 26 | Jazz
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 26 | Rock
 Tina Turner – Private Dancer (Single Edit) | last aired Dec 26 | Rock
@@ -100,5 +96,9 @@ Elliott Smith – Independence Day | last aired Dec 27 | Folk / Singer-Songwrite
 Joni Mitchell – A Case of You | last aired Dec 27 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 27 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 27 | Folk / Singer-Songwriter
+Phoebe Bridgers – Moon Song | last aired Dec 27 | Folk / Singer-Songwriter
+Cocteau Twins – Cherry-coloured Funk | last aired Dec 27 | Alternative / Indie
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 27 | Jazz
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
