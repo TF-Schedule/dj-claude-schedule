@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 10:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 10:15pm PT.
 
-Chris Snelling – Le onde | last aired Dec 25 | Classical / Neo-Classical
-Nils Frahm – All Melody | last aired Dec 25 | Classical / Neo-Classical
-INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
 Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
 Sleeping At Last – Saturn | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Bon Iver – Holocene | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
+Simon & Garfunkel – Homeward Bound | last aired Dec 26 | Pop
+Thin Lizzy – Emerald | last aired Dec 26 | Rock
+Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 26 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
