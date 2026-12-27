@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 2:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 3:00pm PT.
 
-Iron & Wine – Naked as We Came | last aired Dec 26 | Folk / Singer-Songwriter
-Bon Iver – Holocene | last aired Dec 26 | Folk / Singer-Songwriter
-Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – Homeward Bound | last aired Dec 26 | Pop
@@ -100,5 +97,8 @@ Portishead – Sour Times | last aired Dec 26 | Trip-Hop
 Beyoncé – Crazy In Love | last aired Dec 26 | Hip-Hop / Rap
 Stardust – Music Sounds Better With You | last aired Dec 26 | Electronic
 Moby – Natural Blues | last aired Dec 26 | Electronic
+The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
+Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
+The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 26 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

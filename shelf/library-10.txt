@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 27, 2:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 27, 3:00pm PT.
 
-Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | Rock
 Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
 Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
@@ -100,5 +99,6 @@ Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
 George Michael – Somebody to Love (Album Version) | last aired Dec 17 | Soul / R&B
 Tate McRae – Miss possessive | last aired Dec 17 | Disco / Dance
 Bonobo – Terrapin | last aired Dec 17 | Trip-Hop
+Jungle – Keep Moving | last aired Dec 17 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
