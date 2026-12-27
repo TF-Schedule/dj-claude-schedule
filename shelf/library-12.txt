@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 10:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 11:00am PT.
 
-Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
 Nemo – The Code | last aired Dec 21 | Pop
 Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
@@ -100,5 +99,6 @@ Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
 Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
+Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
