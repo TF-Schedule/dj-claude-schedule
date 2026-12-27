@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 9:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 10:00am PT.
 
-Steely Dan – Home At Last | last aired Dec 25 | Jazz
-Leon Bridges – Coming Home | last aired Dec 25 | Soul / R&B
-10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 25 | Rock
-The Cinematic Orchestra – To Build A Home | last aired Dec 25 | Trip-Hop
 Stevie Wonder – Go Home | last aired Dec 25 | Soul / R&B
 Boney M. – Gotta Go Home | last aired Dec 25 | Disco / Dance
 Milton Nascimento – Bridges (Travessia) | last aired Dec 25 | Latin / Brasil
@@ -100,5 +96,9 @@ Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 26 | Alt
 Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
 Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
+Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
+Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
+Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
+Chet Baker – Almost Blue | last aired Dec 26 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

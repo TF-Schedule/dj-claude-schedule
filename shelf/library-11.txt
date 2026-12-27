@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 9:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 10:00am PT.
 
-Moloko – The Time Is Now | last aired Dec 17 | Trip-Hop
 Roxette – See Me | last aired Dec 17 | Pop
 Beck – Devils Haircut | last aired Dec 17 | Alternative / Indie
 Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
@@ -12,7 +11,6 @@ Mac DeMarco – My Kind of Woman | last aired Dec 17 | Alternative / Indie
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 17 | Electronic
 Kacey Musgraves – Deeper Well | last aired Dec 17 | Country / Americana
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | Jazz
-Gonzales – Gogol | last aired Dec 17 | Classical / Neo-Classical
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 17 | Pop
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
 Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
@@ -100,5 +98,7 @@ Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
 Mana – Rayando el Sol | last aired Dec 21 | Latin / Brasil
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
 Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
+Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
+Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

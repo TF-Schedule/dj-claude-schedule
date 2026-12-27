@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 9:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 10:00am PT.
 
-Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
-Wilson Pickett – In the Midnight Hour | last aired Dec 21 | Soul / R&B
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
 Nemo – The Code | last aired Dec 21 | Pop
@@ -100,5 +98,7 @@ Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Son
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
 Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
 Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
+Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
+The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
