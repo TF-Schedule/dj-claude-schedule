@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 7:15am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 7:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -89,7 +89,6 @@ Herbie Hancock – Court And Spark | last aired Dec 24 | 4x
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | 11x
 John Coltrane – Lush Life | last aired Dec 24 | 59x
 Nat King Cole – Nature Boy | last aired Dec 25 | 73x
-Zaz – Sous le ciel de Paris | last aired Dec 25 | 10x
 Duke Ellington – In A Sentimental Mood | last aired Dec 25 | 141x
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | 16x
 Erykah Badu – On & On | last aired Dec 25 | 133x
@@ -100,5 +99,6 @@ Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 25 | 35x
 Natalie Cole – At Last | last aired Dec 25 | 19x
 Melody Gardot – Over The Rainbow (Live) | last aired Dec 25 | 19x
 Melody Gardot – If You Love Me | last aired Dec 25 | 11x
+Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | 62x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
