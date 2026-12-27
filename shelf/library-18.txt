@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 12:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 1:00am PT.
 
-The Magnetic Fields – Born on a Train | last aired Dec 25 | Alternative / Indie
-Hem – Betting on Trains (Remastered 2025) | last aired Dec 25 | Country / Americana
-Frizzy P & Mr Cole – Christmas Time | last aired Dec 25 | Christmas / Holiday
-Steely Dan – Home At Last | last aired Dec 25 | Jazz
 Leon Bridges – Coming Home | last aired Dec 25 | Soul / R&B
 Tangerine Dream – Love On A Real Train | last aired Dec 25 | Soundtrack / Score
 10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 25 | Rock
@@ -100,5 +96,9 @@ Chicane – Saltwater | last aired Dec 26 | Electronic
 Diana Krall – How Deep Is The Ocean | last aired Dec 26 | Jazz
 Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
 Paolo Conte – Via Con Me | last aired Dec 26 | Jazz
+Tarkan – Şımarık | last aired Dec 26 | World / Global
+Djivan Gasparyan – Take My Heart | last aired Dec 26 | World / Global
+Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
+Teresa Teng – 月亮代表我的心 | last aired Dec 26 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
