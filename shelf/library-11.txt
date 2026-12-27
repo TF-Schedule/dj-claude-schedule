@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 8:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 8:45am PT.
 
-Roxette – The Look | last aired Dec 17 | Rock
-Soul Coughing – Screenwriter's Blues | last aired Dec 17 | Trip-Hop
 Tate McRae – TIT FOR TAT | last aired Dec 17 | Disco / Dance
 The Killers – Mr. Brightside | last aired Dec 17 | Alternative / Indie
 Moloko – The Time Is Now | last aired Dec 17 | Trip-Hop
@@ -100,5 +98,7 @@ Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
 Pedro Infante – Amorcito corazón | last aired Dec 21 | Latin / Brasil
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
 Caifanes – Afuera | last aired Dec 21 | Rock
+Zoé – Vía Láctea | last aired Dec 21 | Pop
+Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

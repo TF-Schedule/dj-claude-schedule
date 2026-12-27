@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 8:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 8:45am PT.
 
-Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
-Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
-Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 25 | Folk / Singer-Songwriter
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
 Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 25 | Christm
 Jeff Buckley – Lilac Wine | last aired Dec 25 | Folk / Singer-Songwriter
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 25 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
+Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
+Enya – Journey of the Angels | last aired Dec 25 | Christmas / Holiday
+Santana – Samba Pa Ti | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 8:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 8:45am PT.
 
-Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
-Enya – Journey of the Angels | last aired Dec 25 | Christmas / Holiday
-Santana – Samba Pa Ti | last aired Dec 25 | Latin / Brasil
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 25 | Pop
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwrite
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
 Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
 Chicane – Saltwater | last aired Dec 26 | Electronic
+Diana Krall – How Deep Is The Ocean | last aired Dec 26 | Jazz
+Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
+Paolo Conte – Via Con Me | last aired Dec 26 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
