@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 4:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 4:15pm PT.
 
-The Doors – Riders on the Storm | last aired Dec 25 | Rock
-Eva Cassidy – Route 66 (Nightbird) | last aired Dec 25 | Blues
 Helios – First Dream Called Ocean | last aired Dec 25 | Electronic
 Bruce Springsteen – The River | last aired Dec 25 | Country / Americana
 The Magnetic Fields – Born on a Train | last aired Dec 25 | Alternative / Indie
@@ -100,5 +98,7 @@ Smoke City – Underwater Love | last aired Dec 26 | Trip-Hop
 Groove Armada – At the River | last aired Dec 26 | Electronic
 Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwriter
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
+Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
+Chicane – Saltwater | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
