@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 11:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 11:45pm PT.
 
-Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
-Kavinsky – Nightcall | last aired Dec 23 | Electronic
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
 Blossom Dearie – It Amazes Me | last aired Dec 23 | Jazz
 The Dave Brubeck Quartet – Take Five | last aired Dec 23 | Jazz
@@ -100,5 +98,7 @@ Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
+Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
+Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

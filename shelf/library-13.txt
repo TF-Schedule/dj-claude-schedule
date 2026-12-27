@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 26, 11:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 26, 11:45pm PT.
 
-Evergrey – In Orbit | last aired Dec 22 | Metal
 Little People – Start Shootin' | last aired Dec 22 | Trip-Hop
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 22 | Classical / Neo-Classical
 Big Foot Mama – Led s severa | last aired Dec 22 | Rock
@@ -77,7 +76,6 @@ Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last air
 Hem – Half Acre (Remastered 2025) | last aired Dec 23 | Country / Americana
 Kris Kristofferson – Me and Bobby McGee | last aired Dec 23 | Country / Americana
 Diana Krall – A Case Of You (Live) | last aired Dec 23 | Jazz
-Joe Hisaishi – Asian Dream Song | last aired Dec 23 | Soundtrack / Score
 Meat Loaf – Dead Ringer For Love (Album Version) | last aired Dec 23 | Rock
 The Magnetic Fields – Papa Was a Rodeo | last aired Dec 23 | Alternative / Indie
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
+Kavinsky – Nightcall | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
