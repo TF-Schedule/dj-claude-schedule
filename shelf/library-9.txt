@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 27, 12:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 27, 12:15pm PT.
 
-LeAnn Rimes – Blue | last aired Dec 8 | Country / Americana
 The Rolling Stones – Sweet Sounds Of Heaven | last aired Dec 8 | Soul / R&B
 Nickelback – How You Remind Me (- LP Mix) | last aired Dec 8 | Rock
 Love and Rockets – Saudade | last aired Dec 8 | Alternative / Indie
@@ -100,5 +99,6 @@ Arctic Monkeys – 505 | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 12 | Alternative / Indie
+The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
