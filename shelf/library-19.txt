@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 3:45pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 4:00pm PT.
 
-Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
-Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
-Gigi Perez – Sailor Song | last aired Dec 25 | Folk / Singer-Songwriter
 The Doors – Riders on the Storm | last aired Dec 25 | Rock
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 25 | Blues
 Helios – First Dream Called Ocean | last aired Dec 25 | Electronic
@@ -100,5 +97,8 @@ Khruangbin – White Gloves | last aired Dec 26 | Soul / R&B
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Smoke City – Underwater Love | last aired Dec 26 | Trip-Hop
+Groove Armada – At the River | last aired Dec 26 | Electronic
+Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwriter
+Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
