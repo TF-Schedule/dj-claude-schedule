@@ -1,6 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 9:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 9:15pm PT.
 
-Siouxsie & The Banshees – Spellbound | last aired Dec 10 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 10 | Alternative / Indie
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 10 | Blues
 Black Sabbath – Paranoid | last aired Dec 10 | Metal
@@ -82,7 +81,6 @@ Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
 Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
-The Rolling Stones – Paint It, Black | last aired Dec 15 | Rock
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 15 | Folk / Singer-Songwriter
 Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
@@ -100,5 +98,7 @@ Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
+Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
+Hikaru Utada – First Love | last aired Dec 15 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

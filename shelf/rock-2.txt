@@ -1,4 +1,4 @@
-Rock – 259 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 26, 9:00pm PT.
+Rock – 259 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 26, 9:15pm PT.
 
 OneRepublic – I Lived | last aired Dec 8 | 189x
 Lordi – Hard Rock Hallelujah | last aired Dec 8 | 23x
@@ -24,7 +24,6 @@ Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 12 | 142x
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | 34x
 Sheryl Crow – All I Wanna Do | last aired Dec 15 | 30x
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | 24x
-The Rolling Stones – Paint It, Black | last aired Dec 15 | 173x
 Pink Floyd – Comfortably Numb | last aired Dec 15 | 20x
 Dire Straits – Money for Nothing | last aired Dec 15 | 29x
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | 22x
@@ -61,7 +60,6 @@ Big Foot Mama – Led s severa | last aired Dec 22 | 5x
 Tenacious D – Tribute | last aired Dec 22 | 5x
 Richard O Brien – The Time Warp | last aired Dec 22 | 8x
 Tim Curry – Sweet Transvestite | last aired Dec 22 | 5x
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 22 | 19x
 David Bowie – Space Oddity | last aired Dec 23 | 123x
 Peter Gabriel – Sky Blue | last aired Dec 23 | 42x
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | 27x
@@ -100,5 +98,7 @@ Fleetwood Mac – Sara | last aired Dec 25 | 38x
 Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | 36x
 Crowded House – Don't Dream It's Over | last aired Dec 25 | 22x
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | 74x
+Peter Gabriel – Sledgehammer | last aired Dec 25 | 23x
+Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

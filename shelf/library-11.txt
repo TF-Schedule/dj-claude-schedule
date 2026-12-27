@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 9:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 9:15pm PT.
 
-Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
-Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
 Ideal – Blaue Augen | last aired Dec 16 | Rock
@@ -100,5 +98,7 @@ David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
+Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
+Steely Dan – Peg | last aired Dec 19 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
