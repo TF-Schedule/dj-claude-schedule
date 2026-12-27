@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 8:30pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 8:45pm PT.
 
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 24 | Latin / Brasil
-Nat King Cole – Autumn Leaves | last aired Dec 24 | Pop
-Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
 Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 24 | World / Global
 Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
@@ -100,5 +97,8 @@ Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / 
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
 Men At Work – Down Under | last aired Dec 24 | Reggae / Dub
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
+Djivan Gasparyan – Together Forever | last aired Dec 24 | World / Global
+Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 24 | Electronic
+Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
