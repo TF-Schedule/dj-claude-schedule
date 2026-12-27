@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 3:15am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 3:30am PT.
 
-Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
 Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / Singer-Songwriter
 Wonder Girls – Rewind | last aired Dec 25 | World / Global
@@ -14,7 +13,6 @@ Clannad – Theme From Harry's Game | last aired Dec 25 | Pop
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 25 | Electronic
 Eluvium – Taken | last aired Dec 25 | Electronic
-Eluvium – Indoor Swimming At The Space Station | last aired Dec 25 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 25 | Electronic
 Hammock – Tape Recorder | last aired Dec 25 | Electronic
 Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
@@ -100,5 +98,7 @@ Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired
 Daft Punk – Around the World | last aired Dec 26 | Electronic
 Fleetwood Mac – Tusk | last aired Dec 26 | Rock
 Paul Simon – You Can Call Me Al | last aired Dec 26 | Country / Americana
+Stevie Wonder – I Wish | last aired Dec 26 | Soul / R&B
+The Beatles – Octopus's Garden (Remastered) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
