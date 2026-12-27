@@ -1,13 +1,10 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 11:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 11:15am PT.
 
-Toto – Africa | last aired Dec 24 | Rock
 Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
 Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 24 | Latin / Brasil
 Nat King Cole – Autumn Leaves | last aired Dec 24 | Pop
 Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
-Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 24 | World / Global
 Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired De
 Aphex Twin – Avril 14th | last aired Dec 24 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 24 | Electronic
 Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24 | Christmas / Holiday
+Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
+Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
+Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

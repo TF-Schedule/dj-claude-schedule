@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 11:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 11:15am PT.
 
-Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
-Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
-Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
@@ -100,5 +97,8 @@ Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holi
 The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
 Gary Numan – Cars | last aired Dec 25 | Pop
 Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
+Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
+Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
+Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
