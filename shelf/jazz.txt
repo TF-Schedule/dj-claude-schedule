@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 12:00am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 12:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -85,14 +85,12 @@ Blossom Dearie – It Amazes Me | last aired Dec 23 | 33x
 The Dave Brubeck Quartet – Take Five | last aired Dec 23 | 74x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 23 | 111x
 Sun Ra – Images | last aired Dec 23 | 32x
-Chet Baker – My Funny Valentine | last aired Dec 24 | 137x
 Miles Davis – So What | last aired Dec 24 | 40x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | 27x
 Nina Simone – Wild Is The Wind | last aired Dec 24 | 66x
 Lianne La Havas – Unstoppable | last aired Dec 24 | 99x
 Anita Baker – Sweet Love | last aired Dec 24 | 134x
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | 27x
-Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 24 | 27x
 Miles Davis – Flamenco Sketches | last aired Dec 24 | 26x
 Herbie Hancock – Court And Spark | last aired Dec 24 | 4x
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | 11x
@@ -100,5 +98,7 @@ John Coltrane – Lush Life | last aired Dec 24 | 59x
 Nat King Cole – Nature Boy | last aired Dec 25 | 73x
 Zaz – Sous le ciel de Paris | last aired Dec 25 | 10x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 25 | 89x
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | 22x
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | 70x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
