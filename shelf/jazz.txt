@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 1:00am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 27, 1:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -19,7 +19,6 @@ THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The K
 Masego – Tadow | last aired Dec 3 | 79x
 Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
 Bernard Purdie – Cool Down | last aired Dec 4 | 28x
-Getatchèw Mèkurya – Shellela | last aired Dec 4 | 40x
 Luca Di Sabatino – Switched-on Wendy | last aired Dec 4 | 14x
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 4 | 13x
 Tlahoun Gessesse – Tchuheten Betsemu | last aired Dec 4 | 39x
@@ -100,5 +99,6 @@ Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired 
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | 22x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | 70x
 Duke Ellington – In A Sentimental Mood | last aired Dec 25 | 141x
+Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | 16x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
