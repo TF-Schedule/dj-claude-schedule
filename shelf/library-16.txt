@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 1:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 2:00pm PT.
 
-Natalie Cole – At Last | last aired Dec 25 | Jazz
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 25 | Folk / Singer-Songwriter
 Dalida – Paroles paroles (Album Version) | last aired Dec 25 | Folk / Singer-Songwriter
 Marvin Gaye – I Want To Come Home For Christmas (Long Version) | last aired Dec 25 | Christmas / Holiday
@@ -41,7 +40,6 @@ Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 The Clash – London Calling | last aired Dec 25 | Alternative / Indie
 Chris Snelling – Le onde | last aired Dec 25 | Classical / Neo-Classical
-Nils Frahm – All Melody | last aired Dec 25 | Classical / Neo-Classical
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
 Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
@@ -100,5 +98,7 @@ Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songw
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 25 | Electronic
 Eluvium – Taken | last aired Dec 25 | Electronic
+Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 25 | Electronic
+Hammock – Tape Recorder | last aired Dec 25 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
