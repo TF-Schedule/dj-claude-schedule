@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 6:15pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 6:30pm PT.
 
-Röyksopp – Eple | last aired Dec 24 | Trip-Hop
-John Coltrane – Lush Life | last aired Dec 24 | Jazz
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
@@ -100,5 +97,8 @@ Bebel Gilberto – Samba Da Benção | last aired Dec 25 | Latin / Brasil
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 Boney M. – Sunny | last aired Dec 25 | Disco / Dance
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
+Paco de Lucía – Entre Dos Aguas | last aired Dec 25 | Latin / Brasil
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 25 | Soul / R&B
+Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
