@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 11:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 11:45am PT.
 
-Sigur Rós – Sé Lest | last aired Dec 25 | Rock
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 25 | Soundtrack / Score
 Vangelis – Conquest of Paradise | last aired Dec 25 | Soundtrack / Score
 John Williams – Theme From Superman (Concert Version) | last aired Dec 25 | Soundtrack / Score
@@ -54,7 +53,6 @@ DEEN – Ride On Time | last aired Dec 25 | Pop
 Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
 Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
-Miriam Makeba – Pata Pata | last aired Dec 25 | World / Global
 The Clash – London Calling | last aired Dec 25 | Alternative / Indie
 Chris Snelling – Le onde | last aired Dec 25 | Classical / Neo-Classical
 Nils Frahm – All Melody | last aired Dec 25 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Bauhaus – Ziggy Stardust | last aired Dec 25 | Alternative / Indie
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 25 | Blues
 Jeff Buckley – Calling You (Live) | last aired Dec 25 | Alternative / Indie
 Tori Amos – Rattlesnakes | last aired Dec 25 | Folk / Singer-Songwriter
+Jimi Hendrix – Hey Joe (Live At Winterland, San Francisco, CA) | last aired Dec 25 | Blues
+Patsy Cline – Crazy (Single Version) | last aired Dec 25 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
