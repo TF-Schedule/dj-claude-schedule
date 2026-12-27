@@ -1,6 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 6:30pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 901-1000). Updated Dec 26, 6:45pm PT.
 
-Janet Jackson – Any Time, Any Place | last aired Dec 9 | Soul / R&B
 Ed Sheeran – Azizam | last aired Dec 10 | Disco / Dance
 Jungle – Busy Earnin' | last aired Dec 10 | Electronic
 Parcels – Overnight - from Hansa Studios, Berlin | last aired Dec 10 | Disco / Dance
@@ -100,5 +99,6 @@ Herbie Hancock – Chameleon | last aired Dec 15 | Jazz
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | Jazz
 Dire Straits – Money for Nothing | last aired Dec 15 | Rock
 Robbie Robertson – Coyote Dance | last aired Dec 15 | Electronic
+Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
