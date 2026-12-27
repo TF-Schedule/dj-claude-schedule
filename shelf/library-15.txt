@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 4:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 4:15am PT.
 
-Josh Rouse – Street Lights | last aired Dec 24 | Folk / Singer-Songwriter
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 24 | Folk / Singer-Songwriter
 Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
 Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
+Peter Gabriel – Sledgehammer | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
