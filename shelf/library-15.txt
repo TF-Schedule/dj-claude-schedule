@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 7:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 8:00am PT.
 
-Train – Drops of Jupiter (Tell Me) | last aired Dec 24 | Rock
 The Impressions – People Get Ready (Single Version) | last aired Dec 24 | Soul / R&B
 Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 24 | Classical / Neo-Classical
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
@@ -21,7 +20,6 @@ Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
-The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 25 | Folk / Singer-Songwriter
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
@@ -89,7 +87,6 @@ The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec
 Norah Jones – The Christmas Waltz | last aired Dec 25 | Christmas / Holiday
 Soft Cell – Tainted Love | last aired Dec 25 | Alternative / Indie
 Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christmas / Holiday
-Portishead – Roads | last aired Dec 25 | Trip-Hop
 Erykah Badu – On & On | last aired Dec 25 | Jazz
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 25 | Folk / Singer-Songwriter
 Alexander Rybak – Fairytale | last aired Dec 25 | Pop
@@ -100,5 +97,8 @@ INXS – Don't Change | last aired Dec 25 | Alternative / Indie
 Journey – Lights (Album Version) | last aired Dec 25 | Rock
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 25 | Soul / R&B
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 25 | Christmas / Holiday
+Steve Miller Band – The Joker | last aired Dec 25 | Blues
+Janis Joplin – Me and Bobby McGee | last aired Dec 25 | Blues
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

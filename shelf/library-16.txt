@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 7:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 8:00am PT.
 
-Steve Miller Band – The Joker | last aired Dec 25 | Blues
-Janis Joplin – Me and Bobby McGee | last aired Dec 25 | Blues
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 25 | Jazz
 Grateful Dead – Eyes of the World | last aired Dec 25 | Rock
 Huey Lewis And The News – The Power Of Love | last aired Dec 25 | Rock
 Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
@@ -100,5 +97,8 @@ Nils Frahm – All Melody | last aired Dec 25 | Classical / Neo-Classical
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
 Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
+Sleeping At Last – Saturn | last aired Dec 25 | Folk / Singer-Songwriter
+Etta James – I'd Rather Go Blind | last aired Dec 25 | Blues
+Cartola – As Rosas Não Falam | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
