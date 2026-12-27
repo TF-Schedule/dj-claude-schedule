@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 3:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 3:30pm PT.
 
-Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
-Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
 Jack Johnson – Better Together | last aired Dec 25 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 25 | Country / Americana
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 25 | Soul / R&B
@@ -26,7 +24,6 @@ Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 Boney M. – Sunny | last aired Dec 25 | Disco / Dance
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
 Paco de Lucía – Entre Dos Aguas | last aired Dec 25 | Latin / Brasil
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 25 | Soul / R&B
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
 La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
 Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired Dec 25 | Soundtrack / Score
@@ -100,5 +97,8 @@ Melody Gardot – Over The Rainbow (Live) | last aired Dec 25 | Jazz
 Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 25 | Christmas / Holiday
 Tom Jones – Cwm Rhondda | last aired Dec 25 | Classical / Neo-Classical
 Melody Gardot – If You Love Me | last aired Dec 25 | Jazz
+Alexander Malter – Pärt: Für Alina | last aired Dec 25 | Classical / Neo-Classical
+Tycho – A Walk | last aired Dec 25 | Electronic
+Annenmaykantereit – Oft gefragt | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

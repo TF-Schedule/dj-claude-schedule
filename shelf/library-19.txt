@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 3:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 3:30pm PT.
 
-Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
-ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
-Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
-David Bowie – Slow Burn | last aired Dec 26 | Rock
 Booker T. & The M.G.'s – Green Onions | last aired Dec 26 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
@@ -100,5 +96,9 @@ Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 27 | Soul / R&B
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 27 | Jazz
 Aster Aweke – Tizita | last aired Dec 27 | World / Global
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 27 | Jazz
+Tinariwen – Sastanàqqàm | last aired Dec 27 | Blues
+Bobby Darin – Beyond the Sea | last aired Dec 27 | Jazz
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 27 | Electronic
+Helios – First Dream Called Ocean | last aired Dec 27 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

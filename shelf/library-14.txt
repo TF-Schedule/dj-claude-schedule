@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 3:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 3:30pm PT.
 
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 24 | Soul / R&B
 Donny Hathaway – Jealous Guy (Live) | last aired Dec 24 | Soul / R&B
@@ -61,7 +61,6 @@ Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 24 | Ro
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 24 | Folk / Singer-Songwriter
 Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired Dec 24 | Classical / Neo-Classical
 Al Stewart – Year of the Cat | last aired Dec 24 | Rock
-Johnny Cash – Redemption Day (Album Version) | last aired Dec 24 | Country / Americana
 Train – Drops of Jupiter (Tell Me) | last aired Dec 24 | Rock
 The Impressions – People Get Ready (Single Version) | last aired Dec 24 | Soul / R&B
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
@@ -82,7 +81,6 @@ Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
-Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 
 Ludovico Einaudi – Primavera | last aired Dec 25 | Classical / Neo-Classical
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 25 | Pop
+Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
+Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

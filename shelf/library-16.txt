@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 3:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 3:30pm PT.
 
-Alexander Malter – Pärt: Für Alina | last aired Dec 25 | Classical / Neo-Classical
-Tycho – A Walk | last aired Dec 25 | Electronic
-Annenmaykantereit – Oft gefragt | last aired Dec 25 | Folk / Singer-Songwriter
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 25 | Reggae / Dub
 Bing Crosby – White Christmas | last aired Dec 25 | Christmas / Holiday
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 25 | Trip-Hop
@@ -65,7 +62,6 @@ Luther Vandross – A House Is Not A Home | last aired Dec 25 | Soul / R&B
 Mike Oldfield – Moonlight Shadow | last aired Dec 25 | Rock
 Sophie Hunger – Supermoon | last aired Dec 25 | Alternative / Indie
 Bauhaus – Ziggy Stardust | last aired Dec 25 | Alternative / Indie
-Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 25 | Blues
 Tori Amos – Rattlesnakes | last aired Dec 25 | Folk / Singer-Songwriter
 Jimi Hendrix – Hey Joe (Live At Winterland, San Francisco, CA) | last aired Dec 25 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Dec 25 | Country / Americana
@@ -100,5 +96,9 @@ Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwrite
 Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – Homeward Bound | last aired Dec 26 | Pop
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
+Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 26 | Classical / Neo-Classical
+The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Country / Americana
+Chris De Burgh – The Getaway | last aired Dec 26 | Rock
+Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
