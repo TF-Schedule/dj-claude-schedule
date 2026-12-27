@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 1:15am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 1:30am PT.
 
-Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
-Cesária Evora – Sodade | last aired Dec 25 | World / Global
-Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 25 | Jazz
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Ryuichi Sakamoto – energy flow | last aired Dec 25 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 25 | Pop
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 25 | Soundtrack / Score
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 25 | Soundtrack / Score
 Berlin – Take My Breath Away | last aired Dec 25 | Soundtrack / Score
+Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
+John T. Williams – Anything Goes | last aired Dec 25 | Jazz
+Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
