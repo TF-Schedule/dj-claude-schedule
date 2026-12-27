@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 12:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 12:45pm PT.
 
-Tate McRae – Miss possessive | last aired Dec 17 | Disco / Dance
 Bonobo – Terrapin | last aired Dec 17 | Trip-Hop
 Jungle – Keep Moving | last aired Dec 17 | Electronic
 Mac DeMarco – My Kind of Woman | last aired Dec 17 | Alternative / Indie
@@ -26,7 +25,6 @@ ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
-Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
@@ -100,5 +98,7 @@ Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
 Nemo – The Code | last aired Dec 21 | Pop
 Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
 Dana International – Diva (English Version) | last aired Dec 21 | Pop
+Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
+JJ – Wasted Love | last aired Dec 21 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
