@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 9:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 9:15am PT.
 
-Acker Bilk – Stranger On The Shore | last aired Dec 25 | Jazz
-Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
-Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
 The Doors – Riders on the Storm | last aired Dec 25 | Rock
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 25 | Blues
 Bruce Springsteen – The River | last aired Dec 25 | Country / Americana
@@ -100,5 +97,8 @@ Paolo Conte – Via Con Me | last aired Dec 26 | Jazz
 Tarkan – Şımarık | last aired Dec 26 | World / Global
 Djivan Gasparyan – Take My Heart | last aired Dec 26 | World / Global
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
+Teresa Teng – 月亮代表我的心 | last aired Dec 26 | World / Global
+Mariya Takeuchi – Plastic Love | last aired Dec 26 | Pop
+Crowded House – Weather With You | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
