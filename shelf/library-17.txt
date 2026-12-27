@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 2:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 2:10am PT.
 
-Julie London – Cry Me A River | last aired Dec 25 | Jazz
-Natalie Cole – At Last | last aired Dec 25 | Jazz
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 25 | Folk / Singer-Songwriter
 Dalida – Paroles paroles (Album Version) | last aired Dec 25 | Folk / Singer-Songwriter
 Marvin Gaye – I Want To Come Home For Christmas (Long Version) | last aired Dec 25 | Christmas / Holiday
@@ -82,7 +80,6 @@ Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
 Gigi Perez – Sailor Song | last aired Dec 25 | Folk / Singer-Songwriter
 The Doors – Riders on the Storm | last aired Dec 25 | Rock
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 25 | Blues
-Helios – First Dream Called Ocean | last aired Dec 25 | Electronic
 Bruce Springsteen – The River | last aired Dec 25 | Country / Americana
 The Magnetic Fields – Born on a Train | last aired Dec 25 | Alternative / Indie
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 25 | Country / Americana
@@ -100,5 +97,8 @@ Rival Consoles – Untravel | last aired Dec 25 | Electronic
 Piotr Musial – Some Place We Called Home | last aired Dec 25 | Soundtrack / Score
 Joe Hisaishi – a Wish to the Moon | last aired Dec 25 | Jazz
 Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
+Ólafur Arnalds – Near Light | last aired Dec 25 | Classical / Neo-Classical
+The Chills – Pink Frost | last aired Dec 25 | Pop
+Echo And The Bunnymen – The Killing Moon | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
