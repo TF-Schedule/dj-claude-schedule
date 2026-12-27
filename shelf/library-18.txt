@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 3:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 3:45pm PT.
 
-Golden Earring – Radar Love | last aired Dec 26 | Rock
-Earth, Wind & Fire – September | last aired Dec 26 | Disco / Dance
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
 The Supremes – Automatically Sunshine | last aired Dec 26 | Soul / R&B
 David Bowie – Starman (2012 Remaster) | last aired Dec 26 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | Jazz
@@ -100,5 +97,8 @@ Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
 David Bowie – Slow Burn | last aired Dec 26 | Rock
+Booker T. & The M.G.'s – Green Onions | last aired Dec 26 | Soul / R&B
+Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
