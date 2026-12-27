@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 3:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 3:15pm PT.
 
-Melody Gardot – If You Love Me | last aired Dec 25 | Jazz
 Alexander Malter – Pärt: Für Alina | last aired Dec 25 | Classical / Neo-Classical
 Tycho – A Walk | last aired Dec 25 | Electronic
 Annenmaykantereit – Oft gefragt | last aired Dec 25 | Folk / Singer-Songwriter
@@ -18,11 +17,8 @@ Khruangbin – A Calf Born In Winter | last aired Dec 25 | Soul / R&B
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 25 | Jazz
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 25 | Folk / Singer-Songwriter
-Iron & Wine – Such Great Heights | last aired Dec 25 | Folk / Singer-Songwriter
-Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 25 | Alternative / Indie
 Benny Sings – Sailing | last aired Dec 25 | Rock
 Kim Carnes – More Love | last aired Dec 25 | Rock
-Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 25 | Folk / Singer-Songwriter
 Bowling For Soup – 1985 | last aired Dec 25 | Alternative / Indie
 Daft Punk – One More Time | last aired Dec 25 | Electronic
 DEEN – Ride On Time | last aired Dec 25 | Pop
@@ -100,5 +96,9 @@ Nick Drake – Pink Moon | last aired Dec 26 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 26 | Folk / Singer-Songwriter
 Bon Iver – Holocene | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
+Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwriter
+Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
+Simon & Garfunkel – Homeward Bound | last aired Dec 26 | Pop
+Thin Lizzy – Emerald | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
