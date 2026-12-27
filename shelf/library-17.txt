@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 5:30pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1601-1700). Updated Dec 26, 5:45pm PT.
 
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
-Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
-Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 Peter Gabriel – Sledgehammer | last aired Dec 25 | Rock
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Bebel Gilberto – Samba Da Benção | last aired Dec 25 | Latin / Brasil
@@ -100,5 +97,8 @@ Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 25 | Jazz
 Julie London – Cry Me A River | last aired Dec 25 | Jazz
 Natalie Cole – At Last | last aired Dec 25 | Jazz
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 25 | Folk / Singer-Songwriter
+Dalida – Paroles paroles (Album Version) | last aired Dec 25 | Folk / Singer-Songwriter
+Marvin Gaye – I Want To Come Home For Christmas (Long Version) | last aired Dec 25 | Christmas / Holiday
+Bulgarian State Television Female Choir – Nazdrave ti, Chorbadjiio (Cheers to You, Master of the House) | last aired Dec 25 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
