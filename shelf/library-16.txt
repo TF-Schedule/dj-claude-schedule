@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 7:15pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 7:30pm PT.
 
-Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired Dec 24 | Classical / Neo-Classical
-Al Stewart – Year of the Cat | last aired Dec 24 | Rock
 Johnny Cash – Redemption Day (Album Version) | last aired Dec 24 | Country / Americana
 Train – Drops of Jupiter (Tell Me) | last aired Dec 24 | Rock
 The Impressions – People Get Ready (Single Version) | last aired Dec 24 | Soul / R&B
@@ -100,5 +98,7 @@ Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Chr
 Santana – Put Your Lights On | last aired Dec 25 | Blues
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Dec 25 | Country / Americana
+Alexi Murdoch – Orange Sky | last aired Dec 25 | Soul / R&B
+Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
