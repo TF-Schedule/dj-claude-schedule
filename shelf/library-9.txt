@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 27, 7:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 27, 7:15am PT.
 
-Breakbot – Baby I'm Yours | last aired Dec 8 | Disco / Dance
 Shaboozey – A Bar Song (Tipsy) | last aired Dec 8 | Country / Americana
 David Soul – Silver Lady | last aired Dec 8 | Rock
 George Michael Duet with Mary J. Blige – As (Album Version) | last aired Dec 8 | Soul / R&B
@@ -58,7 +57,6 @@ Tangerine Dream – Stratosfear (Digital Remastered) | last aired Dec 8 | Electr
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
 Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
-Phoebe Bridgers – Kyoto | last aired Dec 9 | Alternative / Indie
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9 | Rock
 Blind Guardian – Mirror Mirror (Remastered 2007) | last aired Dec 9 | Metal
@@ -100,5 +98,7 @@ USA for Africa – We Are The World | last aired Dec 12 | Soul / R&B
 De La Soul – Me Myself and I | last aired Dec 12 | Hip-Hop / Rap
 Kendrick Lamar – Alright | last aired Dec 12 | Hip-Hop / Rap
 Kid Cudi – Enter Galactic (Love Connection Part I) (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
+Kanye West – Devil In A New Dress (Album Version (Explicit)) | last aired Dec 12 | Hip-Hop / Rap
+Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 7:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 7:15am PT.
 
-The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
-The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
 Chavela Vargas – La llorona | last aired Dec 21 | Latin / Brasil
@@ -100,5 +98,7 @@ Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 23 | Folk /
 Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
+Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
+Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
