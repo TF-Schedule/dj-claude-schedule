@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 6:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 6:15am PT.
 
-Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
-Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
 Donny Hathaway – This Christmas (LP Version) | last aired Dec 25 | Christmas / Holiday
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 25 | Rock
@@ -81,7 +79,6 @@ Tom Jones – Cwm Rhondda | last aired Dec 25 | Classical / Neo-Classical
 Melody Gardot – If You Love Me | last aired Dec 25 | Jazz
 Alexander Malter – Pärt: Für Alina | last aired Dec 25 | Classical / Neo-Classical
 Tycho – A Walk | last aired Dec 25 | Electronic
-Gerry Rafferty – Baker Street | last aired Dec 25 | Rock
 Annenmaykantereit – Oft gefragt | last aired Dec 25 | Folk / Singer-Songwriter
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 25 | Reggae / Dub
 John Denver – Take Me Home, Country Roads | last aired Dec 25 | Country / Americana
@@ -100,5 +97,8 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jaz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 25 | Jazz
 Ólafur Arnalds – saman | last aired Dec 25 | Classical / Neo-Classical
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 25 | Folk / Singer-Songwriter
+Iron & Wine – Such Great Heights | last aired Dec 25 | Folk / Singer-Songwriter
+Gary Jules – Mad World | last aired Dec 25 | Rock
+Ike & Tina Turner – Proud Mary | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

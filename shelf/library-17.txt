@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 6:00am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 6:15am PT.
 
-Iron & Wine – Such Great Heights | last aired Dec 25 | Folk / Singer-Songwriter
-Gary Jules – Mad World | last aired Dec 25 | Rock
-Ike & Tina Turner – Proud Mary | last aired Dec 25 | Soul / R&B
 Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 25 | Alternative / Indie
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 25 | Rock
 Benny Sings – Sailing | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – Homeward Bound | last aired Dec 26 | Pop
+Thin Lizzy – Emerald | last aired Dec 26 | Rock
+Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 26 | Classical / Neo-Classical
+The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
