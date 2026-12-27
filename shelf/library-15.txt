@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 11:15am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 11:30am PT.
 
-Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
-Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
@@ -87,7 +85,6 @@ Fabrizio De Andrè – Bocca di rosa | last aired Dec 25 | Folk / Singer-Songwri
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
 Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
-Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 25 | Soundtrack / Score
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 25 | Pop
 Astor Piazzolla – Adiós Nonino | last aired Dec 25 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
@@ -100,5 +97,8 @@ Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
 Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
+AC/DC – Thunderstruck | last aired Dec 25 | Rock
+Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
+Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
