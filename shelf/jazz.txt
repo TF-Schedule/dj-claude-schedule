@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 26, 5:00pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 26, 5:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -13,7 +13,6 @@ Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Nov 30 | 19x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
-Steely Dan – Almost Gothic (Album Version) | last aired Nov 30 | 27x
 Yuji Ohno Trio – Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version) | last aired Dec 1 | 1x
 Mahavishnu Orchestra – I Wonder (Album Version) | last aired Dec 2 | 33x
 THREESOME (Marlene, Jiro Yoshida, Makoto Kuriya) – Memories of Tomorrow (The Koln Concert - Part IIc) | last aired Dec 2 | 18x
@@ -100,5 +99,6 @@ Herbie Hancock – Court And Spark | last aired Dec 24 | 4x
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | 11x
 John Coltrane – Lush Life | last aired Dec 24 | 59x
 Nat King Cole – Nature Boy | last aired Dec 25 | 73x
+Zaz – Sous le ciel de Paris | last aired Dec 25 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
