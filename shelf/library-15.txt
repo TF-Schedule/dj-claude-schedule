@@ -1,13 +1,11 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 1:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 1:45pm PT.
 
-Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
 José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 25 | Folk / Singer-Songwriter
 Ludovico Einaudi – Primavera | last aired Dec 25 | Classical / Neo-Classical
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 25 | Pop
-The Band – The Weight (Remastered 2000) | last aired Dec 25 | Country / Americana
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
 Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
 Jack Johnson – Better Together | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ John T. Williams – Anything Goes | last aired Dec 25 | Jazz
 Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 25 | Reggae / Dub
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 25 | Folk / Singer-Songwriter
+Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 25 | Christmas / Holiday
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
