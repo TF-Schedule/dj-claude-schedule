@@ -1,9 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 4:45pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1701-1800). Updated Dec 26, 5:00pm PT.
 
-Carole King – It's Too Late | last aired Dec 25 | Folk / Singer-Songwriter
-Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
-Khruangbin – August 10 | last aired Dec 25 | Soul / R&B
-Joni Mitchell – A Case of You | last aired Dec 25 | Folk / Singer-Songwriter
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 25 | Reggae / Dub
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 25 | Folk / Singer-Songwriter
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +96,9 @@ Bruce Springsteen – The River | last aired Dec 25 | Country / Americana
 The Magnetic Fields – Born on a Train | last aired Dec 25 | Alternative / Indie
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 25 | Country / Americana
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 25 | Christmas / Holiday
+Steely Dan – Home At Last | last aired Dec 25 | Jazz
+Leon Bridges – Coming Home | last aired Dec 25 | Soul / R&B
+Tangerine Dream – Love On A Real Train | last aired Dec 25 | Soundtrack / Score
+10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
