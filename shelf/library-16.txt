@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 5:15pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1501-1600). Updated Dec 26, 5:30pm PT.
 
-Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
--M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
-Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 24 | Classical / Neo-Classical
 ABBA – Don't Shut Me Down | last aired Dec 24 | Pop
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 24 | Classical / Neo-Classical
 Cat Power – The Greatest | last aired Dec 24 | Folk / Singer-Songwriter
@@ -14,7 +11,6 @@ Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 John Coltrane – Lush Life | last aired Dec 24 | Jazz
-Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 24 | Alternative / Indie
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
@@ -100,5 +96,9 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
 Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 25 | Jazz
+Antonio Carlos Jobim – Wave | last aired Dec 25 | Latin / Brasil
+Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
+Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

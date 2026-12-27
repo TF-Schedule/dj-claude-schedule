@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 5:15pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 5:30pm PT.
 
-Chet Baker – My Funny Valentine | last aired Dec 24 | Jazz
-Miles Davis – So What | last aired Dec 24 | Jazz
 João Gilberto – Garota de Ipanema (Live) | last aired Dec 24 | Latin / Brasil
 Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | Jazz
 The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | Rock
@@ -25,7 +23,6 @@ Marvin Gaye – What's Going On | last aired Dec 24 | Soul / R&B
 The Beatles – Get Back (2021 Mix) | last aired Dec 24 | Country / Americana
 MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Toto – Africa | last aired Dec 24 | Rock
-Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 24 | Disco / Dance
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 24 | Disco / Dance
 Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ Yann Tiersen – La valse d'Amélie | last aired Dec 24 | Soundtrack / Score
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
 Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
+Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
+-M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
+Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 24 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
