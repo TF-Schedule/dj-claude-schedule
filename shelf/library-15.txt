@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 8:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 8:58am PT.
 
-Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
@@ -83,7 +82,6 @@ Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christm
 Erykah Badu – On & On | last aired Dec 25 | Jazz
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 25 | Folk / Singer-Songwriter
 Alexander Rybak – Fairytale | last aired Dec 25 | Pop
-Vitamin String Quartet – Kiss From a Rose | last aired Dec 25 | Pop
 Nusantara Beat – Sifat Manusia | last aired Dec 25 | World / Global
 Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
 INXS – Don't Change | last aired Dec 25 | Alternative / Indie
@@ -100,5 +98,7 @@ Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | las
 Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
+Fabrizio De Andrè – Bocca di rosa | last aired Dec 25 | Folk / Singer-Songwriter
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

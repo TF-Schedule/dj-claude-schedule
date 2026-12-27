@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 8:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 8:58am PT.
 
-Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
-Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 25 | Pop
-Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
 Acker Bilk – Stranger On The Shore | last aired Dec 25 | Jazz
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
 Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
@@ -100,5 +97,8 @@ Chicane – Saltwater | last aired Dec 26 | Electronic
 Diana Krall – How Deep Is The Ocean | last aired Dec 26 | Jazz
 Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
 Paolo Conte – Via Con Me | last aired Dec 26 | Jazz
+Tarkan – Şımarık | last aired Dec 26 | World / Global
+Djivan Gasparyan – Take My Heart | last aired Dec 26 | World / Global
+Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
