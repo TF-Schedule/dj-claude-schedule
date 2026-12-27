@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 9:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 9:45pm PT.
 
-Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
-FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
-Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 M83 – Midnight City | last aired Dec 23 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 23 | Country / Americana
@@ -100,5 +97,8 @@ Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Petra Haden – Moon River | last aired Dec 24 | Pop
+Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
+Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
+Hozier – From Eden | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1201-1300). Updated Dec 26, 9:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 26, 9:45pm PT.
 
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
@@ -61,7 +59,6 @@ Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Son
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 23 | Soul / R&B
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
 Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 23 | Rock
 Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
 Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
@@ -100,5 +97,8 @@ Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 Al Di Meola – Red Moon | last aired Dec 23 | Jazz
+Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
+FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
+Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
