@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 6:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 7:00am PT.
 
-Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
-Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 26 | Soul / R&B
-Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 26 | Soul / R&B
 Booker T. & The M.G.'s – Time Is Tight (Live) | last aired Dec 26 | Soul / R&B
 Khruangbin – Friday Morning | last aired Dec 26 | Soul / R&B
 Erykah Badu – Window Seat | last aired Dec 26 | Soul / R&B
@@ -100,5 +97,8 @@ Antonio Carlos Jobim – Wave | last aired Dec 27 | Latin / Brasil
 Christopher Cross – Sailing | last aired Dec 27 | Rock
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 27 | Soundtrack / Score
 Sea Power – Instrument of Surrender | last aired Dec 27 | Soundtrack / Score
+Echo And The Bunnymen – The Killing Moon | last aired Dec 27 | Alternative / Indie
+Gigi Perez – Sailor Song | last aired Dec 27 | Folk / Singer-Songwriter
+This Mortal Coil – Song To The Siren | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
