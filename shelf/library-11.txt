@@ -1,6 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 9:15pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 9:30pm PT.
 
-Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
 Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
@@ -77,7 +76,6 @@ Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. A
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
-Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
 Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
 Queen – Flash (Remastered 2011) | last aired Dec 18 | Soundtrack / Score
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | Rock
@@ -100,5 +98,7 @@ Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Steely Dan – Peg | last aired Dec 19 | Jazz
+Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 19 | Soul / R&B
+Steely Dan – Babylon Sisters | last aired Dec 19 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
