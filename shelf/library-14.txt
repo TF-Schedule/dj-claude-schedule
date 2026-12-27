@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 1:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 1:15pm PT.
 
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -28,7 +28,6 @@ The Korgis – Everybody's Got To Learn Sometime | last aired Dec 24 | Pop
 Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 24 | Blues
 Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 24 | Blues
 Tom Petty – Runnin' Down A Dream | last aired Dec 24 | Country / Americana
-Miles Davis – Flamenco Sketches | last aired Dec 24 | Jazz
 Herbie Hancock – Court And Spark | last aired Dec 24 | Jazz
 David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
 Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
@@ -100,5 +99,6 @@ Fleetwood Mac – Sara | last aired Dec 25 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
+John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
