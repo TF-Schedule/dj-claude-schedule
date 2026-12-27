@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 11:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 12:00pm PT.
 
-Nat King Cole – Autumn Leaves | last aired Dec 24 | Pop
 Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
 Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
@@ -100,5 +99,6 @@ Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last 
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 25 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

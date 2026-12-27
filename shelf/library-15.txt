@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 11:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 12:00pm PT.
 
-Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
 Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
@@ -100,5 +99,6 @@ AC/DC – Thunderstruck | last aired Dec 25 | Rock
 Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
 Sigur Rós – Sé Lest | last aired Dec 25 | Rock
+Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 25 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

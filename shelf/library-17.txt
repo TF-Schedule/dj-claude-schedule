@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 11:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 12:00pm PT.
 
-Perrie – Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) | last aired Dec 25 | Pop
 Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 25 | Rock
 George Benson – Affirmation (Album Version) | last aired Dec 25 | Jazz
 Mizuki Tomoda – Marunouchi sadistic (Cover) | last aired Dec 25 | World / Global
@@ -12,7 +11,6 @@ Laibach – The Whistleblowers | last aired Dec 25 | Rock
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 25 | Electronic
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
-Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 25 | World / Global
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 25 | Electronic
 Eluvium – Taken | last aired Dec 25 | Electronic
@@ -100,5 +98,7 @@ Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired
 Daft Punk – Around the World | last aired Dec 26 | Electronic
 Fleetwood Mac – Tusk | last aired Dec 26 | Rock
 Paul Simon – You Can Call Me Al | last aired Dec 26 | Country / Americana
+Stevie Wonder – I Wish | last aired Dec 26 | Soul / R&B
+The Beatles – Octopus's Garden (Remastered) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
