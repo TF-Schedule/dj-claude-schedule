@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 4:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 5:00am PT.
 
-Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
 Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
@@ -89,7 +88,6 @@ Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 25 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
-Sigur Rós – Starálfur | last aired Dec 25 | Alternative / Indie
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
@@ -100,5 +98,7 @@ David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Bebel Gilberto – Samba Da Benção | last aired Dec 25 | Latin / Brasil
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 Boney M. – Sunny | last aired Dec 25 | Disco / Dance
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
+Paco de Lucía – Entre Dos Aguas | last aired Dec 25 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
