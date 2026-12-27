@@ -1,4 +1,4 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 10:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 26, 10:45pm PT.
 
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 Kavinsky – Nightcall | last aired Dec 23 | Electronic
@@ -40,7 +40,6 @@ ABBA – Dancing Queen | last aired Dec 23 | Disco / Dance
 Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Tim Hecker – In the Fog I | last aired Dec 23 | Electronic
 Hania Rani – Eden | last aired Dec 24 | Classical / Neo-Classical
-Leonard Cohen – Bird on the Wire | last aired Dec 24 | Folk / Singer-Songwriter
 Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 24 | World / Global
@@ -71,10 +70,8 @@ Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | las
 Gipsy Kings – Bamboleo | last aired Dec 24 | Latin / Brasil
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 Jack Johnson – Upside Down | last aired Dec 24 | Pop
-Gilberto Gil – Aquele Abraço | last aired Dec 24 | Latin / Brasil
 Lianne La Havas – Sour Flower | last aired Dec 24 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 24 | Soul / R&B
-The Beatles – Get Back (2021 Mix) | last aired Dec 24 | Country / Americana
 MGMT – Electric Feel (Album Version) | last aired Dec 24 | Electronic
 Toto – Africa | last aired Dec 24 | Rock
 Cyndi Lauper – Time After Time | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Anita Baker – Sweet Love | last aired Dec 24 | Jazz
 Lauryn Hill – Ex-Factor | last aired Dec 24 | Soul / R&B
 Stevie Wonder – Summer Soft | last aired Dec 24 | Soul / R&B
 Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
+Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
+Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
+Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

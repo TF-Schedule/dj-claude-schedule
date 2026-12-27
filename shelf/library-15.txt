@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 10:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 26, 10:45pm PT.
 
-Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
-Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
-Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | Jazz
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
+Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
+Al Green – Simply Beautiful | last aired Dec 25 | Soul / R&B
+Fleetwood Mac – Sara | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
