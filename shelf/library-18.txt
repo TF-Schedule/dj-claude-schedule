@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 4:15am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 4:30am PT.
 
-Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
-Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 25 | World / Global
-Clannad – Theme From Harry's Game | last aired Dec 25 | Pop
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 25 | Electronic
 Eluvium – Taken | last aired Dec 25 | Electronic
@@ -100,5 +97,8 @@ José González – Heartbeats | last aired Dec 26 | Folk / Singer-Songwriter
 Nina Simone – Feeling Good | last aired Dec 26 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
 Jeff Buckley – Hallelujah | last aired Dec 26 | Pop
+Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
+Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 26 | Blues
+David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

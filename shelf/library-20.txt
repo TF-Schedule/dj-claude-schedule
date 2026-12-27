@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 4:15am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 4:30am PT.
 
-Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 26 | Classical / Neo-Classical
-Betty Carter – Moonlight in Vermont | last aired Dec 26 | Jazz
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 26 | Classical / Neo-Classical
 Little River Band – Cool Change | last aired Dec 26 | Rock
 John Lee Hooker – I Cover the Waterfront | last aired Dec 26 | Blues
 Suzanne Ciani – Oceanium | last aired Dec 26 | Electronic
@@ -70,7 +67,7 @@ The Rolling Stones – Paint It, Black | last aired Dec 26 | Rock
 Pink Floyd – Money | last aired Dec 26 | Rock
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
-David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Pop
+David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
 The Beatles – Yesterday (Remastered) | last aired Dec 26 | Folk / Singer-Songwriter
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ Joe Hisaishi – Asian Dream Song | last aired Dec 26 | Soundtrack / Score
 Djivan Gasparyan – Together Forever | last aired Dec 26 | World / Global
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 26 | Soundtrack / Score
 Cat Power – The Greatest | last aired Dec 27 | Folk / Singer-Songwriter
+Chet Baker – My Funny Valentine | last aired Dec 27 | Jazz
+Elliott Smith – Angeles | last aired Dec 27 | Folk / Singer-Songwriter
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 27 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
