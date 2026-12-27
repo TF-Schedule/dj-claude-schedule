@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 27, 2:45am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 27, 3:00am PT.
 
-Dolly Parton – Jolene | last aired Dec 22 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 22 | Alternative / Indie
 Etta James – At Last | last aired Dec 22 | Blues
 Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 22 | Soundtrack / Score
@@ -20,7 +19,6 @@ Geowulf – Saltwater | last aired Dec 23 | Alternative / Indie
 Maria McKee – Life Is Sweet | last aired Dec 23 | Alternative / Indie
 Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
-Sea Power – Polyhedrons | last aired Dec 23 | Soundtrack / Score
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
@@ -100,5 +98,7 @@ Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 23 | Countr
 Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Ashra – Midnight On Mars | last aired Dec 23 | Electronic
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
+Sun Ra – Images | last aired Dec 23 | Jazz
+Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
