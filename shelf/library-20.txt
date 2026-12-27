@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 12:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 12:30pm PT.
 
-Grouper – Alien Observer | last aired Dec 26 | Folk / Singer-Songwriter
-Djivan Gasparyan – They Took My Love Away | last aired Dec 26 | World / Global
 Joe Hisaishi – Asian Dream Song | last aired Dec 26 | Soundtrack / Score
 Djivan Gasparyan – Together Forever | last aired Dec 26 | World / Global
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 26 | Soundtrack / Score
@@ -65,7 +63,6 @@ Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 27 | 
 Hania Rani – Eden | last aired Dec 27 | Classical / Neo-Classical
 Ryuichi Sakamoto – energy flow | last aired Dec 27 | Classical / Neo-Classical
 Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
-Tilda Swinton – Richter: Shadow Journal | last aired Dec 27 | Classical / Neo-Classical
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
 Mac DeMarco – Chamber Of Reflection | last aired Dec 27 | Pop
 Sigur Rós – Starálfur | last aired Dec 27 | Alternative / Indie
@@ -100,5 +97,8 @@ Phoebe Bridgers – Kyoto | last aired Dec 27 | Alternative / Indie
 City – Am Fenster | last aired Dec 27 | Rock
 Zaz – Sous le ciel de Paris | last aired Dec 27 | Jazz
 Bob Dylan – Girl from the North Country | last aired Dec 27 | Country / Americana
+John Denver – Take Me Home, Country Roads | last aired Dec 27 | Country / Americana
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 27 | Soul / R&B
+M83 – Midnight City | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

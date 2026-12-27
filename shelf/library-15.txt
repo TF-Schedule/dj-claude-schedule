@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 12:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 12:30pm PT.
 
-Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
-Fleetwood Mac – Sara | last aired Dec 25 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +98,7 @@ Sigur Rós – Sé Lest | last aired Dec 25 | Rock
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 25 | Soundtrack / Score
 Vangelis – Conquest of Paradise | last aired Dec 25 | Soundtrack / Score
 John Williams – Theme From Superman (Concert Version) | last aired Dec 25 | Soundtrack / Score
+Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 25 | Pop
+Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

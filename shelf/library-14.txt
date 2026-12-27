@@ -1,4 +1,4 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 12:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 12:30pm PT.
 
 Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
@@ -21,7 +21,6 @@ Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao)
 Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | Jazz
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
-Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 24 | Classical / Neo-Classical
 The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 24 | Electronic
 Belcea Quartet – Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato | last aired Dec 24 | Classical / Neo-Classical
@@ -55,7 +54,6 @@ Angélique Kidjo – Malaika | last aired Dec 24 | World / Global
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 Santana – Oye Como Va | last aired Dec 24 | Latin / Brasil
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
-Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 24 | Classical / Neo-Classical
 Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
 Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
 Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
@@ -100,5 +98,7 @@ Sam Cooke – A Change Is Gonna Come | last aired Dec 25 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 25 | Folk / Singer-Songwriter
+Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
+Fleetwood Mac – Sara | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
