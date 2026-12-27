@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 2:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 2:15pm PT.
 
-Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
-Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 25 | Electronic
-Brian Eno – Capsule | last aired Dec 25 | Electronic
 Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Joe Cocker – With A Little Help From My Friends | last aired Dec 26 | Blues
 Tina Turner – The Best | last aired Dec 26 | Rock
 Fugees – Killing Me Softly | last aired Dec 26 | Hip-Hop / Rap
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
+ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 26 | Disco / Dance
+Queen – Under Pressure (Remastered 2011) | last aired Dec 26 | Rock
+Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
