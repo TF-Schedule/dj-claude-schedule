@@ -1,8 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 7:45pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1801-1900). Updated Dec 26, 8:00pm PT.
 
-Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
-Sigur Rós – Untitled #3 (Samskeyti) | last aired Dec 25 | Classical / Neo-Classical
-Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 25 | World / Global
 Clannad – Theme From Harry's Game | last aired Dec 25 | Pop
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last ai
 Massive Attack – Teardrop | last aired Dec 26 | Trip-Hop
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 Johnny Cash – Hurt (Album Version) | last aired Dec 26 | Blues
+José González – Heartbeats | last aired Dec 26 | Folk / Singer-Songwriter
+Nina Simone – Feeling Good | last aired Dec 26 | Jazz
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
