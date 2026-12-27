@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 12:30am PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 12:45am PT.
 
-Helios – First Dream Called Ocean | last aired Dec 25 | Electronic
-Bruce Springsteen – The River | last aired Dec 25 | Country / Americana
 The Magnetic Fields – Born on a Train | last aired Dec 25 | Alternative / Indie
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 25 | Country / Americana
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 25 | Christmas / Holiday
@@ -17,7 +15,6 @@ Ride – Vapour Trail | last aired Dec 25 | Alternative / Indie
 Rival Consoles – Untravel | last aired Dec 25 | Electronic
 Piotr Musial – Some Place We Called Home | last aired Dec 25 | Soundtrack / Score
 Joe Hisaishi – a Wish to the Moon | last aired Dec 25 | Jazz
-Phoebe Bridgers – Moon Song | last aired Dec 25 | Folk / Singer-Songwriter
 Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
 Ólafur Arnalds – Near Light | last aired Dec 25 | Classical / Neo-Classical
 The Chills – Pink Frost | last aired Dec 25 | Pop
@@ -100,5 +97,8 @@ Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwrite
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
 Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
 Chicane – Saltwater | last aired Dec 26 | Electronic
+Diana Krall – How Deep Is The Ocean | last aired Dec 26 | Jazz
+Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
+Paolo Conte – Via Con Me | last aired Dec 26 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
