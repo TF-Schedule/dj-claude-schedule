@@ -1,6 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 8:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1001-1100). Updated Dec 26, 8:15pm PT.
 
-Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
@@ -83,7 +82,6 @@ Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. A
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 18 | Soundtrack / Score
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
-Dua Lipa – Don't Start Now | last aired Dec 18 | Disco / Dance
 Queen – Killer Queen (Remastered 2011) | last aired Dec 18 | Rock
 Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
 Queen – Flash (Remastered 2011) | last aired Dec 18 | Soundtrack / Score
@@ -100,5 +98,7 @@ Grouper – Holding | last aired Dec 18 | Folk / Singer-Songwriter
 Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
 Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
+David Bowie – Rebel Rebel | last aired Dec 19 | Rock
+The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

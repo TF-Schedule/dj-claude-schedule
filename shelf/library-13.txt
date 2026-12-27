@@ -1,7 +1,5 @@
-Your whole library in one list – 2054 titles, longest unplayed first (titles 1201-1300). Updated Dec 26, 8:00pm PT.
+Your whole library in one list – 2054 titles, longest unplayed first (titles 1201-1300). Updated Dec 26, 8:15pm PT.
 
-The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
-Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
 Tycho – Awake | last aired Dec 22 | Electronic
 Shakatak – Night Birds | last aired Dec 22 | Jazz
 Sneaker Pimps – 6 Underground | last aired Dec 22 | Trip-Hop
@@ -80,7 +78,6 @@ Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 23 | Disco / Dance
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 23 | Soul / R&B
-Michael Jackson – Rock with You (Single Version) | last aired Dec 23 | Disco / Dance
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 23 | Rock
 The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
@@ -100,5 +97,8 @@ Maria McKee – Absolutely Barking Stars | last aired Dec 23 | Alternative / Ind
 Missio – I See You | last aired Dec 23 | Alternative / Indie
 Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last aired Dec 23 | Electronic
 Hem – Half Acre (Remastered 2025) | last aired Dec 23 | Country / Americana
+Kris Kristofferson – Me and Bobby McGee | last aired Dec 23 | Country / Americana
+Diana Krall – A Case Of You (Live) | last aired Dec 23 | Jazz
+Joe Hisaishi – Asian Dream Song | last aired Dec 23 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
