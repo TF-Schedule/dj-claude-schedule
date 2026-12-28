@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:48pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 1:01pm PT.
 
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
-Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
-Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 26 | Classical / Neo-Classical
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26 | Blues
@@ -100,5 +97,8 @@ Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" 
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 27 | Jazz
 Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 27 | Rock
+Anita Baker – Sweet Love | last aired Dec 27 | Jazz
+Dope Lemon – Honey Bones | last aired Dec 27 | Alternative / Indie
+Fiona Apple – Slow Like Honey | last aired Dec 27 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

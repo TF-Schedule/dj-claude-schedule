@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 12:48pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 1:01pm PT.
 
-Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
 Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
@@ -100,5 +99,6 @@ Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
 La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
 Duke Ellington – In A Sentimental Mood | last aired Dec 25 | Jazz
+Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

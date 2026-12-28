@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 12:48pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 1:01pm PT.
 
-Ngo Hong Quang – Núi Xưa | last aired Dec 26 | Jazz
-Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | Rock
 Mariza – Ó gente da minha terra | last aired Dec 26 | Folk / Singer-Songwriter
 AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 26 | World / Global
 Os Mutantes – A Minha Menina | last aired Dec 26 | Pop
@@ -45,7 +43,6 @@ Max Richter – Dream 3 (in the midst of my life) | last aired Dec 26 | Classica
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 26 | Classical / Neo-Classical
 Betty Carter – Moonlight in Vermont | last aired Dec 26 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 26 | Classical / Neo-Classical
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 26 | Soul / R&B
 Vangelis – La petite fille de la mer | last aired Dec 26 | Soundtrack / Score
 Patricia Kaas – La mer | last aired Dec 26 | Jazz
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
 The Beatles – Yesterday (Remastered) | last aired Dec 26 | Folk / Singer-Songwriter
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
+Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
+Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
+Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
