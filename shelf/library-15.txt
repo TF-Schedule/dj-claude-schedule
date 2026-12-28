@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 11:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 12:00pm PT.
 
-Milton Nascimento – Bridges (Travessia) | last aired Dec 25 | Latin / Brasil
-Rival Consoles – Untravel | last aired Dec 25 | Electronic
 Joe Hisaishi – a Wish to the Moon | last aired Dec 25 | Jazz
 Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
 The Chills – Pink Frost | last aired Dec 25 | Pop
@@ -88,7 +86,6 @@ Stardust – Music Sounds Better With You | last aired Dec 26 | Electronic
 Moby – Natural Blues | last aired Dec 26 | Electronic
 The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
-The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 26 | World / Global
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
 Stevie Wonder – Superstition (Album Version) | last aired Dec 26 | Soul / R&B
 Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 26 | Pop
@@ -100,5 +97,8 @@ Earth, Wind & Fire – September | last aired Dec 26 | Disco / Dance
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
 David Bowie – Starman (2012 Remaster) | last aired Dec 26 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | Jazz
+Dara – Bangaranga | last aired Dec 26 | Disco / Dance
+Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
+Beastie Boys – Sabotage | last aired Dec 26 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 11:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 12:00pm PT.
 
-The Rah Band – Messages from the Stars (Remaster) | last aired Dec 22 | Disco / Dance
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 22 | Country / Americana
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
@@ -100,5 +98,7 @@ Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | Rock
 Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
+Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
+France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
