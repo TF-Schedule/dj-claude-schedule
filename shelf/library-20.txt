@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 6:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 6:15am PT.
 
-Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 27 | Alternative / Indie
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 27 | Rock
-Peter Gabriel – Sledgehammer | last aired Dec 27 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 27 | Pop
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 27 | Soul / R&B
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 27 | Rock
@@ -100,5 +97,8 @@ Pixies – Ana | last aired Dec 28 | Alternative / Indie
 Patti Smith Group – Dancing Barefoot | last aired Dec 28 | Alternative / Indie
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
 Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
+Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
+R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
