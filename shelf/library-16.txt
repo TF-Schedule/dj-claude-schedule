@@ -1,9 +1,8 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 1:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 2:00am PT.
 
 Bill Evans – Peace Piece (Album Version) | last aired Dec 26 | Jazz
 Nils Frahm – Says | last aired Dec 26 | Classical / Neo-Classical
 Sufjan Stevens – Should Have Known Better | last aired Dec 26 | Folk / Singer-Songwriter
-Khruangbin – White Gloves | last aired Dec 26 | Soul / R&B
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Smoke City – Underwater Love | last aired Dec 26 | Trip-Hop
@@ -23,7 +22,6 @@ Mariya Takeuchi – Plastic Love | last aired Dec 26 | Pop
 Crowded House – Weather With You | last aired Dec 26 | Rock
 Fleetwood Mac – Albatross | last aired Dec 26 | Blues
 Led Zeppelin – Going to California (Remaster) | last aired Dec 26 | Folk / Singer-Songwriter
-Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 26 | Alternative / Indie
 Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
 Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Lou Reed – Perfect Day | last aired Dec 26 | Rock
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 26 | Alternative / Indie
 Modest Mouse – Float On | last aired Dec 26 | Alternative / Indie
 Billy Joel – Vienna (Album Version) | last aired Dec 26 | Pop
+The Kinks – Waterloo Sunset | last aired Dec 26 | Rock
+Madness – Our House | last aired Dec 26 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
