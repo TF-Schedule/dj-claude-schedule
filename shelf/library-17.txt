@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 7:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 7:15am PT.
 
-Max Richter – On the Nature of Daylight | last aired Dec 26 | Classical / Neo-Classical
-Arvo Pärt – Spiegel im spiegel | last aired Dec 26 | Classical / Neo-Classical
-Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 26 | Trip-Hop
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 26 | Classical / Neo-Classical
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 26 | Classical / Neo-Classical
 Betty Carter – Moonlight in Vermont | last aired Dec 26 | Jazz
@@ -100,5 +97,8 @@ Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 27 | Soul / R
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | Jazz
 Elliott Smith – Independence Day | last aired Dec 27 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 27 | Folk / Singer-Songwriter
+Carole King – It's Too Late | last aired Dec 27 | Folk / Singer-Songwriter
+Phoebe Bridgers – Moon Song | last aired Dec 27 | Folk / Singer-Songwriter
+Cocteau Twins – Cherry-coloured Funk | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

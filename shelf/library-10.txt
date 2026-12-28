@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 7:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 7:15am PT.
 
-Thievery Corporation – Le Coeur | last aired Dec 14 | Latin / Brasil
-Moloko – Being Is Bewildering | last aired Dec 14 | Trip-Hop
 Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
 Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
@@ -100,5 +98,7 @@ Julien Baker – Hardline | last aired Dec 18 | Alternative / Indie
 Grouper – Holding | last aired Dec 18 | Electronic
 Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
 Loscil – Estuarine | last aired Dec 19 | Electronic
+Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
+The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
