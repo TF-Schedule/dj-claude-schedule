@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 2:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 3:00am PT.
 
-Mariza – Ó gente da minha terra | last aired Dec 26 | Folk / Singer-Songwriter
-AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 26 | World / Global
-Os Mutantes – A Minha Menina | last aired Dec 26 | Pop
 Fela Kuti – Water No Get Enemy | last aired Dec 26 | World / Global
 Barbara Pravi – Voilà | last aired Dec 26 | Folk / Singer-Songwriter
 Buena Vista Social Club – Chan Chan | last aired Dec 26 | World / Global
@@ -100,5 +97,8 @@ Hans Zimmer – S.T.A.Y. | last aired Dec 26 | Soundtrack / Score
 Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 26 | Disco / Dance
 Donna Summer – I Feel Love | last aired Dec 26 | Disco / Dance
 Michael Jackson – Rock with You (Single Version) | last aired Dec 26 | Disco / Dance
+Dua Lipa – Don't Start Now | last aired Dec 26 | Disco / Dance
+Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 26 | Soul / R&B
+Madonna – Holiday | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

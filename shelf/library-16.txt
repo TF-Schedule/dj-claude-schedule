@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 2:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 3:00am PT.
 
-Melody Gardot – Moon River | last aired Dec 26 | Jazz
-Smoke City – Underwater Love | last aired Dec 26 | Trip-Hop
 Groove Armada – At the River | last aired Dec 26 | Electronic
 Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwriter
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
@@ -33,7 +31,6 @@ Zaz – Champs-Elysées | last aired Dec 26 | Jazz
 Yo-Yo Ma – Libertango | last aired Dec 26 | Latin / Brasil
 The Beatles – Strawberry Fields Forever | last aired Dec 26 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 26 | Folk / Singer-Songwriter
-Cocteau Twins – Whales Tails | last aired Dec 26 | Electronic
 Portishead – Glory Box (Album Version) | last aired Dec 26 | Trip-Hop
 Kate Bush – Coffee Homeground | last aired Dec 26 | Alternative / Indie
 The Beatles – Golden Slumbers (Remastered) | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 26 | Electronic
 Ngo Hong Quang – Núi Xưa | last aired Dec 26 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | Rock
 Cesária Evora – Petit pays | last aired Dec 26 | World / Global
+Mariza – Ó gente da minha terra | last aired Dec 26 | Folk / Singer-Songwriter
+AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 26 | World / Global
+Os Mutantes – A Minha Menina | last aired Dec 26 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 2:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 3:00am PT.
 
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
@@ -37,7 +37,6 @@ Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
 The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
-Robert Plant – Please Read The Letter | last aired Dec 23 | Country / Americana
 Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Songwriter
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
 Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
@@ -100,5 +99,6 @@ Sun Ra – Images | last aired Dec 23 | Jazz
 Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
 Lena – Satellite | last aired Dec 23 | Pop
 Marconi Union – Weightless | last aired Dec 23 | Electronic
+Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
