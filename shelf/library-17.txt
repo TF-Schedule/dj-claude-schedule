@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 1:00am PT.
 
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
-The Supremes – Automatically Sunshine | last aired Dec 26 | Soul / R&B
-David Bowie – Starman (2012 Remaster) | last aired Dec 26 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | Jazz
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
@@ -15,7 +12,6 @@ Modest Mouse – Float On | last aired Dec 26 | Alternative / Indie
 Billy Joel – Vienna (Album Version) | last aired Dec 26 | Pop
 The Kinks – Waterloo Sunset | last aired Dec 26 | Rock
 Madness – Our House | last aired Dec 26 | Reggae / Dub
-Home – We're Finally Landing | last aired Dec 26 | Electronic
 Neil Young – Heart of Gold | last aired Dec 26 | Country / Americana
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 26 | Electronic
 Ngo Hong Quang – Núi Xưa | last aired Dec 26 | Jazz
@@ -100,5 +96,9 @@ Booker T. & The M.G.'s – Green Onions | last aired Dec 26 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 26 | Soul / R&B
+Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
+Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 26 | Soul / R&B
+Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 26 | Soul / R&B
+Booker T. & The M.G.'s – Time Is Tight (Live) | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

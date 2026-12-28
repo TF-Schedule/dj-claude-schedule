@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 12:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 1:00am PT.
 
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
-Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
@@ -100,5 +98,7 @@ Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
 The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
+Gary Numan – Cars | last aired Dec 25 | Pop
+Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

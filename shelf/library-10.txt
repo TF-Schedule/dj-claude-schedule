@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 12:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 1:00am PT.
 
-Bonobo – Kong | last aired Dec 14 | Trip-Hop
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
 Thievery Corporation – Facing East | last aired Dec 14 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 14 | Trip-Hop
@@ -84,7 +83,6 @@ Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 17 | Pop
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
 Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
-Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
@@ -100,5 +98,7 @@ Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
+Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
+Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

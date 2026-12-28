@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 12:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 1:00am PT.
 
-Gary Numan – Cars | last aired Dec 25 | Pop
-Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
 Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
@@ -87,7 +85,6 @@ Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Eluvium – Taken | last aired Dec 25 | Electronic
-Hammock – Tape Recorder | last aired Dec 25 | Electronic
 Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
 Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwrite
 Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Country / Americana
+Chris De Burgh – The Getaway | last aired Dec 26 | Rock
+Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
+U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

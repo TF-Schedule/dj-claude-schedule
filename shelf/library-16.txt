@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 12:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 1:00am PT.
 
-Chris De Burgh – The Getaway | last aired Dec 26 | Rock
-Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
-U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
 The Undertones – Teenage Kicks | last aired Dec 26 | Alternative / Indie
 Bicep – Apricots | last aired Dec 26 | Electronic
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 26 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Johnny Cash – Ring of Fire | last aired Dec 26 | Country / Americana
 Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
 Golden Earring – Radar Love | last aired Dec 26 | Rock
 Earth, Wind & Fire – September | last aired Dec 26 | Disco / Dance
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
+The Supremes – Automatically Sunshine | last aired Dec 26 | Soul / R&B
+David Bowie – Starman (2012 Remaster) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

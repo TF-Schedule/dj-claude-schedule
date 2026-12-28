@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 12:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 1:00am PT.
 
-Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
-Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
 Queen – Flash (Remastered 2011) | last aired Dec 18 | Soundtrack / Score
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | Rock
 Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
@@ -100,5 +98,7 @@ The La's – There She Goes | last aired Dec 22 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
 Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
+Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
+Shakatak – Night Birds | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
