@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 10:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 10:30pm PT.
 
-Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
-Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
-Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / Singer-Songwriter
-Wonder Girls – Rewind | last aired Dec 25 | World / Global
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
@@ -100,5 +96,9 @@ José González – Heartbeats | last aired Dec 26 | Folk / Singer-Songwriter
 Nina Simone – Feeling Good | last aired Dec 26 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
 Jeff Buckley – Hallelujah | last aired Dec 26 | Pop
+Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
+Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 26 | Blues
+David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
+Ben E. King – Stand By Me | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

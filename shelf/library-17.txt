@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 10:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 10:30pm PT.
 
-Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
-Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 26 | Blues
-David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
-Ben E. King – Stand By Me | last aired Dec 26 | Soul / R&B
 Joe Cocker – With A Little Help From My Friends | last aired Dec 26 | Blues
 Tina Turner – The Best | last aired Dec 26 | Rock
 Fugees – Killing Me Softly | last aired Dec 26 | Hip-Hop / Rap
@@ -100,5 +96,9 @@ Max Richter – Dream 3 (in the midst of my life) | last aired Dec 26 | Classica
 The Tallest Man On Earth – The Gardener | last aired Dec 26 | Folk / Singer-Songwriter
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 26 | Classical / Neo-Classical
 Betty Carter – Moonlight in Vermont | last aired Dec 26 | Jazz
+Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 26 | Classical / Neo-Classical
+Little River Band – Cool Change | last aired Dec 26 | Rock
+John Lee Hooker – I Cover the Waterfront | last aired Dec 26 | Blues
+Suzanne Ciani – Oceanium | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

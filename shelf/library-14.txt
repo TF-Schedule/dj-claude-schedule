@@ -1,9 +1,7 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 10:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 10:30pm PT.
 
-Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
 Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
@@ -61,7 +59,6 @@ Jack Johnson – Better Together | last aired Dec 25 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 25 | Country / Americana
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 25 | Folk / Singer-Songwriter
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
@@ -100,5 +97,8 @@ Steve Miller Band – The Joker | last aired Dec 25 | Blues
 Janis Joplin – Me and Bobby McGee | last aired Dec 25 | Blues
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 25 | Jazz
 Grateful Dead – Eyes of the World | last aired Dec 25 | Rock
+Huey Lewis And The News – The Power Of Love | last aired Dec 25 | Rock
+Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
