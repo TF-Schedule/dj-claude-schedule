@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 8:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 8:45am PT.
 
 Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
 Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
@@ -65,7 +65,6 @@ FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alterna
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
-Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
@@ -100,5 +99,6 @@ Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
 Burna Boy – Last Last | last aired Dec 24 | Reggae / Dub
 Wizkid – Essence | last aired Dec 24 | Soul / R&B
 Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
+Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:45am PT.
 
-Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
-Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 The Clash – London Calling | last aired Dec 25 | Alternative / Indie
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
@@ -100,5 +98,7 @@ David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul
 Johnny Cash – Hurt (Album Version) | last aired Dec 26 | Blues
 Nina Simone – Feeling Good | last aired Dec 26 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
+Jeff Buckley – Hallelujah | last aired Dec 26 | Pop
+Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
