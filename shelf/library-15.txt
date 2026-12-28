@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 6:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 7:00pm PT.
 
-Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
-David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Bebel Gilberto – Samba Da Benção | last aired Dec 25 | Latin / Brasil
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 Boney M. – Sunny | last aired Dec 25 | Disco / Dance
@@ -15,7 +13,6 @@ Duke Ellington – In A Sentimental Mood | last aired Dec 25 | Jazz
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
 Santana – Put Your Lights On | last aired Dec 25 | Blues
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
-Alexi Murdoch – Orange Sky | last aired Dec 25 | Soul / R&B
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
 Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 The Clash – London Calling | last aired Dec 25 | Alternative / Indie
+Chris Snelling – Le onde | last aired Dec 25 | Classical / Neo-Classical
+INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
+Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

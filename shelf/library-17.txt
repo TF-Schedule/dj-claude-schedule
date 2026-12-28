@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 6:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 7:00pm PT.
 
-Crowded House – Weather With You | last aired Dec 26 | Rock
-Fleetwood Mac – Albatross | last aired Dec 26 | Blues
-Led Zeppelin – Going to California (Remaster) | last aired Dec 26 | Folk / Singer-Songwriter
 Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 26 | Alternative / Indie
 Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
 Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Ali Farka Touré – Soukora | last aired Dec 26 | Blues
 Survivor – Eye of the Tiger | last aired Dec 26 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
+Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
+Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

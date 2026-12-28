@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 6:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 7:00pm PT.
 
-The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 24 | Electronic
 Belcea Quartet – Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato | last aired Dec 24 | Classical / Neo-Classical
 Angèle Dubeau – The Mission – Buona Fortuna Jack (Live) | last aired Dec 24 | Classical / Neo-Classical
@@ -68,7 +67,6 @@ Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
-Stevie Wonder – Sir Duke | last aired Dec 25 | Soul / R&B
 Carole King – So Far Away | last aired Dec 25 | Folk / Singer-Songwriter
 Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Fleetwood Mac – Sara | last aired Dec 25 | Rock
@@ -100,5 +98,7 @@ Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 25 | Rock
+Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
+David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
