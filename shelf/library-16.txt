@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 3:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 3:45am PT.
 
-Chicane – Saltwater | last aired Dec 26 | Electronic
 Diana Krall – How Deep Is The Ocean | last aired Dec 26 | Jazz
 Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
 Paolo Conte – Via Con Me | last aired Dec 26 | Jazz
@@ -18,7 +17,6 @@ Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
 Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
 Chet Baker – Almost Blue | last aired Dec 26 | Jazz
-Melody Gardot – La chanson des vieux amants | last aired Dec 26 | Jazz
 Kate Bush – Under The Ivy | last aired Dec 26 | Pop
 Air – La femme d'argent | last aired Dec 26 | Trip-Hop
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Fela Kuti – Water No Get Enemy | last aired Dec 26 | World / Global
 Barbara Pravi – Voilà | last aired Dec 26 | Folk / Singer-Songwriter
 Buena Vista Social Club – Chan Chan | last aired Dec 26 | World / Global
 Ali Farka Touré – Soukora | last aired Dec 26 | Blues
+Survivor – Eye of the Tiger | last aired Dec 26 | Rock
+The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

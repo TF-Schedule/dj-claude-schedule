@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 3:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 3:45am PT.
 
-Survivor – Eye of the Tiger | last aired Dec 26 | Rock
-The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
@@ -100,5 +98,7 @@ Justice – D.A.N.C.E. | last aired Dec 26 | Electronic
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 26 | Disco / Dance
 Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
 Daft Punk – Face to Face | last aired Dec 26 | Disco / Dance
+Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
+The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
