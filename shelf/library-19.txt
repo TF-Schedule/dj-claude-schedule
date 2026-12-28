@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 6:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 6:45pm PT.
 
-Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
-Daft Punk – Face to Face | last aired Dec 26 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 26 | Rock
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – energy flow | last aired Dec 27 | Classical / Neo-Classical
 Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
 Mac DeMarco – Chamber Of Reflection | last aired Dec 27 | Pop
+Sigur Rós – Starálfur | last aired Dec 27 | Alternative / Indie
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 27 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
