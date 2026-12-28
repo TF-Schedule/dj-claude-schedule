@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 4:00am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 4:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -56,7 +56,6 @@ Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | 123x
 Katharine McPhee – Night and Day | last aired Dec 16 | 1x
 Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | 115x
-Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 18 | 112x
 Steely Dan – Peg | last aired Dec 19 | 122x
 Steely Dan – Babylon Sisters | last aired Dec 19 | 66x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | 103x
@@ -100,5 +99,6 @@ Acker Bilk – Stranger On The Shore | last aired Dec 25 | 21x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 25 | 52x
 George Benson – Affirmation (Album Version) | last aired Dec 25 | 20x
 Bill Evans – Peace Piece (Album Version) | last aired Dec 26 | 222x
+Melody Gardot – Moon River | last aired Dec 26 | 17x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
