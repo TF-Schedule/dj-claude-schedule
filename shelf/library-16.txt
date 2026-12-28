@@ -1,12 +1,10 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 4:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 4:15pm PT.
 
-Smash Mouth – Walkin' On The Sun | last aired Dec 25 | Rock
 Lemon Jelly – Ramblin' Man | last aired Dec 25 | Trip-Hop
 René Aubry – Steppe | last aired Dec 25 | Classical / Neo-Classical
 U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 25 | Alternative / Indie
 The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 25 | Soul / R&B
-Khruangbin – A Calf Born In Winter | last aired Dec 25 | Soul / R&B
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 25 | Jazz
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 25 | Folk / Singer-Songwriter
@@ -29,7 +27,6 @@ Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 25 | Christm
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 25 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
-Enya – Journey of the Angels | last aired Dec 25 | Christmas / Holiday
 Santana – Samba Pa Ti | last aired Dec 25 | Latin / Brasil
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
@@ -90,7 +87,6 @@ Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwrite
 Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – Homeward Bound | last aired Dec 26 | Pop
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
-Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 26 | Classical / Neo-Classical
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Country / Americana
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
@@ -100,5 +96,9 @@ The Undertones – Teenage Kicks | last aired Dec 26 | Alternative / Indie
 Bicep – Apricots | last aired Dec 26 | Electronic
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 26 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 26 | Folk / Singer-Songwriter
+Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 26 | Soul / R&B
+Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 26 | Electronic
+Johnny Logan – Hold Me Now (Album Version) | last aired Dec 26 | Pop
+Talk Talk – New Grass | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
