@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 3:15am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 3:30am PT.
 
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 25 | Folk / Singer-Songwriter
 Dalida – Paroles paroles (Album Version) | last aired Dec 25 | Folk / Singer-Songwriter
@@ -79,7 +79,6 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Nick Drake – Pink Moon | last aired Dec 26 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
-Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
@@ -88,7 +87,6 @@ The Undertones – Teenage Kicks | last aired Dec 26 | Alternative / Indie
 Bicep – Apricots | last aired Dec 26 | Electronic
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 26 | Folk / Singer-Songwriter
 Damien Rice – The Blower's Daughter | last aired Dec 26 | Folk / Singer-Songwriter
-Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 26 | Soul / R&B
 Johnny Logan – Hold Me Now (Album Version) | last aired Dec 26 | Pop
 Talk Talk – New Grass | last aired Dec 26 | Rock
 Arthur Russell – This Is How We Walk On The Moon | last aired Dec 26 | Alternative / Indie
@@ -100,5 +98,7 @@ Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Smoke City – Underwater Love | last aired Dec 26 | Trip-Hop
 Groove Armada – At the River | last aired Dec 26 | Electronic
 Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwriter
+Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
+Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
