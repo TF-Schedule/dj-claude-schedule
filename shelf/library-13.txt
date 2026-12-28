@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 11:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 11:45am PT.
 
-Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
-Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
-Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 Jack Johnson – Upside Down | last aired Dec 24 | Pop
@@ -100,5 +97,8 @@ Paul Simon – Further to Fly | last aired Dec 25 | Country / Americana
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
+Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
+Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
+Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

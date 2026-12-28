@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 11:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 11:45am PT.
 
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
-David Bowie – Starman (2012 Remaster) | last aired Dec 26 | Rock
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | Jazz
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
 Beastie Boys – Sabotage | last aired Dec 26 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 26
 Donna Summer – I Feel Love | last aired Dec 26 | Disco / Dance
 Dua Lipa – Don't Start Now | last aired Dec 26 | Disco / Dance
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 26 | Soul / R&B
+Madonna – Holiday | last aired Dec 26 | Disco / Dance
+Diana Ross – I'm Coming Out | last aired Dec 26 | Soul / R&B
+Justice – D.A.N.C.E. | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
