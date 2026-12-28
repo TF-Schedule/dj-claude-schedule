@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 1:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 1:58pm PT.
 
-Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
@@ -100,5 +99,6 @@ Mike Oldfield – Moonlight Shadow | last aired Dec 25 | Rock
 Sophie Hunger – Supermoon | last aired Dec 25 | Alternative / Indie
 Bauhaus – Ziggy Stardust | last aired Dec 25 | Alternative / Indie
 Tori Amos – Rattlesnakes | last aired Dec 25 | Folk / Singer-Songwriter
+Patsy Cline – Crazy (Single Version) | last aired Dec 25 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

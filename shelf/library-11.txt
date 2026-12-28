@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 1:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 1:58pm PT.
 
-Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
@@ -100,5 +99,6 @@ Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwrite
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
 David Bowie – Space Oddity | last aired Dec 23 | Rock
+Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
