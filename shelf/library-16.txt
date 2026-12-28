@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 6:00am PT.
 
-Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
-Kate Bush – Under The Ivy | last aired Dec 26 | Pop
 Air – La femme d'argent | last aired Dec 26 | Trip-Hop
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 26 | Classical / Neo-Classical
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ John Coltrane – My Favorite Things | last aired Dec 26 | Jazz
 Club Nouveau – Lean On Me | last aired Dec 26 | Soul / R&B
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 26 | Soul / R&B
 Stevie Wonder – Golden Lady | last aired Dec 26 | Soul / R&B
+Jim White – Static on the Radio | last aired Dec 26 | Country / Americana
+Kenny Rogers – The Gambler | last aired Dec 26 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

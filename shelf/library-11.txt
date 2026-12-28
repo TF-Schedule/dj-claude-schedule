@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 5:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 6:00am PT.
 
 Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
@@ -71,7 +71,6 @@ D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21 | Folk / Singer-Songwriter
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
 Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
-Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
 John Mayer – New Light | last aired Dec 21 | Rock
 NMIXX – High Horse | last aired Dec 21 | Hip-Hop / Rap
 toe – Goodbye (Live) | last aired Dec 21 | Alternative / Indie
@@ -100,5 +99,6 @@ The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 22 | Rock
+Evergrey – In Orbit | last aired Dec 22 | Metal
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
