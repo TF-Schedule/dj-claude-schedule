@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 9:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 27, 10:00pm PT.
 
-David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
-Johnny Cash – Hurt (Album Version) | last aired Dec 26 | Blues
-José González – Heartbeats | last aired Dec 26 | Folk / Singer-Songwriter
 Nina Simone – Feeling Good | last aired Dec 26 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
 Jeff Buckley – Hallelujah | last aired Dec 26 | Pop
@@ -100,5 +97,8 @@ Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
 Joker Out – Novi Val | last aired Dec 26 | Alternative / Indie
 Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 26 | Soundtrack / Score
 Max Richter – On the Nature of Daylight | last aired Dec 26 | Classical / Neo-Classical
+Arvo Pärt – Spiegel im spiegel | last aired Dec 26 | Classical / Neo-Classical
+Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 26 | Trip-Hop
+Max Richter – Dream 3 (in the midst of my life) | last aired Dec 26 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

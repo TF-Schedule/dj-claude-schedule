@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 9:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 10:00pm PT.
 
-Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 25 | Soul / R&B
-Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 25 | Christmas / Holiday
-Steve Miller Band – The Joker | last aired Dec 25 | Blues
 Janis Joplin – Me and Bobby McGee | last aired Dec 25 | Blues
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 25 | Jazz
 Grateful Dead – Eyes of the World | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Mike Oldfield – Moonlight Shadow | last aired Dec 25 | Rock
 Sophie Hunger – Supermoon | last aired Dec 25 | Alternative / Indie
 Bauhaus – Ziggy Stardust | last aired Dec 25 | Alternative / Indie
 Tori Amos – Rattlesnakes | last aired Dec 25 | Folk / Singer-Songwriter
+Jimi Hendrix – Hey Joe (Live At Winterland, San Francisco, CA) | last aired Dec 25 | Blues
+Patsy Cline – Crazy (Single Version) | last aired Dec 25 | Country / Americana
+Perrie – Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
