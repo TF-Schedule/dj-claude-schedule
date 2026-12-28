@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 8:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 8:30pm PT.
 
-David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Dec 24 | Rock
-Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Country / Americana
 Beach House – Bluebird | last aired Dec 24 | Alternative / Indie
@@ -80,7 +78,6 @@ Khruangbin – People Everywhere ii | last aired Dec 25 | Soul / R&B
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
-Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
 Al Green – Love and Happiness | last aired Dec 25 | Soul / R&B
 Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Duke Ellington – In A Sentimental Mood | last aired Dec 25 | Jazz
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
 Santana – Put Your Lights On | last aired Dec 25 | Blues
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
+Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
+Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
+Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

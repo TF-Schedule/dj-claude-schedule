@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 8:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 8:30pm PT.
 
-Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 26 | Soundtrack / Score
-Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 26 | Pop
-Men At Work – Down Under | last aired Dec 26 | Reggae / Dub
-Gilberto Gil – Aquele Abraço | last aired Dec 26 | Latin / Brasil
 Leonard Cohen – Bird on the Wire | last aired Dec 26 | Folk / Singer-Songwriter
 The Beatles – Get Back (2021 Mix) | last aired Dec 26 | Country / Americana
 Laufey – Madwoman | last aired Dec 26 | Jazz
@@ -100,5 +96,9 @@ Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 27 | Rock
 Anita Baker – Sweet Love | last aired Dec 27 | Jazz
 Dope Lemon – Honey Bones | last aired Dec 27 | Alternative / Indie
+Chet Baker – You Don't Know What Love Is | last aired Dec 27 | Jazz
+Fiona Apple – Slow Like Honey | last aired Dec 27 | Jazz
+Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 27 | Jazz
+Harry Styles – Watermelon Sugar | last aired Dec 27 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
