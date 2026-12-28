@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 5:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 5:30pm PT.
 
-Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
-Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
@@ -100,5 +98,7 @@ Crowded House – Don't Dream It's Over | last aired Dec 25 | Rock
 Khruangbin – People Everywhere ii | last aired Dec 25 | Soul / R&B
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
+Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
+Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

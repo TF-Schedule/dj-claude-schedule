@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 5:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 5:30pm PT.
 
-Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
 Burial – Near Dark | last aired Dec 21 | Electronic
 Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
 Sun's Signature – Golden Air | last aired Dec 21 | Alternative / Indie
@@ -18,7 +17,6 @@ Harris Jayaraj – Adiyae Kolluthey (From "Vaaranam Aayiram") | last aired Dec 2
 Goldmund – Threnody | last aired Dec 21 | Classical / Neo-Classical
 Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | Rock
-Björk – Pagan Poetry | last aired Dec 22 | Alternative / Indie
 A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 22 | Folk / Singer-Songwriter
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
 Auringon Lapset – Etäpäivä | last aired Dec 22 | Disco / Dance
@@ -100,5 +98,7 @@ Richard Ashcroft – Break The Night With Colour | last aired Dec 23 | Classical
 Soundgarden – Black Hole Sun | last aired Dec 23 | Alternative / Indie
 Fireboy DML – GODDESS | last aired Dec 23 | Soul / R&B
 Maria McKee – Absolutely Barking Stars | last aired Dec 23 | Alternative / Indie
+Missio – I See You | last aired Dec 23 | Electronic
+Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last aired Dec 23 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
