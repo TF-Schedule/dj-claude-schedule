@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 5:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 5:42pm PT.
 
-Daft Punk – One More Time | last aired Dec 25 | Electronic
-DEEN – Ride On Time | last aired Dec 25 | Pop
 Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
 Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +98,7 @@ Khruangbin – White Gloves | last aired Dec 26 | Soul / R&B
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Smoke City – Underwater Love | last aired Dec 26 | Trip-Hop
+Groove Armada – At the River | last aired Dec 26 | Electronic
+Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

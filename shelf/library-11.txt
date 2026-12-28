@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 5:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 5:42pm PT.
 
-Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 17 | Pop
-David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
 Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
 Boards of Canada – Olson | last aired Dec 17 | Electronic
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
@@ -100,5 +98,7 @@ Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Lati
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
+Burial – Near Dark | last aired Dec 21 | Electronic
+Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

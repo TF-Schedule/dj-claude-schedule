@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1-100). Updated Dec 27, 5:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1-100). Updated Dec 27, 5:42pm PT.
 
 Kenny G – At Last | last aired Aug 27 | Jazz
 MC WINDHUND – Uschi (Trance Edit) | last aired Sep 4 | Electronic
@@ -69,7 +69,6 @@ Liam Comerford – Front Line (action) | last aired Nov 10 | Soundtrack / Score
 Queen – We Will Rock You | last aired Nov 11 | Rock
 Petra – This Means War | last aired Nov 11 | Rock
 Post Malone – Chemical | last aired Nov 11 | Pop
-Laurie Anderson – Sharkey's Day (Album Version) | last aired Nov 12 | Alternative / Indie
 Charles Mingus – Medley: Mode D - Trio And Group Dancers / Mode E - Single Solos And Group Dance / Mode F - Group And Solo Dance (Album Version) | last aired Nov 12 | Jazz
 Filippo Beck Peccoz – Main Theme | last aired Nov 13 | Soundtrack / Score
 Herbert Grönemeyer – Männer (Remastered 2016) | last aired Nov 14 | Rock
@@ -100,5 +99,6 @@ Backyard Babies – Minus Celsius | last aired Nov 19 | Alternative / Indie
 Ron Gallo – Young Lady, You're Scaring Me | last aired Nov 19 | Rock
 Tom Konkle – Fail Upward For A Change | last aired Nov 19 | Rock
 The Script feat. will.i.am – Hall of Fame | last aired Nov 19 | Rock
+S Club – I Really Miss You | last aired Nov 19 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-2.txt
