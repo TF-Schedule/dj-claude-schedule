@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 2:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 2:47pm PT.
 
-Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
-Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / Singer-Songwriter
-Wonder Girls – Rewind | last aired Dec 25 | World / Global
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Survivor – Eye of the Tiger | last aired Dec 26 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
+Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
+Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
+The Staple Singers – I'll Take You There | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

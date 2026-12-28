@@ -1,4 +1,4 @@
-Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 2:30pm PT.
+Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 2:47pm PT.
 
 Iggy Pop – Mass Production | last aired Dec 8 | 24x
 BABYMETAL – Megitsune | last aired Dec 8 | 3x
@@ -34,7 +34,6 @@ Bon Jovi – Livin' On A Prayer | last aired Dec 19 | 156x
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | 46x
 Caifanes – Afuera | last aired Dec 21 | 18x
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | 44x
-The Tragically Hip – Long Time Running | last aired Dec 21 | 24x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | 1x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
 The Beatles – Rain (Remastered) | last aired Dec 22 | 27x
@@ -100,5 +99,6 @@ The Rolling Stones – Street Fighting Man | last aired Dec 26 | 32x
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | 88x
 Van Halen – Jump (2015 Remaster) | last aired Dec 26 | 14x
 The Moody Blues – A Simple Game | last aired Dec 26 | 4x
+Player – Baby Come Back | last aired Dec 26 | 47x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
