@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 10:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 11:00am PT.
 
-Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
@@ -38,7 +37,6 @@ Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
 Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
-Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
@@ -62,7 +60,6 @@ Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
 Teresa Teng – 月亮代表我的心 | last aired Dec 26 | World / Global
 Mariya Takeuchi – Plastic Love | last aired Dec 26 | Pop
 Crowded House – Weather With You | last aired Dec 26 | Rock
-Led Zeppelin – Going to California (Remaster) | last aired Dec 26 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
@@ -81,7 +78,6 @@ Fleetwood Mac – Tusk | last aired Dec 26 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 26 | Rock
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 Johnny Cash – Hurt (Album Version) | last aired Dec 26 | Blues
-Nina Simone – Feeling Good | last aired Dec 26 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
 Jeff Buckley – Hallelujah | last aired Dec 26 | Pop
 Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
@@ -100,5 +96,9 @@ Beyoncé – Crazy In Love | last aired Dec 26 | Hip-Hop / Rap
 Stardust – Music Sounds Better With You | last aired Dec 26 | Electronic
 Moby – Natural Blues | last aired Dec 26 | Electronic
 The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
+Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
+The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 26 | World / Global
+Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
+Stevie Wonder – Superstition (Album Version) | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
