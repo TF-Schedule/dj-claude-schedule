@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:45pm PT.
 
-Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
-David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
-The Beatles – Yesterday (Remastered) | last aired Dec 26 | Folk / Singer-Songwriter
-Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
 Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
 Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
@@ -100,5 +96,9 @@ Breakestra – Back At The Boathouse | last aired Dec 27 | Soul / R&B
 Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27 | Electronic
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 27 | Country / Americana
+Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 27 | Pop
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 27 | Jazz
+Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
+Gerry Rafferty – Baker Street | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

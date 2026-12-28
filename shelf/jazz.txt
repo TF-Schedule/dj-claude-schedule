@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 12:30pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 12:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -10,7 +10,6 @@ John McLaughlin – You Know, You Know (Album Version) | last aired Nov 26 | 25x
 Donald Fagen – The Nightfly | last aired Nov 26 | 17x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
-Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Nov 30 | 19x
 Nina Simone – Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired Nov 30 | 3x
 Snarky Puppy – Lingus (Alternate Take) | last aired Nov 30 | 39x
 Yuji Ohno Trio – Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version) | last aired Dec 1 | 1x
@@ -75,7 +74,6 @@ Miles Davis – So What | last aired Dec 24 | 40x
 Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | 27x
 Nina Simone – Wild Is The Wind | last aired Dec 24 | 66x
 Lianne La Havas – Unstoppable | last aired Dec 24 | 99x
-Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | 27x
 Herbie Hancock – Court And Spark | last aired Dec 24 | 4x
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | 11x
 John Coltrane – Lush Life | last aired Dec 24 | 59x
@@ -100,5 +98,7 @@ Norah Jones – Summertime Blue | last aired Dec 26 | 65x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | 93x
 Ngo Hong Quang – Núi Xưa | last aired Dec 26 | 17x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | 10x
+John Coltrane – My Favorite Things | last aired Dec 26 | 63x
+Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | 14x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 12:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 12:45pm PT.
 
-Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
-Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
-La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
-Duke Ellington – In A Sentimental Mood | last aired Dec 25 | Jazz
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
@@ -100,5 +96,9 @@ Rival Consoles – Untravel | last aired Dec 25 | Electronic
 Joe Hisaishi – a Wish to the Moon | last aired Dec 25 | Jazz
 Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
 The Chills – Pink Frost | last aired Dec 25 | Pop
+Djivan Gasparyan – Fallen Star | last aired Dec 25 | World / Global
+Mike Oldfield – Moonlight Shadow | last aired Dec 25 | Rock
+Sophie Hunger – Supermoon | last aired Dec 25 | Alternative / Indie
+Bauhaus – Ziggy Stardust | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
