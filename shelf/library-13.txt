@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 10:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 10:45am PT.
 
-Dolly Parton – 9 to 5 | last aired Dec 24 | Soundtrack / Score
 Robert Johnson – Cross Road Blues | last aired Dec 24 | Blues
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | Rock
 Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
@@ -100,5 +99,6 @@ The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
 Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
+Paul Simon – Further to Fly | last aired Dec 25 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
