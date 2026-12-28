@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 7:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 7:45pm PT.
 
-The Beatles – Yesterday (Remastered) | last aired Dec 26 | Folk / Singer-Songwriter
-Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
-Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
 Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Julie London – Cry Me A River | last aired Dec 27 | Jazz
 Q Lazzarus – Goodbye Horses - Single | last aired Dec 27 | Pop
 Solange – Cranes in the Sky | last aired Dec 27 | Trip-Hop
 Breakestra – Back At The Boathouse | last aired Dec 27 | Soul / R&B
+Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27 | Electronic
+Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
+Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 27 | Country / Americana
+Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 27 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
