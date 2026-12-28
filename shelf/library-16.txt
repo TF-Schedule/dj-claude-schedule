@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 10:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 10:45pm PT.
 
-Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
-Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
-Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 25 | Electronic
 Eluvium – Taken | last aired Dec 25 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 25 | Electronic
@@ -100,5 +97,8 @@ Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
 Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 26 | Blues
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
 Ben E. King – Stand By Me | last aired Dec 26 | Soul / R&B
+Joe Cocker – With A Little Help From My Friends | last aired Dec 26 | Blues
+Tina Turner – The Best | last aired Dec 26 | Rock
+Fugees – Killing Me Softly | last aired Dec 26 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
