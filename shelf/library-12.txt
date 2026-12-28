@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 3:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 3:30pm PT.
 
-Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
-Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
@@ -100,5 +98,7 @@ Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
 Donny Hathaway – Jealous Guy (Live) | last aired Dec 24 | Soul / R&B
 Lauryn Hill – Ex-Factor | last aired Dec 24 | Soul / R&B
 Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
+Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
+Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
