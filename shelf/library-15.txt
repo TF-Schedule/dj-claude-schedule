@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 3:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 4:00am PT.
 
-Dalida – Paroles paroles (Album Version) | last aired Dec 25 | Folk / Singer-Songwriter
-Marvin Gaye – I Want To Come Home For Christmas (Long Version) | last aired Dec 25 | Christmas / Holiday
 Bulgarian State Television Female Choir – Nazdrave ti, Chorbadjiio (Cheers to You, Master of the House) | last aired Dec 25 | World / Global
 Tim Hugh – Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired Dec 25 | Classical / Neo-Classical
 Camille Thomas – Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra ) | last aired Dec 25 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwrite
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
 Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
 Chicane – Saltwater | last aired Dec 26 | Electronic
+Diana Krall – How Deep Is The Ocean | last aired Dec 26 | Jazz
+Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
