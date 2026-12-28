@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 4:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:00am PT.
 
-Crowded House – Weather With You | last aired Dec 26 | Rock
-Led Zeppelin – Going to California (Remaster) | last aired Dec 26 | Folk / Singer-Songwriter
 Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
 Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
@@ -51,7 +49,6 @@ Moby – Natural Blues | last aired Dec 26 | Electronic
 The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 26 | World / Global
-Electric Light Orchestra – Mr. Blue Sky | last aired Dec 26 | Rock
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
 Phoenix – Lisztomania | last aired Dec 26 | Alternative / Indie
 Stevie Wonder – Superstition (Album Version) | last aired Dec 26 | Soul / R&B
@@ -100,5 +97,8 @@ U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | Jazz
 Van Halen – Jump (2015 Remaster) | last aired Dec 26 | Rock
 John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 26 | Folk / Singer-Songwriter
+Alabama 3 – Thank you | last aired Dec 26 | Alternative / Indie
+Donny Hathaway – A Song for You | last aired Dec 26 | Soul / R&B
+Mort Garson – Plantasia | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

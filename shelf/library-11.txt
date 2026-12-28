@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 4:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 5:00am PT.
 
 Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
@@ -17,7 +17,6 @@ Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
-Neil Diamond – Sweet Caroline | last aired Dec 19 | Rock
 Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
@@ -100,5 +99,6 @@ John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
