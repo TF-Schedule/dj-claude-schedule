@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 2:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 2:45am PT.
 
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 27 | Classical / Neo-Classical
-Hania Rani – Eden | last aired Dec 27 | Classical / Neo-Classical
-Ryuichi Sakamoto – energy flow | last aired Dec 27 | Classical / Neo-Classical
 Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
 Mac DeMarco – Chamber Of Reflection | last aired Dec 27 | Pop
@@ -100,5 +97,8 @@ Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27 | Classical / Neo
 Claude Debussy – Clair de Lune: I | last aired Dec 27 | Classical / Neo-Classical
 Cowboy Junkies – Sweet Jane | last aired Dec 27 | Country / Americana
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27 | Soul / R&B
+Miles Davis – Flamenco Sketches | last aired Dec 27 | Jazz
+Nils Frahm – Ambre | last aired Dec 27 | Classical / Neo-Classical
+Jeff Buckley – Calling You (Live) | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
