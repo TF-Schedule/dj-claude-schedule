@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 3:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 3:15am PT.
 
-Diana Ross – I'm Coming Out | last aired Dec 26 | Soul / R&B
-Justice – D.A.N.C.E. | last aired Dec 26 | Electronic
-Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 26 | Disco / Dance
 Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
 Daft Punk – Face to Face | last aired Dec 26 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
@@ -100,5 +97,8 @@ Ryuichi Sakamoto – energy flow | last aired Dec 27 | Classical / Neo-Classical
 Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
 Mac DeMarco – Chamber Of Reflection | last aired Dec 27 | Pop
+Sigur Rós – Starálfur | last aired Dec 27 | Alternative / Indie
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 27 | Jazz
+Keola Beamer – E Ku'u Morning Dew | last aired Dec 27 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
