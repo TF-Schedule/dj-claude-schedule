@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 2:24pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 2:30pm PT.
 
-A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 19 | Classical / Neo-Classical
 The Weeknd – After Hours | last aired Dec 19 | Soul / R&B
 Depeche Mode – Policy of Truth | last aired Dec 19 | Alternative / Indie
@@ -100,5 +99,6 @@ Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Sound
 Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
+Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

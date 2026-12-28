@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 801-900). Updated Dec 28, 2:24pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 28, 2:30pm PT.
 
-Tangerine Dream – Stratosfear (Digital Remastered) | last aired Dec 8 | Electronic
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
 Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
@@ -100,5 +99,6 @@ Robbie Robertson – Coyote Dance | last aired Dec 15 | Electronic
 Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
+Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

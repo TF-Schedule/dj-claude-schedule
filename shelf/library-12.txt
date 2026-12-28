@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 2:24pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 2:30pm PT.
 
-Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
 The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
 Bill Callahan – Riding For The Feeling | last aired Dec 23 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
+The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
