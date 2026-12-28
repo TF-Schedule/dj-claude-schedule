@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 5:31am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 5:45am PT.
 
-Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 26 | Soundtrack / Score
-Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 26 | Electronic
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 26 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 26 | Electronic
 Shida Shahabi – Futō | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Angélique Kidjo – Agolo | last aired Dec 27 | World / Global
 Phoebe Bridgers – Kyoto | last aired Dec 27 | Alternative / Indie
 City – Am Fenster | last aired Dec 27 | Rock
 Zaz – Sous le ciel de Paris | last aired Dec 27 | Jazz
+Bob Dylan – Girl from the North Country | last aired Dec 27 | Country / Americana
+John Denver – Take Me Home, Country Roads | last aired Dec 27 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

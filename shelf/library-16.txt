@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:31am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:45am PT.
 
-Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
 Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
 Kate Bush – Under The Ivy | last aired Dec 26 | Pop
 Air – La femme d'argent | last aired Dec 26 | Trip-Hop
@@ -100,5 +99,6 @@ Willie Nelson – On the Road Again | last aired Dec 26 | Country / Americana
 John Coltrane – My Favorite Things | last aired Dec 26 | Jazz
 Club Nouveau – Lean On Me | last aired Dec 26 | Soul / R&B
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 26 | Soul / R&B
+Stevie Wonder – Golden Lady | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

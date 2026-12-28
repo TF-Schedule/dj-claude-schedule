@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 5:31am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 5:45am PT.
 
 Bing Crosby – White Christmas | last aired Dec 25 | Christmas / Holiday
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 25 | Trip-Hop
@@ -82,7 +82,6 @@ Bill Evans – Peace Piece (Album Version) | last aired Dec 26 | Jazz
 Sufjan Stevens – Should Have Known Better | last aired Dec 26 | Folk / Singer-Songwriter
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
-Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwriter
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
 Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
 Chicane – Saltwater | last aired Dec 26 | Electronic
@@ -100,5 +99,6 @@ Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
 Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
+Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
