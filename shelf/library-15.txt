@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 9:00am PT.
 
-The Clash – London Calling | last aired Dec 25 | Alternative / Indie
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
 Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
@@ -100,5 +99,6 @@ Nina Simone – Feeling Good | last aired Dec 26 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
 Jeff Buckley – Hallelujah | last aired Dec 26 | Pop
 Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
+Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 26 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

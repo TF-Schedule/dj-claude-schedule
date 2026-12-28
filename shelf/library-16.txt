@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 8:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 9:00am PT.
 
-Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 26 | Blues
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
 Ben E. King – Stand By Me | last aired Dec 26 | Soul / R&B
 Joe Cocker – With A Little Help From My Friends | last aired Dec 26 | Blues
@@ -80,7 +79,6 @@ Queen – Another One Bites The Dust | last aired Dec 26 | Disco / Dance
 Player – Baby Come Back | last aired Dec 26 | Rock
 Beck – Loser | last aired Dec 26 | Hip-Hop / Rap
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
-Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 26 | Blues
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
 Joker Out – Novi Val | last aired Dec 26 | Alternative / Indie
 Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 26 | Soundtrack / Score
@@ -100,5 +98,7 @@ Aerosmith – Dream On | last aired Dec 26 | Rock
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
 Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer-Songwriter
 Johnny Cash – Folsom Prison Blues | last aired Dec 26 | Blues
+Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
