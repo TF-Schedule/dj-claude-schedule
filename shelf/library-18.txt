@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 3:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 4:00pm PT.
 
-The Supremes – Automatically Sunshine | last aired Dec 26 | Soul / R&B
-David Bowie – Starman (2012 Remaster) | last aired Dec 26 | Rock
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | Jazz
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
 Beastie Boys – Sabotage | last aired Dec 26 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ David Bowie – Slow Burn | last aired Dec 26 | Rock
 Booker T. & The M.G.'s – Green Onions | last aired Dec 26 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
+Stevie Wonder – Living For The City (Album Version) | last aired Dec 26 | Soul / R&B
+Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
+Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
