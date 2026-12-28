@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 4:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 4:45am PT.
 
-Adrianne Lenker – anything | last aired Dec 23 | Folk / Singer-Songwriter
-The National – About Today (2021 Remaster) | last aired Dec 23 | Alternative / Indie
 Massive Attack – Protection | last aired Dec 23 | Trip-Hop
 Marvin Gaye – Distant Lover | last aired Dec 23 | Soul / R&B
 Gustavo Cerati – Crimen | last aired Dec 23 | Latin / Brasil
@@ -39,7 +37,6 @@ The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
-Petra Haden – Moon River | last aired Dec 24 | Pop
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 24 | Soul / R&B
@@ -100,5 +97,8 @@ Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
 Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
+Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
+Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
+Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

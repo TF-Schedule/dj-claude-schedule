@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 4:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 4:45am PT.
 
-Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
-Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
-Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
-Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 26 | Classical / Neo-Classical
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26 | Blues
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 26 | Alternative / Indie
 Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 26 | Soundtrack / Score
@@ -100,5 +96,9 @@ Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 27 | Countr
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 27 | Pop
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 27 | Jazz
 Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
+Gerry Rafferty – Baker Street | last aired Dec 27 | Rock
+Anita Baker – Sweet Love | last aired Dec 27 | Jazz
+Dope Lemon – Honey Bones | last aired Dec 27 | Alternative / Indie
+Fiona Apple – Slow Like Honey | last aired Dec 27 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

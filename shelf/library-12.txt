@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 4:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 4:45am PT.
 
-The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 22 | Rock
 Evergrey – In Orbit | last aired Dec 22 | Metal
 Little People – Start Shootin' | last aired Dec 22 | Trip-Hop
@@ -23,7 +22,6 @@ Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwrite
 Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
 Geowulf – Saltwater | last aired Dec 23 | Alternative / Indie
-Maria McKee – Life Is Sweet | last aired Dec 23 | Alternative / Indie
 Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 23 | Folk / Singer-Songwriter
 Bonobo – Cirrus | last aired Dec 23 | Trip-Hop
 David Bowie – Space Oddity | last aired Dec 23 | Rock
@@ -100,5 +98,7 @@ Marconi Union – Weightless | last aired Dec 23 | Electronic
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 23 | Country / Americana
 Tiny Habits – Right In Front Of Me | last aired Dec 23 | World / Global
+Adrianne Lenker – anything | last aired Dec 23 | Folk / Singer-Songwriter
+The National – About Today (2021 Remaster) | last aired Dec 23 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
