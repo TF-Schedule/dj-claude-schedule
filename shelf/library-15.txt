@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 6:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 6:45am PT.
 
 Lemon Jelly – Ramblin' Man | last aired Dec 25 | Trip-Hop
 René Aubry – Steppe | last aired Dec 25 | Classical / Neo-Classical
@@ -61,7 +61,6 @@ Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songw
 Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 26 | Folk / Singer-Songwriter
 Nick Drake – Pink Moon | last aired Dec 26 | Folk / Singer-Songwriter
-Iron & Wine – Naked as We Came | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
@@ -74,7 +73,6 @@ Johnny Logan – Hold Me Now (Album Version) | last aired Dec 26 | Pop
 Talk Talk – New Grass | last aired Dec 26 | Rock
 Arthur Russell – This Is How We Walk On The Moon | last aired Dec 26 | Alternative / Indie
 Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 26 | Alternative / Indie
-Bill Evans – Peace Piece (Album Version) | last aired Dec 26 | Jazz
 Sufjan Stevens – Should Have Known Better | last aired Dec 26 | Folk / Singer-Songwriter
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
@@ -100,5 +98,7 @@ Kate Bush – Under The Ivy | last aired Dec 26 | Pop
 Air – La femme d'argent | last aired Dec 26 | Trip-Hop
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 26 | Classical / Neo-Classical
 Zaz – Champs-Elysées | last aired Dec 26 | Jazz
+Yo-Yo Ma – Libertango | last aired Dec 26 | Latin / Brasil
+The Beatles – Strawberry Fields Forever | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
