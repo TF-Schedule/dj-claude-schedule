@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 8:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 8:15pm PT.
 
-Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26 | Blues
-The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 26 | Alternative / Indie
 Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 26 | Soundtrack / Score
 Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 26 | Pop
 Men At Work – Down Under | last aired Dec 26 | Reggae / Dub
@@ -100,5 +98,7 @@ Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" 
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 27 | Jazz
 Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 27 | Rock
+Anita Baker – Sweet Love | last aired Dec 27 | Jazz
+Dope Lemon – Honey Bones | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
