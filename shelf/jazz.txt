@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 12:00pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 12:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -36,7 +36,6 @@ Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | 43x
 GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
 Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Dec 6 | 21x
-Julian Lage – Emily | last aired Dec 7 | 15x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | 25x
 Grover Washington Jr. – Mister Magic | last aired Dec 7 | 54x
 Ken Thomson And Slow/Fast – We Are Not All in This Together | last aired Dec 7 | 15x
@@ -100,5 +99,6 @@ Paolo Conte – Via Con Me | last aired Dec 26 | 36x
 Norah Jones – Summertime Blue | last aired Dec 26 | 65x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | 93x
 Ngo Hong Quang – Núi Xưa | last aired Dec 26 | 17x
+Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

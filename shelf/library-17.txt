@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:15pm PT.
 
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
-Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
-The Rolling Stones – Paint It, Black | last aired Dec 26 | Rock
 Pink Floyd – Money | last aired Dec 26 | Rock
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 27 | Soundtrack / Score
 La Fenice – Le Chant des oiseaux | last aired Dec 27 | Classical / Neo-Classical
 Julie London – Cry Me A River | last aired Dec 27 | Jazz
 Q Lazzarus – Goodbye Horses - Single | last aired Dec 27 | Pop
+Solange – Cranes in the Sky | last aired Dec 27 | Trip-Hop
+Breakestra – Back At The Boathouse | last aired Dec 27 | Soul / R&B
+Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

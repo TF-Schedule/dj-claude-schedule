@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 12:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 12:15pm PT.
 
-Jack Johnson – Upside Down | last aired Dec 24 | Pop
 Toto – Africa | last aired Dec 24 | Rock
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
 Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
@@ -19,7 +18,6 @@ Minnie Riperton – Lovin' You | last aired Dec 24 | Soul / R&B
 Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
-Chet Atkins – Why Worry (Album Version) | last aired Dec 24 | Country / Americana
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 24 | Jazz
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
 The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
@@ -100,5 +98,7 @@ Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 25 | Soul / R&B
 Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
+Bebel Gilberto – Samba Da Benção | last aired Dec 25 | Latin / Brasil
+Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

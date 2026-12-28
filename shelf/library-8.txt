@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 701-800). Updated Dec 28, 12:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 701-800). Updated Dec 28, 12:15pm PT.
 
-Billy Joel – Honesty (Album Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Ed Sheeran – Beautiful People (feat. Khalid) | last aired Dec 7 | Disco / Dance
 Tom Konkle – Name On A Screen | last aired Dec 7 | Rock
 Tom Konkle – Losing Faith | last aired Dec 7 | Rock
@@ -100,5 +99,6 @@ Martin Garrix – Carry You | last aired Dec 8 | Electronic
 Nekrogoblikon – No One Survives | last aired Dec 8 | Metal
 Eric B. & Rakim – Paid In Full | last aired Dec 8 | Hip-Hop / Rap
 Scorpions – Still Loving You (2011 Version) | last aired Dec 8 | Folk / Singer-Songwriter
+Sabrina Carpenter – Taste | last aired Dec 8 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-9.txt

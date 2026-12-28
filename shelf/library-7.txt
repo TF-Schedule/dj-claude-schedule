@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 601-700). Updated Dec 28, 12:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 601-700). Updated Dec 28, 12:15pm PT.
 
 U2 – One (Remastered 2011) | last aired Dec 6 | Folk / Singer-Songwriter
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 6 | Jazz
@@ -55,7 +55,6 @@ Daniel Quien – Otros Colores | last aired Dec 7 | Alternative / Indie
 Sophie Hunger – Le vent nous portera | last aired Dec 7 | World / Global
 Grand Corps Malade – Mais je t'aime | last aired Dec 7 | Folk / Singer-Songwriter
 Hayley Williams – Simmer (Acoustic) | last aired Dec 7 | Folk / Singer-Songwriter
-Julian Lage – Emily | last aired Dec 7 | Jazz
 Sting – Shape Of My Heart (My Songs Version) | last aired Dec 7 | Folk / Singer-Songwriter
 Helado Negro – Brown Fluorescence | last aired Dec 7 | Electronic
 Solarstone – Evensong | last aired Dec 7 | Electronic
@@ -100,5 +99,6 @@ Linkin Park – Numb | last aired Dec 7 | Metal
 Muse – Won’t Stand Down | last aired Dec 7 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 7 | Alternative / Indie
 Muse – Feeling Good | last aired Dec 7 | Alternative / Indie
+Billy Joel – Honesty (Album Version) | last aired Dec 7 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-8.txt
