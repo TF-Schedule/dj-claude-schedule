@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 11:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 11:15am PT.
 
-Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
-Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
 Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
@@ -100,5 +98,7 @@ Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 26 | World / Global
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
 Stevie Wonder – Superstition (Album Version) | last aired Dec 26 | Soul / R&B
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 26 | Pop
+The Cure – Just Like Heaven (Album Version) | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

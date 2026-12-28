@@ -1,4 +1,4 @@
-Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 11:00am PT.
+Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 11:15am PT.
 
 Lyres – Help You Ann | last aired Dec 8 | 11x
 Iggy Pop – Mass Production | last aired Dec 8 | 24x
@@ -36,7 +36,6 @@ Café Tacvba – Eres (Album Version) | last aired Dec 21 | 46x
 Caifanes – Afuera | last aired Dec 21 | 18x
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | 44x
 The Tragically Hip – Long Time Running | last aired Dec 21 | 24x
-John Mayer – New Light | last aired Dec 21 | 198x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | 1x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
 The Beatles – Rain (Remastered) | last aired Dec 22 | 27x
@@ -100,5 +99,6 @@ Golden Earring – Radar Love | last aired Dec 26 | 13x
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | 68x
 David Bowie – Starman (2012 Remaster) | last aired Dec 26 | 43x
 The Kinks – Waterloo Sunset | last aired Dec 26 | 1x
+Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | 40x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
