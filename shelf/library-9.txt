@@ -1,4 +1,4 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 28, 3:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 28, 3:08pm PT.
 
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
@@ -71,7 +71,6 @@ Rodrigo y Gabriela – Libertango | last aired Dec 13 | Latin / Brasil
 Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 13 | Blues
 Floating Points – LesAlpx | last aired Dec 14 | Jazz
 Floating Points – Birth4000 | last aired Dec 14 | Electronic
-Azam Ali – La Serena | last aired Dec 14 | Folk / Singer-Songwriter
 Manal – MORAK | last aired Dec 14 | Hip-Hop / Rap
 Bonobo – Kong | last aired Dec 14 | Trip-Hop
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
@@ -100,5 +99,6 @@ Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
 Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
+Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
