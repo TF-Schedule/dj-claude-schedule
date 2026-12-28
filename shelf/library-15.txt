@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 7:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 8:00pm PT.
 
-Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
-Santana – Put Your Lights On | last aired Dec 25 | Blues
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 25 | Country / Americana
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
@@ -35,7 +33,6 @@ Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 25 | Pop
 Astor Piazzolla – Adiós Nonino | last aired Dec 25 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
-Kraftwerk – Das Model | last aired Dec 25 | Pop
 Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
 The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
@@ -100,5 +97,8 @@ Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
 Santana – Samba Pa Ti | last aired Dec 25 | Latin / Brasil
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
+Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
+Acker Bilk – Stranger On The Shore | last aired Dec 25 | Jazz
+Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

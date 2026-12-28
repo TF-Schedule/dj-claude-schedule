@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 7:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 8:00pm PT.
 
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Abor & Tynna – Baller | last aired Dec 18 | Pop
@@ -26,7 +26,6 @@ Grouper – Holding | last aired Dec 18 | Electronic
 Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
 Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
-David Bowie – Rebel Rebel | last aired Dec 19 | Rock
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Lisa Gerrard – Until We Meet Again | last aired Dec 19 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ D'Angelo – Untitled (How Does It Feel) | last aired Dec 21 | Soul / R&B
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21 | Folk / Singer-Songwriter
 Yussef Kamaal – Strings of Light | last aired Dec 21 | Jazz
 Pink Floyd – Welcome to the Machine | last aired Dec 21 | Electronic
+Banners – Shine A Light | last aired Dec 21 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

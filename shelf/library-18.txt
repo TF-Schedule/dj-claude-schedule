@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 7:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 8:00pm PT.
 
-Mort Garson – Plantasia | last aired Dec 26 | Electronic
-Willie Nelson – On the Road Again | last aired Dec 26 | Country / Americana
-John Coltrane – My Favorite Things | last aired Dec 26 | Jazz
 Club Nouveau – Lean On Me | last aired Dec 26 | Soul / R&B
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 26 | Soul / R&B
 Pink Floyd – Wish You Were Here | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ The Beatles – Yesterday (Remastered) | last aired Dec 26 | Folk / Singer-Songw
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
 Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
+Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
+Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
+Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 26 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
