@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 2:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 2:15am PT.
 
-Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 27 | Soundtrack / Score
-Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27 | Classical / Neo-Classical
 Claude Debussy – Clair de Lune: I | last aired Dec 27 | Classical / Neo-Classical
 Cowboy Junkies – Sweet Jane | last aired Dec 27 | Country / Americana
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27 | Soul / R&B
@@ -100,5 +98,7 @@ Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 27 | Jazz
 Leonard Cohen – Anthem | last aired Dec 27 | Folk / Singer-Songwriter
 Chet Baker – You Don't Know What Love Is | last aired Dec 27 | Jazz
 Cigarettes After Sex – Apocalypse | last aired Dec 27 | Electronic
+Dire Straits – Brothers in Arms | last aired Dec 27 | Folk / Singer-Songwriter
+Mazzy Star – Halah | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
