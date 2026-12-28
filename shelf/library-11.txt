@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 11:30pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 27, 11:45pm PT.
 
-Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 18 | Classical / Neo-Classical
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
@@ -100,5 +99,6 @@ Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
 Auringon Lapset – Etäpäivä | last aired Dec 22 | Disco / Dance
 Blur – The Universal | last aired Dec 22 | Alternative / Indie
+The La's – There She Goes | last aired Dec 22 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
