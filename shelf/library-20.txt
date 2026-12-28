@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 5:15am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 5:31am PT.
 
-Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
-Nick Drake – Northern Sky | last aired Dec 27 | Folk / Singer-Songwriter
-Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
 Khruangbin – A Calf Born In Winter | last aired Dec 27 | Soul / R&B
 Enya – Journey of the Angels | last aired Dec 27 | Christmas / Holiday
 Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
@@ -100,5 +97,8 @@ Mazzy Star – Fade Into You | last aired Dec 28 | Pop
 Neil Young – Harvest Moon (Album Version) | last aired Dec 28 | Country / Americana
 Bon Iver – Holocene | last aired Dec 28 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 28 | Folk / Singer-Songwriter
+Massive Attack – Teardrop | last aired Dec 28 | Trip-Hop
+Hammock – Tape Recorder | last aired Dec 28 | Electronic
+Home – We're Finally Landing | last aired Dec 28 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
