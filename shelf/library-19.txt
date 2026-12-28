@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 5:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 5:15pm PT.
 
-Irene Cara – Flashdance...What a Feeling (Radio Edit) | last aired Dec 26 | Soundtrack / Score
-Ennio Morricone – The Ecstasy of Gold | last aired Dec 26 | Soundtrack / Score
-Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 26 | Country / Americana
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ The Magnetic Fields – Born on a Train | last aired Dec 27 | Alternative / Indi
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 27 | Country / Americana
 Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 27 | Other
 Khruangbin – August 10 | last aired Dec 27 | Soul / R&B
+Eluvium – Indoor Swimming At The Space Station | last aired Dec 27 | Electronic
+Boards of Canada – Dayvan Cowboy | last aired Dec 27 | Electronic
+Tycho – Awake | last aired Dec 27 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

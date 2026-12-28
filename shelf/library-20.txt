@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 5:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 27, 5:15pm PT.
 
-Eluvium – Indoor Swimming At The Space Station | last aired Dec 27 | Electronic
-Boards of Canada – Dayvan Cowboy | last aired Dec 27 | Electronic
-Tycho – Awake | last aired Dec 27 | Electronic
 Bonobo – Kiara | last aired Dec 27 | Trip-Hop
 Ride – Vapour Trail | last aired Dec 27 | Alternative / Indie
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 27 | Electronic
@@ -100,5 +97,8 @@ Clannad – Theme From Harry's Game | last aired Dec 27 | Pop
 Miriam Makeba – Pata Pata | last aired Dec 27 | World / Global
 João Gilberto – Chega de Saudade | last aired Dec 27 | Latin / Brasil
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 27 | World / Global
+Tomaso Albinoni – Adagio in G Minor | last aired Dec 27 | Classical / Neo-Classical
+Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Dec 27 | Classical / Neo-Classical
+Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 27 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

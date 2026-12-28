@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 5:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 27, 5:15pm PT.
 
-Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 25 | Latin / Brasil
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Edith Piaf – La Vie en rose | last aired Dec 25 | Folk / Singer-Songwriter
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
@@ -29,7 +27,6 @@ Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | Jazz
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
 Donny Hathaway – This Christmas (LP Version) | last aired Dec 25 | Christmas / Holiday
-The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 25 | Rock
 Norah Jones – The Christmas Waltz | last aired Dec 25 | Christmas / Holiday
 Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christmas / Holiday
 Erykah Badu – On & On | last aired Dec 25 | Jazz
@@ -100,5 +97,8 @@ Lemon Jelly – Ramblin' Man | last aired Dec 25 | Trip-Hop
 René Aubry – Steppe | last aired Dec 25 | Classical / Neo-Classical
 U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 25 | Alternative / Indie
 The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
+Prince – Sometimes It Snows in April (LP Version) | last aired Dec 25 | Soul / R&B
+Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
