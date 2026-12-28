@@ -177,19 +177,40 @@ def main():
             f'<details class="card" data-at="{int(at.timestamp())}" open><summary><b>{e(head)}</b> · {e(subj)}</summary>'
             f'<p><b>Betreff:</b> <span id="s{k}">{e(subj)}</span> <button data-c="s{k}">Betreff kopieren</button></p>'
             f'<pre id="b{k}">{e(body)}</pre><button data-c="b{k}">Text kopieren</button></details>')
+    # Postausgang (seit 28.12.2026): fertige Einzelmails aus data/postausgang.json, oben auf der Seite
+    post = []
+    try:
+        post = json.loads((DATA / "postausgang.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        post = []
+    pblocks = []
+    for j, m in enumerate(sorted(post, key=lambda m: m.get("when", ""))):
+        try:
+            at = datetime.fromisoformat(m["when"]).replace(tzinfo=BER)
+        except (KeyError, ValueError):
+            continue
+        k = f"p{j}"
+        head = f"{DE_DAY[at.weekday()]} {at:%d.%m.}, {at:%H:%M} MEZ" + (f" · {m['label']}" if m.get("label") else "")
+        pblocks.append(
+            f'<details class="card post" data-at="{int(at.timestamp())}" open><summary><b>{e(head)}</b> · {e(m.get("subject",""))}</summary>'
+            f'<p><b>Betreff:</b> <span id="s{k}">{e(m.get("subject",""))}</span> <button data-c="s{k}">Betreff kopieren</button></p>'
+            f'<pre id="b{k}">{e(m.get("body",""))}</pre><button data-c="b{k}">Text kopieren</button></details>')
+    postpart = ('<h1>📮 Postausgang</h1><p class="hint">Fertige Mails zum Abschicken, die nächste ist grün. '
+                'Nach dem Versand nimmt Claude sie heraus.</p>' + ("".join(pblocks) or '<p>Gerade leer. 🎉</p>')
+                + '<h2 style="margin-top:2em">Alte Tageskarten (seit 23.12. nicht mehr verschickt)</h2>')
     page = ('<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            '<title>Tageskarten</title><style>body{font:16px/1.45 system-ui,sans-serif;max-width:760px;margin:auto;padding:12px}'
+            '<title>Postausgang und Tageskarten</title><style>body{font:16px/1.45 system-ui,sans-serif;max-width:760px;margin:auto;padding:12px}'
             'pre{white-space:pre-wrap;background:#f6f3ec;padding:10px;border-radius:8px;font:15px/1.45 system-ui,sans-serif}'
             '.card{border-top:1px solid #ddd;padding:8px 0 16px}summary{cursor:pointer;padding:4px 0}button{font:inherit;padding:4px 10px;cursor:pointer}'
             '.past{opacity:.4}.next{background:#eaf5ea;border-radius:8px;padding:8px}'
             '.hint{background:#fff6d8;padding:8px;border-radius:8px}</style></head><body>'
-            '<h1>Tageskarten für den DJ</h1><p class="hint">Jede Karte zeigt ihr Versanddatum in deutscher Zeit. '
+            + postpart + '<p class="hint">Jede Karte zeigt ihr Versanddatum in deutscher Zeit. '
             'Vergangene Karten sind grau und zugeklappt, die nächste fällige ist grün. '
             'Beim Einplanen am Vorabend: auf Wochentag und Datum achten.<br>🔎 Vor dem Versand: Steht Dein X-Post mit dem Suchtool ganz oben? '
             'Die Reise um eins und das Noon Concert kommen weiter als eigene Mails. Unten Deinen Namen und beim PS den Liebling einsetzen.</p>'
             + "".join(blocks) +
-            '<script>(()=>{const n=Date.now()/1000;let first=true;document.querySelectorAll(".card").forEach(c=>{'
-            'if(+c.dataset.at<n){c.classList.add("past");c.open=false}else if(first){c.classList.add("next");first=false}})})();'
+            '<script>(()=>{const n=Date.now()/1000;let fp=true,fc=true;document.querySelectorAll(".card").forEach(c=>{const isP=c.classList.contains("post");'
+            'if(!isP&&+c.dataset.at<n){c.classList.add("past");c.open=false}else if(isP&&fp){c.classList.add("next");fp=false}else if(!isP&&fc){c.classList.add("next");fc=false}})})();'
             'document.addEventListener("click",async e=>{const b=e.target.closest("button[data-c]");if(!b)return;'
             'const t=document.getElementById(b.dataset.c).innerText,o=b.textContent;try{await navigator.clipboard.writeText(t);'
             'b.textContent="Kopiert ✓";setTimeout(()=>b.textContent=o,1500)}catch(x){prompt("Kopieren:",t)}});</script></body></html>')
