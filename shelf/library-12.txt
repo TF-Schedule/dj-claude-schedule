@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 10:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 11:00pm PT.
 
-Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
-Auringon Lapset – Etäpäivä | last aired Dec 22 | Disco / Dance
 Blur – The Universal | last aired Dec 22 | Alternative / Indie
 The La's – There She Goes | last aired Dec 22 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
@@ -100,5 +98,7 @@ Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Toto – Rosanna (Album Version) | last aired Dec 23 | Rock
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
+Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
