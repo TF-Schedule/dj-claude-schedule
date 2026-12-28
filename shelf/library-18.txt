@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 4:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 27, 5:00pm PT.
 
-Modest Mouse – Float On | last aired Dec 26 | Alternative / Indie
-Billy Joel – Vienna (Album Version) | last aired Dec 26 | Pop
 The Kinks – Waterloo Sunset | last aired Dec 26 | Rock
 Madness – Our House | last aired Dec 26 | Reggae / Dub
 Home – We're Finally Landing | last aired Dec 26 | Electronic
@@ -58,7 +56,6 @@ Arvo Pärt – Spiegel im spiegel | last aired Dec 26 | Classical / Neo-Classica
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 26 | Trip-Hop
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 26 | Classical / Neo-Classical
 The Tallest Man On Earth – The Gardener | last aired Dec 26 | Folk / Singer-Songwriter
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 26 | Rock
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 26 | Classical / Neo-Classical
 Betty Carter – Moonlight in Vermont | last aired Dec 26 | Jazz
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 26 | Disco / Dance
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 26 | Soundtrack / Score
 Stealers Wheel – Stuck In The Middle With You | last aired Dec 26 | Folk / Singer-Songwriter
 Simple Minds – Don't You (Forget About Me) | last aired Dec 26 | Alternative / Indie
+Yann Tiersen – La valse d'Amélie | last aired Dec 26 | Soundtrack / Score
+Hans Zimmer – Cornfield Chase | last aired Dec 26 | Soundtrack / Score
+Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
