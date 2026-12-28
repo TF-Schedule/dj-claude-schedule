@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 12:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 12:15am PT.
 
-Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
-Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwriter
-Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
-Simon & Garfunkel – Homeward Bound | last aired Dec 26 | Pop
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Country / Americana
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
@@ -100,5 +96,9 @@ The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 26 | World / Global
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 26 | Rock
+Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
+Phoenix – Lisztomania | last aired Dec 26 | Alternative / Indie
+Stevie Wonder – Superstition (Album Version) | last aired Dec 26 | Soul / R&B
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 26 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
