@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 5:45pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 27, 6:00pm PT.
 
-Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
-Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 The Clash – London Calling | last aired Dec 25 | Alternative / Indie
 Chris Snelling – Le onde | last aired Dec 25 | Classical / Neo-Classical
@@ -21,7 +19,6 @@ Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet
 Acker Bilk – Stranger On The Shore | last aired Dec 25 | Jazz
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
 Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
-The Doors – Riders on the Storm | last aired Dec 25 | Rock
 Bruce Springsteen – The River | last aired Dec 25 | Country / Americana
 Frizzy P & Mr Cole – Christmas Time | last aired Dec 25 | Christmas / Holiday
 Steely Dan – Home At Last | last aired Dec 25 | Jazz
@@ -100,5 +97,8 @@ Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Smoke City – Underwater Love | last aired Dec 26 | Trip-Hop
 Groove Armada – At the River | last aired Dec 26 | Electronic
 Okkervil River – Lost Coastlines | last aired Dec 26 | Folk / Singer-Songwriter
+Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
+Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
+Chicane – Saltwater | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
