@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 8:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 8:15am PT.
 
-Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 Miles Davis – So What | last aired Dec 24 | Jazz
 João Gilberto – Garota de Ipanema (Live) | last aired Dec 24 | Latin / Brasil
@@ -100,5 +99,6 @@ Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | Rock
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
+Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

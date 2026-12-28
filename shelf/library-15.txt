@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:15am PT.
 
-DEEN – Ride On Time | last aired Dec 25 | Pop
-Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
 Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 The Clash – London Calling | last aired Dec 25 | Alternative / Indie
@@ -100,5 +98,7 @@ Fleetwood Mac – Tusk | last aired Dec 26 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 26 | Rock
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 Johnny Cash – Hurt (Album Version) | last aired Dec 26 | Blues
+Nina Simone – Feeling Good | last aired Dec 26 | Jazz
+Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

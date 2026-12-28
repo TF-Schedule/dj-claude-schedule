@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 8:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 8:15am PT.
 
-Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
-Guns N' Roses – Sweet Child O' Mine | last aired Dec 27 | Folk / Singer-Songwriter
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
 The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
@@ -100,5 +97,8 @@ Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Sin
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28 | Soul / R&B
 Bon Iver – Skinny Love | last aired Dec 28 | Folk / Singer-Songwriter
 Melody Gardot – La chanson des vieux amants | last aired Dec 28 | Jazz
+Fleetwood Mac – Sara | last aired Dec 28 | Rock
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 28 | Jazz
+Don McLean – Vincent | last aired Dec 28 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

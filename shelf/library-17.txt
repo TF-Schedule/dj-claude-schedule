@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 8:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 8:15am PT.
 
-Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 26 | Rock
-Tina Turner – Private Dancer (Single Edit) | last aired Dec 26 | Rock
-Aerosmith – Dream On | last aired Dec 26 | Rock
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
 Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer-Songwriter
 Johnny Cash – Folsom Prison Blues | last aired Dec 26 | Blues
@@ -100,5 +97,8 @@ Hailu Mergia – Tezeta | last aired Dec 27 | Jazz
 Dead Can Dance – Bird | last aired Dec 27 | World / Global
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 27 | Classical / Neo-Classical
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 27 | Soul / R&B
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 27 | Jazz
+Aster Aweke – Tizita | last aired Dec 27 | World / Global
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 27 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
