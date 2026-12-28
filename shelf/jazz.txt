@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 7:45am PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 8:00am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -45,7 +45,6 @@ Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | 3x
 Milt Jackson – Bag's New Groove | last aired Dec 9 | 23x
 Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | 55x
 Floating Points – LesAlpx | last aired Dec 14 | 55x
-Steely Dan – Kid Charlemagne | last aired Dec 15 | 28x
 Hiatus Kaiyote – By Fire | last aired Dec 15 | 136x
 Herbie Hancock – Chameleon | last aired Dec 15 | 38x
 Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | 103x
@@ -100,5 +99,6 @@ George Benson – Affirmation (Album Version) | last aired Dec 25 | 20x
 Melody Gardot – Moon River | last aired Dec 26 | 17x
 Paolo Conte – Via Con Me | last aired Dec 26 | 36x
 Norah Jones – Summertime Blue | last aired Dec 26 | 65x
+Zaz – Champs-Elysées | last aired Dec 26 | 11x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

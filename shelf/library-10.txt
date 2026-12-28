@@ -1,9 +1,7 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 7:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 8:00am PT.
 
-Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
-Steely Dan – Kid Charlemagne | last aired Dec 15 | Jazz
 Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
 Hiatus Kaiyote – By Fire | last aired Dec 15 | Jazz
@@ -100,5 +98,7 @@ Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
+Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
+Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

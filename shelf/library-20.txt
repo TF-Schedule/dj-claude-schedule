@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 7:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 8:00am PT.
 
-Stevie Wonder – Sir Duke | last aired Dec 27 | Soul / R&B
-Dolly Parton – Jolene | last aired Dec 27 | Country / Americana
-The Police – Roxanne (Remastered 2003) | last aired Dec 27 | Alternative / Indie
 Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 27 | Folk / Singer-Songwriter
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
@@ -100,5 +97,8 @@ Robert Plant – Please Read The Letter | last aired Dec 28 | Country / American
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 28 | Folk / Singer-Songwriter
 Pink Floyd – Wish You Were Here | last aired Dec 28 | Rock
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
+Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28 | Soul / R&B
+Bon Iver – Skinny Love | last aired Dec 28 | Folk / Singer-Songwriter
+Melody Gardot – La chanson des vieux amants | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
