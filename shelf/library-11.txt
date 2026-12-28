@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 2:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 2:15pm PT.
 
-Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
-Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
 The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
@@ -100,5 +98,7 @@ Ben Harper – Yard Sale | last aired Dec 22 | Blues
 Peggy Gou – Starry Night | last aired Dec 22 | Electronic
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Peter Gabriel – Sky Blue | last aired Dec 23 | Rock
+Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
+Chris Whitley – Big Sky Country (Album Version) | last aired Dec 23 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

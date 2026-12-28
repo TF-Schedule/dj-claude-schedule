@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 2:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 2:15pm PT.
 
-Elton John – Electricity (Remastered) | last aired Dec 15 | Pop
-Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | Rock
 Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
 Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
@@ -100,5 +98,7 @@ Eric Clapton – Change the World | last aired Dec 19 | Blues
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
+Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
+Human League – Don't You Want Me | last aired Dec 19 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

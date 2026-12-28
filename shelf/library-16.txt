@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 2:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 2:15pm PT.
 
-Barbara Pravi – Voilà | last aired Dec 26 | Folk / Singer-Songwriter
-Survivor – Eye of the Tiger | last aired Dec 26 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
@@ -56,7 +54,6 @@ Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 26 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 26 | Soul / R&B
-Booker T. & The M.G.'s – Time Is Tight (Live) | last aired Dec 26 | Soul / R&B
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 26 | Soundtrack / Score
 Stealers Wheel – Stuck In The Middle With You | last aired Dec 26 | Folk / Singer-Songwriter
 Simple Minds – Don't You (Forget About Me) | last aired Dec 26 | Alternative / Indie
@@ -87,7 +84,6 @@ Pink Floyd – Money | last aired Dec 26 | Rock
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
-The Beatles – Yesterday (Remastered) | last aired Dec 26 | Folk / Singer-Songwriter
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
 Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
@@ -100,5 +96,9 @@ Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Vers
 Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 26 | Pop
 Men At Work – Down Under | last aired Dec 26 | Reggae / Dub
 Gilberto Gil – Aquele Abraço | last aired Dec 26 | Latin / Brasil
+Leonard Cohen – Bird on the Wire | last aired Dec 26 | Folk / Singer-Songwriter
+The Beatles – Get Back (2021 Mix) | last aired Dec 26 | Country / Americana
+Laufey – Madwoman | last aired Dec 26 | Jazz
+Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 26 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
