@@ -1,8 +1,6 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 1:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 1:44am PT.
 
-Canned Heat – On The Road Again | last aired Dec 22 | Blues
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 22 | Folk / Singer-Songwriter
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 22 | Jazz
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
 The Rah Band – Clouds Across the Moon | last aired Dec 22 | Disco / Dance
 The Head And The Heart – Down in the Valley | last aired Dec 22 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Ashra – Midnight On Mars | last aired Dec 23 | Electronic
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
 Sun Ra – Images | last aired Dec 23 | Jazz
+Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
+Lena – Satellite | last aired Dec 23 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
