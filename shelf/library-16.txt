@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:15am PT.
 
-Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
-Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
@@ -100,5 +98,7 @@ John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 26 | Folk
 Alabama 3 – Thank you | last aired Dec 26 | Alternative / Indie
 Donny Hathaway – A Song for You | last aired Dec 26 | Soul / R&B
 Mort Garson – Plantasia | last aired Dec 26 | Electronic
+Willie Nelson – On the Road Again | last aired Dec 26 | Country / Americana
+John Coltrane – My Favorite Things | last aired Dec 26 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

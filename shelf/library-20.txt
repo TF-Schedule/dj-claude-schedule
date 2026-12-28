@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 5:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 5:15am PT.
 
-Sting – Fields Of Gold (My Songs Version) | last aired Dec 27 | Folk / Singer-Songwriter
-Kim Carnes – More Love | last aired Dec 27 | Rock
-Eva Cassidy – Route 66 (Nightbird) | last aired Dec 27 | Blues
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 Nick Drake – Northern Sky | last aired Dec 27 | Folk / Singer-Songwriter
 Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Pink Floyd – Coming Back to Life | last aired Dec 28 | Rock
 Piotr Musial – Some Place We Called Home | last aired Dec 28 | Soundtrack / Score
 Simon & Garfunkel – Homeward Bound | last aired Dec 28 | Pop
 Mazzy Star – Fade Into You | last aired Dec 28 | Pop
+Neil Young – Harvest Moon (Album Version) | last aired Dec 28 | Country / Americana
+Bon Iver – Holocene | last aired Dec 28 | Folk / Singer-Songwriter
+Tracy Chapman – Fast Car (LP Version) | last aired Dec 28 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
