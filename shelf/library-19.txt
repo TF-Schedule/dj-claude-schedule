@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 9:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 9:15pm PT.
 
-Shida Shahabi – Futō | last aired Dec 26 | Classical / Neo-Classical
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 26 | Electronic
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 26 | Classical / Neo-Classical
 Grouper – Alien Observer | last aired Dec 26 | Folk / Singer-Songwriter
@@ -89,7 +88,6 @@ Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 27 | Rock
 Anita Baker – Sweet Love | last aired Dec 27 | Jazz
 Dope Lemon – Honey Bones | last aired Dec 27 | Alternative / Indie
-Chet Baker – You Don't Know What Love Is | last aired Dec 27 | Jazz
 Fiona Apple – Slow Like Honey | last aired Dec 27 | Jazz
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 27 | Jazz
 Harry Styles – Watermelon Sugar | last aired Dec 27 | Pop
@@ -100,5 +98,7 @@ Angélique Kidjo – Agolo | last aired Dec 27 | World / Global
 Phoebe Bridgers – Kyoto | last aired Dec 27 | Alternative / Indie
 City – Am Fenster | last aired Dec 27 | Rock
 Zaz – Sous le ciel de Paris | last aired Dec 27 | Jazz
+Bob Dylan – Girl from the North Country | last aired Dec 27 | Country / Americana
+John Denver – Take Me Home, Country Roads | last aired Dec 27 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
