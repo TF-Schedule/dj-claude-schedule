@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 6:15am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 6:30am PT.
 
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 26 | Classical / Neo-Classical
-Zaz – Champs-Elysées | last aired Dec 26 | Jazz
 Yo-Yo Ma – Libertango | last aired Dec 26 | Latin / Brasil
 The Beatles – Strawberry Fields Forever | last aired Dec 26 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 26 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Jim White – Static on the Radio | last aired Dec 26 | Country / Americana
 Kenny Rogers – The Gambler | last aired Dec 26 | Country / Americana
 Murray Head – One Night In Bangkok (From “Chess” / Remastered 2016) | last aired Dec 26 | Pop
 R.E.M. – Endgame | last aired Dec 26 | Alternative / Indie
+The Moody Blues – A Simple Game | last aired Dec 26 | Rock
+Queen – Another One Bites The Dust | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
