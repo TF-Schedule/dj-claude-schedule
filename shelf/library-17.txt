@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 7:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 7:45am PT.
 
-Betty Carter – Moonlight in Vermont | last aired Dec 26 | Jazz
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 26 | Classical / Neo-Classical
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 26 | Soul / R&B
 Vangelis – La petite fille de la mer | last aired Dec 26 | Soundtrack / Score
 Patricia Kaas – La mer | last aired Dec 26 | Jazz
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 26 | Rock
@@ -42,7 +39,6 @@ Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired 
 Hans Zimmer – S.T.A.Y. | last aired Dec 26 | Soundtrack / Score
 Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 26 | Disco / Dance
 Donna Summer – I Feel Love | last aired Dec 26 | Disco / Dance
-Michael Jackson – Rock with You (Single Version) | last aired Dec 26 | Disco / Dance
 Dua Lipa – Don't Start Now | last aired Dec 26 | Disco / Dance
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 26 | Soul / R&B
 Madonna – Holiday | last aired Dec 26 | Disco / Dance
@@ -100,5 +96,9 @@ Cocteau Twins – Cherry-coloured Funk | last aired Dec 27 | Alternative / Indie
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 27 | Jazz
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 Fleet Foxes – White Winter Hymnal | last aired Dec 27 | Country / Americana
+Mahmoud Ahmed – Ere Mela Mela / Meche Neu | last aired Dec 27 | Soul / R&B
+Getatchèw Mèkurya – Shellela | last aired Dec 27 | Jazz
+Lisa Gerrard – Sanvean - I Am Your Shadow | last aired Dec 27 | Classical / Neo-Classical
+Hailu Mergia – Tezeta | last aired Dec 27 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

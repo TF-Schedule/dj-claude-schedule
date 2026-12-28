@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 7:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 7:45am PT.
 
-Mahmoud Ahmed – Ere Mela Mela / Meche Neu | last aired Dec 27 | Soul / R&B
-Getatchèw Mèkurya – Shellela | last aired Dec 27 | Jazz
-Lisa Gerrard – Sanvean - I Am Your Shadow | last aired Dec 27 | Classical / Neo-Classical
-Hailu Mergia – Tezeta | last aired Dec 27 | Jazz
 Dead Can Dance – Bird | last aired Dec 27 | World / Global
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 27 | Classical / Neo-Classical
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 27 | Soul / R&B
@@ -100,5 +96,9 @@ Ednaswap – Torn | last aired Dec 27 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27 | Rock
 Gary Jules – Mad World | last aired Dec 27 | Rock
 Tears For Fears – Mad World | last aired Dec 27 | Pop
+Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
+Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27 | Alternative / Indie
+U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

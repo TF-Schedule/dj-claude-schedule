@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 7:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 7:45am PT.
 
-Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
 Sheryl Crow – All I Wanna Do | last aired Dec 15 | Rock
 Jeff Buckley – Grace | last aired Dec 15 | Alternative / Indie
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
@@ -100,5 +99,6 @@ Tim Hecker – Harmony in Blue I | last aired Dec 18 | Electronic
 Loscil – Estuarine | last aired Dec 19 | Electronic
 Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
+David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

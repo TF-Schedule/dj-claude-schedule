@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 7:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 7:45am PT.
 
-Prince – Sometimes It Snows in April (LP Version) | last aired Dec 25 | Soul / R&B
-Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jazz
 Benny Sings – Sailing | last aired Dec 25 | Rock
 Bowling For Soup – 1985 | last aired Dec 25 | Alternative / Indie
 DEEN – Ride On Time | last aired Dec 25 | Pop
@@ -100,5 +98,7 @@ The Beatles – Golden Slumbers (Remastered) | last aired Dec 26 | Classical / N
 Björk – Venus As A Boy (Live) | last aired Dec 26 | Alternative / Indie
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 26 | World / Global
 Daft Punk – Around the World | last aired Dec 26 | Electronic
+Fleetwood Mac – Tusk | last aired Dec 26 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
