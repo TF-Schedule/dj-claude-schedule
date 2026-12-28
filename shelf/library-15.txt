@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 9:45am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 10:00am PT.
 
 Etta James – I'd Rather Go Blind | last aired Dec 25 | Blues
 Cartola – As Rosas Não Falam | last aired Dec 25 | Latin / Brasil
@@ -53,7 +53,6 @@ Damien Rice – The Blower's Daughter | last aired Dec 26 | Folk / Singer-Songwr
 Johnny Logan – Hold Me Now (Album Version) | last aired Dec 26 | Pop
 Talk Talk – New Grass | last aired Dec 26 | Rock
 Arthur Russell – This Is How We Walk On The Moon | last aired Dec 26 | Alternative / Indie
-Sufjan Stevens – Should Have Known Better | last aired Dec 26 | Folk / Singer-Songwriter
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
@@ -68,7 +67,6 @@ Mariya Takeuchi – Plastic Love | last aired Dec 26 | Pop
 Crowded House – Weather With You | last aired Dec 26 | Rock
 Led Zeppelin – Going to California (Remaster) | last aired Dec 26 | Folk / Singer-Songwriter
 Khruangbin – May Ninth | last aired Dec 26 | Soul / R&B
-Kings Of Convenience – Rocky Trail | last aired Dec 26 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
@@ -100,5 +98,7 @@ Tina Turner – The Best | last aired Dec 26 | Rock
 Fugees – Killing Me Softly | last aired Dec 26 | Hip-Hop / Rap
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 26 | Disco / Dance
+Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 26 | Electronic
+Chic – Good Times (2018 Remaster) | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
