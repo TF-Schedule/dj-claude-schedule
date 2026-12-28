@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 1:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 1:15am PT.
 
-Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
-Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
-Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
 AC/DC – Thunderstruck | last aired Dec 25 | Rock
 Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
@@ -100,5 +97,8 @@ The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Countr
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
 U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
+The Undertones – Teenage Kicks | last aired Dec 26 | Alternative / Indie
+Bicep – Apricots | last aired Dec 26 | Electronic
+Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 26 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

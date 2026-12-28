@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 1:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 1:15am PT.
 
-Jim James – St. James Infirmary | last aired Dec 23 | Blues
-Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
-Ashra – Midnight On Mars | last aired Dec 23 | Electronic
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
 Sun Ra – Images | last aired Dec 23 | Jazz
 Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
@@ -100,5 +97,8 @@ Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 John Coltrane – Lush Life | last aired Dec 24 | Jazz
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
+Dire Straits – Sultans of Swing | last aired Dec 24 | Rock
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
+U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

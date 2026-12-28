@@ -1,11 +1,9 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 1:00am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 1:15am PT.
 
-Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | Rock
 Thievery Corporation – Facing East | last aired Dec 14 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 14 | Trip-Hop
 Coldplay – Talk | last aired Dec 14 | Alternative / Indie
 Lamb – Gorecki | last aired Dec 14 | Trip-Hop
-Pixies – Ana | last aired Dec 14 | Alternative / Indie
 Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
 Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
 Thievery Corporation – Le Coeur | last aired Dec 14 | Latin / Brasil
@@ -33,7 +31,6 @@ Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
 Hikaru Utada – First Love | last aired Dec 15 | World / Global
-Patti Smith Group – Dancing Barefoot | last aired Dec 16 | Alternative / Indie
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
 Ideal – Blaue Augen | last aired Dec 16 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
@@ -100,5 +97,8 @@ Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. A
 Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
+Queen – Flash (Remastered 2011) | last aired Dec 18 | Soundtrack / Score
+Queens Of The Stone Age – No One Knows | last aired Dec 18 | Rock
+Anita Baker – Angel (LP Version) | last aired Dec 18 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
