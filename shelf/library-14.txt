@@ -1,4 +1,4 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 12:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 12:45am PT.
 
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
@@ -46,7 +46,6 @@ Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Altern
 Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
 Jack Johnson – Better Together | last aired Dec 25 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 25 | Country / Americana
-Tracy Chapman – Fast Car (LP Version) | last aired Dec 25 | Folk / Singer-Songwriter
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
@@ -100,5 +99,6 @@ Astor Piazzolla – Adiós Nonino | last aired Dec 25 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
+The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

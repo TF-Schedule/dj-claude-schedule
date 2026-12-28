@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 12:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 12:45am PT.
 
-The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
 Gary Numan – Cars | last aired Dec 25 | Pop
 Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +99,6 @@ Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Mystery of Love | last aired Dec 26 | Folk / Singer-Songwriter
 Bon Iver – Skinny Love | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
+The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 26 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

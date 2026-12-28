@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 12:45am PT.
 
-Golden Earring – Radar Love | last aired Dec 26 | Rock
-Earth, Wind & Fire – September | last aired Dec 26 | Disco / Dance
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
 The Supremes – Automatically Sunshine | last aired Dec 26 | Soul / R&B
 David Bowie – Starman (2012 Remaster) | last aired Dec 26 | Rock
@@ -100,5 +98,7 @@ Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
 David Bowie – Slow Burn | last aired Dec 26 | Rock
 Booker T. & The M.G.'s – Green Onions | last aired Dec 26 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
+Stevie Wonder – Living For The City (Album Version) | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
