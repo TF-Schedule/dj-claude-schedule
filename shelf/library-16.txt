@@ -1,8 +1,6 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 7:15am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 7:30am PT.
 
-Daft Punk – Around the World | last aired Dec 26 | Electronic
 Fleetwood Mac – Tusk | last aired Dec 26 | Rock
-Stevie Wonder – I Wish | last aired Dec 26 | Soul / R&B
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 26 | Rock
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 Johnny Cash – Hurt (Album Version) | last aired Dec 26 | Blues
@@ -100,5 +98,7 @@ Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 26 | Soundtrack 
 Max Richter – On the Nature of Daylight | last aired Dec 26 | Classical / Neo-Classical
 Arvo Pärt – Spiegel im spiegel | last aired Dec 26 | Classical / Neo-Classical
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 26 | Trip-Hop
+Max Richter – Dream 3 (in the midst of my life) | last aired Dec 26 | Classical / Neo-Classical
+Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 26 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
