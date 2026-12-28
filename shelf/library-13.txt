@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 9:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 9:45am PT.
 
-Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | Jazz
-The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | Rock
 David Byrne – Everybody's Coming to My House (Live) | last aired Dec 24 | Soul / R&B
 Dolly Parton – 9 to 5 | last aired Dec 24 | Soundtrack / Score
 Robert Johnson – Cross Road Blues | last aired Dec 24 | Blues
@@ -100,5 +98,7 @@ Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 
 José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 25 | Folk / Singer-Songwriter
+Otis Redding – (Sittin' On) the Dock of the Bay | last aired Dec 25 | Soul / R&B
+Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

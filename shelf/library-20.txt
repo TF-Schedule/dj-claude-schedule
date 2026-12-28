@@ -1,9 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 9:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 9:45am PT.
 
-The Cure – Pictures of You | last aired Dec 27 | Folk / Singer-Songwriter
-Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
-Khruangbin – People Everywhere ii | last aired Dec 27 | Soul / R&B
-Hozier – From Eden | last aired Dec 27 | Soul / R&B
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 27 | Reggae / Dub
 Björk – Unravel | last aired Dec 27 | Alternative / Indie
 Phosphorescent – Song for Zula | last aired Dec 27 | Country / Americana
@@ -100,5 +96,9 @@ Maria McKee – Life Is Sweet | last aired Dec 28 | Alternative / Indie
 Petra Haden – Moon River | last aired Dec 28 | Pop
 The Smashing Pumpkins – 1979 | last aired Dec 28 | Alternative / Indie
 Neil Diamond – Sweet Caroline | last aired Dec 28 | Rock
+Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
+Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | Rock
+Acker Bilk – Stranger On The Shore | last aired Dec 28 | Jazz
+Little River Band – Cool Change | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

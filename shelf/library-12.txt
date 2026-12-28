@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 9:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 9:45am PT.
 
-Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
-Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
 Tenacious D – Tribute | last aired Dec 22 | Rock
 Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
@@ -100,5 +98,7 @@ Cyndi Lauper – All Through the Night | last aired Dec 24 | Alternative / Indie
 Bruce Springsteen – Thunder Road | last aired Dec 24 | Country / Americana
 Miles Davis – So What | last aired Dec 24 | Jazz
 João Gilberto – Garota de Ipanema (Live) | last aired Dec 24 | Latin / Brasil
+Alice Coltrane – Journey In Satchidananda | last aired Dec 24 | Jazz
+The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

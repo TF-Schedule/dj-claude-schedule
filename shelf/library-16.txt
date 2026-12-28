@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 9:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 9:45am PT.
 
-Fugees – Killing Me Softly | last aired Dec 26 | Hip-Hop / Rap
-Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
-ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 26 | Disco / Dance
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 26 | Electronic
 Chic – Good Times (2018 Remaster) | last aired Dec 26 | Disco / Dance
 Portishead – Sour Times | last aired Dec 26 | Trip-Hop
@@ -78,7 +75,6 @@ Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
 Joker Out – Novi Val | last aired Dec 26 | Alternative / Indie
 Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 26 | Soundtrack / Score
-Max Richter – On the Nature of Daylight | last aired Dec 26 | Classical / Neo-Classical
 Arvo Pärt – Spiegel im spiegel | last aired Dec 26 | Classical / Neo-Classical
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 26 | Trip-Hop
 Max Richter – Dream 3 (in the midst of my life) | last aired Dec 26 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternati
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
+Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
+David Bowie – Slow Burn | last aired Dec 26 | Rock
+Booker T. & The M.G.'s – Green Onions | last aired Dec 26 | Soul / R&B
+Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

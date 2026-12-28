@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 9:30am PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 9:45am PT.
 
-Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
-Sleeping At Last – Saturn | last aired Dec 25 | Folk / Singer-Songwriter
 Etta James – I'd Rather Go Blind | last aired Dec 25 | Blues
 Cartola – As Rosas Não Falam | last aired Dec 25 | Latin / Brasil
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 25 | Jazz
@@ -44,7 +42,6 @@ Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwrite
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 26 | Folk / Singer-Songwriter
-Nick Drake – Pink Moon | last aired Dec 26 | Folk / Singer-Songwriter
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
 Ben E. King – Stand By Me | last aired Dec 26 | Soul / R&B
 Joe Cocker – With A Little Help From My Friends | last aired Dec 26 | Blues
 Tina Turner – The Best | last aired Dec 26 | Rock
+Fugees – Killing Me Softly | last aired Dec 26 | Hip-Hop / Rap
+Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
+ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
