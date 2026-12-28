@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 2:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 901-1000). Updated Dec 28, 2:24pm PT.
 
-Neil Diamond – Be (Introduction Of Jonathan) | last aired Dec 15 | Soundtrack / Score
 Toto – Georgy Porgy (album version) | last aired Dec 15 | Rock
 Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
@@ -42,7 +41,6 @@ Tate McRae – greedy | last aired Dec 17 | Pop
 Roxette – The Look | last aired Dec 17 | Rock
 Soul Coughing – Screenwriter's Blues | last aired Dec 17 | Trip-Hop
 Tate McRae – TIT FOR TAT | last aired Dec 17 | Disco / Dance
-Moloko – The Time Is Now | last aired Dec 17 | Trip-Hop
 Roxette – See Me | last aired Dec 17 | Pop
 Beck – Devils Haircut | last aired Dec 17 | Alternative / Indie
 Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
@@ -100,5 +98,7 @@ James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Human League – Don't You Want Me | last aired Dec 19 | Pop
+Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
+The Cure – A Forest | last aired Dec 19 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

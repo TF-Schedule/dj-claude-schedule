@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 2:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 2:24pm PT.
 
-The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
-Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
 The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | Rock
@@ -100,5 +98,7 @@ Nina Simone – Wild Is The Wind | last aired Dec 24 | Jazz
 Dolly Parton – Coat of Many Colors | last aired Dec 24 | Country / Americana
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 The Beatles – This Boy (Remastered) | last aired Dec 24 | Rock
+Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
+John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
