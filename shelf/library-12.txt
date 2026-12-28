@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 10:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1101-1200). Updated Dec 27, 10:15pm PT.
 
-Hiroshi Yoshimura – Feel | last aired Dec 21 | Electronic
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | Rock
 A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 22 | Folk / Singer-Songwriter
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
@@ -100,5 +99,6 @@ Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | 
 FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
+Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

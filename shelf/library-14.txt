@@ -1,14 +1,11 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 10:00pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1301-1400). Updated Dec 27, 10:15pm PT.
 
-The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
-Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
 Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
 Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 24 | Latin / Brasil
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
-Amadou & Mariam – M' Bife | last aired Dec 24 | World / Global
 Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
 Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Journey – Lights (Album Version) | last aired Dec 25 | Rock
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 25 | Soul / R&B
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 25 | Christmas / Holiday
 Steve Miller Band – The Joker | last aired Dec 25 | Blues
+Janis Joplin – Me and Bobby McGee | last aired Dec 25 | Blues
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 25 | Jazz
+Grateful Dead – Eyes of the World | last aired Dec 25 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
