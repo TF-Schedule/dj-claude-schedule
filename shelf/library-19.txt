@@ -1,8 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 7:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1801-1900). Updated Dec 27, 7:30pm PT.
 
-The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
-Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
-David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
 The Beatles – Yesterday (Remastered) | last aired Dec 26 | Folk / Singer-Songwriter
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ Creedence Clearwater Revival – Cotton Fields | last aired Dec 27 | Country / A
 Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 27 | Soundtrack / Score
 La Fenice – Le Chant des oiseaux | last aired Dec 27 | Classical / Neo-Classical
 Julie London – Cry Me A River | last aired Dec 27 | Jazz
+Q Lazzarus – Goodbye Horses - Single | last aired Dec 27 | Pop
+Solange – Cranes in the Sky | last aired Dec 27 | Trip-Hop
+Breakestra – Back At The Boathouse | last aired Dec 27 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
