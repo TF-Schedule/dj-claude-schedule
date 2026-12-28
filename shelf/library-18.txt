@@ -1,7 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 12:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 12:30pm PT.
 
-Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
-Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 27 | Country / Americana
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 27 | Pop
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 27 | Jazz
 Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version
 Tim Cappello – I Still Believe | last aired Dec 27 | Soundtrack / Score
 Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 27 | World / Global
 Brian Eno – Capsule | last aired Dec 27 | Electronic
+Jeff Buckley – Lilac Wine | last aired Dec 27 | Folk / Singer-Songwriter
+Iron & Wine – Such Great Heights | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 12:15pm PT.
+Your whole library in one list – 2056 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 12:30pm PT.
 
-Modest Mouse – Float On | last aired Dec 26 | Alternative / Indie
 Billy Joel – Vienna (Album Version) | last aired Dec 26 | Pop
 The Kinks – Waterloo Sunset | last aired Dec 26 | Rock
 Madness – Our House | last aired Dec 26 | Reggae / Dub
@@ -67,7 +66,6 @@ Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
 David Bowie – Slow Burn | last aired Dec 26 | Rock
-Booker T. & The M.G.'s – Green Onions | last aired Dec 26 | Soul / R&B
 Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
@@ -100,5 +98,7 @@ Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
 Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
 The Rolling Stones – Paint It, Black | last aired Dec 26 | Rock
+Pink Floyd – Money | last aired Dec 26 | Rock
+The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
