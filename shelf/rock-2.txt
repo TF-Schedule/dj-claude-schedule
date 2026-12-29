@@ -1,6 +1,5 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 12:17am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 12:30am PT.
 
-King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 | 24x
 King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
 The Strokes – Last Nite | last aired Dec 12 | 89x
@@ -100,5 +99,6 @@ The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | 12x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | 45x
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | 1x
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | 125x
+Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | 10x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
