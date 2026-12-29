@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 6:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 6:45pm PT.
 
-Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 25 | Christmas / Holiday
-AC/DC – Thunderstruck | last aired Dec 25 | Rock
 Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
 Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
@@ -100,5 +98,7 @@ Mariya Takeuchi – Plastic Love | last aired Dec 26 | Pop
 Crowded House – Weather With You | last aired Dec 26 | Rock
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
+Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
+Kate Bush – Under The Ivy | last aired Dec 26 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
