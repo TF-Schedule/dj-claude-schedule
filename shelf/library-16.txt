@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 10:15am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 10:30am PT.
 
-Lianne La Havas – Sour Flower | last aired Dec 27 | Soul / R&B
 Mark Hollis – The Colour Of Spring | last aired Dec 27 | Rock
 Ashra – Sunrain | last aired Dec 27 | Electronic
 Cults – Gilded Lily | last aired Dec 27 | Alternative / Indie
@@ -72,7 +71,6 @@ Kim Carnes – More Love | last aired Dec 27 | Rock
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 27 | Blues
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
-Enya – Journey of the Angels | last aired Dec 27 | Christmas / Holiday
 Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 27 | Folk / Singer-Songwriter
 Alexander Malter – Pärt: Für Alina | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Dolly Parton – Jolene | last aired Dec 27 | Country / Americana
 The Police – Roxanne (Remastered 2003) | last aired Dec 27 | Alternative / Indie
 Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 27 | Folk / Singer-Songwriter
+A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
+The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
