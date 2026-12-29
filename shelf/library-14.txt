@@ -1,7 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 1:30am PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 1:45am PT.
 
-Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
-Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
@@ -100,5 +98,7 @@ The Staple Singers – I'll Take You There | last aired Dec 26 | Soul / R&B
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
 U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
+Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | Jazz
+Van Halen – Jump (2015 Remaster) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
