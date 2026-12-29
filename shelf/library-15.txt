@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 4:45pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 5:00pm PT.
 
-Talk Talk – New Grass | last aired Dec 26 | Rock
-Arthur Russell – This Is How We Walk On The Moon | last aired Dec 26 | Alternative / Indie
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
@@ -33,7 +31,6 @@ Jeff Buckley – Hallelujah | last aired Dec 26 | Pop
 Santana – Black Magic Woman | last aired Dec 26 | Latin / Brasil
 Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 26 | Blues
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
-Ben E. King – Stand By Me | last aired Dec 26 | Soul / R&B
 Joe Cocker – With A Little Help From My Friends | last aired Dec 26 | Blues
 Tina Turner – The Best | last aired Dec 26 | Rock
 Fugees – Killing Me Softly | last aired Dec 26 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ Queen – Another One Bites The Dust | last aired Dec 26 | Disco / Dance
 Player – Baby Come Back | last aired Dec 26 | Rock
 Beck – Loser | last aired Dec 26 | Hip-Hop / Rap
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
+Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
+Joker Out – Novi Val | last aired Dec 26 | Alternative / Indie
+Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 26 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
