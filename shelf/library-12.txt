@@ -1,6 +1,5 @@
-Your whole library in one list – 2063 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 10:30pm PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1101-1200). Updated Dec 28, 10:45pm PT.
 
-Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 23 | Rock
 Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 | Country / Americana
 Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
@@ -100,5 +99,6 @@ Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 John Coltrane – Lush Life | last aired Dec 24 | Jazz
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
