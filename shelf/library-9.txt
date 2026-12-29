@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 801-900). Updated Dec 29, 8:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 801-900). Updated Dec 29, 9:00am PT.
 
 Glass Animals – Life Itself | last aired Dec 12 | Pop
 Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 12 | Alternative / Indie
@@ -32,7 +32,6 @@ Sneaker Pimps – How Do | last aired Dec 13 | Trip-Hop
 Richard Sanderson – Reality (Extrait de "La boum") | last aired Dec 13 | Soundtrack / Score
 Moloko – Over & Over | last aired Dec 13 | Trip-Hop
 Thievery Corporation – Omid | last aired Dec 13 | Trip-Hop
-Rodrigo y Gabriela – Libertango | last aired Dec 13 | Latin / Brasil
 Floating Points – LesAlpx | last aired Dec 14 | Jazz
 Floating Points – Birth4000 | last aired Dec 14 | Electronic
 Manal – MORAK | last aired Dec 14 | Hip-Hop / Rap
@@ -100,5 +99,6 @@ Roxette – The Look | last aired Dec 17 | Rock
 Tate McRae – TIT FOR TAT | last aired Dec 17 | Disco / Dance
 Roxette – See Me | last aired Dec 17 | Pop
 Beck – Devils Haircut | last aired Dec 17 | Alternative / Indie
+Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
