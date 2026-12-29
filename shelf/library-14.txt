@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 7:15am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 7:30am PT.
 
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
-Thin Lizzy – Emerald | last aired Dec 26 | Rock
-Chris De Burgh – The Getaway | last aired Dec 26 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
 U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
 The Undertones – Teenage Kicks | last aired Dec 26 | Alternative / Indie
@@ -100,5 +97,8 @@ Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
 David Bowie – Slow Burn | last aired Dec 26 | Rock
+Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
+Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
