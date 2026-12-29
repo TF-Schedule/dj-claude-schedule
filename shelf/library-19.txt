@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 3:34pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 3:45pm PT.
 
-Johnny Cash – Ring of Fire | last aired Dec 28 | Country / Americana
-Bruce Springsteen – Thunder Road | last aired Dec 28 | Country / Americana
-Josh Rouse – Street Lights | last aired Dec 28 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 28 | Blues
 The Beatles – Golden Slumbers (Remastered) | last aired Dec 28 | Classical / Neo-Classical
 P!nk – Raise Your Glass | last aired Dec 28 | Rock
@@ -100,5 +97,8 @@ Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 29 | Pop
 Claudio Constantini – Noctilune No. 1 (Bandoneon Solo) | last aired Dec 29 | Latin / Brasil
 Tangerine Dream – Love On A Real Train | last aired Dec 29 | Soundtrack / Score
 Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 29 | Blues
+The Magnetic Fields – Born on a Train | last aired Dec 29 | Alternative / Indie
+Hem – Betting on Trains (Remastered 2025) | last aired Dec 29 | Country / Americana
+Phoebe Bridgers – Kyoto | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 3:34pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 3:45pm PT.
 
-Moby – Natural Blues | last aired Dec 26 | Electronic
-The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
@@ -77,7 +75,6 @@ Madonna – Holiday | last aired Dec 26 | Disco / Dance
 Diana Ross – I'm Coming Out | last aired Dec 26 | Soul / R&B
 Justice – D.A.N.C.E. | last aired Dec 26 | Electronic
 Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
-Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ Chet Baker – My Funny Valentine | last aired Dec 27 | Jazz
 Elliott Smith – Angeles | last aired Dec 27 | Folk / Singer-Songwriter
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 27 | Soul / R&B
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | Jazz
+Elliott Smith – Independence Day | last aired Dec 27 | Folk / Singer-Songwriter
+Joni Mitchell – A Case of You | last aired Dec 27 | Folk / Singer-Songwriter
+Cocteau Twins – Cherry-coloured Funk | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

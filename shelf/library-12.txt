@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 3:34pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 3:45pm PT.
 
-Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
-John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
@@ -100,5 +98,7 @@ Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
 The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
+Gary Numan – Cars | last aired Dec 25 | Pop
+Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
