@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 3:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 3:15pm PT.
 
-Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 26 | Soundtrack / Score
-Cat Power – The Greatest | last aired Dec 27 | Folk / Singer-Songwriter
-Chet Baker – My Funny Valentine | last aired Dec 27 | Jazz
 Elliott Smith – Angeles | last aired Dec 27 | Folk / Singer-Songwriter
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 27 | Soul / R&B
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | Jazz
@@ -100,5 +97,8 @@ Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 27 | Soundtrack / Score
 Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27 | Classical / Neo-Classical
 Claude Debussy – Clair de Lune: I | last aired Dec 27 | Classical / Neo-Classical
+Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27 | Soul / R&B
+Miles Davis – Flamenco Sketches | last aired Dec 27 | Jazz
+Sigur Rós – Sé Lest | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

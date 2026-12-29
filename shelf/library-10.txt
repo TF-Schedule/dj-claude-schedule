@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 29, 3:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 29, 3:15pm PT.
 
 Abor & Tynna – Baller | last aired Dec 18 | Pop
 ByeAlex – Kedvesem (Original) | last aired Dec 18 | Alternative / Indie
@@ -31,7 +31,6 @@ Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
 Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
 Eric Clapton – Change the World | last aired Dec 19 | Blues
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
-James Brown – I Got You (I Feel Good) | last aired Dec 19 | Soul / R&B
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Human League – Don't You Want Me | last aired Dec 19 | Pop
@@ -100,5 +99,6 @@ Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
 Blur – Song 2 | last aired Dec 22 | Alternative / Indie
 Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
 Canned Heat – On The Road Again | last aired Dec 22 | Blues
+The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
