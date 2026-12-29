@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 3:15am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 3:30am PT.
 
 King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
@@ -30,7 +30,6 @@ Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | 4
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | 1x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
 The Beatles – Rain (Remastered) | last aired Dec 22 | 27x
-David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 22 | 22x
 Big Foot Mama – Led s severa | last aired Dec 22 | 5x
 Tenacious D – Tribute | last aired Dec 22 | 5x
 Tim Curry – Sweet Transvestite | last aired Dec 22 | 5x
@@ -60,7 +59,6 @@ Al Stewart – Year of the Cat | last aired Dec 24 | 39x
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | 15x
 Herbert Grönemeyer – Mensch | last aired Dec 24 | 7x
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | 28x
-Explosions In The Sky – Your Hand in Mine | last aired Dec 25 | 36x
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | 10x
 Journey – Lights (Album Version) | last aired Dec 25 | 30x
 Grateful Dead – Eyes of the World | last aired Dec 25 | 39x
@@ -100,5 +98,7 @@ Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | 45x
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | 1x
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | 125x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | 10x
+Christopher Cross – Sailing | last aired Dec 27 | 67x
+Gerry Rafferty – Baker Street | last aired Dec 27 | 45x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
