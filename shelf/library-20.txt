@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 2:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 2:15pm PT.
 
-Talk Talk – After The Flood | last aired Dec 29 | Rock
-Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 29 | Blues
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 29 | Country / Americana
 Wax Tailor – Just a Candle | last aired Dec 29 | Trip-Hop
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29 | Folk / Singer-Songwriter
 Hans Tanz – Neues Land | last aired Dec 29 | Latin / Brasil
@@ -100,5 +97,8 @@ Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 29 |
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 29 | Jazz
 Khruangbin – August 10 | last aired Dec 29 | Soul / R&B
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 29 | Latin / Brasil
+Sigur Rós – Hoppípolla | last aired Dec 29 | Alternative / Indie
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 29 | World / Global
+Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
