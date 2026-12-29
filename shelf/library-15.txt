@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 7:45pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:00pm PT.
 
-Daft Punk – Around the World | last aired Dec 26 | Electronic
 Fleetwood Mac – Tusk | last aired Dec 26 | Rock
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
@@ -17,7 +16,6 @@ Moby – Natural Blues | last aired Dec 26 | Electronic
 The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
-Stevie Wonder – Superstition (Album Version) | last aired Dec 26 | Soul / R&B
 Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 26 | Pop
 The Cure – Just Like Heaven (Album Version) | last aired Dec 26 | Alternative / Indie
 Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
@@ -100,5 +98,7 @@ Ennio Morricone – The Ecstasy of Gold | last aired Dec 26 | Soundtrack / Score
 Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | Rock
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 26 | Country / Americana
+Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 26 | Rock
+Hans Zimmer – S.T.A.Y. | last aired Dec 26 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
