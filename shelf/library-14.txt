@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 6:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 7:00am PT.
 
-Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
-Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
-Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
@@ -100,5 +97,8 @@ Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 26 | Disco / Dance
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
+Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
+ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
+Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
