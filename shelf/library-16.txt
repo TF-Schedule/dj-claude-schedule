@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 10:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 10:15am PT.
 
-Miles Davis – Blue in Green | last aired Dec 27 | Jazz
-Floating Points – Last Bloom | last aired Dec 27 | Electronic
 Lianne La Havas – Sour Flower | last aired Dec 27 | Soul / R&B
 Mark Hollis – The Colour Of Spring | last aired Dec 27 | Rock
 Ashra – Sunrain | last aired Dec 27 | Electronic
@@ -74,7 +72,6 @@ Kim Carnes – More Love | last aired Dec 27 | Rock
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 27 | Blues
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
-Khruangbin – A Calf Born In Winter | last aired Dec 27 | Soul / R&B
 Enya – Journey of the Angels | last aired Dec 27 | Christmas / Holiday
 Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 27 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
 The Sundays – Folk Song | last aired Dec 27 | Pop
 Alexi Murdoch – Orange Sky | last aired Dec 27 | Soul / R&B
 Dolly Parton – Jolene | last aired Dec 27 | Country / Americana
+The Police – Roxanne (Remastered 2003) | last aired Dec 27 | Alternative / Indie
+Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
+Guns N' Roses – Sweet Child O' Mine | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
