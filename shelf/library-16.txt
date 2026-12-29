@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 4:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 4:45pm PT.
 
-Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
 Joker Out – Novi Val | last aired Dec 26 | Alternative / Indie
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 26 | Trip-Hop
@@ -74,7 +73,6 @@ Laufey – Madwoman | last aired Dec 26 | Jazz
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 26 | Electronic
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 26 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 26 | Electronic
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 26 | Electronic
 Grouper – Alien Observer | last aired Dec 26 | Folk / Singer-Songwriter
 Djivan Gasparyan – They Took My Love Away | last aired Dec 26 | World / Global
 Joe Hisaishi – Asian Dream Song | last aired Dec 26 | Soundtrack / Score
@@ -100,5 +98,7 @@ Dead Can Dance – Bird | last aired Dec 27 | World / Global
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 27 | Classical / Neo-Classical
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 27 | Soul / R&B
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 27 | Jazz
+Aster Aweke – Tizita | last aired Dec 27 | World / Global
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 27 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
