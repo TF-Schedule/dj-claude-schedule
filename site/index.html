@@ -413,7 +413,7 @@ async function load() {
 }
 
 // Cover von Apple: klein in der Liste, Tippen öffnet es groß
-let artMap = new Map(), playsBy = new Map(), openRows = new Set(), allHist = new Set();   // allHist: Details mit ganzem Verlauf (sonst nur die letzten 10)
+let BACK = new Map(), artMap = new Map(), playsBy = new Map(), openRows = new Set(), allHist = new Set();   // allHist: Details mit ganzem Verlauf (sonst nur die letzten 10)
 // Spalte „24 h“ nur für die Redaktion: einmal mit ?ich öffnen (merkt sich der Browser), mit ?nichtich wieder aus.
 const MINE = (() => { try {
   if (/[?&]nichtich\b/.test(location.search)) localStorage.removeItem("tf_ich");
@@ -501,8 +501,29 @@ function filtered() {
   });
 }
 
+// Fäden (seit 29.12.2026): „→ Titel“ in einer Notiz zeigt beim Ziel automatisch den Rückweg „← aus …“.
+// Ziel = Titel im Regal, dessen Name genau dem Text hinter dem Pfeil entspricht, damit beginnt oder der samt Künstler darin steht.
+function backrefs() {
+  const out = new Map();
+  for (const [k, n] of [...notes.entries(), ...Object.entries(pending)]) {
+    if (!n.artist || !n.title) continue;
+    for (const m of String(n.note || "").matchAll(/→\s*([^→]+)/g)) {
+      const c = " " + normT(m[1].replace(/[„“”"«»]/g, " ")) + " ";
+      for (const t of tracks) {
+        const tt = normT(t.title), ta = normA(t.artist);
+        if (tt.length < 3 || (normA(n.artist) === ta && normT(n.title) === tt)) continue;
+        const hit = c.trim() === tt || (tt.length >= 4 && c.startsWith(" " + tt + " ")) || (ta && c.includes(" " + tt + " ") && c.includes(" " + ta + " "));
+        if (!hit) continue;
+        const tk = noteKey(t.artist, t.title), list = out.get(tk) || [];
+        if (!list.some(x => x.artist === n.artist && x.title === n.title)) list.push({ artist: n.artist, title: n.title });
+        out.set(tk, list);
+      }
+    }
+  }
+  return out;
+}
 function render() {
-  const list = filtered();
+  const list = filtered(); BACK = backrefs();
   document.getElementById("count").textContent = `${list.length} Titel`;
   const tb = document.getElementById("tbody");
   if (!list.length) { tb.innerHTML = `<tr><td colspan="${MINE ? 8 : 7}" class="empty">Keine Titel für diese Auswahl.</td></tr>`; }
@@ -520,7 +541,7 @@ function render() {
         <div><button class="more" data-k="${esc(k)}" aria-expanded="${open}">${open ? "▾ weniger" : "▸ Details"}</button></div></div></div></td>
       <td>${esc(mainOf(t) || "–")}${n.genre && !MAIN.includes(n.genre) ? `<div class="style">${esc(n.genre)}</div>` : ""}${t.genre && mainFrom(t.genre) !== mainOf(t) ? `<div class="new">Apple: ${esc(t.genre)}</div>` : ""}${n.style ? `<div class="style">${esc(n.style)}</div>` : ""}</td>
       <td class="note">${esc(film)}</td>
-      <td class="note">${esc(n.note)}</td>
+      <td class="note">${esc(n.note)}${(BACK.get(k) || []).filter(b => !(" " + normT(n.note || "") + " ").includes(" " + normT(b.title) + " ")).map(b => `<div class="style">← aus ${esc(b.title)} (${esc(b.artist)})</div>`).join("")}</td>
       <td>${t.plays}</td>
       ${MINE ? `<td>${t.p24 ? `<b class="${t.p24 > 1 ? "blocked" : ""}">${t.p24}×</b>` : ""}</td>` : ""}
       <td>${when}</td>
