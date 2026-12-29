@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 11:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 11:45am PT.
 
-Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
-Hozier – From Eden | last aired Dec 27 | Soul / R&B
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 27 | Reggae / Dub
 Björk – Unravel | last aired Dec 27 | Alternative / Indie
 Phosphorescent – Song for Zula | last aired Dec 27 | Country / Americana
@@ -11,7 +9,6 @@ Chet Baker – You Don't Know What Love Is | last aired Dec 27 | Jazz
 Cigarettes After Sex – Apocalypse | last aired Dec 27 | Electronic
 Dire Straits – Brothers in Arms | last aired Dec 27 | Folk / Singer-Songwriter
 Mazzy Star – Halah | last aired Dec 27 | Alternative / Indie
-Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 Leonard Cohen – So Long, Marianne | last aired Dec 27 | Folk / Singer-Songwriter
 Nightmares On Wax – Les Nuits | last aired Dec 27 | Trip-Hop
 Lisa Gerrard – Until We Meet Again | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Little River Band – Cool Change | last aired Dec 28 | Rock
 Groove Armada – At the River | last aired Dec 28 | Electronic
 Martha And The Muffins – Echo Beach | last aired Dec 28 | Alternative / Indie
 Geowulf – Saltwater | last aired Dec 28 | Alternative / Indie
+Smoke City – Underwater Love | last aired Dec 28 | Trip-Hop
+Okkervil River – Lost Coastlines | last aired Dec 28 | Folk / Singer-Songwriter
+John Lee Hooker – I Cover the Waterfront | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 11:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 11:45am PT.
 
-Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
 Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
@@ -100,5 +98,7 @@ Ben&Ben – Leaves | last aired Dec 27 | Folk / Singer-Songwriter
 St Germain – Rose rouge | last aired Dec 27 | Trip-Hop
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 27 | Pop
 Vitamin String Quartet – Kiss From a Rose | last aired Dec 27 | Pop
+Ednaswap – Torn | last aired Dec 27 | Alternative / Indie
+Natalie Imbruglia – Torn | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
