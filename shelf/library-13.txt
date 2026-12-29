@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1201-1300). Updated Dec 29, 5:15am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1201-1300). Updated Dec 29, 5:30am PT.
 
-Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
 José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 25 | Folk / Singer-Songwriter
@@ -31,8 +30,6 @@ Alexander Rybak – Fairytale | last aired Dec 25 | Pop
 Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
 INXS – Don't Change | last aired Dec 25 | Alternative / Indie
 Journey – Lights (Album Version) | last aired Dec 25 | Rock
-Steve Miller Band – The Joker | last aired Dec 25 | Blues
-Huey Lewis And The News – The Power Of Love | last aired Dec 25 | Rock
 Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
 The Chills – Pink Frost | last aired Dec 25 | Pop
 Mike Oldfield – Moonlight Shadow | last aired Dec 25 | Rock
 Sophie Hunger – Supermoon | last aired Dec 25 | Alternative / Indie
+Bauhaus – Ziggy Stardust | last aired Dec 25 | Alternative / Indie
+Tori Amos – Rattlesnakes | last aired Dec 25 | Folk / Singer-Songwriter
+Perrie – Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
