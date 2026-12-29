@@ -1,7 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 11:00pm PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 11:15pm PT.
 
-Peter Gabriel – Sledgehammer | last aired Dec 27 | Rock
-The Beach Boys – God Only Knows (Stereo) | last aired Dec 27 | Pop
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 27 | Soul / R&B
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 27 | Rock
 Björk – Pagan Poetry | last aired Dec 27 | Alternative / Indie
@@ -100,5 +98,7 @@ Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
 Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
 Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
+R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
+Tom Petty – Runnin' Down A Dream | last aired Dec 28 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
