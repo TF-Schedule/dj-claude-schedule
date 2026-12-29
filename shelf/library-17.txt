@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 3:45pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 4:00pm PT.
 
-Fleet Foxes – White Winter Hymnal | last aired Dec 27 | Country / Americana
-Mahmoud Ahmed – Ere Mela Mela / Meche Neu | last aired Dec 27 | Soul / R&B
-Getatchèw Mèkurya – Shellela | last aired Dec 27 | Jazz
 Lisa Gerrard – Sanvean - I Am Your Shadow | last aired Dec 27 | Classical / Neo-Classical
 Hailu Mergia – Tezeta | last aired Dec 27 | Jazz
 Dead Can Dance – Bird | last aired Dec 27 | World / Global
@@ -100,5 +97,8 @@ Vitamin String Quartet – Kiss From a Rose | last aired Dec 27 | Pop
 Ednaswap – Torn | last aired Dec 27 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27 | Rock
 Gary Jules – Mad World | last aired Dec 27 | Rock
+Tears For Fears – Mad World | last aired Dec 27 | Pop
+Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
+Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

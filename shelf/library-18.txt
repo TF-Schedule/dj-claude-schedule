@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 3:45pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 4:00pm PT.
 
-Tears For Fears – Mad World | last aired Dec 27 | Pop
-Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
-Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27 | Alternative / Indie
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27 | Rock
 Soft Cell – Tainted Love | last aired Dec 27 | Alternative / Indie
@@ -100,5 +97,8 @@ The Cinematic Orchestra – To Build A Home | last aired Dec 27 | Trip-Hop
 The Civil Wars – Poison & Wine | last aired Dec 27 | Folk / Singer-Songwriter
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 27 | Jazz
 Steely Dan – Home At Last | last aired Dec 27 | Jazz
+Luther Vandross – A House Is Not A Home | last aired Dec 27 | Soul / R&B
+Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
+The Sundays – Folk Song | last aired Dec 27 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
