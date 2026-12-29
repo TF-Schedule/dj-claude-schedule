@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 5:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1901-2000). Updated Dec 28, 5:45pm PT.
 
-Neil Diamond – Sweet Caroline | last aired Dec 28 | Rock
-Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
-Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | Rock
-Acker Bilk – Stranger On The Shore | last aired Dec 28 | Jazz
 Little River Band – Cool Change | last aired Dec 28 | Rock
 Groove Armada – At the River | last aired Dec 28 | Electronic
 Martha And The Muffins – Echo Beach | last aired Dec 28 | Alternative / Indie
@@ -100,5 +96,9 @@ Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | l
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | Jazz
 Al Di Meola – Red Moon | last aired Dec 28 | Jazz
 The Kinks – Waterloo Sunset | last aired Dec 28 | Rock
+Billy Joel – The River of Dreams (Album Version) | last aired Dec 28 | Soul / R&B
+Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 28 | Classical / Neo-Classical
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 28 | Rock
+Fela Kuti – Water No Get Enemy | last aired Dec 28 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
