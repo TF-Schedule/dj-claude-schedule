@@ -8843,6 +8843,12 @@
 "film_hint": "",
 "genre": "Pop"
 },
+"Post Malone|Circles": {
+"album": "Hollywood's Bleeding",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/1b/1b/7b1b1b0b-7ce2-b223-f9e0-8e36abe51877/19UMGIM78325.rgb.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Hip-Hop/Rap"
+},
 "Powerwolf|Demons Are a Girl's Best Friend": {
 "album": "The Sacrament of Sin (Deluxe Version)",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/bb/43/b0bb439e-9a43-f3d5-9380-1dde2f3dd256/840588117376.jpg/100x100bb.jpg",
@@ -9553,6 +9559,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5c/af/dc/5cafdc13-ba15-bcc9-800c-dd42aac696ee/00018771021025.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "R&B/Soul"
+},
+"Sampagne|365": {
+"album": "",
+"artwork": "",
+"film_hint": "",
+"genre": ""
 },
 "Sampha|(No One Knows Me) Like the Piano": {
 "album": "Process",

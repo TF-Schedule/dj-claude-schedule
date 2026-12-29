@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:15pm PT.
+Your whole library in one list – 2057 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 8:30pm PT.
 
-Roberta Flack – Killing Me Softly With His Song | last aired Dec 26 | Soul / R&B
-David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
 Tina Turner – The Best | last aired Dec 26 | Rock
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 26 | Disco / Dance
@@ -88,7 +86,6 @@ Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 26 | Soundtrack / Score
 Stealers Wheel – Stuck In The Middle With You | last aired Dec 26 | Folk / Singer-Songwriter
 Simple Minds – Don't You (Forget About Me) | last aired Dec 26 | Alternative / Indie
-Yann Tiersen – La valse d'Amélie | last aired Dec 26 | Soundtrack / Score
 Hans Zimmer – Cornfield Chase | last aired Dec 26 | Soundtrack / Score
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 26 | Soul / R&B
 Irene Cara – Flashdance...What a Feeling (Radio Edit) | last aired Dec 26 | Soundtrack / Score
@@ -100,5 +97,8 @@ Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired 
 Hans Zimmer – S.T.A.Y. | last aired Dec 26 | Soundtrack / Score
 Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 26 | Disco / Dance
 Donna Summer – I Feel Love | last aired Dec 26 | Disco / Dance
+Dua Lipa – Don't Start Now | last aired Dec 26 | Disco / Dance
+Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 26 | Soul / R&B
+Madonna – Holiday | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
