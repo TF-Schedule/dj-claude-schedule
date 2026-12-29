@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 7:30pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 7:41pm PT.
 
-Ennio Morricone – The Ecstasy of Gold | last aired Dec 26 | Soundtrack / Score
-Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | Rock
-Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 26 | Country / Americana
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 26 | Rock
 Hans Zimmer – S.T.A.Y. | last aired Dec 26 | Soundtrack / Score
@@ -100,5 +97,8 @@ Ryuichi Sakamoto – energy flow | last aired Dec 27 | Classical / Neo-Classical
 Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
 Mac DeMarco – Chamber Of Reflection | last aired Dec 27 | Pop
+Sigur Rós – Starálfur | last aired Dec 27 | Alternative / Indie
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 27 | Jazz
+Keola Beamer – E Ku'u Morning Dew | last aired Dec 27 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
