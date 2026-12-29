@@ -1,9 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 2:00am PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 2:15am PT.
 
-Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 27 | Latin / Brasil
-Joe Hisaishi – Departures (from 'Departures') | last aired Dec 27 | Soundtrack / Score
-Joe Hisaishi – Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired Dec 27 | Soundtrack / Score
-Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 27 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 27 | Classical / Neo-Classical
 Lubomyr Melnyk – The Six Day Moment | last aired Dec 27 | Classical / Neo-Classical
 Cesária Evora – Sodade | last aired Dec 27 | World / Global
@@ -100,5 +96,9 @@ A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
 The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
+Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 27 | Alternative / Indie
+Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 27 | Rock
+David Bowie – Rebel Rebel | last aired Dec 27 | Rock
+Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
