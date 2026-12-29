@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 6:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 6:15pm PT.
 
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 27 | Jazz
-Leonard Cohen – Anthem | last aired Dec 27 | Folk / Singer-Songwriter
-Chet Baker – You Don't Know What Love Is | last aired Dec 27 | Jazz
-Cigarettes After Sex – Apocalypse | last aired Dec 27 | Electronic
 Dire Straits – Brothers in Arms | last aired Dec 27 | Folk / Singer-Songwriter
 Mazzy Star – Halah | last aired Dec 27 | Alternative / Indie
 Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Little River Band – Cool Change | last aired Dec 28 | Rock
 Groove Armada – At the River | last aired Dec 28 | Electronic
 Martha And The Muffins – Echo Beach | last aired Dec 28 | Alternative / Indie
 Geowulf – Saltwater | last aired Dec 28 | Alternative / Indie
+Smoke City – Underwater Love | last aired Dec 28 | Trip-Hop
+Okkervil River – Lost Coastlines | last aired Dec 28 | Folk / Singer-Songwriter
+John Lee Hooker – I Cover the Waterfront | last aired Dec 28 | Blues
+Banners – Shine A Light | last aired Dec 28 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

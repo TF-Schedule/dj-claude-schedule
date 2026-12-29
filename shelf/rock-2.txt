@@ -1,4 +1,4 @@
-Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 6:00pm PT.
+Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 6:15pm PT.
 
 Styx – Mr. Roboto | last aired Dec 8 | 25x
 Rush – Tom Sawyer | last aired Dec 9 | 29x
@@ -86,7 +86,6 @@ Fleetwood Mac – Tusk | last aired Dec 26 | 35x
 Tina Turner – The Best | last aired Dec 26 | 30x
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | 75x
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | 68x
-David Bowie – Starman (2012 Remaster) | last aired Dec 26 | 43x
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | 40x
 Survivor – Eye of the Tiger | last aired Dec 26 | 30x
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | 32x
@@ -100,5 +99,6 @@ Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | 35x
 David Bowie – Slow Burn | last aired Dec 26 | 11x
 Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | 21x
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | 107x
+Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 26 | 17x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 6:00pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 6:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -75,7 +75,6 @@ Herbie Hancock – Court And Spark | last aired Dec 24 | 4x
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | 11x
 John Coltrane – Lush Life | last aired Dec 24 | 59x
 Nat King Cole – Nature Boy | last aired Dec 25 | 73x
-Duke Ellington – In A Sentimental Mood | last aired Dec 25 | 141x
 Bert Kaempfert – A Swingin' Safari | last aired Dec 25 | 16x
 Erykah Badu – On & On | last aired Dec 25 | 133x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | 30x
@@ -90,7 +89,6 @@ Joe Hisaishi – a Wish to the Moon | last aired Dec 25 | 52x
 George Benson – Affirmation (Album Version) | last aired Dec 25 | 20x
 Melody Gardot – Moon River | last aired Dec 26 | 17x
 Norah Jones – Summertime Blue | last aired Dec 26 | 65x
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 26 | 93x
 Ngo Hong Quang – Núi Xưa | last aired Dec 26 | 17x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | 10x
 John Coltrane – My Favorite Things | last aired Dec 26 | 63x
@@ -100,5 +98,7 @@ Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | 28x
 Laufey – Madwoman | last aired Dec 26 | 56x
 Chet Baker – My Funny Valentine | last aired Dec 27 | 138x
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | 28x
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 27 | 62x
+Getatchèw Mèkurya – Shellela | last aired Dec 27 | 41x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
