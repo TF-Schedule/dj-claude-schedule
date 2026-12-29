@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 5:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 5:15am PT.
 
 Burial – Near Dark | last aired Dec 21 | Electronic
 Lucy Dacus – Night Shift | last aired Dec 21 | Alternative / Indie
@@ -42,7 +42,6 @@ Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
 Etta James – At Last | last aired Dec 22 | Blues
 Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 22 | Country / Americana
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 David Bowie – Space Oddity | last aired Dec 23 | Rock
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
@@ -100,5 +99,6 @@ DannyLux – SIRENA | last aired Dec 23 | Latin / Brasil
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 23 | Soul / R&B
 Mahalia Jackson – How I Got Over (Live) | last aired Dec 23 | Soul / R&B
 Jim James – St. James Infirmary | last aired Dec 23 | Blues
+Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

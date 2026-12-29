@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 5:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 5:15am PT.
 
-Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
 Sun Ra – Images | last aired Dec 23 | Jazz
 Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
@@ -100,5 +99,6 @@ Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
+Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
