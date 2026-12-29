@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 3:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 3:43am PT.
 
-Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 23 | Soul / R&B
 Mahalia Jackson – How I Got Over (Live) | last aired Dec 23 | Soul / R&B
 Jim James – St. James Infirmary | last aired Dec 23 | Blues
 Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
@@ -100,5 +99,6 @@ Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25 | Christmas / Holiday
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
+Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
