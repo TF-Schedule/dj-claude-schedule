@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 4:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 5:00am PT.
 
-Jim James – St. James Infirmary | last aired Dec 23 | Blues
 Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
 Sun Ra – Images | last aired Dec 23 | Jazz
@@ -89,7 +88,6 @@ Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | R
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 24 | Hip-Hop / Rap
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
-Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 24 | Pop
 Eluvium – Surrounded by Illusion | last aired Dec 24 | Electronic
 A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 24 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 24 | Electronic
@@ -100,5 +98,7 @@ Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last 
 Stevie Wonder – Isn't She Lovely | last aired Dec 25 | Soul / R&B
 Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
+The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
+John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

@@ -1,6 +1,5 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 4:45am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 5:00am PT.
 
-King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
 The Strokes – Last Nite | last aired Dec 12 | 89x
 Pink Floyd – Have a Cigar | last aired Dec 12 | 23x
@@ -100,5 +99,6 @@ Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | 125x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | 10x
 Christopher Cross – Sailing | last aired Dec 27 | 67x
 Gerry Rafferty – Baker Street | last aired Dec 27 | 45x
+City – Am Fenster | last aired Dec 27 | 8x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
