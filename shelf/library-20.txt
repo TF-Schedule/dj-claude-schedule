@@ -1,9 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 9:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 10:00am PT.
 
-Mariya Takeuchi – Plastic Love | last aired Dec 28 | Pop
-Peggy Gou – Starry Night | last aired Dec 28 | Electronic
-Post Malone – Chemical | last aired Dec 28 | Pop
-Sampagne – 365 | last aired Dec 28 | Electronic
 Teresa Teng – 月亮代表我的心 | last aired Dec 28 | World / Global
 Post Malone – Circles | last aired Dec 28 | Rock
 Yann Tiersen – La valse d'Amélie | last aired Dec 28 | Soundtrack / Score
@@ -100,5 +96,9 @@ Anita Baker – Sweet Love | last aired Dec 29 | Jazz
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 29 | Soul / R&B
 Alabama 3 – Woke Up This Morning | last aired Dec 29 | Blues
 Dope Lemon – Honey Bones | last aired Dec 29 | Alternative / Indie
+Harry Styles – Watermelon Sugar | last aired Dec 29 | Pop
+Sugadaisy – Apple of My Eye | last aired Dec 29 | Rock
+Lana Del Rey – Salvatore | last aired Dec 29 | Pop
+Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
