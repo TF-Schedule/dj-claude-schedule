@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 2:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 3:00am PT.
 
-Bobby Darin – Beyond the Sea | last aired Dec 27 | Jazz
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 27 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 27 | Electronic
 Antonio Carlos Jobim – Wave | last aired Dec 27 | Latin / Brasil
@@ -20,7 +19,6 @@ Boards of Canada – Dayvan Cowboy | last aired Dec 27 | Electronic
 Tycho – Awake | last aired Dec 27 | Electronic
 Bonobo – Kiara | last aired Dec 27 | Trip-Hop
 Ride – Vapour Trail | last aired Dec 27 | Alternative / Indie
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 27 | Electronic
 Nils Frahm – Familiar | last aired Dec 27 | Classical / Neo-Classical
 Björk – Hyperballad | last aired Dec 27 | Electronic
 Sigur Rós – Untitled #3 (Samskeyti) | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 27 | Classical / Neo-Classi
 Lubomyr Melnyk – The Six Day Moment | last aired Dec 27 | Classical / Neo-Classical
 Cesária Evora – Sodade | last aired Dec 27 | World / Global
 Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 27 | World / Global
+Amália Rodrigues – Barco negro | last aired Dec 27 | World / Global
+Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 27 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
