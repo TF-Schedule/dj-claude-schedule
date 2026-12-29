@@ -1,9 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 1:00am PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 1:15am PT.
 
-Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
-Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
-The Staple Singers – I'll Take You There | last aired Dec 26 | Soul / R&B
-Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
 U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | Jazz
@@ -100,5 +96,9 @@ Joni Mitchell – A Case of You | last aired Dec 27 | Folk / Singer-Songwriter
 Carole King – It's Too Late | last aired Dec 27 | Folk / Singer-Songwriter
 Phoebe Bridgers – Moon Song | last aired Dec 27 | Folk / Singer-Songwriter
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 27 | Alternative / Indie
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 27 | Jazz
+James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
+Fleet Foxes – White Winter Hymnal | last aired Dec 27 | Country / Americana
+Mahmoud Ahmed – Ere Mela Mela / Meche Neu | last aired Dec 27 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
