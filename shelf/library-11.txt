@@ -1,6 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 1:15am PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 1:30am PT.
 
-KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
 Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
@@ -100,5 +99,6 @@ Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
