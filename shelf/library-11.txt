@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 1:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 1:15pm PT.
 
-Blur – Song 2 | last aired Dec 22 | Alternative / Indie
 Aaliyah – If Your Girl Only Knew | last aired Dec 22 | Soul / R&B
 Canned Heat – On The Road Again | last aired Dec 22 | Blues
 The Beatles – Rain (Remastered) | last aired Dec 22 | Rock
@@ -62,7 +61,6 @@ Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
 FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
-Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | Rock
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
@@ -100,5 +98,7 @@ Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | Rock
 Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
+France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
+Jack Johnson – Upside Down | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

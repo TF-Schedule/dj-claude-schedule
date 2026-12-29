@@ -1,6 +1,5 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 1:00pm PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 1:15pm PT.
 
-Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | 24x
 Pink Floyd – Comfortably Numb | last aired Dec 15 | 20x
 Dire Straits – Money for Nothing | last aired Dec 15 | 29x
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | 22x
@@ -38,7 +37,6 @@ Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | 15x
 Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | 31x
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | 23x
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | 30x
-Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | 15x
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | 35x
 The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | 23x
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | 26x
@@ -100,5 +98,7 @@ Kim Carnes – More Love | last aired Dec 27 | 26x
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | 10x
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 27 | 40x
 Peter Gabriel – Sledgehammer | last aired Dec 27 | 24x
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 27 | 42x
+David Bowie – Rebel Rebel | last aired Dec 27 | 32x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
