@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 12:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 12:15pm PT.
 
-Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
-The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
@@ -9,7 +7,6 @@ Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
 Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
 Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
-Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 26 | Classical / Neo-Classical
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26 | Blues
 Men At Work – Down Under | last aired Dec 26 | Reggae / Dub
 Gilberto Gil – Aquele Abraço | last aired Dec 26 | Latin / Brasil
@@ -100,5 +97,8 @@ Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 27 | Pop
 Vitamin String Quartet – Kiss From a Rose | last aired Dec 27 | Pop
 Ednaswap – Torn | last aired Dec 27 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27 | Rock
+Gary Jules – Mad World | last aired Dec 27 | Rock
+Tears For Fears – Mad World | last aired Dec 27 | Pop
+Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

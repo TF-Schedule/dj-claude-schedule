@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 12:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 12:15pm PT.
 
-Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | Rock
 Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
@@ -48,7 +47,6 @@ Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
-Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 24 | Classical / Neo-Classical
 Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 24 | Rock
 Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired Dec 24 | Classical / Neo-Classical
 Al Stewart – Year of the Cat | last aired Dec 24 | Rock
@@ -100,5 +98,7 @@ Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last air
 Alexander Rybak – Fairytale | last aired Dec 25 | Pop
 Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
 INXS – Don't Change | last aired Dec 25 | Alternative / Indie
+Journey – Lights (Album Version) | last aired Dec 25 | Rock
+Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 12:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 12:15pm PT.
 
-Gary Jules – Mad World | last aired Dec 27 | Rock
-Tears For Fears – Mad World | last aired Dec 27 | Pop
-Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27 | Alternative / Indie
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27 | Rock
@@ -100,5 +97,8 @@ Laibach – The Whistleblowers | last aired Dec 27 | Rock
 The Cure – Pictures of You | last aired Dec 27 | Folk / Singer-Songwriter
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
 Hozier – From Eden | last aired Dec 27 | Soul / R&B
+Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 27 | Reggae / Dub
+Björk – Unravel | last aired Dec 27 | Alternative / Indie
+Phosphorescent – Song for Zula | last aired Dec 27 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
