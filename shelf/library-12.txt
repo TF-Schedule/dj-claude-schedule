@@ -1,9 +1,8 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 12:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 12:28pm PT.
 
 Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 24 | Soul / R&B
 Nat King Cole – L-O-V-E | last aired Dec 24 | Pop
-Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 24 | Classical / Neo-Classical
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 Jack Johnson – Upside Down | last aired Dec 24 | Pop
 Toto – Africa | last aired Dec 24 | Rock
@@ -100,5 +99,6 @@ Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
 INXS – Don't Change | last aired Dec 25 | Alternative / Indie
 Journey – Lights (Album Version) | last aired Dec 25 | Rock
 Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

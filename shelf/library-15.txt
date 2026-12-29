@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 12:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 12:28pm PT.
 
-Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
@@ -100,5 +99,6 @@ Natalie Imbruglia – Torn | last aired Dec 27 | Rock
 Gary Jules – Mad World | last aired Dec 27 | Rock
 Tears For Fears – Mad World | last aired Dec 27 | Pop
 Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
+Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
