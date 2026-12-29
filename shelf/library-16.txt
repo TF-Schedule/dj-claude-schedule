@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 8:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 8:45am PT.
 
 City – Am Fenster | last aired Dec 27 | Rock
 Zaz – Sous le ciel de Paris | last aired Dec 27 | Jazz
@@ -43,12 +43,10 @@ Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 27 | Classical / Neo-Classi
 Lubomyr Melnyk – The Six Day Moment | last aired Dec 27 | Classical / Neo-Classical
 Amália Rodrigues – Barco negro | last aired Dec 27 | World / Global
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 27 | Latin / Brasil
-Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 27 | Classical / Neo-Classical
 Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 27 | Soundtrack / Score
 Chavela Vargas – La llorona | last aired Dec 27 | Latin / Brasil
 Miriam Makeba – Pata Pata | last aired Dec 27 | World / Global
 João Gilberto – Chega de Saudade | last aired Dec 27 | Latin / Brasil
-Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 27 | World / Global
 Tomaso Albinoni – Adagio in G Minor | last aired Dec 27 | Classical / Neo-Classical
 Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Dec 27 | Classical / Neo-Classical
 Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Peter Gabriel – Sledgehammer | last aired Dec 27 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 27 | Pop
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 27 | Rock
 Björk – Pagan Poetry | last aired Dec 27 | Alternative / Indie
+The Rolling Stones – You Can't Always Get What You Want | last aired Dec 27 | Rock
+Laurie Anderson – Sharkey's Day (Album Version) | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
