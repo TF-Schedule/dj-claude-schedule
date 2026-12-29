@@ -1,7 +1,5 @@
-Your whole library in one list – 2057 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 9:00pm PT.
+Your whole library in one list – 2059 titles, longest unplayed first (titles 1701-1800). Updated Dec 28, 9:15pm PT.
 
-Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 27 | Alternative / Indie
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 27 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 27 | Soul / R&B
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 27 | Blues
 Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
@@ -100,5 +98,7 @@ Chris Snelling – Le onde | last aired Dec 27 | Classical / Neo-Classical
 Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 27 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 27 | Electronic
 Aphex Twin – Xtal | last aired Dec 27 | Electronic
+Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 27 | Electronic
+Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

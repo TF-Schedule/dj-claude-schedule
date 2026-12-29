@@ -1,7 +1,5 @@
-Your whole library in one list – 2057 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 9:00pm PT.
+Your whole library in one list – 2059 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 9:15pm PT.
 
-Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
-Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
 Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
 Pink Floyd – Money | last aired Dec 26 | Rock
@@ -100,5 +98,7 @@ Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27 | Electronic
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 27 | Country / Americana
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 27 | Pop
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 27 | Jazz
+Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -3309,6 +3309,12 @@
 "film_hint": "",
 "genre": "Rock"
 },
+"Electric Light Orchestra|Telephone Line": {
+"album": "All Over the World: The Very Best of Electric Light Orchestra",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/6e/74/a36e7450-3818-f2c1-a137-d4ef5934c119/827969448922.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Rock"
+},
 "Electric Light Orchestra|Yours Truly, 2095": {
 "album": "Time",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/f8/69/0ff869a5-412b-9c1c-4a27-dffed5923c13/074643737128.jpg/100x100bb.jpg",
@@ -5263,6 +5269,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/20/e5/a620e5ed-b22a-c163-447b-a25d28155401/00827969277324.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "R&B/Soul"
+},
+"Jim Croce|Operator (That's Not the Way It Feels)": {
+"album": "",
+"artwork": "",
+"film_hint": "",
+"genre": ""
 },
 "Jim James|St. James Infirmary": {
 "album": "Plays the Hits",
