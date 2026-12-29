@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 28, 4:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 801-900). Updated Dec 28, 4:30pm PT.
 
-Blind Guardian – Mirror Mirror (Remastered 2007) | last aired Dec 9 | Metal
-Rhapsody Of Fire – Emerald Sword (Re-Recorded) | last aired Dec 9 | Metal
 King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 | Rock
 Alestorm – Drink | last aired Dec 9 | Metal
 Nightwish – Wishmaster | last aired Dec 9 | Metal
@@ -100,5 +98,7 @@ Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | Rock
 Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Patti Smith – People Have the Power | last aired Dec 16 | Rock
 Ideal – Blaue Augen | last aired Dec 16 | Rock
+Depeche Mode – Enjoy the Silence | last aired Dec 16 | Pop
+Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
