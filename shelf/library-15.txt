@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 6:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 6:30pm PT.
 
-Crowded House – Weather With You | last aired Dec 26 | Rock
-Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
-Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Norah Jones – Summertime Blue | last aired Dec 26 | Jazz
 Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
 Kate Bush – Under The Ivy | last aired Dec 26 | Pop
@@ -100,5 +97,8 @@ Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
+David Bowie – Slow Burn | last aired Dec 26 | Rock
+Al Green – Let's Stay Together | last aired Dec 26 | Soul / R&B
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

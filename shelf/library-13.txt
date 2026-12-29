@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 6:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 6:30pm PT.
 
-I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
-Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
 Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
 Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
@@ -18,7 +16,6 @@ Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 24 | Classical / Neo-Classical
-Dean Martin – Everybody Loves Somebody | last aired Dec 24 | Pop
 Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 24 | Rock
 Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired Dec 24 | Classical / Neo-Classical
 Al Stewart – Year of the Cat | last aired Dec 24 | Rock
@@ -100,5 +97,8 @@ Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
 The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
 Gary Numan – Cars | last aired Dec 25 | Pop
+Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
+Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
+Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
