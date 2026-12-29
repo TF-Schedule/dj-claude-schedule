@@ -1,9 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 10:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 11:00am PT.
 
-David Bowie – Rebel Rebel | last aired Dec 27 | Rock
-Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
-Kraftwerk – Das Model | last aired Dec 27 | Pop
-Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | Electronic
 ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
 Edith Piaf – La Vie en rose | last aired Dec 27 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28 | Alter
 Kate Bush – Coffee Homeground | last aired Dec 28 | Alternative / Indie
 Maria McKee – Life Is Sweet | last aired Dec 28 | Alternative / Indie
 Petra Haden – Moon River | last aired Dec 28 | Pop
+The Smashing Pumpkins – 1979 | last aired Dec 28 | Alternative / Indie
+Neil Diamond – Sweet Caroline | last aired Dec 28 | Rock
+Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
+Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

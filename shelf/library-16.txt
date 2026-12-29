@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 10:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 11:00am PT.
 
-Ashra – Sunrain | last aired Dec 27 | Electronic
 Cults – Gilded Lily | last aired Dec 27 | Alternative / Indie
 Ben&Ben – Leaves | last aired Dec 27 | Folk / Singer-Songwriter
 St Germain – Rose rouge | last aired Dec 27 | Trip-Hop
@@ -23,7 +22,6 @@ Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last air
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 27 | Soundtrack / Score
 Joe Hisaishi – Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired Dec 27 | Soundtrack / Score
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 27 | Classical / Neo-Classical
-Ólafur Arnalds – saman | last aired Dec 27 | Classical / Neo-Classical
 Lubomyr Melnyk – The Six Day Moment | last aired Dec 27 | Classical / Neo-Classical
 Amália Rodrigues – Barco negro | last aired Dec 27 | World / Global
 Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 27 | Latin / Brasil
@@ -42,7 +40,6 @@ Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27 | Classical / Neo
 Claude Debussy – Clair de Lune: I | last aired Dec 27 | Classical / Neo-Classical
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27 | Soul / R&B
 Miles Davis – Flamenco Sketches | last aired Dec 27 | Jazz
-Nils Frahm – Ambre | last aired Dec 27 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Dec 27 | Rock
 The Band – The Weight (Remastered 2000) | last aired Dec 27 | Country / Americana
 Nils Frahm – All Melody | last aired Dec 27 | Classical / Neo-Classical
@@ -80,7 +77,6 @@ The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec
 Björk – Pagan Poetry | last aired Dec 27 | Alternative / Indie
 Laurie Anderson – Sharkey's Day (Album Version) | last aired Dec 27 | Alternative / Indie
 Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired Dec 27 | Hip-Hop / Rap
-The Doors – Riders on the Storm | last aired Dec 27 | Rock
 Portishead – Wandering Star | last aired Dec 27 | Trip-Hop
 Rufus Wainwright – Dinner At Eight | last aired Dec 27 | Classical / Neo-Classical
 Hozier – Cherry Wine (Live) | last aired Dec 27 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
 The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
+David Bowie – Rebel Rebel | last aired Dec 27 | Rock
+Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
+Kraftwerk – Das Model | last aired Dec 27 | Pop
+Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
