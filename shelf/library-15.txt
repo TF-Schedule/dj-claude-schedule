@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 11:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 11:15am PT.
 
-Diana Ross – I'm Coming Out | last aired Dec 26 | Soul / R&B
 Justice – D.A.N.C.E. | last aired Dec 26 | Electronic
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 26 | Disco / Dance
 Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
@@ -31,7 +30,6 @@ Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 27 | Soul / R
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | Jazz
 Elliott Smith – Independence Day | last aired Dec 27 | Folk / Singer-Songwriter
 Joni Mitchell – A Case of You | last aired Dec 27 | Folk / Singer-Songwriter
-Carole King – It's Too Late | last aired Dec 27 | Folk / Singer-Songwriter
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 27 | Alternative / Indie
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 27 | Jazz
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Floating Points – Last Bloom | last aired Dec 27 | Electronic
 Lianne La Havas – Sour Flower | last aired Dec 27 | Soul / R&B
 Mark Hollis – The Colour Of Spring | last aired Dec 27 | Rock
 Ashra – Sunrain | last aired Dec 27 | Electronic
+Cults – Gilded Lily | last aired Dec 27 | Alternative / Indie
+Ben&Ben – Leaves | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
