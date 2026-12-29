@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 5:45pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 6:00pm PT.
 
-Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
-The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
 Gary Numan – Cars | last aired Dec 25 | Pop
 Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
@@ -46,7 +44,6 @@ Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
 Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
 Sleeping At Last – Saturn | last aired Dec 25 | Folk / Singer-Songwriter
 Etta James – I'd Rather Go Blind | last aired Dec 25 | Blues
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 25 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Cocteau Twins – Ivo | last aired Dec 25 | Alternative / Indie
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
@@ -100,5 +97,8 @@ Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
 Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
 Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
 Tarkan – Şımarık | last aired Dec 26 | World / Global
+Djivan Gasparyan – Take My Heart | last aired Dec 26 | World / Global
+Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
+Teresa Teng – 月亮代表我的心 | last aired Dec 26 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 5:45pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 6:00pm PT.
 
-Djivan Gasparyan – Take My Heart | last aired Dec 26 | World / Global
-Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
-Teresa Teng – 月亮代表我的心 | last aired Dec 26 | World / Global
 Mariya Takeuchi – Plastic Love | last aired Dec 26 | Pop
 Crowded House – Weather With You | last aired Dec 26 | Rock
 Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
@@ -14,7 +11,6 @@ Yo-Yo Ma – Libertango | last aired Dec 26 | Latin / Brasil
 The Beatles – Strawberry Fields Forever | last aired Dec 26 | Rock
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 26 | Folk / Singer-Songwriter
 Portishead – Glory Box (Album Version) | last aired Dec 26 | Trip-Hop
-The Beatles – Golden Slumbers (Remastered) | last aired Dec 26 | Classical / Neo-Classical
 Björk – Venus As A Boy (Live) | last aired Dec 26 | Alternative / Indie
 Daft Punk – Around the World | last aired Dec 26 | Electronic
 Fleetwood Mac – Tusk | last aired Dec 26 | Rock
@@ -100,5 +96,9 @@ Aerosmith – Dream On | last aired Dec 26 | Rock
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
 Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer-Songwriter
 Johnny Cash – Folsom Prison Blues | last aired Dec 26 | Blues
+Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 26 | Disco / Dance
+Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
+Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
