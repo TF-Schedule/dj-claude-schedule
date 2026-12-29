@@ -1,7 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 12:45am PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 1:00am PT.
 
-Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
-Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
@@ -54,7 +52,6 @@ Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
 Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
-Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
 Tarkan – Şımarık | last aired Dec 26 | World / Global
 Djivan Gasparyan – Take My Heart | last aired Dec 26 | World / Global
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
@@ -100,5 +97,8 @@ Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | Roc
 AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 26 | World / Global
 Os Mutantes – A Minha Menina | last aired Dec 26 | Pop
 Survivor – Eye of the Tiger | last aired Dec 26 | Rock
+The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
+B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
+Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
