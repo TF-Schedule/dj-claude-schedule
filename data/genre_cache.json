@@ -3061,6 +3061,12 @@
 "film_hint": "",
 "genre": "Alternative"
 },
+"Dr. Hook|Sylvia's Mother (Album Version)": {
+"album": "Good For My Soul",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/e6/ce/87e6ce1e-e1a8-dbfd-2dfa-c89c13755ae4/43396645271.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "Pop"
+},
 "Dragonforce|Through The Fire And Flames": {
 "album": "Inhuman Rampage",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/85/fa/7385faf6-8acd-a5db-83b7-ebc91d37cf37/5400863135300_cover.jpg/100x100bb.jpg",
@@ -6097,6 +6103,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b7/c1/48/b7c1481a-5a92-4b71-ee35-ab7c890770da/5099996602256.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Electronic"
+},
+"Kraftwerk|The Telephone Call (2009 Remaster)": {
+"album": "",
+"artwork": "",
+"film_hint": "",
+"genre": ""
 },
 "Kraftwerk|Trans-Europe Express (2009 Remaster)": {
 "album": "Trans-Europe Express (2009 Remaster)",
@@ -10210,6 +10222,12 @@
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/3c/54/c23c5414-20d1-7aea-f0f5-187974c58d65/23UMGIM79990.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
 "genre": "Rock"
+},
+"Steely Dan|Rikki Don't Lose That Number": {
+"album": "",
+"artwork": "",
+"film_hint": "",
+"genre": ""
 },
 "Steely Dan|Time Out Of Mind": {
 "album": "Gaucho",
