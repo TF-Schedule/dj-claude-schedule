@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 7:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 7:15am PT.
 
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
@@ -63,7 +63,6 @@ B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
-The Staple Singers – I'll Take You There | last aired Dec 26 | Soul / R&B
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
 U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
@@ -100,5 +99,6 @@ Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 Santana – Maria Maria | last aired Dec 26 | Latin / Brasil
+David Bowie – Slow Burn | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
