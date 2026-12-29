@@ -1,10 +1,7 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 3:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 3:30pm PT.
 
-Stardust – Music Sounds Better With You | last aired Dec 26 | Electronic
 Moby – Natural Blues | last aired Dec 26 | Electronic
 The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
-Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
-Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
 Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
@@ -100,5 +97,8 @@ Joe Hisaishi – Asian Dream Song | last aired Dec 26 | Soundtrack / Score
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 26 | Soundtrack / Score
 Cat Power – The Greatest | last aired Dec 27 | Folk / Singer-Songwriter
 Chet Baker – My Funny Valentine | last aired Dec 27 | Jazz
+Elliott Smith – Angeles | last aired Dec 27 | Folk / Singer-Songwriter
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 27 | Soul / R&B
+Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
