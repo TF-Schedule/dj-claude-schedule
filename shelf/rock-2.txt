@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 5:30am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 5:45am PT.
 
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
 The Strokes – Last Nite | last aired Dec 12 | 89x
@@ -36,7 +36,6 @@ David Bowie – Space Oddity | last aired Dec 23 | 123x
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | 27x
 Fleetwood Mac – That's All for Everyone | last aired Dec 23 | 27x
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | 26x
-The Doobie Brothers – What a Fool Believes | last aired Dec 23 | 98x
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 23 | 12x
 Meat Loaf – Dead Ringer For Love (Album Version) | last aired Dec 23 | 11x
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | 15x
@@ -45,7 +44,6 @@ Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | 31x
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | 23x
 Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | 30x
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 23 | 15x
-Journey – Don't Stop Believin' (Album Version) | last aired Dec 23 | 33x
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | 35x
 The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | 23x
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | 26x
@@ -100,5 +98,7 @@ Gerry Rafferty – Baker Street | last aired Dec 27 | 45x
 City – Am Fenster | last aired Dec 27 | 8x
 Mark Hollis – The Colour Of Spring | last aired Dec 27 | 35x
 Natalie Imbruglia – Torn | last aired Dec 27 | 26x
+Gary Jules – Mad World | last aired Dec 27 | 42x
+Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | 3x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
