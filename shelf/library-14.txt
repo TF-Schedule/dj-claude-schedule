@@ -1,7 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 10:45pm PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 11:00pm PT.
 
-Bing Crosby – White Christmas | last aired Dec 25 | Christmas / Holiday
-Lemon Jelly – Ramblin' Man | last aired Dec 25 | Trip-Hop
 René Aubry – Steppe | last aired Dec 25 | Classical / Neo-Classical
 U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 25 | Alternative / Indie
 The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +98,7 @@ Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
+Beastie Boys – Sabotage | last aired Dec 26 | Hip-Hop / Rap
+Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 26 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
