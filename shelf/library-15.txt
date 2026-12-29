@@ -1,7 +1,5 @@
-Your whole library in one list – 2063 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 9:45pm PT.
+Your whole library in one list – 2063 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 10:00pm PT.
 
-Stardust – Music Sounds Better With You | last aired Dec 26 | Electronic
-Moby – Natural Blues | last aired Dec 26 | Electronic
 The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
@@ -13,7 +11,6 @@ Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
 Beastie Boys – Sabotage | last aired Dec 26 | Hip-Hop / Rap
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 26 | Latin / Brasil
-Beach House – Space Song | last aired Dec 26 | Alternative / Indie
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 26 | Alternative / Indie
 Modest Mouse – Float On | last aired Dec 26 | Alternative / Indie
 Billy Joel – Vienna (Album Version) | last aired Dec 26 | Pop
@@ -100,5 +97,8 @@ Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
 Earth, Wind & Fire – Shining Star | last aired Dec 26 | Soul / R&B
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
 Nirvana – Smells Like Teen Spirit | last aired Dec 26 | Alternative / Indie
+Pink Floyd – Money | last aired Dec 26 | Rock
+The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
+Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
