@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 7:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 7:45am PT.
 
-Khruangbin – A Calf Born In Winter | last aired Dec 27 | Soul / R&B
-Enya – Journey of the Angels | last aired Dec 27 | Christmas / Holiday
-Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 27 | Folk / Singer-Songwriter
 Alexander Malter – Pärt: Für Alina | last aired Dec 27 | Classical / Neo-Classical
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 27 | Jazz
@@ -10,7 +7,6 @@ Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 27 | Alternative
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 27 | Rock
 Peter Gabriel – Sledgehammer | last aired Dec 27 | Rock
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 27 | Pop
-Stevie Wonder – Higher Ground (Album Version) | last aired Dec 27 | Soul / R&B
 The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 27 | Rock
 Björk – Pagan Poetry | last aired Dec 27 | Alternative / Indie
 The Rolling Stones – You Can't Always Get What You Want | last aired Dec 27 | Rock
@@ -100,5 +96,9 @@ Pixies – Ana | last aired Dec 28 | Alternative / Indie
 Patti Smith Group – Dancing Barefoot | last aired Dec 28 | Alternative / Indie
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
 Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
+Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
+R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
+Tom Petty – Runnin' Down A Dream | last aired Dec 28 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

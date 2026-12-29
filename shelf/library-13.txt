@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1201-1300). Updated Dec 29, 7:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1201-1300). Updated Dec 29, 7:45am PT.
 
-Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
 La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
@@ -10,7 +9,6 @@ Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | Rock
 Donny Hathaway – This Christmas (LP Version) | last aired Dec 25 | Christmas / Holiday
 Norah Jones – The Christmas Waltz | last aired Dec 25 | Christmas / Holiday
 Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christmas / Holiday
-Erykah Badu – On & On | last aired Dec 25 | Jazz
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 25 | Folk / Singer-Songwriter
 Alexander Rybak – Fairytale | last aired Dec 25 | Pop
 Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +98,7 @@ Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwrite
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
+Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
+U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

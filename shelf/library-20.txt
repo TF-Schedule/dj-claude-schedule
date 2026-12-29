@@ -1,9 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 7:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 7:45am PT.
 
-The Beatles – Golden Slumbers (Remastered) | last aired Dec 28 | Classical / Neo-Classical
-P!nk – Raise Your Glass | last aired Dec 28 | Rock
-Melody Gardot – This Foolish Heart Could Love You | last aired Dec 28 | Jazz
-Duke Ellington – In A Sentimental Mood | last aired Dec 28 | Jazz
 Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 28 | Soundtrack / Score
 David Bowie – Starman (2012 Remaster) | last aired Dec 28 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 28 | Jazz
@@ -100,5 +96,9 @@ The Magnetic Fields – Born on a Train | last aired Dec 29 | Alternative / Indi
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 29 | Country / Americana
 Phoebe Bridgers – Kyoto | last aired Dec 29 | Alternative / Indie
 Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 29 | Other
+Eluvium – Indoor Swimming At The Space Station | last aired Dec 29 | Electronic
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 29 | Pop
+David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Pop
+Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
