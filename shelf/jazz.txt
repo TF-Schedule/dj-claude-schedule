@@ -1,4 +1,4 @@
-Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 6:45pm PT.
+Jazz – 143 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 28, 7:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -55,7 +55,6 @@ Steely Dan – Peg | last aired Dec 19 | 122x
 Steely Dan – Babylon Sisters | last aired Dec 19 | 66x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | 103x
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | 13x
-Yussef Kamaal – Strings of Light | last aired Dec 21 | 114x
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | 23x
 Shakatak – Night Birds | last aired Dec 22 | 33x
 SWV – Weak | last aired Dec 22 | 25x
@@ -91,7 +90,6 @@ John Coltrane – My Favorite Things | last aired Dec 26 | 63x
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | 14x
 Betty Carter – Moonlight in Vermont | last aired Dec 26 | 38x
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | 28x
-Laufey – Madwoman | last aired Dec 26 | 56x
 Chet Baker – My Funny Valentine | last aired Dec 27 | 138x
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | 28x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 27 | 62x
@@ -100,5 +98,7 @@ Hailu Mergia – Tezeta | last aired Dec 27 | 71x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 27 | 71x
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 27 | 90x
 Bobby Darin – Beyond the Sea | last aired Dec 27 | 39x
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 27 | 23x
+Julie London – Cry Me A River | last aired Dec 27 | 94x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

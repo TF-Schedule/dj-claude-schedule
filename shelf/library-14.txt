@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 6:45pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 7:15pm PT.
 
-Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
-Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
 Mark Knopfler – The Long Road | last aired Dec 25 | Country / Americana
 John T. Williams – Anything Goes | last aired Dec 25 | Jazz
 Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – andata | last aired Dec 26 | Classical / Neo-Classical
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
 Kate Bush – Under The Ivy | last aired Dec 26 | Pop
+Yo-Yo Ma – Libertango | last aired Dec 26 | Latin / Brasil
+The Beatles – Strawberry Fields Forever | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

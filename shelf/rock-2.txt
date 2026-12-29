@@ -1,4 +1,4 @@
-Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 6:45pm PT.
+Rock – 260 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 7:15pm PT.
 
 Styx – Mr. Roboto | last aired Dec 8 | 25x
 Rush – Tom Sawyer | last aired Dec 9 | 29x
@@ -7,7 +7,6 @@ King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
 Supertramp – School (Remastered 2010) | last aired Dec 11 | 1x
 The Strokes – Last Nite | last aired Dec 12 | 89x
 Pink Floyd – Have a Cigar | last aired Dec 12 | 23x
-Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 14 | 34x
 Sheryl Crow – All I Wanna Do | last aired Dec 15 | 30x
 Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | 24x
 Pink Floyd – Comfortably Numb | last aired Dec 15 | 20x
@@ -100,5 +99,6 @@ David Bowie – Slow Burn | last aired Dec 26 | 11x
 Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | 21x
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | 107x
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 26 | 17x
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | 20x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
