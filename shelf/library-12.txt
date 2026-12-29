@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 7:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 29, 8:00am PT.
 
-Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 24 | Electronic
 Ebo Taylor – Love And Death | last aired Dec 24 | World / Global
 Burna Boy – Last Last | last aired Dec 24 | Reggae / Dub
@@ -100,5 +99,6 @@ Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
