@@ -1,9 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 5:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 5:15pm PT.
 
-David Bowie – Rebel Rebel | last aired Dec 27 | Rock
-Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
-Kraftwerk – Das Model | last aired Dec 27 | Pop
-Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | Electronic
 ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
 Edith Piaf – La Vie en rose | last aired Dec 27 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Neil Young – Heart of Gold | last aired Dec 28 | Country / Americana
 Chet Baker – Almost Blue | last aired Dec 28 | Jazz
 Cibo Matto – Sugar Water (Album Version) | last aired Dec 28 | Trip-Hop
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | Jazz
+Khruangbin – Friday Morning | last aired Dec 28 | Soul / R&B
+Portishead – It Could Be Sweet | last aired Dec 28 | Trip-Hop
+Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28 | Alternative / Indie
+Kate Bush – Coffee Homeground | last aired Dec 28 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
