@@ -1,7 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 11:39pm PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 11:45pm PT.
 
-Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 26 | Soundtrack / Score
-Cat Power – The Greatest | last aired Dec 27 | Folk / Singer-Songwriter
 Chet Baker – My Funny Valentine | last aired Dec 27 | Jazz
 Elliott Smith – Angeles | last aired Dec 27 | Folk / Singer-Songwriter
 Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 27 | Soul / R&B
@@ -100,5 +98,7 @@ The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 27 | Folk / Singe
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 27 | Soundtrack / Score
 Miles Davis – Blue in Green | last aired Dec 27 | Jazz
 Floating Points – Last Bloom | last aired Dec 27 | Electronic
+Lianne La Havas – Sour Flower | last aired Dec 27 | Soul / R&B
+Mark Hollis – The Colour Of Spring | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

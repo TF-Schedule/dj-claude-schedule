@@ -1,7 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 11:39pm PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1401-1500). Updated Dec 28, 11:45pm PT.
 
-Billy Joel – Vienna (Album Version) | last aired Dec 26 | Pop
-Madness – Our House | last aired Dec 26 | Reggae / Dub
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 26 | Electronic
 Ngo Hong Quang – Núi Xưa | last aired Dec 26 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | Rock
@@ -100,5 +98,7 @@ The Beatles – Get Back (2021 Mix) | last aired Dec 26 | Country / Americana
 Grouper – Alien Observer | last aired Dec 26 | Folk / Singer-Songwriter
 Djivan Gasparyan – They Took My Love Away | last aired Dec 26 | World / Global
 Joe Hisaishi – Asian Dream Song | last aired Dec 26 | Soundtrack / Score
+Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 26 | Soundtrack / Score
+Cat Power – The Greatest | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
