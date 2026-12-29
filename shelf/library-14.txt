@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 1:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 1:30pm PT.
 
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 26 | Electronic
 Chic – Good Times (2018 Remaster) | last aired Dec 26 | Disco / Dance
@@ -10,7 +10,6 @@ The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
 Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
 Beastie Boys – Sabotage | last aired Dec 26 | Hip-Hop / Rap
@@ -47,7 +46,6 @@ R.E.M. – Endgame | last aired Dec 26 | Alternative / Indie
 The Moody Blues – A Simple Game | last aired Dec 26 | Rock
 Queen – Another One Bites The Dust | last aired Dec 26 | Disco / Dance
 Player – Baby Come Back | last aired Dec 26 | Rock
-Beck – Loser | last aired Dec 26 | Hip-Hop / Rap
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
 Joker Out – Novi Val | last aired Dec 26 | Alternative / Indie
@@ -100,5 +98,7 @@ Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
 Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
 Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
+Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
+Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
