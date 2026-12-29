@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 3:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 4:00am PT.
 
-Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 27 | Soundtrack / Score
-Sea Power – Instrument of Surrender | last aired Dec 27 | Soundtrack / Score
 Echo And The Bunnymen – The Killing Moon | last aired Dec 27 | Alternative / Indie
 Gigi Perez – Sailor Song | last aired Dec 27 | Folk / Singer-Songwriter
 This Mortal Coil – Song To The Siren | last aired Dec 27 | Alternative / Indie
@@ -38,7 +36,6 @@ Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27 | Electronic
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 27 | Pop
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 27 | Jazz
-Judy Collins – Bread and Roses | last aired Dec 27 | Folk / Singer-Songwriter
 Gerry Rafferty – Baker Street | last aired Dec 27 | Rock
 Anita Baker – Sweet Love | last aired Dec 27 | Jazz
 Dope Lemon – Honey Bones | last aired Dec 27 | Alternative / Indie
@@ -100,5 +97,8 @@ Sigur Rós – Hoppípolla | last aired Dec 27 | Alternative / Indie
 Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 27 | Soundtrack / Score
 Chavela Vargas – La llorona | last aired Dec 27 | Latin / Brasil
 Miriam Makeba – Pata Pata | last aired Dec 27 | World / Global
+João Gilberto – Chega de Saudade | last aired Dec 27 | Latin / Brasil
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 27 | World / Global
+Tomaso Albinoni – Adagio in G Minor | last aired Dec 27 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
