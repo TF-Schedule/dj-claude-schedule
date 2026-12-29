@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 4:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1601-1700). Updated Dec 28, 4:15pm PT.
 
-Lisa Gerrard – Sanvean - I Am Your Shadow | last aired Dec 27 | Classical / Neo-Classical
-Hailu Mergia – Tezeta | last aired Dec 27 | Jazz
-Dead Can Dance – Bird | last aired Dec 27 | World / Global
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 27 | Classical / Neo-Classical
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 27 | Soul / R&B
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 27 | Jazz
@@ -100,5 +97,8 @@ Gary Jules – Mad World | last aired Dec 27 | Rock
 Tears For Fears – Mad World | last aired Dec 27 | Pop
 Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27 | Alternative / Indie
+U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27 | Rock
+Soft Cell – Tainted Love | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 4:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1001-1100). Updated Dec 28, 4:15pm PT.
 
-Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
-Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
 Billie Eilish – when the party's over | last aired Dec 20 | Folk / Singer-Songwriter
 Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
@@ -100,5 +98,7 @@ Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
+Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
+Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 4:00pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 4:15pm PT.
 
-Grateful Dead – Eyes of the World | last aired Dec 25 | Rock
-Huey Lewis And The News – The Power Of Love | last aired Dec 25 | Rock
-Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 Tom Waits – House Where Nobody Lives | last aired Dec 25 | Blues
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songw
 Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
+Chris De Burgh – The Getaway | last aired Dec 26 | Rock
+Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
+U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
