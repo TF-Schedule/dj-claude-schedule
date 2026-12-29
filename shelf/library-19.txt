@@ -1,7 +1,5 @@
-Your whole library in one list – 2064 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 12:30am PT.
+Your whole library in one list – 2064 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 12:45am PT.
 
-Nils Frahm – Says | last aired Dec 28 | Classical / Neo-Classical
-Fleetwood Mac – Albatross | last aired Dec 28 | Blues
 Sufjan Stevens – Mystery of Love | last aired Dec 28 | Folk / Singer-Songwriter
 Cocteau Twins – Whales Tails | last aired Dec 28 | Electronic
 Robert Plant – Please Read The Letter | last aired Dec 28 | Country / Americana
@@ -100,5 +98,7 @@ Falco – Vienna Calling | last aired Dec 28 | Hip-Hop / Rap
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 28 | Pop
 Led Zeppelin – Going to California (Remaster) | last aired Dec 28 | Folk / Singer-Songwriter
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 28 | Folk / Singer-Songwriter
+Nina Simone – Feeling Good | last aired Dec 28 | Jazz
+Stevie Wonder – Golden Lady | last aired Dec 28 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
