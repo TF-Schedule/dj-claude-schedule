@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 12:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 1:00pm PT.
 
-Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
 Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
 Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
@@ -51,7 +49,6 @@ Ride – Vapour Trail | last aired Dec 27 | Alternative / Indie
 Nils Frahm – Familiar | last aired Dec 27 | Classical / Neo-Classical
 Björk – Hyperballad | last aired Dec 27 | Electronic
 Sigur Rós – Untitled #3 (Samskeyti) | last aired Dec 27 | Classical / Neo-Classical
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 27 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 27 | Classical / Neo-Classical
 Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
@@ -100,5 +97,8 @@ Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27 | Alternative /
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27 | Rock
 Dolly Parton – I Will Always Love You | last aired Dec 27 | Country / Americana
 Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 27 | Classical / Neo-Classical
+Glass Animals – Heat Waves (Stripped Back) | last aired Dec 27 | Alternative / Indie
+Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 27 | Latin / Brasil
+Joe Hisaishi – Departures (from 'Departures') | last aired Dec 27 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 12:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 1:00pm PT.
 
-Nightmares On Wax – Les Nuits | last aired Dec 27 | Trip-Hop
-Lisa Gerrard – Until We Meet Again | last aired Dec 27 | Classical / Neo-Classical
-Angélique Kidjo – Malaika | last aired Dec 27 | World / Global
 Amadou & Mariam – M' Bife | last aired Dec 27 | World / Global
 Gipsy Kings – Bamboleo | last aired Dec 27 | Latin / Brasil
 Susumu Yokota – Saku | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 28 | Classical / Neo-Classical
 Nick Drake – Northern Sky | last aired Dec 28 | Folk / Singer-Songwriter
 Gene Kelly – Singin' in the Rain | last aired Dec 28 | Soundtrack / Score
+The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | Rock
+José González – Heartbeats | last aired Dec 28 | Folk / Singer-Songwriter
+Iron & Wine – Naked as We Came | last aired Dec 28 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 29, 12:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 29, 1:00pm PT.
 
-Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
-Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
 Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
@@ -100,5 +98,7 @@ The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
 Shakatak – Night Birds | last aired Dec 22 | Jazz
 Sneaker Pimps – 6 Underground | last aired Dec 22 | Trip-Hop
+SWV – Weak | last aired Dec 22 | Jazz
+Beck – The New Pollution | last aired Dec 22 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
