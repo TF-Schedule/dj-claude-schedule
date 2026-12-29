@@ -1,4 +1,4 @@
-Rock – 262 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 10:15pm PT.
+Rock – 262 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 28, 10:30pm PT.
 
 King Crimson – In the Court of the Crimson King (Abridged) | last aired Dec 9 | 24x
 King Crimson – The Sheltering Sky | last aired Dec 9 | 19x
@@ -77,7 +77,6 @@ Lou Reed – Goodnight Ladies | last aired Dec 25 | 22x
 Thin Lizzy – Emerald | last aired Dec 26 | 32x
 Chris De Burgh – The Getaway | last aired Dec 26 | 16x
 Talk Talk – New Grass | last aired Dec 26 | 32x
-Crowded House – Weather With You | last aired Dec 26 | 2x
 The Beatles – Strawberry Fields Forever | last aired Dec 26 | 34x
 Fleetwood Mac – Tusk | last aired Dec 26 | 35x
 Tina Turner – The Best | last aired Dec 26 | 30x
@@ -100,5 +99,6 @@ Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired 
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | 20x
 Pink Floyd – Money | last aired Dec 26 | 16x
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | 12x
+Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | 45x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

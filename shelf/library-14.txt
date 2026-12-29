@@ -1,7 +1,5 @@
-Your whole library in one list – 2063 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 10:15pm PT.
+Your whole library in one list – 2063 titles, longest unplayed first (titles 1301-1400). Updated Dec 28, 10:30pm PT.
 
-Tom Jones – Cwm Rhondda | last aired Dec 25 | Classical / Neo-Classical
-Melody Gardot – If You Love Me | last aired Dec 25 | Jazz
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 25 | Reggae / Dub
 Bing Crosby – White Christmas | last aired Dec 25 | Christmas / Holiday
 Lemon Jelly – Ramblin' Man | last aired Dec 25 | Trip-Hop
@@ -54,7 +52,6 @@ Eluvium – Taken | last aired Dec 25 | Electronic
 Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
 Fleet Foxes – Helplessness Blues | last aired Dec 26 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
-Fleet Foxes – Mykonos | last aired Dec 26 | Classical / Neo-Classical
 Simon & Garfunkel – The Boxer | last aired Dec 26 | Folk / Singer-Songwriter
 Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
@@ -74,7 +71,6 @@ Wax Tailor – Just a Candle | last aired Dec 26 | Trip-Hop
 Tarkan – Şımarık | last aired Dec 26 | World / Global
 Djivan Gasparyan – Take My Heart | last aired Dec 26 | World / Global
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 26 | Soundtrack / Score
-Crowded House – Weather With You | last aired Dec 26 | Rock
 Claire Chevallier – Je te veux | last aired Dec 26 | Classical / Neo-Classical
 Hania Rani – Glass | last aired Dec 26 | Classical / Neo-Classical
 Kate Bush – Under The Ivy | last aired Dec 26 | Pop
@@ -100,5 +96,9 @@ Moby – Natural Blues | last aired Dec 26 | Electronic
 The Isley Brothers – Between the Sheets | last aired Dec 26 | Soul / R&B
 Rufus – Ain't Nobody (Album Version) | last aired Dec 26 | Disco / Dance
 Stevie Wonder – Master Blaster (Jammin') | last aired Dec 26 | Reggae / Dub
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 26 | Pop
+The Cure – Just Like Heaven (Album Version) | last aired Dec 26 | Alternative / Indie
+Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
