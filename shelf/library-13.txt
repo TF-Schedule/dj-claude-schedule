@@ -1,6 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 5:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1201-1300). Updated Dec 28, 5:30pm PT.
 
-Wings – Goodnight Tonight (Single Version) | last aired Dec 24 | Disco / Dance
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24 | Soul / R&B
 Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 24 | Country / Americana
 Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
@@ -15,7 +14,6 @@ Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 24 | Latin / Brasil
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
-Men At Work – Overkill | last aired Dec 24 | Alternative / Indie
 Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
@@ -100,5 +98,7 @@ Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 25 | Folk / Singer-Songwriter
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
+Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
+Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

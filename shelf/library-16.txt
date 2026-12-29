@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1501-1600). Updated Dec 28, 5:30pm PT.
 
-Betty Carter – Moonlight in Vermont | last aired Dec 26 | Jazz
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 26 | Classical / Neo-Classical
-Tina Turner – Private Dancer (Single Edit) | last aired Dec 26 | Rock
 Aerosmith – Dream On | last aired Dec 26 | Rock
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
 Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Helios – First Dream Called Ocean | last aired Dec 27 | Electronic
 Antonio Carlos Jobim – Wave | last aired Dec 27 | Latin / Brasil
 Christopher Cross – Sailing | last aired Dec 27 | Rock
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 27 | Soundtrack / Score
+Sea Power – Instrument of Surrender | last aired Dec 27 | Soundtrack / Score
+Echo And The Bunnymen – The Killing Moon | last aired Dec 27 | Alternative / Indie
+Gigi Perez – Sailor Song | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

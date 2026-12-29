@@ -1,8 +1,5 @@
-Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 5:15pm PT.
+Your whole library in one list – 2055 titles, longest unplayed first (titles 1801-1900). Updated Dec 28, 5:30pm PT.
 
-Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | Electronic
-ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
-Edith Piaf – La Vie en rose | last aired Dec 27 | Folk / Singer-Songwriter
 Laibach – The Whistleblowers | last aired Dec 27 | Rock
 The Cure – Pictures of You | last aired Dec 27 | Folk / Singer-Songwriter
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
@@ -100,5 +97,8 @@ Khruangbin – Friday Morning | last aired Dec 28 | Soul / R&B
 Portishead – It Could Be Sweet | last aired Dec 28 | Trip-Hop
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28 | Alternative / Indie
 Kate Bush – Coffee Homeground | last aired Dec 28 | Alternative / Indie
+Maria McKee – Life Is Sweet | last aired Dec 28 | Alternative / Indie
+Petra Haden – Moon River | last aired Dec 28 | Pop
+The Smashing Pumpkins – 1979 | last aired Dec 28 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
