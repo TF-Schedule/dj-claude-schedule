@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 7:15am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 7:30am PT.
 
 Toto – Georgy Porgy (album version) | last aired Dec 15 | 59x
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
@@ -43,7 +43,6 @@ Al Stewart – Year of the Cat | last aired Dec 24 | 39x
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | 15x
 Herbert Grönemeyer – Mensch | last aired Dec 24 | 7x
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | 28x
-Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 25 | 10x
 Journey – Lights (Album Version) | last aired Dec 25 | 30x
 AC/DC – Thunderstruck | last aired Dec 25 | 13x
 Benny Sings – Sailing | last aired Dec 25 | 33x
@@ -100,5 +99,6 @@ Toto – Rosanna (Album Version) | last aired Dec 28 | 88x
 Dire Straits – Sultans of Swing | last aired Dec 28 | 99x
 Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | 29x
 John Mayer – New Light | last aired Dec 28 | 199x
+Smash Mouth – Walkin' On The Sun | last aired Dec 28 | 19x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

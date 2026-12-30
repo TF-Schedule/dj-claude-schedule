@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 7:15am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 7:30am PT.
 
-Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 29 | Blues
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 29 | Country / Americana
-Wax Tailor – Just a Candle | last aired Dec 29 | Trip-Hop
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29 | Folk / Singer-Songwriter
 Hans Tanz – Neues Land | last aired Dec 29 | Latin / Brasil
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29 | Jazz
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 29 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired 
 Khruangbin – August 10 | last aired Dec 29 | Soul / R&B
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 29 | Latin / Brasil
 Sigur Rós – Hoppípolla | last aired Dec 29 | Alternative / Indie
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 29 | World / Global
+Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Classical / Neo-Classical
+Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 29 | Soundtrack / Score
+Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

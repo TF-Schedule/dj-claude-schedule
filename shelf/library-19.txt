@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 7:15am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 7:30am PT.
 
-Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 29 | World / Global
-Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Classical / Neo-Classical
-Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 29 | Soundtrack / Score
-Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
 Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
@@ -100,5 +96,9 @@ John Denver – Take Me Home, Country Roads | last aired Dec 29 | Country / Amer
 Sleeping At Last – Saturn | last aired Dec 29 | Folk / Singer-Songwriter
 Cyndi Lauper – All Through the Night | last aired Dec 29 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 29 | Alternative / Indie
+Shakatak – Night Birds | last aired Dec 29 | Jazz
+Stardust – Music Sounds Better With You | last aired Dec 29 | Electronic
+Arctic Monkeys – 505 | last aired Dec 29 | Alternative / Indie
+Eva Cassidy – Route 66 (Nightbird) | last aired Dec 29 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
