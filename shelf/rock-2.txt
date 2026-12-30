@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 4:45am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 5:00am PT.
 
 Toto – Georgy Porgy (album version) | last aired Dec 15 | 59x
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
@@ -16,7 +16,6 @@ Supertramp – Even In The Quietest Moments | last aired Dec 19 | 30x
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | 156x
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | 46x
 Caifanes – Afuera | last aired Dec 21 | 18x
-Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | 44x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | 1x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
 The Beatles – Rain (Remastered) | last aired Dec 22 | 27x
@@ -100,5 +99,6 @@ The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 28 
 Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | 40x
 Toto – Rosanna (Album Version) | last aired Dec 28 | 88x
 Dire Straits – Sultans of Swing | last aired Dec 28 | 99x
+Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | 29x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

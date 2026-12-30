@@ -1,7 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 4:45am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 5:00am PT.
 
-Carole King – So Far Away | last aired Dec 28 | Folk / Singer-Songwriter
-Neil Young – Heart of Gold | last aired Dec 28 | Country / Americana
 Chet Baker – Almost Blue | last aired Dec 28 | Jazz
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | Jazz
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28 | Alternative / Indie
@@ -100,5 +98,7 @@ Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | l
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | Jazz
 Al Di Meola – Red Moon | last aired Dec 28 | Jazz
 The Kinks – Waterloo Sunset | last aired Dec 28 | Rock
+Billy Joel – The River of Dreams (Album Version) | last aired Dec 28 | Soul / R&B
+Fela Kuti – Water No Get Enemy | last aired Dec 28 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

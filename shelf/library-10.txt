@@ -1,6 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 4:45am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 5:00am PT.
 
-Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
 Eric Clapton – Change the World | last aired Dec 19 | Blues
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
@@ -33,7 +32,6 @@ Mana – Rayando el Sol | last aired Dec 21 | Latin / Brasil
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
 Mumford & Sons – Awake My Soul | last aired Dec 21 | Folk / Singer-Songwriter
 Billie Eilish – BIRDS OF A FEATHER | last aired Dec 21 | Alternative / Indie
-Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 21 | Rock
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 21 | Disco / Dance
 Nemo – The Code | last aired Dec 21 | Pop
 Netta – TOY (Eurovision 2018 - Israel) | last aired Dec 21 | Pop
@@ -100,5 +98,7 @@ The War On Drugs – Under The Pressure | last aired Dec 23 | Country / American
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
+Marvin Gaye – Save The Children | last aired Dec 23 | Soul / R&B
+Haddaway – What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired Dec 23 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
