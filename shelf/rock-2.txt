@@ -1,11 +1,10 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 11:53pm PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 12:00am PT.
 
 Dire Straits – Money for Nothing | last aired Dec 15 | 29x
 Eagles – I Can't Tell You Why (2013 Remaster) | last aired Dec 15 | 22x
 Toto – Georgy Porgy (album version) | last aired Dec 15 | 59x
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | 59x
-Patti Smith – People Have the Power | last aired Dec 16 | 7x
 Ideal – Blaue Augen | last aired Dec 16 | 15x
 Katy Perry – Roar | last aired Dec 17 | 118x
 Roxette – The Look | last aired Dec 17 | 21x
@@ -100,5 +99,6 @@ Fleetwood Mac – Sara | last aired Dec 28 | 39x
 Neil Diamond – Sweet Caroline | last aired Dec 28 | 19x
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | 66x
 Little River Band – Cool Change | last aired Dec 28 | 26x
+The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | 19x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

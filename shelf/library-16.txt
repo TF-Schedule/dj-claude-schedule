@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 11:53pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 12:00am PT.
 
-Neil Young – Harvest Moon (Album Version) | last aired Dec 28 | Country / Americana
-Bon Iver – Holocene | last aired Dec 28 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 28 | Folk / Singer-Songwriter
 Massive Attack – Teardrop | last aired Dec 28 | Trip-Hop
 Hammock – Tape Recorder | last aired Dec 28 | Electronic
@@ -100,5 +98,7 @@ The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 28 
 Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | Rock
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 28 | Soul / R&B
 Toto – Rosanna (Album Version) | last aired Dec 28 | Rock
+Dire Straits – Sultans of Swing | last aired Dec 28 | Rock
+Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
