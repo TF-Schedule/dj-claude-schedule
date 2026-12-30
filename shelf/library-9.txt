@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 801-900). Updated Dec 29, 6:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 801-900). Updated Dec 29, 6:30pm PT.
 
-Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
 The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
@@ -100,5 +99,6 @@ Abor & Tynna – Baller | last aired Dec 18 | Pop
 ByeAlex – Kedvesem (Original) | last aired Dec 18 | Alternative / Indie
 Marija Šerifović – Molitva | last aired Dec 18 | World / Global
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 18 | Pop
+Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
