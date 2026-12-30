@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 7:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 7:45pm PT.
 
-David Bowie – Slip Away | last aired Dec 22 | Alternative / Indie
 Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
 Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
 Tenacious D – Tribute | last aired Dec 22 | Rock
@@ -100,5 +99,6 @@ Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
+The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

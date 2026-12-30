@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 7:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 7:45pm PT.
 
-Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
-The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
 David Bowie – Rebel Rebel | last aired Dec 27 | Rock
@@ -100,5 +97,8 @@ Maria McKee – Life Is Sweet | last aired Dec 28 | Alternative / Indie
 Petra Haden – Moon River | last aired Dec 28 | Pop
 The Smashing Pumpkins – 1979 | last aired Dec 28 | Alternative / Indie
 Neil Diamond – Sweet Caroline | last aired Dec 28 | Rock
+Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
+Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | Rock
+Acker Bilk – Stranger On The Shore | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

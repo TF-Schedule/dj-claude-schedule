@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 7:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 7:45pm PT.
 
-Ride – Vapour Trail | last aired Dec 27 | Alternative / Indie
-Björk – Hyperballad | last aired Dec 27 | Electronic
-Sigur Rós – Untitled #3 (Samskeyti) | last aired Dec 27 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 27 | Classical / Neo-Classical
 Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
@@ -100,5 +97,8 @@ Luther Vandross – A House Is Not A Home | last aired Dec 27 | Soul / R&B
 Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
 The Sundays – Folk Song | last aired Dec 27 | Pop
 Dolly Parton – Jolene | last aired Dec 27 | Country / Americana
+Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
+A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
+The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

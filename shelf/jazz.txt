@@ -1,4 +1,4 @@
-Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 7:30pm PT.
+Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 7:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -68,7 +68,6 @@ Lianne La Havas – Unstoppable | last aired Dec 24 | 99x
 John Coltrane – Lush Life | last aired Dec 24 | 59x
 Nat King Cole – Nature Boy | last aired Dec 25 | 73x
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | 30x
-John T. Williams – Anything Goes | last aired Dec 25 | 10x
 Natalie Cole – At Last | last aired Dec 25 | 19x
 Melody Gardot – Over The Rainbow (Live) | last aired Dec 25 | 19x
 Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | 62x
@@ -100,5 +99,6 @@ Melody Gardot – La chanson des vieux amants | last aired Dec 28 | 19x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 28 | 52x
 Chet Baker – Almost Blue | last aired Dec 28 | 90x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | 113x
+Acker Bilk – Stranger On The Shore | last aired Dec 28 | 22x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

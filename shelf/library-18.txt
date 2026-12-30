@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 7:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 7:45pm PT.
 
-Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 28 | Rock
-Fela Kuti – Water No Get Enemy | last aired Dec 28 | World / Global
-Patricia Kaas – La mer | last aired Dec 28 | Jazz
 Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 28 | Classical / Neo-Classical
 Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 28 | Soundtrack / Score
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 28 | Rock
@@ -100,5 +97,8 @@ Ryuichi Sakamoto – andata | last aired Dec 28 | Classical / Neo-Classical
 Blondie – Call Me | last aired Dec 28 | Disco / Dance
 Jim Croce – Operator (That's Not the Way It Feels) | last aired Dec 28 | Rock
 Electric Light Orchestra – Telephone Line | last aired Dec 28 | Rock
+The Replacements – Answering Machine | last aired Dec 28 | Rock
+Steely Dan – Rikki Don't Lose That Number | last aired Dec 28 | Jazz
+Kraftwerk – The Telephone Call (2009 Remaster) | last aired Dec 28 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
