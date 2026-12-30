@@ -1,6 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1201-1300). Updated Dec 30, 7:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1201-1300). Updated Dec 30, 7:45am PT.
 
-Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / Singer-Songwriter
 Wonder Girls – Rewind | last aired Dec 25 | World / Global
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
@@ -31,7 +30,6 @@ Daft Punk – Around the World | last aired Dec 26 | Electronic
 Fleetwood Mac – Tusk | last aired Dec 26 | Rock
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
-Tina Turner – The Best | last aired Dec 26 | Rock
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
 Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 26 | Electronic
 Portishead – Sour Times | last aired Dec 26 | Trip-Hop
@@ -100,5 +98,7 @@ Madonna – Holiday | last aired Dec 26 | Disco / Dance
 Diana Ross – I'm Coming Out | last aired Dec 26 | Soul / R&B
 Justice – D.A.N.C.E. | last aired Dec 26 | Electronic
 Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
+The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

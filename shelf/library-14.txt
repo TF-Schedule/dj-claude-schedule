@@ -1,7 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 7:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 7:45am PT.
 
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | Rock
-The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | Rock
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
@@ -41,7 +39,6 @@ Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 27 | Soundtrack / Score
 La Fenice – Le Chant des oiseaux | last aired Dec 27 | Classical / Neo-Classical
 Q Lazzarus – Goodbye Horses - Single | last aired Dec 27 | Pop
 Solange – Cranes in the Sky | last aired Dec 27 | Trip-Hop
-Breakestra – Back At The Boathouse | last aired Dec 27 | Soul / R&B
 Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27 | Electronic
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 27 | Pop
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 27 | Jazz
@@ -100,5 +97,8 @@ Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired D
 Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
 Nat King Cole – Autumn Leaves | last aired Dec 27 | Pop
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 27 | Folk / Singer-Songwriter
+Kim Carnes – More Love | last aired Dec 27 | Rock
+Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
+Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

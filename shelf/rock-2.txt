@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 7:30am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 7:45am PT.
 
 Toto – Georgy Porgy (album version) | last aired Dec 15 | 59x
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
@@ -53,7 +53,6 @@ Thin Lizzy – Emerald | last aired Dec 26 | 32x
 Chris De Burgh – The Getaway | last aired Dec 26 | 16x
 Talk Talk – New Grass | last aired Dec 26 | 32x
 Fleetwood Mac – Tusk | last aired Dec 26 | 35x
-Tina Turner – The Best | last aired Dec 26 | 30x
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | 75x
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | 40x
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | 32x
@@ -100,5 +99,6 @@ Dire Straits – Sultans of Swing | last aired Dec 28 | 99x
 Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | 29x
 John Mayer – New Light | last aired Dec 28 | 199x
 Smash Mouth – Walkin' On The Sun | last aired Dec 28 | 19x
+Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 28 | 45x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
