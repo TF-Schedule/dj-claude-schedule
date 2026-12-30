@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 9:15am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 9:30am PT.
 
 Toto – Georgy Porgy (album version) | last aired Dec 15 | 59x
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
@@ -64,7 +64,6 @@ Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | 35x
 David Bowie – Slow Burn | last aired Dec 26 | 11x
 Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | 21x
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | 107x
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | 20x
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | 12x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | 45x
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | 1x
@@ -100,5 +99,6 @@ Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 28 | 45x
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 28 | 35x
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28 | 22x
 The Tragically Hip – Long Time Running | last aired Dec 28 | 25x
+The Rolling Stones – Paint It, Black | last aired Dec 28 | 175x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
