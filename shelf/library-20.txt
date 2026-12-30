@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 11:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 11:30pm PT.
 
-Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
-The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29 | Rock
 Kate Bush – Under The Ivy | last aired Dec 29 | Pop
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 29 | Folk / Singer-Songwriter
 Pink Floyd – Money | last aired Dec 29 | Rock
@@ -42,7 +40,6 @@ Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 29 | Jazz
 Gonzales – Gogol | last aired Dec 29 | Classical / Neo-Classical
 Ryuichi Sakamoto – energy flow | last aired Dec 29 | Classical / Neo-Classical
 Sampha – (No One Knows Me) Like the Piano | last aired Dec 29 | Electronic
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 29 | Classical / Neo-Classical
 Styx – Mr. Roboto | last aired Dec 29 | Rock
 The Police – Roxanne (Remastered 2003) | last aired Dec 29 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29 | Rock
@@ -100,5 +97,8 @@ Shakatak – Night Birds | last aired Dec 29 | Jazz
 Stardust – Music Sounds Better With You | last aired Dec 29 | Electronic
 Arctic Monkeys – 505 | last aired Dec 29 | Alternative / Indie
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 29 | Blues
+Nils Frahm – Familiar | last aired Dec 29 | Classical / Neo-Classical
+Boyz II Men – End Of The Road (Album Version) | last aired Dec 29 | Soul / R&B
+Steely Dan – Home At Last | last aired Dec 29 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

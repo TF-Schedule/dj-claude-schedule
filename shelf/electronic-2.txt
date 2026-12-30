@@ -1,4 +1,4 @@
-Electronic – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 11:15pm PT.
+Electronic – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 11:30pm PT.
 
 Burial – Etched Headplate | last aired Dec 8 | 22x
 Groove Armada – My Friend (Album Version) | last aired Dec 8 | 15x
@@ -44,7 +44,6 @@ Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 26 | 63x
 Moby – Natural Blues | last aired Dec 26 | 10x
 Mort Garson – Plantasia | last aired Dec 26 | 57x
 Justice – D.A.N.C.E. | last aired Dec 26 | 45x
-Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 27 | 36x
 Helios – First Dream Called Ocean | last aired Dec 27 | 122x
 Tycho – Awake | last aired Dec 27 | 134x
 Björk – Hyperballad | last aired Dec 27 | 33x
@@ -58,7 +57,6 @@ Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec
 Cigarettes After Sex – Apocalypse | last aired Dec 27 | 121x
 Tycho – A Walk | last aired Dec 27 | 124x
 Tycho – Dive | last aired Dec 27 | 119x
-Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 27 | 139x
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 27 | 39x
 Hammock – Tape Recorder | last aired Dec 28 | 150x
 Home – We're Finally Landing | last aired Dec 28 | 23x
@@ -100,5 +98,7 @@ David Bowie – Warszawa (2017 Remaster) | last aired Dec 29 | 7x
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 29 | 37x
 Sampha – (No One Knows Me) Like the Piano | last aired Dec 29 | 75x
 Stardust – Music Sounds Better With You | last aired Dec 29 | 17x
+Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | 118x
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 29 | 36x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/electronic-3.txt
