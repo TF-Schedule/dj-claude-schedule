@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 4:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 4:30pm PT.
 
-Tim Cappello – I Still Believe | last aired Dec 27 | Soundtrack / Score
-Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 27 | World / Global
-Brian Eno – Capsule | last aired Dec 27 | Electronic
 Jeff Buckley – Lilac Wine | last aired Dec 27 | Folk / Singer-Songwriter
 Iron & Wine – Such Great Heights | last aired Dec 27 | Folk / Singer-Songwriter
 Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 27 | Folk / Singer-Songwriter
@@ -22,7 +19,6 @@ Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 27 | Fol
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 27 | Jazz
 Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 27 | Alternative / Indie
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 27 | Rock
-The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 27 | Rock
 Björk – Pagan Poetry | last aired Dec 27 | Alternative / Indie
 Laurie Anderson – Sharkey's Day (Album Version) | last aired Dec 27 | Alternative / Indie
 Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired Dec 27 | Hip-Hop / Rap
@@ -100,5 +96,9 @@ Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
 Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
 Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
+R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
+Tom Petty – Runnin' Down A Dream | last aired Dec 28 | Country / Americana
+Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 28 | Latin / Brasil
+Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
