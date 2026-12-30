@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 10:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 10:30pm PT.
 
-Go_A – SHUM | last aired Dec 28 | Folk / Singer-Songwriter
 Paul Simon – Further to Fly | last aired Dec 28 | Country / Americana
 Rihanna – Umbrella (Album Version) | last aired Dec 28 | Soul / R&B
 Dolly Parton – Coat of Many Colors | last aired Dec 28 | Country / Americana
@@ -100,5 +99,6 @@ Claire Chevallier – Je te veux | last aired Dec 28 | Classical / Neo-Classical
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 28 | Classical / Neo-Classical
 Tim Hecker – Harmony in Blue I | last aired Dec 28 | Electronic
 Eluvium – Taken | last aired Dec 28 | Electronic
+Tim Hecker – In the Fog I | last aired Dec 29 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
