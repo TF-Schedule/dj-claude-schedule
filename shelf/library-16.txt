@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 11:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 11:45am PT.
 
-Max Richter – On the Nature of Daylight | last aired Dec 28 | Classical / Neo-Classical
-Sun's Signature – Golden Air | last aired Dec 28 | Alternative / Indie
-Sufjan Stevens – Should Have Known Better | last aired Dec 28 | Folk / Singer-Songwriter
-Ali Farka Touré – Soukora | last aired Dec 28 | Blues
 Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | Rock
 Cesária Evora – Petit pays | last aired Dec 28 | World / Global
 Khruangbin – May Ninth | last aired Dec 28 | Soul / R&B
@@ -100,5 +96,9 @@ Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 28 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 28 | Pop
+Sheryl Crow – The First Cut Is The Deepest | last aired Dec 28 | Country / Americana
+Janis Joplin – Me and Bobby McGee | last aired Dec 28 | Blues
+Patsy Cline – Crazy (Single Version) | last aired Dec 28 | Country / Americana
+Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

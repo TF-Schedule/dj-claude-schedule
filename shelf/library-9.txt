@@ -1,7 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 801-900). Updated Dec 30, 11:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 801-900). Updated Dec 30, 11:45am PT.
 
-Foo Fighters – Everlong | last aired Dec 14 | Alternative / Indie
-Hooverphonic – 2 Wicky | last aired Dec 14 | Trip-Hop
 Thievery Corporation – Le Coeur | last aired Dec 14 | Latin / Brasil
 Moloko – Being Is Bewildering | last aired Dec 14 | Trip-Hop
 Muddy Waters – Mannish Boy | last aired Dec 15 | Blues
@@ -100,5 +98,7 @@ Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
+The Cure – A Forest | last aired Dec 19 | Alternative / Indie
+A-Ha – Take On Me (MTV Unplugged) | last aired Dec 19 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

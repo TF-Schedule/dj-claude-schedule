@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 11:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 11:45am PT.
 
-Alice Coltrane – Journey In Satchidananda | last aired Dec 29 | Jazz
-Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29 | Jazz
-Edith Piaf – La Vie en rose | last aired Dec 29 | Folk / Singer-Songwriter
-Laibach – The Whistleblowers | last aired Dec 29 | Rock
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 29 | Soundtrack / Score
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 29 | Classical / Neo-Classical
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 29 | Soundtrack / Score
@@ -100,5 +96,9 @@ Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30 | Alt
 The Kinks – Waterloo Sunset | last aired Dec 30 | Rock
 Little River Band – Cool Change | last aired Dec 30 | Rock
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 30 | Country / Americana
+Billy Joel – The River of Dreams (Album Version) | last aired Dec 30 | Soul / R&B
+Petra Haden – Moon River | last aired Dec 30 | Pop
+Geowulf – Saltwater | last aired Dec 30 | Alternative / Indie
+Okkervil River – Lost Coastlines | last aired Dec 30 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

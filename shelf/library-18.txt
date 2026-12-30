@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 11:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 11:45am PT.
 
-Santana – Samba Pa Ti | last aired Dec 29 | Latin / Brasil
-Grateful Dead – Eyes of the World | last aired Dec 29 | Rock
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29 | Country / Americana
-Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29 | Soul / R&B
 Steve Miller Band – The Joker | last aired Dec 29 | Blues
 Huey Lewis And The News – The Power Of Love | last aired Dec 29 | Rock
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 29 | Alternative / Indie
@@ -100,5 +96,9 @@ The Police – Roxanne (Remastered 2003) | last aired Dec 29 | Alternative / Ind
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29 | Rock
 Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 29 | Rock
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 29 | Rock
+Beck – Loser | last aired Dec 29 | Hip-Hop / Rap
+Nirvana – Smells Like Teen Spirit | last aired Dec 29 | Alternative / Indie
+Donna Summer – I Feel Love | last aired Dec 29 | Disco / Dance
+Black Sabbath – Paranoid | last aired Dec 29 | Metal
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

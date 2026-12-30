@@ -1,7 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 11:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 11:45am PT.
 
-ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
-The Cure – Pictures of You | last aired Dec 27 | Folk / Singer-Songwriter
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
 Hozier – From Eden | last aired Dec 27 | Soul / R&B
 Björk – Unravel | last aired Dec 27 | Alternative / Indie
@@ -17,7 +15,6 @@ Susumu Yokota – Saku | last aired Dec 27 | Classical / Neo-Classical
 Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 27 | Latin / Brasil
 Mitski – My Love Mine All Mine | last aired Dec 27 | Folk / Singer-Songwriter
 A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
-Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 27 | Christmas / Holiday
 Dot Allison – Bleached By The Sun | last aired Dec 27 | Alternative / Indie
 Ludovico Einaudi – Primavera | last aired Dec 27 | Classical / Neo-Classical
 Tycho – Dive | last aired Dec 27 | Electronic
@@ -50,7 +47,6 @@ Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City |
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 28 | Electronic
 Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | Jazz
 Nils Frahm – Says | last aired Dec 28 | Classical / Neo-Classical
-Cocteau Twins – Whales Tails | last aired Dec 28 | Electronic
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28 | Soul / R&B
 Bon Iver – Skinny Love | last aired Dec 28 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired D
 Bonobo – Cirrus | last aired Dec 28 | Trip-Hop
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 28 | Soundtrack / Score
 Boards of Canada – Roygbiv | last aired Dec 28 | Electronic
+Max Richter – On the Nature of Daylight | last aired Dec 28 | Classical / Neo-Classical
+Sun's Signature – Golden Air | last aired Dec 28 | Alternative / Indie
+Sufjan Stevens – Should Have Known Better | last aired Dec 28 | Folk / Singer-Songwriter
+Ali Farka Touré – Soukora | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
