@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 5:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 5:15pm PT.
 
-Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 27 | Soul / R&B
-Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 27 | Blues
-Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
 Nat King Cole – Autumn Leaves | last aired Dec 27 | Pop
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 27 | Folk / Singer-Songwriter
 Kim Carnes – More Love | last aired Dec 27 | Rock
@@ -100,5 +97,8 @@ Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City |
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 28 | Country / Americana
 Suzanne Ciani – Oceanium | last aired Dec 28 | Electronic
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 28 | Electronic
+Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 28 | Electronic
+Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | Jazz
+Nils Frahm – Says | last aired Dec 28 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

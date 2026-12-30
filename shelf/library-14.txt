@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 5:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 5:15pm PT.
 
-Billy Joel – Vienna (Album Version) | last aired Dec 26 | Pop
-Madness – Our House | last aired Dec 26 | Reggae / Dub
-Ngo Hong Quang – Núi Xưa | last aired Dec 26 | Jazz
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | Rock
 AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 26 | World / Global
 Os Mutantes – A Minha Menina | last aired Dec 26 | Pop
@@ -100,5 +97,8 @@ Hailu Mergia – Tezeta | last aired Dec 27 | Jazz
 Dead Can Dance – Bird | last aired Dec 27 | World / Global
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 27 | Classical / Neo-Classical
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 27 | Soul / R&B
+Aster Aweke – Tizita | last aired Dec 27 | World / Global
+Bobby Darin – Beyond the Sea | last aired Dec 27 | Jazz
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 27 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

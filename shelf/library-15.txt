@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 5:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 5:15pm PT.
 
-Aster Aweke – Tizita | last aired Dec 27 | World / Global
-Bobby Darin – Beyond the Sea | last aired Dec 27 | Jazz
-Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 27 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 27 | Electronic
 Antonio Carlos Jobim – Wave | last aired Dec 27 | Latin / Brasil
 Christopher Cross – Sailing | last aired Dec 27 | Rock
@@ -100,5 +97,8 @@ Iron & Wine – Such Great Heights | last aired Dec 27 | Folk / Singer-Songwrite
 Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 27 | Folk / Singer-Songwriter
 The Temprees – At Last | last aired Dec 27 | Soul / R&B
 Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 27 | Alternative / Indie
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 27 | Soul / R&B
+Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 27 | Blues
+Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
