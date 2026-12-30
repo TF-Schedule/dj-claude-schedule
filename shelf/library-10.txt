@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 2:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 2:45pm PT.
 
-Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
-The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
@@ -100,5 +98,7 @@ Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | Rock
 Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Dec 23 | Country / Americana
 Soda Stereo – Luna Roja (Remasterizado 2007) | last aired Dec 23 | Rock
 Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
+Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
+Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
