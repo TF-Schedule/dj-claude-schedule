@@ -1,11 +1,9 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 10:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 10:15am PT.
 
-The Sundays – Folk Song | last aired Dec 27 | Pop
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
 The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
 Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
-Kraftwerk – Das Model | last aired Dec 27 | Pop
 Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | Electronic
 ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
@@ -100,5 +98,7 @@ Steely Dan – Kid Charlemagne | last aired Dec 28 | Jazz
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 28 | Rock
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 28 | Trip-Hop
 Lou Reed – Perfect Day | last aired Dec 28 | Rock
+Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | Rock
+Stevie Wonder – Living For The City (Album Version) | last aired Dec 28 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
