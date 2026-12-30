@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 11:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 11:45pm PT.
 
-The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 28 | Rock
-Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | Rock
-Stevie Wonder – Living For The City (Album Version) | last aired Dec 28 | Soul / R&B
 Toto – Rosanna (Album Version) | last aired Dec 28 | Rock
 Dire Straits – Sultans of Swing | last aired Dec 28 | Rock
 Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28 | Blues
@@ -100,5 +97,8 @@ Guns N' Roses – November Rain | last aired Dec 28 | Folk / Singer-Songwriter
 10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 28 | Rock
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 28 | Electronic
 The Magnetic Fields – The Book of Love | last aired Dec 28 | Classical / Neo-Classical
+Clannad – Theme From Harry's Game | last aired Dec 28 | Pop
+Ben E. King – Stand By Me | last aired Dec 28 | Soul / R&B
+10,000 Maniacs – Like the Weather | last aired Dec 28 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

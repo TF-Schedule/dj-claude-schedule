@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 11:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 29, 11:45pm PT.
 
-The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
 The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
@@ -51,7 +50,6 @@ Daft Punk – Voyager | last aired Dec 23 | Disco / Dance
 Chuck Berry – Johnny B. Goode | last aired Dec 23 | Rock
 Sun Ra – Images | last aired Dec 23 | Jazz
 Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23 | Alternative / Indie
-Marconi Union – Weightless | last aired Dec 23 | Electronic
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23 | Electronic
 John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 23 | Country / Americana
 Tiny Habits – Right In Front Of Me | last aired Dec 23 | World / Global
@@ -100,5 +98,7 @@ Bobby Vinton – Blue Velvet | last aired Dec 24 | Folk / Singer-Songwriter
 I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
 Gary Moore – Parisienne Walkways | last aired Dec 24 | Blues
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
+Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
+Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
