@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 11:45am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 12:00pm PT.
 
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 15 | 59x
@@ -49,7 +49,6 @@ Lou Reed – Goodnight Ladies | last aired Dec 25 | 22x
 Thin Lizzy – Emerald | last aired Dec 26 | 32x
 Chris De Burgh – The Getaway | last aired Dec 26 | 16x
 Talk Talk – New Grass | last aired Dec 26 | 32x
-Fleetwood Mac – Tusk | last aired Dec 26 | 35x
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | 75x
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | 40x
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | 32x
@@ -100,5 +99,6 @@ The Tragically Hip – Long Time Running | last aired Dec 28 | 25x
 The Rolling Stones – Paint It, Black | last aired Dec 28 | 175x
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 28 | 143x
 Fleetwood Mac – The Ledge | last aired Dec 28 | 24x
+P!nk – Raise Your Glass | last aired Dec 28 | 3x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
