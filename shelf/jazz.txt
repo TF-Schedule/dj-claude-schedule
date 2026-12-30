@@ -1,4 +1,4 @@
-Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 9:15pm PT.
+Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 9:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -85,7 +85,6 @@ Getatchèw Mèkurya – Shellela | last aired Dec 27 | 41x
 Hailu Mergia – Tezeta | last aired Dec 27 | 71x
 Bobby Darin – Beyond the Sea | last aired Dec 27 | 39x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 27 | 7x
-Miles Davis – Flamenco Sketches | last aired Dec 27 | 27x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 27 | 42x
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 27 | 36x
 Chet Baker – You Don't Know What Love Is | last aired Dec 27 | 56x
@@ -100,5 +99,6 @@ Acker Bilk – Stranger On The Shore | last aired Dec 28 | 22x
 Diana Krall – How Deep Is The Ocean | last aired Dec 28 | 40x
 Bill Evans – Peace Piece (Album Version) | last aired Dec 28 | 223x
 Steely Dan – Kid Charlemagne | last aired Dec 28 | 29x
+The Dave Brubeck Quartet – Take Five | last aired Dec 28 | 75x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
