@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 2:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 3:00am PT.
 
-Claude Debussy – Clair de Lune: I | last aired Dec 27 | Classical / Neo-Classical
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27 | Soul / R&B
 The Band – The Weight (Remastered 2000) | last aired Dec 27 | Country / Americana
 Richard O Brien – The Time Warp | last aired Dec 27 | Rock
@@ -77,7 +76,6 @@ Bon Iver – Holocene | last aired Dec 28 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 28 | Folk / Singer-Songwriter
 Massive Attack – Teardrop | last aired Dec 28 | Trip-Hop
 Hammock – Tape Recorder | last aired Dec 28 | Electronic
-Home – We're Finally Landing | last aired Dec 28 | Electronic
 Boards of Canada – Olson | last aired Dec 28 | Electronic
 Men I Trust – Show Me How | last aired Dec 28 | Alternative / Indie
 Pixies – Ana | last aired Dec 28 | Alternative / Indie
@@ -100,5 +98,7 @@ Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | Jazz
 Nils Frahm – Says | last aired Dec 28 | Classical / Neo-Classical
 Fleetwood Mac – Albatross | last aired Dec 28 | Blues
 Sufjan Stevens – Mystery of Love | last aired Dec 28 | Folk / Singer-Songwriter
+Cocteau Twins – Whales Tails | last aired Dec 28 | Electronic
+Robert Plant – Please Read The Letter | last aired Dec 28 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

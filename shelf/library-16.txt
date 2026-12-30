@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 2:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 3:00am PT.
 
-Cocteau Twins – Whales Tails | last aired Dec 28 | Electronic
-Robert Plant – Please Read The Letter | last aired Dec 28 | Country / Americana
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 28 | Folk / Singer-Songwriter
 Pink Floyd – Wish You Were Here | last aired Dec 28 | Rock
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
@@ -14,7 +12,6 @@ Don McLean – Vincent | last aired Dec 28 | Folk / Singer-Songwriter
 Carole King – So Far Away | last aired Dec 28 | Folk / Singer-Songwriter
 Neil Young – Heart of Gold | last aired Dec 28 | Country / Americana
 Chet Baker – Almost Blue | last aired Dec 28 | Jazz
-Cibo Matto – Sugar Water (Album Version) | last aired Dec 28 | Trip-Hop
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | Jazz
 Khruangbin – Friday Morning | last aired Dec 28 | Soul / R&B
 Portishead – It Could Be Sweet | last aired Dec 28 | Trip-Hop
@@ -100,5 +97,8 @@ Boney M. – Sunny | last aired Dec 28 | Disco / Dance
 John Mayer – New Light | last aired Dec 28 | Rock
 Stevie Wonder – Summer Soft | last aired Dec 28 | Soul / R&B
 Garbage – Only Happy When It Rains | last aired Dec 28 | Alternative / Indie
+Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 28 | Pop
+Smash Mouth – Walkin' On The Sun | last aired Dec 28 | Rock
+Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
