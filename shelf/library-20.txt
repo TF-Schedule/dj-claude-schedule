@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 2:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 2:52pm PT.
 
-Survivor – Eye of the Tiger | last aired Dec 30 | Rock
-King Crimson – The Sheltering Sky | last aired Dec 30 | Rock
 Patti Smith – Wing | last aired Dec 30 | Folk / Singer-Songwriter
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 30 | Classical / Neo-Classical
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30 | Pop
@@ -100,5 +98,7 @@ David Bowie – Space Oddity | last aired Dec 30 | Rock
 Miracles of Modern Science – Dear Pressure | last aired Dec 30 | Alternative / Indie
 Don McLean – Vincent | last aired Dec 30 | Folk / Singer-Songwriter
 Pink Floyd – Wish You Were Here | last aired Dec 30 | Rock
+Dolly Parton – Jolene | last aired Dec 30 | Country / Americana
+Blondie – Call Me | last aired Dec 30 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
