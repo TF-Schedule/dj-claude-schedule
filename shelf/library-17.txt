@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 2:15am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 2:22am PT.
 
-Nina Simone – Feeling Good | last aired Dec 28 | Jazz
-Stevie Wonder – Golden Lady | last aired Dec 28 | Soul / R&B
 The Supremes – Automatically Sunshine | last aired Dec 28 | Soul / R&B
 Boney M. – Sunny | last aired Dec 28 | Disco / Dance
 John Mayer – New Light | last aired Dec 28 | Rock
@@ -100,5 +98,7 @@ Laufey – Madwoman | last aired Dec 28 | Jazz
 Yussef Kamaal – Strings of Light | last aired Dec 28 | Jazz
 Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28 | Rock
+Johnny Cash – Hurt (Album Version) | last aired Dec 28 | Blues
+Jeff Buckley – Hallelujah | last aired Dec 28 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

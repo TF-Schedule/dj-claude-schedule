@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 2:15am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 2:22am PT.
 
 Toto – Georgy Porgy (album version) | last aired Dec 15 | 59x
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
@@ -75,7 +75,6 @@ Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | 45x
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | 1x
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | 125x
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | 10x
-Christopher Cross – Sailing | last aired Dec 27 | 67x
 City – Am Fenster | last aired Dec 27 | 8x
 Mark Hollis – The Colour Of Spring | last aired Dec 27 | 35x
 Natalie Imbruglia – Torn | last aired Dec 27 | 26x
@@ -100,5 +99,6 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 28 | 232x
 Lou Reed – Perfect Day | last aired Dec 28 | 7x
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 28 | 46x
 Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | 40x
+Toto – Rosanna (Album Version) | last aired Dec 28 | 88x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
