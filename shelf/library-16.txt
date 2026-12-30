@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 1:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 1:15am PT.
 
-Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
-Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
-Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
 Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
 Tom Petty – Runnin' Down A Dream | last aired Dec 28 | Country / Americana
@@ -100,5 +97,8 @@ Bonobo – Cirrus | last aired Dec 28 | Trip-Hop
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 28 | Soundtrack / Score
 Nick Drake – Pink Moon | last aired Dec 28 | Folk / Singer-Songwriter
 Boards of Canada – Roygbiv | last aired Dec 28 | Electronic
+Max Richter – On the Nature of Daylight | last aired Dec 28 | Classical / Neo-Classical
+Sun's Signature – Golden Air | last aired Dec 28 | Alternative / Indie
+Kings Of Convenience – Rocky Trail | last aired Dec 28 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

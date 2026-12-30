@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 1:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 1:15am PT.
 
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
@@ -40,7 +39,6 @@ Diana Krall – Christmas Time Is Here | last aired Dec 25 | Christmas / Holiday
 Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
-Tears For Fears – Everybody Wants To Rule The World | last aired Dec 25 | Pop
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
 La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +98,7 @@ Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
 Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
 Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
+Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
+Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

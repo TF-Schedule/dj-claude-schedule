@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 1:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 1:15am PT.
 
-Dolly Parton – I Will Always Love You | last aired Dec 27 | Country / Americana
-Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 27 | Classical / Neo-Classical
-Glass Animals – Heat Waves (Stripped Back) | last aired Dec 27 | Alternative / Indie
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 27 | Latin / Brasil
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 27 | Soundtrack / Score
 Joe Hisaishi – Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired Dec 27 | Soundtrack / Score
@@ -100,5 +97,8 @@ Boards of Canada – Olson | last aired Dec 28 | Electronic
 Men I Trust – Show Me How | last aired Dec 28 | Alternative / Indie
 Pixies – Ana | last aired Dec 28 | Alternative / Indie
 Patti Smith Group – Dancing Barefoot | last aired Dec 28 | Alternative / Indie
+Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
+Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
