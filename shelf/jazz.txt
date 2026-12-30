@@ -1,4 +1,4 @@
-Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 9:30pm PT.
+Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 9:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -46,7 +46,6 @@ Sade – Cherish the Day (Remastered Version) | last aired Dec 15 | 103x
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | 25x
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | 63x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | 84x
-Erykah Badu – Bag Lady (Album Version) | last aired Dec 16 | 123x
 Katharine McPhee – Night and Day | last aired Dec 16 | 1x
 Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | 115x
@@ -79,7 +78,6 @@ John Coltrane – My Favorite Things | last aired Dec 26 | 63x
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | 14x
 Betty Carter – Moonlight in Vermont | last aired Dec 26 | 38x
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | 28x
-Chet Baker – My Funny Valentine | last aired Dec 27 | 138x
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27 | 28x
 Getatchèw Mèkurya – Shellela | last aired Dec 27 | 41x
 Hailu Mergia – Tezeta | last aired Dec 27 | 71x
@@ -100,5 +98,7 @@ Diana Krall – How Deep Is The Ocean | last aired Dec 28 | 40x
 Bill Evans – Peace Piece (Album Version) | last aired Dec 28 | 223x
 Steely Dan – Kid Charlemagne | last aired Dec 28 | 29x
 The Dave Brubeck Quartet – Take Five | last aired Dec 28 | 75x
+Zaz – Champs-Elysées | last aired Dec 28 | 12x
+Nina Simone – Feeling Good | last aired Dec 28 | 183x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
