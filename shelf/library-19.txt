@@ -1,7 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 6:45am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 7:00am PT.
 
-Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 29 | World / Global
-Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 29 | Jazz
 Khruangbin – August 10 | last aired Dec 29 | Soul / R&B
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 29 | Latin / Brasil
 Sigur Rós – Hoppípolla | last aired Dec 29 | Alternative / Indie
@@ -100,5 +98,7 @@ Herbie Hancock – Court And Spark | last aired Dec 29 | Jazz
 The Sundays – Wild Horses | last aired Dec 29 | Alternative / Indie
 Santana – Maria Maria | last aired Dec 29 | Latin / Brasil
 Mike Oldfield – Moonlight Shadow | last aired Dec 29 | Rock
+Portishead – Wandering Star | last aired Dec 29 | Trip-Hop
+John Denver – Take Me Home, Country Roads | last aired Dec 29 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
