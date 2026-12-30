@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 701-800). Updated Dec 29, 10:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 701-800). Updated Dec 29, 10:45pm PT.
 
-Charli XCX – 360 | last aired Dec 8 | Disco / Dance
-Ed Maverick – lagunas | last aired Dec 8 | Folk / Singer-Songwriter
 Breakbot – Baby I'm Yours | last aired Dec 8 | Disco / Dance
 Shaboozey – A Bar Song (Tipsy) | last aired Dec 8 | Country / Americana
 David Soul – Silver Lady | last aired Dec 8 | Rock
@@ -18,7 +16,6 @@ The Rolling Stones – Sweet Sounds Of Heaven | last aired Dec 8 | Soul / R&B
 Nickelback – How You Remind Me (- LP Mix) | last aired Dec 8 | Rock
 Love and Rockets – Saudade | last aired Dec 8 | Alternative / Indie
 Haute & Freddy – Dance The Pain Away | last aired Dec 8 | Electronic
-Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 8 | Rock
 The Velvet Underground – Sweet Jane (Full Length Version; 2015 Remaster) | last aired Dec 8 | Rock
 Lyres – Help You Ann | last aired Dec 8 | Rock
 Alice In Chains – Man in the Box | last aired Dec 8 | Metal
@@ -100,5 +97,8 @@ The Strokes – Lonely in the Future | last aired Dec 12 | Alternative / Indie
 The Strokes – Ode To The Mets | last aired Dec 12 | Alternative / Indie
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
+Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
+Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
+Lana Del Rey – Heroin | last aired Dec 13 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-9.txt
