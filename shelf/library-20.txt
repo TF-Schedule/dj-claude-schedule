@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 2:22am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 2:30am PT.
 
-Lang Lang – Joe Hisaishi: Spring | last aired Dec 29 | Soundtrack / Score
-France Clidat – Pièces froides No.1 "Trois airs à faire fuir" | last aired Dec 29 | Classical / Neo-Classical
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 29 | Jazz
 Gonzales – Gogol | last aired Dec 29 | Classical / Neo-Classical
 Ryuichi Sakamoto – energy flow | last aired Dec 29 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Jeff Buckley – So Real | last aired Dec 29 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 29 | Alternative / Indie
 Leonard Cohen – Anthem | last aired Dec 29 | Folk / Singer-Songwriter
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 29 | Alternative / Indie
+Joni Mitchell – A Case of You | last aired Dec 29 | Folk / Singer-Songwriter
+Elliott Smith – Independence Day | last aired Dec 29 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

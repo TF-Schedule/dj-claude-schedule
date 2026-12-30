@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 2:22am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 2:30am PT.
 
-The Supremes – Automatically Sunshine | last aired Dec 28 | Soul / R&B
-Boney M. – Sunny | last aired Dec 28 | Disco / Dance
 John Mayer – New Light | last aired Dec 28 | Rock
 Stevie Wonder – Summer Soft | last aired Dec 28 | Soul / R&B
 Garbage – Only Happy When It Rains | last aired Dec 28 | Alternative / Indie
@@ -100,5 +98,7 @@ Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 28 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 28 | Pop
+Santana – Black Magic Woman | last aired Dec 28 | Latin / Brasil
+Joe Cocker – With A Little Help From My Friends | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

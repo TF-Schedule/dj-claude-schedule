@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 2:22am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 2:30am PT.
 
-Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 27 | Classical / Neo-Classical
-Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 27 | Classical / Neo-Classical
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 27 | Soundtrack / Score
 Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27 | Classical / Neo-Classical
 Claude Debussy – Clair de Lune: I | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City |
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 28 | Country / Americana
 Suzanne Ciani – Oceanium | last aired Dec 28 | Electronic
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 28 | Electronic
+Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 28 | Electronic
+Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
