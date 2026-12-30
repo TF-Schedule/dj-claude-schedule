@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 801-900). Updated Dec 30, 2:00pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 801-900). Updated Dec 30, 2:15pm PT.
 
-Billy Joel – Get It Right the First Time (Album Version) | last aired Dec 15 | Rock
-Pink Floyd – Comfortably Numb | last aired Dec 15 | Rock
 Thievery Corporation – Lebanese Blonde | last aired Dec 15 | Trip-Hop
 Hiatus Kaiyote – By Fire | last aired Dec 15 | Jazz
 Tom Misch – Disco Yes | last aired Dec 15 | Disco / Dance
@@ -100,5 +98,7 @@ Depeche Mode – Policy of Truth | last aired Dec 19 | Alternative / Indie
 Celtic Siren Noreen – Penelope's Song The Odyssey | last aired Dec 19 | Pop
 Slowdive – Erik's Song (Album Version) | last aired Dec 20 | Electronic
 Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
+Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
+Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
