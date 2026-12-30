@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 12:15am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 12:30am PT.
 
 Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
@@ -59,7 +59,6 @@ A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
 The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
-David Bowie – Rebel Rebel | last aired Dec 27 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
 Kraftwerk – Das Model | last aired Dec 27 | Pop
 Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
@@ -100,5 +99,6 @@ Neil Young – Harvest Moon (Album Version) | last aired Dec 28 | Country / Amer
 Bon Iver – Holocene | last aired Dec 28 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 28 | Folk / Singer-Songwriter
 Massive Attack – Teardrop | last aired Dec 28 | Trip-Hop
+Hammock – Tape Recorder | last aired Dec 28 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
