@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 9:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 10:00pm PT.
 
-Goldmund – Threnody | last aired Dec 28 | Classical / Neo-Classical
-Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 28 | Electronic
-Claire Chevallier – Je te veux | last aired Dec 28 | Classical / Neo-Classical
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 28 | Classical / Neo-Classical
 Tim Hecker – Harmony in Blue I | last aired Dec 28 | Electronic
 Eluvium – Taken | last aired Dec 28 | Electronic
@@ -100,5 +97,8 @@ Stevie Wonder – Higher Ground (Album Version) | last aired Dec 29 | Soul / R&B
 Erykah Badu – On & On | last aired Dec 29 | Jazz
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 29 | Soul / R&B
 Minnie Riperton – Lovin' You | last aired Dec 29 | Soul / R&B
+Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29 | Soul / R&B
+Aretha Franklin – I Say a Little Prayer | last aired Dec 29 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
