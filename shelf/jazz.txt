@@ -1,4 +1,4 @@
-Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 5:15pm PT.
+Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 5:18pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -54,7 +54,6 @@ Steely Dan – Peg | last aired Dec 19 | 122x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | 103x
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 20 | 13x
 Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | 23x
-Shakatak – Night Birds | last aired Dec 22 | 33x
 SWV – Weak | last aired Dec 22 | 25x
 Elvis Costello – Almost Blue | last aired Dec 22 | 23x
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | 21x
@@ -100,5 +99,6 @@ Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 27 | 36x
 Chet Baker – You Don't Know What Love Is | last aired Dec 27 | 56x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 28 | 112x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 28 | 136x
+Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | 40x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
