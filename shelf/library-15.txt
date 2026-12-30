@@ -1,11 +1,8 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 10:15am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 10:30am PT.
 
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
-The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
 Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
 Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
-Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | Electronic
 ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
 The Cure – Pictures of You | last aired Dec 27 | Folk / Singer-Songwriter
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
@@ -100,5 +97,8 @@ Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 28 | T
 Lou Reed – Perfect Day | last aired Dec 28 | Rock
 Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | Rock
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 28 | Soul / R&B
+Toto – Rosanna (Album Version) | last aired Dec 28 | Rock
+Dire Straits – Sultans of Swing | last aired Dec 28 | Rock
+Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

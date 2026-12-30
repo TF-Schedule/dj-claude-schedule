@@ -1,4 +1,4 @@
-Electronic – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 10:15am PT.
+Electronic – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 10:30am PT.
 
 Alvin Lucier – I Am Sitting in a Room | last aired Dec 8 | 10x
 Tangerine Dream – Stratosfear (Digital Remastered) | last aired Dec 8 | 38x
@@ -35,7 +35,6 @@ Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | 6x
 Tim Hecker – In the Fog II | last aired Dec 25 | 126x
 Bicep – Apricots | last aired Dec 26 | 75x
 Daft Punk – Around the World | last aired Dec 26 | 52x
-Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 26 | 63x
 Moby – Natural Blues | last aired Dec 26 | 10x
 Mort Garson – Plantasia | last aired Dec 26 | 57x
 Justice – D.A.N.C.E. | last aired Dec 26 | 45x
@@ -46,7 +45,6 @@ Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27 | 49x
 Floating Points – Last Bloom | last aired Dec 27 | 106x
 Ashra – Sunrain | last aired Dec 27 | 38x
 Bruce Kaphan – Clouds | last aired Dec 27 | 62x
-Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | 34x
 Cigarettes After Sex – Apocalypse | last aired Dec 27 | 121x
 Tycho – Dive | last aired Dec 27 | 119x
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 27 | 39x
@@ -100,5 +98,7 @@ Suzanne Ciani – Oceanium | last aired Dec 30 | 89x
 Home – We're Finally Landing | last aired Dec 30 | 24x
 Tycho – A Walk | last aired Dec 30 | 125x
 Anne Clark – Hope Road (A-Z Route) | last aired Dec 30 | 9x
+Groove Armada – At the River | last aired Dec 30 | 49x
+Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 30 | 34x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/electronic-3.txt
