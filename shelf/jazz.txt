@@ -1,4 +1,4 @@
-Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 1:00pm PT.
+Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 1:15pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -43,7 +43,6 @@ George Benson – Dreamin' (Album Version) | last aired Dec 15 | 25x
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | 63x
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | 84x
 Katharine McPhee – Night and Day | last aired Dec 16 | 1x
-Horace Silver Quintet – Peace | last aired Dec 16 | 35x
 Sade – Smooth Operator (2011 Remastered) (Remastered Version) | last aired Dec 17 | 115x
 Steely Dan – Peg | last aired Dec 19 | 122x
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | 103x
@@ -74,7 +73,6 @@ Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired De
 Getatchèw Mèkurya – Shellela | last aired Dec 27 | 41x
 Hailu Mergia – Tezeta | last aired Dec 27 | 71x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 27 | 7x
-Chet Baker – You Don't Know What Love Is | last aired Dec 27 | 56x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 28 | 136x
 Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | 40x
 Melody Gardot – La chanson des vieux amants | last aired Dec 28 | 19x
@@ -88,7 +86,6 @@ Nina Simone – Feeling Good | last aired Dec 28 | 183x
 Julian Lage – Emily | last aired Dec 28 | 16x
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | 20x
 Al Di Meola – Red Moon | last aired Dec 28 | 27x
-Patricia Kaas – La mer | last aired Dec 28 | 5x
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 28 | 14x
 Steely Dan – Time Out Of Mind | last aired Dec 28 | 38x
 Paolo Conte – Via Con Me | last aired Dec 28 | 37x
@@ -100,5 +97,8 @@ Yussef Kamaal – Strings of Light | last aired Dec 28 | 115x
 Steely Dan – Rikki Don't Lose That Number | last aired Dec 28 | 1x
 Joe Hisaishi – a Wish to the Moon | last aired Dec 28 | 53x
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29 | 17x
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 29 | 34x
+Fiona Apple – Slow Like Honey | last aired Dec 29 | 35x
+Anita Baker – Sweet Love | last aired Dec 29 | 136x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
