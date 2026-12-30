@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 3:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 4:00pm PT.
 
-Boards of Canada – Roygbiv | last aired Dec 28 | Electronic
-Max Richter – On the Nature of Daylight | last aired Dec 28 | Classical / Neo-Classical
-Sun's Signature – Golden Air | last aired Dec 28 | Alternative / Indie
 Kings Of Convenience – Rocky Trail | last aired Dec 28 | Folk / Singer-Songwriter
 Sufjan Stevens – Should Have Known Better | last aired Dec 28 | Folk / Singer-Songwriter
 Buena Vista Social Club – Chan Chan | last aired Dec 28 | World / Global
@@ -100,5 +97,8 @@ Fleetwood Mac – The Ledge | last aired Dec 28 | Rock
 Johnny Cash – Ring of Fire | last aired Dec 28 | Country / Americana
 Bruce Springsteen – Thunder Road | last aired Dec 28 | Country / Americana
 Josh Rouse – Street Lights | last aired Dec 28 | Folk / Singer-Songwriter
+Ben Harper – Yard Sale | last aired Dec 28 | Blues
+The Beatles – Golden Slumbers (Remastered) | last aired Dec 28 | Classical / Neo-Classical
+P!nk – Raise Your Glass | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
