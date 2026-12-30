@@ -1,4 +1,4 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 3:15pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 3:30pm PT.
 
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
 Caifanes – Afuera | last aired Dec 21 | Rock
@@ -57,7 +57,6 @@ Tenacious D – Tribute | last aired Dec 22 | Rock
 Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
 Etta James – At Last | last aired Dec 22 | Blues
-Tim Curry – Sweet Transvestite | last aired Dec 22 | Rock
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
@@ -100,5 +99,6 @@ Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
+Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
