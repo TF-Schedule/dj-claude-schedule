@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 1:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 1:45am PT.
 
-The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
-Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
-The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
@@ -100,5 +97,8 @@ Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
+Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
+Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
+U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

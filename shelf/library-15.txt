@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 1:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 1:45am PT.
 
-Joe Hisaishi – Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired Dec 27 | Soundtrack / Score
-Lubomyr Melnyk – The Six Day Moment | last aired Dec 27 | Classical / Neo-Classical
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 27 | Latin / Brasil
 Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 27 | Soundtrack / Score
 Chavela Vargas – La llorona | last aired Dec 27 | Latin / Brasil
 Tomaso Albinoni – Adagio in G Minor | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
 Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
+Tom Petty – Runnin' Down A Dream | last aired Dec 28 | Country / Americana
+Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 28 | Latin / Brasil
+Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

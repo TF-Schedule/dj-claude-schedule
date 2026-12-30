@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 1:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 1:45am PT.
 
-Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
-Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | Rock
-Brandi Carlile – The Joke | last aired Dec 19 | Country / Americana
 Steely Dan – Peg | last aired Dec 19 | Jazz
 Daryl Hall & John Oates – I Can't Go For That (No Can Do) (Remastered 2003) | last aired Dec 19 | Soul / R&B
 Lindsey Buckingham – Trouble | last aired Dec 19 | Rock
@@ -100,5 +97,8 @@ The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
 Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
 Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
 Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
+The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
+Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
+The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
