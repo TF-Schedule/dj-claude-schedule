@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 12:00am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 12:15am PT.
 
-Loscil – Estuarine | last aired Dec 19 | Electronic
-Amy Winehouse – Rehab | last aired Dec 19 | Soul / R&B
 The Style Council – Iwasadoledadstoyboy | last aired Dec 19 | Soul / R&B
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | Electronic
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | Rock
@@ -100,5 +98,7 @@ Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Sound
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
+The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
+The Police – Message In A Bottle (Remastered 2003) | last aired Dec 23 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
