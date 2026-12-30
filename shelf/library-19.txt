@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 11:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 11:15pm PT.
 
-Hans Tanz – Neues Land | last aired Dec 29 | Latin / Brasil
-Bert Kaempfert – A Swingin' Safari | last aired Dec 29 | Jazz
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 29 | Classical / Neo-Classical
 Los Rodriguez – Milonga del marinero y el capitán | last aired Dec 29 | Folk / Singer-Songwriter
 Carlos Gardel – Por una Cabeza | last aired Dec 29 | Latin / Brasil
@@ -100,5 +98,7 @@ Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 29 | World / Glob
 Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Classical / Neo-Classical
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 29 | Soundtrack / Score
 Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
+The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
+Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
