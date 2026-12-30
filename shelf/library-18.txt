@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 7:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 7:30pm PT.
 
-Al Di Meola – Red Moon | last aired Dec 28 | Jazz
-The Kinks – Waterloo Sunset | last aired Dec 28 | Rock
-Billy Joel – The River of Dreams (Album Version) | last aired Dec 28 | Soul / R&B
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Dec 28 | Rock
 Fela Kuti – Water No Get Enemy | last aired Dec 28 | World / Global
 Patricia Kaas – La mer | last aired Dec 28 | Jazz
@@ -100,5 +97,8 @@ Michael Jackson – Stranger in Moscow | last aired Dec 28 | Soul / R&B
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 28 | Classical / Neo-Classical
 Blur – The Universal | last aired Dec 28 | Alternative / Indie
 Ryuichi Sakamoto – andata | last aired Dec 28 | Classical / Neo-Classical
+Blondie – Call Me | last aired Dec 28 | Disco / Dance
+Jim Croce – Operator (That's Not the Way It Feels) | last aired Dec 28 | Rock
+Electric Light Orchestra – Telephone Line | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

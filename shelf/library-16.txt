@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 7:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 7:30pm PT.
 
-Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
-The Sundays – Folk Song | last aired Dec 27 | Pop
-Dolly Parton – Jolene | last aired Dec 27 | Country / Americana
 Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
 The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
@@ -100,5 +97,8 @@ Portishead – It Could Be Sweet | last aired Dec 28 | Trip-Hop
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28 | Alternative / Indie
 Kate Bush – Coffee Homeground | last aired Dec 28 | Alternative / Indie
 Maria McKee – Life Is Sweet | last aired Dec 28 | Alternative / Indie
+Petra Haden – Moon River | last aired Dec 28 | Pop
+The Smashing Pumpkins – 1979 | last aired Dec 28 | Alternative / Indie
+Neil Diamond – Sweet Caroline | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
