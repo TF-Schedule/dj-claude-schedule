@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 6:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 29, 6:15pm PT.
 
-Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 28 | Rock
-Simple Minds – Someone Somewhere (In Summertime) | last aired Dec 28 | Alternative / Indie
-The Rah Band – Clouds Across the Moon | last aired Dec 28 | Disco / Dance
 Jvke – golden hour | last aired Dec 28 | Pop
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 28 | World / Global
 Petit Biscuit – Sunset Lover | last aired Dec 28 | Electronic
@@ -100,5 +97,8 @@ Joe Cocker – With A Little Help From My Friends | last aired Dec 28 | Blues
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 28 | Country / Americana
 Janis Joplin – Me and Bobby McGee | last aired Dec 28 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Dec 28 | Country / Americana
+Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 28 | Blues
+Stevie Wonder – Superstition (Album Version) | last aired Dec 28 | Soul / R&B
+Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

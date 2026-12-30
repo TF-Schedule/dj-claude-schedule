@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 6:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 6:15pm PT.
 
-Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 28 | Blues
-Stevie Wonder – Superstition (Album Version) | last aired Dec 28 | Soul / R&B
-Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Dec 28 | Rock
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 28 | Alternative / Indie
 Mariya Takeuchi – Plastic Love | last aired Dec 28 | Pop
 Peggy Gou – Starry Night | last aired Dec 28 | Electronic
@@ -100,5 +97,8 @@ Keola Beamer – E Ku'u Morning Dew | last aired Dec 29 | World / Global
 Cowboy Junkies – Sweet Jane | last aired Dec 29 | Country / Americana
 Moby – One of These Mornings | last aired Dec 29 | Electronic
 Fiona Apple – Slow Like Honey | last aired Dec 29 | Jazz
+Anita Baker – Sweet Love | last aired Dec 29 | Jazz
+The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 29 | Soul / R&B
+Alabama 3 – Woke Up This Morning | last aired Dec 29 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
