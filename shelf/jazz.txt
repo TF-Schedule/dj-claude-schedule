@@ -1,4 +1,4 @@
-Jazz – 145 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 11:00am PT.
+Jazz – 145 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 11:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -90,7 +90,6 @@ Diana Krall – How Deep Is The Ocean | last aired Dec 28 | 40x
 Bill Evans – Peace Piece (Album Version) | last aired Dec 28 | 223x
 Steely Dan – Kid Charlemagne | last aired Dec 28 | 29x
 The Dave Brubeck Quartet – Take Five | last aired Dec 28 | 75x
-Zaz – Champs-Elysées | last aired Dec 28 | 12x
 Nina Simone – Feeling Good | last aired Dec 28 | 183x
 Julian Lage – Emily | last aired Dec 28 | 16x
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | 20x
@@ -100,5 +99,6 @@ Helen Forrest – It's Been A Long, Long Time | last aired Dec 28 | 14x
 Steely Dan – Time Out Of Mind | last aired Dec 28 | 38x
 Paolo Conte – Via Con Me | last aired Dec 28 | 37x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 28 | 25x
+Duke Ellington – In A Sentimental Mood | last aired Dec 28 | 142x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

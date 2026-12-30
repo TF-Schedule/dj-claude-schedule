@@ -1,8 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 11:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 11:15am PT.
 
-Laufey – Madwoman | last aired Dec 28 | Jazz
-Yussef Kamaal – Strings of Light | last aired Dec 28 | Jazz
-Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 28 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 28 | Pop
@@ -100,5 +97,8 @@ Cowboy Junkies – Sweet Jane | last aired Dec 29 | Country / Americana
 Moby – One of These Mornings | last aired Dec 29 | Electronic
 Fiona Apple – Slow Like Honey | last aired Dec 29 | Jazz
 Anita Baker – Sweet Love | last aired Dec 29 | Jazz
+The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 29 | Soul / R&B
+Alabama 3 – Woke Up This Morning | last aired Dec 29 | Blues
+Dope Lemon – Honey Bones | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

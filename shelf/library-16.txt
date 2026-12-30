@@ -1,14 +1,11 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 11:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 11:15am PT.
 
-Bonobo – Cirrus | last aired Dec 28 | Trip-Hop
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 28 | Soundtrack / Score
-Nick Drake – Pink Moon | last aired Dec 28 | Folk / Singer-Songwriter
 Boards of Canada – Roygbiv | last aired Dec 28 | Electronic
 Max Richter – On the Nature of Daylight | last aired Dec 28 | Classical / Neo-Classical
 Sun's Signature – Golden Air | last aired Dec 28 | Alternative / Indie
 Sufjan Stevens – Should Have Known Better | last aired Dec 28 | Folk / Singer-Songwriter
 Ali Farka Touré – Soukora | last aired Dec 28 | Blues
-Zaz – Champs-Elysées | last aired Dec 28 | Jazz
 Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | Rock
 Cesária Evora – Petit pays | last aired Dec 28 | World / Global
 Khruangbin – May Ninth | last aired Dec 28 | Soul / R&B
@@ -100,5 +97,8 @@ Miles Davis – So What | last aired Dec 28 | Jazz
 Nina Simone – Wild Is The Wind | last aired Dec 28 | Jazz
 Blossom Dearie – It Amazes Me | last aired Dec 28 | Jazz
 Norah Jones – Summertime Blue | last aired Dec 28 | Jazz
+Laufey – Madwoman | last aired Dec 28 | Jazz
+Yussef Kamaal – Strings of Light | last aired Dec 28 | Jazz
+Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
