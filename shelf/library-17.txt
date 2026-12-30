@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 2:04am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 2:15am PT.
 
-ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 28 | Pop
-Led Zeppelin – Going to California (Remaster) | last aired Dec 28 | Folk / Singer-Songwriter
-Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 28 | Folk / Singer-Songwriter
 Nina Simone – Feeling Good | last aired Dec 28 | Jazz
 Stevie Wonder – Golden Lady | last aired Dec 28 | Soul / R&B
 The Supremes – Automatically Sunshine | last aired Dec 28 | Soul / R&B
@@ -100,5 +97,8 @@ Tom Waits – House Where Nobody Lives | last aired Dec 28 | Blues
 Blossom Dearie – It Amazes Me | last aired Dec 28 | Jazz
 Norah Jones – Summertime Blue | last aired Dec 28 | Jazz
 Laufey – Madwoman | last aired Dec 28 | Jazz
+Yussef Kamaal – Strings of Light | last aired Dec 28 | Jazz
+Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
+Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,4 +1,4 @@
-Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 2:04am PT.
+Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 2:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -90,7 +90,6 @@ Melody Gardot – La chanson des vieux amants | last aired Dec 28 | 19x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 28 | 52x
 Chet Baker – Almost Blue | last aired Dec 28 | 90x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | 113x
-Acker Bilk – Stranger On The Shore | last aired Dec 28 | 22x
 Diana Krall – How Deep Is The Ocean | last aired Dec 28 | 40x
 Bill Evans – Peace Piece (Album Version) | last aired Dec 28 | 223x
 Steely Dan – Kid Charlemagne | last aired Dec 28 | 29x
@@ -100,5 +99,6 @@ Nina Simone – Feeling Good | last aired Dec 28 | 183x
 Julian Lage – Emily | last aired Dec 28 | 16x
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 28 | 28x
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | 20x
+Al Di Meola – Red Moon | last aired Dec 28 | 27x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
