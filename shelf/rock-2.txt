@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 6:00am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 30, 6:15am PT.
 
 Toto – Georgy Porgy (album version) | last aired Dec 15 | 59x
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | 35x
@@ -90,7 +90,6 @@ Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | 21x
 Pink Floyd – Wish You Were Here | last aired Dec 28 | 29x
 Fleetwood Mac – Sara | last aired Dec 28 | 39x
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | 66x
-Little River Band – Cool Change | last aired Dec 28 | 26x
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | 19x
 Juli – Perfekte Welle | last aired Dec 28 | 19x
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 28 | 232x
@@ -100,5 +99,6 @@ Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | 40x
 Toto – Rosanna (Album Version) | last aired Dec 28 | 88x
 Dire Straits – Sultans of Swing | last aired Dec 28 | 99x
 Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | 29x
+John Mayer – New Light | last aired Dec 28 | 199x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

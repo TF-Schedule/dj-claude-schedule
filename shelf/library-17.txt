@@ -1,8 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 6:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 6:15am PT.
 
-Steely Dan – Time Out Of Mind | last aired Dec 28 | Jazz
-Arvo Pärt – Spiegel im spiegel | last aired Dec 28 | Classical / Neo-Classical
-The Tragically Hip – Long Time Running | last aired Dec 28 | Rock
 Wilson Pickett – In the Midnight Hour | last aired Dec 28 | Soul / R&B
 MGMT – Time to Pretend (Album Version) | last aired Dec 28 | Electronic
 Khruangbin – Time (You and I) | last aired Dec 28 | Soul / R&B
@@ -100,5 +97,8 @@ Fleet Foxes – Mykonos | last aired Dec 28 | Classical / Neo-Classical
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 28 | Folk / Singer-Songwriter
 Djivan Gasparyan – Fallen Star | last aired Dec 28 | World / Global
 Olatunji – Jin-Go-Lo-Ba (Jin-Go-Low-Bah) (Album Version) | last aired Dec 28 | World / Global
+The Bulgarian Voices Angelite – Utopia | last aired Dec 28 | World / Global
+The Beatles – This Boy (Remastered) | last aired Dec 28 | Rock
+Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 28 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
