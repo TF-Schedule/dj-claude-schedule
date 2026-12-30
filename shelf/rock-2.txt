@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 7:45pm PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 29, 8:00pm PT.
 
 Pink Floyd – Comfortably Numb | last aired Dec 15 | 20x
 Dire Straits – Money for Nothing | last aired Dec 15 | 29x
@@ -74,7 +74,6 @@ Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | 35x
 David Bowie – Slow Burn | last aired Dec 26 | 11x
 Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | 21x
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | 107x
-Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 26 | 17x
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 26 | 20x
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | 12x
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26 | 45x
@@ -100,5 +99,6 @@ Laibach – The Whistleblowers | last aired Dec 27 | 25x
 Pink Floyd – Coming Back to Life | last aired Dec 28 | 17x
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | 21x
 Pink Floyd – Wish You Were Here | last aired Dec 28 | 29x
+Fleetwood Mac – Sara | last aired Dec 28 | 39x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

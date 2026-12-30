@@ -1,9 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 7:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 8:00pm PT.
 
-Dr. Hook – Sylvia's Mother (Album Version) | last aired Dec 28 | Country / Americana
-Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 28 | Country / Americana
-Todd Rundgren – Hello It's Me | last aired Dec 28 | Rock
-Tyler, The Creator – Ring Ring Ring | last aired Dec 28 | Hip-Hop / Rap
 Khalid – please don't call (333) | last aired Dec 28 | Disco / Dance
 Beach House – Space Song | last aired Dec 28 | Alternative / Indie
 Annenmaykantereit – Oft gefragt | last aired Dec 28 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Green Day – American Idiot (Album Version) | last aired Dec 29 | Alternative /
 Santana – Oye Como Va | last aired Dec 29 | Latin / Brasil
 Boz Scaggs – JoJo (2023 Remaster) | last aired Dec 29 | Rock
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 29 | Electronic
+Jeff Buckley – Calling You (Live) | last aired Dec 29 | Alternative / Indie
+Jim White – Static on the Radio | last aired Dec 29 | Country / Americana
+Kavinsky – Nightcall | last aired Dec 29 | Electronic
+The Cure – Just Like Heaven (Album Version) | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

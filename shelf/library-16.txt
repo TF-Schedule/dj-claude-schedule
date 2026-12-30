@@ -1,9 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 7:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 8:00pm PT.
 
-Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
-Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
-David Bowie – Rebel Rebel | last aired Dec 27 | Rock
-Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
 Kraftwerk – Das Model | last aired Dec 27 | Pop
 Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | Electronic
@@ -100,5 +96,9 @@ Neil Diamond – Sweet Caroline | last aired Dec 28 | Rock
 Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | Rock
 Acker Bilk – Stranger On The Shore | last aired Dec 28 | Jazz
+Little River Band – Cool Change | last aired Dec 28 | Rock
+Groove Armada – At the River | last aired Dec 28 | Electronic
+Martha And The Muffins – Echo Beach | last aired Dec 28 | Alternative / Indie
+Geowulf – Saltwater | last aired Dec 28 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 7:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 8:00pm PT.
 
-Hania Rani – Eden | last aired Dec 27 | Classical / Neo-Classical
-Four Tet – Two Thousand and Seventeen | last aired Dec 27 | Electronic
-Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 27 | World / Global
-Mac DeMarco – Chamber Of Reflection | last aired Dec 27 | Pop
 Creedence Clearwater Revival – Cotton Fields | last aired Dec 27 | Country / Americana
 Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 27 | Soundtrack / Score
 La Fenice – Le Chant des oiseaux | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Dolly Parton – Jolene | last aired Dec 27 | Country / Americana
 Eagles – Hotel California (2013 Remaster) | last aired Dec 27 | Country / Americana
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
 The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
+Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
+Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
+David Bowie – Rebel Rebel | last aired Dec 27 | Rock
+Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
