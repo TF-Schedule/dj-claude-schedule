@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 4:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1901-2000). Updated Dec 29, 4:15pm PT.
 
-David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Pop
 Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
 Fleet Foxes – White Winter Hymnal | last aired Dec 29 | Country / Americana
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 29 | Alternative / Indie
@@ -81,7 +80,6 @@ Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 29 | World / Glob
 Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Classical / Neo-Classical
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 29 | Soundtrack / Score
 Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
-Khruangbin – People Everywhere ii | last aired Dec 29 | Soul / R&B
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
 Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
@@ -100,5 +98,7 @@ Fleet Foxes – Helplessness Blues | last aired Dec 29 | Folk / Singer-Songwrite
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 29 | Soul / R&B
 Ólafur Arnalds – Near Light | last aired Dec 29 | Classical / Neo-Classical
 Enya – Journey of the Angels | last aired Dec 29 | Christmas / Holiday
+Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 29 | Christmas / Holiday
+The Cure – Plainsong (Remastered) | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
