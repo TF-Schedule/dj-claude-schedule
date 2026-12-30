@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 8:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 8:30pm PT.
 
-ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
-Edith Piaf – La Vie en rose | last aired Dec 27 | Folk / Singer-Songwriter
-Laibach – The Whistleblowers | last aired Dec 27 | Rock
 The Cure – Pictures of You | last aired Dec 27 | Folk / Singer-Songwriter
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
 Hozier – From Eden | last aired Dec 27 | Soul / R&B
@@ -100,5 +97,8 @@ Geowulf – Saltwater | last aired Dec 28 | Alternative / Indie
 Smoke City – Underwater Love | last aired Dec 28 | Trip-Hop
 Okkervil River – Lost Coastlines | last aired Dec 28 | Folk / Singer-Songwriter
 John Lee Hooker – I Cover the Waterfront | last aired Dec 28 | Blues
+Banners – Shine A Light | last aired Dec 28 | Alternative / Indie
+Alison Krauss – Down To The River To Pray (Live) | last aired Dec 28 | Soul / R&B
+Diana Krall – How Deep Is The Ocean | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

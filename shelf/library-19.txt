@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 8:15pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 8:30pm PT.
 
-Dalida – Paroles paroles (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
-Adrianne Lenker – anything | last aired Dec 28 | Folk / Singer-Songwriter
-Joe Hisaishi – a Wish to the Moon | last aired Dec 28 | Jazz
 Bebel Gilberto – Samba Da Benção | last aired Dec 28 | Latin / Brasil
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 28 | Folk / Singer-Songwriter
 Crowded House – Weather With You | last aired Dec 28 | Rock
@@ -100,5 +97,8 @@ The Cure – Just Like Heaven (Album Version) | last aired Dec 29 | Alternative 
 Sam Cooke – A Change Is Gonna Come | last aired Dec 29 | Soul / R&B
 THE TEARDROP EXPLODES – Reward | last aired Dec 29 | Alternative / Indie
 The Psychedelic Furs – The Ghost In You | last aired Dec 29 | Alternative / Indie
+Bill Callahan – Riding For The Feeling | last aired Dec 29 | Folk / Singer-Songwriter
+Soul Coughing – Screenwriter's Blues | last aired Dec 29 | Trip-Hop
+Echo And The Bunnymen – The Killing Moon | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
