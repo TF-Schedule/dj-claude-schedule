@@ -1,6 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 12:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 1:00pm PT.
 
-The Magnetic Fields – Papa Was a Rodeo | last aired Dec 23 | Alternative / Indie
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 23 | Folk / Singer-Songwriter
 The Avett Brothers – The Ballad of Love and Hate | last aired Dec 23 | Country / Americana
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 23 | Rock
@@ -100,5 +99,6 @@ Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last 
 Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
+John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
