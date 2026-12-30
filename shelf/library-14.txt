@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 12:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 12:39am PT.
 
-Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 26 | Disco / Dance
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
@@ -100,5 +99,6 @@ Ednaswap – Torn | last aired Dec 27 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27 | Rock
 Gary Jules – Mad World | last aired Dec 27 | Rock
 Tears For Fears – Mad World | last aired Dec 27 | Pop
+Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

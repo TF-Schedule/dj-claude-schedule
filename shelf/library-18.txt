@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 12:30am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 12:39am PT.
 
-Johnny Cash – Ring of Fire | last aired Dec 28 | Country / Americana
-Bruce Springsteen – Thunder Road | last aired Dec 28 | Country / Americana
 Josh Rouse – Street Lights | last aired Dec 28 | Folk / Singer-Songwriter
 Ben Harper – Yard Sale | last aired Dec 28 | Blues
 The Beatles – Golden Slumbers (Remastered) | last aired Dec 28 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Louis Jordan & His Tympany Five – Choo Choo Ch'Boogie | last aired Dec 29 | Bl
 The Magnetic Fields – Born on a Train | last aired Dec 29 | Alternative / Indie
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 29 | Country / Americana
 Phoebe Bridgers – Kyoto | last aired Dec 29 | Alternative / Indie
+Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 29 | Other
+Eluvium – Indoor Swimming At The Space Station | last aired Dec 29 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
