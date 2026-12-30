@@ -1,6 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 3:30am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 3:45am PT.
 
-Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27 | Soul / R&B
 The Band – The Weight (Remastered 2000) | last aired Dec 27 | Country / Americana
 Richard O Brien – The Time Warp | last aired Dec 27 | Rock
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 27 | Pop
@@ -24,7 +23,6 @@ Björk – Pagan Poetry | last aired Dec 27 | Alternative / Indie
 Laurie Anderson – Sharkey's Day (Album Version) | last aired Dec 27 | Alternative / Indie
 Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired Dec 27 | Hip-Hop / Rap
 Rufus Wainwright – Dinner At Eight | last aired Dec 27 | Classical / Neo-Classical
-Hozier – Cherry Wine (Live) | last aired Dec 27 | Folk / Singer-Songwriter
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 27 | Jazz
 Luther Vandross – A House Is Not A Home | last aired Dec 27 | Soul / R&B
 Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
@@ -100,5 +98,7 @@ Sufjan Stevens – Mystery of Love | last aired Dec 28 | Folk / Singer-Songwrite
 Cocteau Twins – Whales Tails | last aired Dec 28 | Electronic
 Robert Plant – Please Read The Letter | last aired Dec 28 | Country / Americana
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 28 | Folk / Singer-Songwriter
+Pink Floyd – Wish You Were Here | last aired Dec 28 | Rock
+Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
