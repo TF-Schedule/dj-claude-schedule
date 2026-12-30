@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 10:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1501-1600). Updated Dec 29, 11:00pm PT.
 
-Ludovico Einaudi – Primavera | last aired Dec 27 | Classical / Neo-Classical
-Tycho – A Walk | last aired Dec 27 | Electronic
-Tycho – Dive | last aired Dec 27 | Electronic
 Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 27 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 27 | Electronic
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 27 | Electronic
@@ -100,5 +97,8 @@ Stevie Wonder – I Wish | last aired Dec 28 | Soul / R&B
 Moby – In My Heart | last aired Dec 28 | Soul / R&B
 Phoenix – Lisztomania | last aired Dec 28 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 28 | Electronic
+Michael Jackson – Rock with You (Single Version) | last aired Dec 28 | Disco / Dance
+Daft Punk – Face to Face | last aired Dec 28 | Disco / Dance
+New Order – True Faith | last aired Dec 28 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
