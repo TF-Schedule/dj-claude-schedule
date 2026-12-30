@@ -1,6 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 3:45am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 4:00am PT.
 
-Blur – The Universal | last aired Dec 28 | Alternative / Indie
 Ryuichi Sakamoto – andata | last aired Dec 28 | Classical / Neo-Classical
 Blondie – Call Me | last aired Dec 28 | Disco / Dance
 Jim Croce – Operator (That's Not the Way It Feels) | last aired Dec 28 | Rock
@@ -100,5 +99,6 @@ Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired 
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29 | Soul / R&B
 Steve Miller Band – The Joker | last aired Dec 29 | Blues
 Huey Lewis And The News – The Power Of Love | last aired Dec 29 | Rock
+Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
