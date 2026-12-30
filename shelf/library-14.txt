@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 12:45am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 1:00am PT.
 
-Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
-Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 26 | Pop
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 David Bowie – Slow Burn | last aired Dec 26 | Rock
@@ -100,5 +98,7 @@ Gary Jules – Mad World | last aired Dec 27 | Rock
 Tears For Fears – Mad World | last aired Dec 27 | Pop
 Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27 | Alternative / Indie
+U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
