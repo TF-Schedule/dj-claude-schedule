@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 12:39am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 12:45am PT.
 
-Herbie Hancock – River | last aired Dec 23 | Christmas / Holiday
 Phoebe Bridgers – Smoke Signals | last aired Dec 23 | Folk / Singer-Songwriter
 Coldplay – Adventure of a Lifetime | last aired Dec 23 | Alternative / Indie
 The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
@@ -100,5 +99,6 @@ Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
+Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

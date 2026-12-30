@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1201-1300). Updated Dec 30, 12:39am PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1201-1300). Updated Dec 30, 12:45am PT.
 
-Ella Fitzgerald – Summertime | last aired Dec 25 | Jazz
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 25 | Soundtrack / Score
@@ -100,5 +99,6 @@ Aerosmith – Dream On | last aired Dec 26 | Rock
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
 Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer-Songwriter
 Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
