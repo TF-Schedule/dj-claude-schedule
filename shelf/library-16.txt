@@ -1,8 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 9:45am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 10:00am PT.
 
-Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 28 | Trip-Hop
-Lou Reed – Perfect Day | last aired Dec 28 | Rock
-The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 28 | Rock
 Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | Rock
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 28 | Soul / R&B
 Toto – Rosanna (Album Version) | last aired Dec 28 | Rock
@@ -100,5 +97,8 @@ Men At Work – Overkill | last aired Dec 28 | Alternative / Indie
 Fleetwood Mac – The Ledge | last aired Dec 28 | Rock
 Johnny Cash – Ring of Fire | last aired Dec 28 | Country / Americana
 Josh Rouse – Street Lights | last aired Dec 28 | Folk / Singer-Songwriter
+Ben Harper – Yard Sale | last aired Dec 28 | Blues
+The Beatles – Golden Slumbers (Remastered) | last aired Dec 28 | Classical / Neo-Classical
+P!nk – Raise Your Glass | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
