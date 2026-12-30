@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 12:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1901-2000). Updated Dec 30, 12:45pm PT.
 
-Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 29 | Classical / Neo-Classical
-Sigur Rós – Sé Lest | last aired Dec 29 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | Electronic
 Nils Frahm – All Melody | last aired Dec 29 | Classical / Neo-Classical
 Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 29 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Bruce Springsteen – The River | last aired Dec 30 | Country / Americana
 John Lee Hooker – I Cover the Waterfront | last aired Dec 30 | Blues
 Stevie Wonder – I Wish | last aired Dec 30 | Soul / R&B
 Dennis Edwards – Don't Look Any Further (Single Version) | last aired Dec 30 | Soul / R&B
+Mariya Takeuchi – Plastic Love | last aired Dec 30 | Pop
+Masego – Tadow | last aired Dec 30 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

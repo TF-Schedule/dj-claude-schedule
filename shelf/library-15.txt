@@ -1,4 +1,4 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 12:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 12:45pm PT.
 
 Cigarettes After Sex – Apocalypse | last aired Dec 27 | Electronic
 Dire Straits – Brothers in Arms | last aired Dec 27 | Folk / Singer-Songwriter
@@ -62,7 +62,6 @@ Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 28 | Classical / Neo-Classical
 Gene Kelly – Singin' in the Rain | last aired Dec 28 | Soundtrack / Score
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | Rock
-Bill Evans – Peace Piece (Album Version) | last aired Dec 28 | Jazz
 Paul Simon – You Can Call Me Al | last aired Dec 28 | Country / Americana
 Jack Johnson – Better Together | last aired Dec 28 | Folk / Singer-Songwriter
 Chicane – Saltwater | last aired Dec 28 | Electronic
@@ -100,5 +99,6 @@ Khruangbin – May Ninth | last aired Dec 28 | Soul / R&B
 Falco – Vienna Calling | last aired Dec 28 | Hip-Hop / Rap
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 28 | Pop
 Nina Simone – Feeling Good | last aired Dec 28 | Jazz
+Stevie Wonder – Golden Lady | last aired Dec 28 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
