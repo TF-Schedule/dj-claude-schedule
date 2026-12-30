@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 9:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 9:15am PT.
 
-MGMT – Electric Feel (Album Version) | last aired Dec 28 | Electronic
-Michael Jackson – Rock with You (Single Version) | last aired Dec 28 | Disco / Dance
-Daft Punk – Face to Face | last aired Dec 28 | Disco / Dance
-New Order – True Faith | last aired Dec 28 | Pop
 Steely Dan – Kid Charlemagne | last aired Dec 28 | Jazz
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 28 | Rock
 Massive Attack – Unfinished Sympathy (2012 Mix/Master) | last aired Dec 28 | Trip-Hop
@@ -100,5 +96,9 @@ Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec
 The Magnetic Fields – The Book of Love | last aired Dec 28 | Classical / Neo-Classical
 Clannad – Theme From Harry's Game | last aired Dec 28 | Pop
 Ben E. King – Stand By Me | last aired Dec 28 | Soul / R&B
+10,000 Maniacs – Like the Weather | last aired Dec 28 | Alternative / Indie
+The Rolling Stones – Paint It, Black | last aired Dec 28 | Rock
+Jan Hammer – Crockett's Theme | last aired Dec 28 | Pop
+Leonard Cohen – Bird on the Wire | last aired Dec 28 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 9:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 9:15am PT.
 
-Eluvium – Surrounded by Illusion | last aired Dec 24 | Electronic
-A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 24 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 24 | Electronic
 Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24 | Christmas / Holiday
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
@@ -41,7 +39,6 @@ Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alt
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 25 | Latin / Brasil
 Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
@@ -100,5 +97,8 @@ Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / 
 Wonder Girls – Rewind | last aired Dec 25 | World / Global
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
+Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
+Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
+Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 9:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 9:15am PT.
 
-Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 29 | Christmas / Holiday
-The Cure – Plainsong (Remastered) | last aired Dec 29 | Alternative / Indie
-Alexander Malter – Pärt: Für Alina | last aired Dec 29 | Classical / Neo-Classical
-Nils Frahm – Ambre | last aired Dec 29 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 29 | Classical / Neo-Classical
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29 | Christmas / Holiday
 The Doors – Riders on the Storm | last aired Dec 29 | Rock
@@ -100,5 +96,9 @@ The Cinematic Orchestra – To Build A Home | last aired Dec 29 | Trip-Hop
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 29 | Soundtrack / Score
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 29 | Soundtrack / Score
 John Williams – Theme From Superman (Concert Version) | last aired Dec 29 | Soundtrack / Score
+Berlin – Take My Breath Away | last aired Dec 29 | Soundtrack / Score
+Vangelis – Conquest of Paradise | last aired Dec 29 | Soundtrack / Score
+Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 29 | Soundtrack / Score
+Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 29 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
