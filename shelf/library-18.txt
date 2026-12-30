@@ -1,9 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 11:15am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 11:30am PT.
 
-Harry Styles – Watermelon Sugar | last aired Dec 29 | Pop
-Sugadaisy – Apple of My Eye | last aired Dec 29 | Rock
-Lana Del Rey – Salvatore | last aired Dec 29 | Pop
-Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29 | Pop
 Santana – Samba Pa Ti | last aired Dec 29 | Latin / Brasil
 Grateful Dead – Eyes of the World | last aired Dec 29 | Rock
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29 | Country / Americana
@@ -100,5 +96,9 @@ Gonzales – Gogol | last aired Dec 29 | Classical / Neo-Classical
 Ryuichi Sakamoto – energy flow | last aired Dec 29 | Classical / Neo-Classical
 Sampha – (No One Knows Me) Like the Piano | last aired Dec 29 | Electronic
 Styx – Mr. Roboto | last aired Dec 29 | Rock
+The Police – Roxanne (Remastered 2003) | last aired Dec 29 | Alternative / Indie
+Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29 | Rock
+Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 29 | Rock
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 29 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
