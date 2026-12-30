@@ -1,4 +1,4 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 801-900). Updated Dec 29, 8:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 801-900). Updated Dec 29, 8:15pm PT.
 
 Pink Floyd – Have a Cigar | last aired Dec 12 | Rock
 Pink Floyd – Fearless | last aired Dec 12 | Folk / Singer-Songwriter
@@ -90,7 +90,6 @@ David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | Rock
 Perpetuum Jazzile – Africa | last aired Dec 17 | Pop
 Nine Inch Nails – Hurt | last aired Dec 17 | Rock
 Lana Del Rey – Diet Mountain Dew | last aired Dec 17 | Pop
-Jeff Buckley – Last Goodbye | last aired Dec 17 | Alternative / Indie
 Massive Attack – Angel | last aired Dec 18 | Trip-Hop
 Abor & Tynna – Baller | last aired Dec 18 | Pop
 ByeAlex – Kedvesem (Original) | last aired Dec 18 | Alternative / Indie
@@ -100,5 +99,6 @@ Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
+Bruno Mars – I Just Might | last aired Dec 18 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 8:00pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 8:15pm PT.
 
-Creedence Clearwater Revival – Cotton Fields | last aired Dec 27 | Country / Americana
-Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 27 | Soundtrack / Score
 La Fenice – Le Chant des oiseaux | last aired Dec 27 | Classical / Neo-Classical
 Julie London – Cry Me A River | last aired Dec 27 | Jazz
 Q Lazzarus – Goodbye Horses - Single | last aired Dec 27 | Pop
@@ -66,7 +64,6 @@ Richard O Brien – The Time Warp | last aired Dec 27 | Rock
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 27 | Pop
 Tim Cappello – I Still Believe | last aired Dec 27 | Soundtrack / Score
 Brian Eno – Capsule | last aired Dec 27 | Electronic
-Jeff Buckley – Lilac Wine | last aired Dec 27 | Folk / Singer-Songwriter
 Iron & Wine – Such Great Heights | last aired Dec 27 | Folk / Singer-Songwriter
 Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 27 | Folk / Singer-Songwriter
 The Temprees – At Last | last aired Dec 27 | Soul / R&B
@@ -100,5 +97,8 @@ Cyndi Lauper – Time After Time | last aired Dec 27 | Folk / Singer-Songwriter
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
 David Bowie – Rebel Rebel | last aired Dec 27 | Rock
 Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
+Kraftwerk – Das Model | last aired Dec 27 | Pop
+Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
+Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 27 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
