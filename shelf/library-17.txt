@@ -1,8 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 5:45am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1601-1700). Updated Dec 30, 6:00am PT.
 
-The Beatles – Yesterday (Remastered) | last aired Dec 28 | Folk / Singer-Songwriter
-Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28 | Rock
-Moloko – The Time Is Now | last aired Dec 28 | Trip-Hop
 Steely Dan – Time Out Of Mind | last aired Dec 28 | Jazz
 Arvo Pärt – Spiegel im spiegel | last aired Dec 28 | Classical / Neo-Classical
 The Tragically Hip – Long Time Running | last aired Dec 28 | Rock
@@ -100,5 +97,8 @@ Bebel Gilberto – Samba Da Benção | last aired Dec 28 | Latin / Brasil
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 28 | Folk / Singer-Songwriter
 Crowded House – Weather With You | last aired Dec 28 | Rock
 Fleet Foxes – Mykonos | last aired Dec 28 | Classical / Neo-Classical
+Fabrizio De Andrè – Bocca di rosa | last aired Dec 28 | Folk / Singer-Songwriter
+Djivan Gasparyan – Fallen Star | last aired Dec 28 | World / Global
+Olatunji – Jin-Go-Lo-Ba (Jin-Go-Low-Bah) (Album Version) | last aired Dec 28 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
