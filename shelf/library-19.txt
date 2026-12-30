@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 6:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1801-1900). Updated Dec 29, 7:00pm PT.
 
-Post Malone – Circles | last aired Dec 28 | Rock
-Yann Tiersen – La valse d'Amélie | last aired Dec 28 | Soundtrack / Score
-Michael Jackson – Stranger in Moscow | last aired Dec 28 | Soul / R&B
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 28 | Classical / Neo-Classical
 Blur – The Universal | last aired Dec 28 | Alternative / Indie
 Ryuichi Sakamoto – andata | last aired Dec 28 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Sugadaisy – Apple of My Eye | last aired Dec 29 | Rock
 Lana Del Rey – Salvatore | last aired Dec 29 | Pop
 Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29 | Pop
 Santana – Samba Pa Ti | last aired Dec 29 | Latin / Brasil
+Grateful Dead – Eyes of the World | last aired Dec 29 | Rock
+Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29 | Country / Americana
+Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
