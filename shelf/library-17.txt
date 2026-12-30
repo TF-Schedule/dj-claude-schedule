@@ -1,9 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 8:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 9:00pm PT.
 
-Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 28 | Soul / R&B
-The Tallest Man On Earth – The Gardener | last aired Dec 28 | Folk / Singer-Songwriter
-Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
-Ludovico Einaudi – Nuvole Bianche | last aired Dec 28 | Classical / Neo-Classical
 Nick Drake – Northern Sky | last aired Dec 28 | Folk / Singer-Songwriter
 Gene Kelly – Singin' in the Rain | last aired Dec 28 | Soundtrack / Score
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | Rock
@@ -100,5 +96,9 @@ The Beatles – Yesterday (Remastered) | last aired Dec 28 | Folk / Singer-Songw
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28 | Rock
 Moloko – The Time Is Now | last aired Dec 28 | Trip-Hop
 Steely Dan – Time Out Of Mind | last aired Dec 28 | Jazz
+Arvo Pärt – Spiegel im spiegel | last aired Dec 28 | Classical / Neo-Classical
+The Tragically Hip – Long Time Running | last aired Dec 28 | Rock
+Wilson Pickett – In the Midnight Hour | last aired Dec 28 | Soul / R&B
+MGMT – Time to Pretend (Album Version) | last aired Dec 28 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
