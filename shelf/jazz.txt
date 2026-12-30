@@ -1,4 +1,4 @@
-Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 5:45pm PT.
+Jazz – 144 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 29, 6:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -77,7 +77,6 @@ Ella Fitzgerald – Summertime | last aired Dec 25 | 131x
 George Benson – Affirmation (Album Version) | last aired Dec 25 | 20x
 Melody Gardot – Moon River | last aired Dec 26 | 17x
 Ngo Hong Quang – Núi Xưa | last aired Dec 26 | 17x
-Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | 10x
 John Coltrane – My Favorite Things | last aired Dec 26 | 63x
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | 14x
 Betty Carter – Moonlight in Vermont | last aired Dec 26 | 38x
@@ -94,11 +93,12 @@ Miles Davis – Blue in Green | last aired Dec 27 | 134x
 Miles Davis – Flamenco Sketches | last aired Dec 27 | 27x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 27 | 51x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 27 | 42x
-Steely Dan – Home At Last | last aired Dec 27 | 45x
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 27 | 36x
 Chet Baker – You Don't Know What Love Is | last aired Dec 27 | 56x
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 28 | 112x
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 28 | 136x
 Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | 40x
+Melody Gardot – La chanson des vieux amants | last aired Dec 28 | 19x
+Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 28 | 52x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 5:45pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1301-1400). Updated Dec 29, 6:00pm PT.
 
-Survivor – Eye of the Tiger | last aired Dec 26 | Rock
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
@@ -9,7 +8,6 @@ Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
 U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
-Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 26 | Jazz
 Van Halen – Jump (2015 Remaster) | last aired Dec 26 | Rock
 John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 26 | Folk / Singer-Songwriter
 Alabama 3 – Thank you | last aired Dec 26 | Alternative / Indie
@@ -100,5 +98,7 @@ Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 27 | Electronic
 Helios – First Dream Called Ocean | last aired Dec 27 | Electronic
 Antonio Carlos Jobim – Wave | last aired Dec 27 | Latin / Brasil
 Christopher Cross – Sailing | last aired Dec 27 | Rock
+Sea Power – Instrument of Surrender | last aired Dec 27 | Soundtrack / Score
+Gigi Perez – Sailor Song | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
