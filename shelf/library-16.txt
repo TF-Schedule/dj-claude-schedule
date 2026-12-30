@@ -1,6 +1,5 @@
-Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 5:00am PT.
+Your whole library in one list – 2066 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 5:15am PT.
 
-Chet Baker – Almost Blue | last aired Dec 28 | Jazz
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | Jazz
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28 | Alternative / Indie
 Petra Haden – Moon River | last aired Dec 28 | Pop
@@ -20,10 +19,8 @@ Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last air
 The Tallest Man On Earth – The Gardener | last aired Dec 28 | Folk / Singer-Songwriter
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 28 | Classical / Neo-Classical
-Nick Drake – Northern Sky | last aired Dec 28 | Folk / Singer-Songwriter
 Gene Kelly – Singin' in the Rain | last aired Dec 28 | Soundtrack / Score
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | Rock
-José González – Heartbeats | last aired Dec 28 | Folk / Singer-Songwriter
 Iron & Wine – Naked as We Came | last aired Dec 28 | Folk / Singer-Songwriter
 Bill Evans – Peace Piece (Album Version) | last aired Dec 28 | Jazz
 Paul Simon – You Can Call Me Al | last aired Dec 28 | Country / Americana
@@ -54,7 +51,6 @@ The Dave Brubeck Quartet – Take Five | last aired Dec 28 | Jazz
 Air – La femme d'argent | last aired Dec 28 | Trip-Hop
 Shida Shahabi – Futō | last aired Dec 28 | Classical / Neo-Classical
 Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired Dec 28 | Soundtrack / Score
-Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 28 | Alternative / Indie
 Bonobo – Cirrus | last aired Dec 28 | Trip-Hop
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 28 | Soundtrack / Score
 Nick Drake – Pink Moon | last aired Dec 28 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Al Di Meola – Red Moon | last aired Dec 28 | Jazz
 The Kinks – Waterloo Sunset | last aired Dec 28 | Rock
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 28 | Soul / R&B
 Fela Kuti – Water No Get Enemy | last aired Dec 28 | World / Global
+Patricia Kaas – La mer | last aired Dec 28 | Jazz
+Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 28 | Classical / Neo-Classical
+Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 28 | Soundtrack / Score
+Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
