@@ -1,6 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 5:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1401-1500). Updated Dec 29, 5:45pm PT.
 
-Christopher Cross – Sailing | last aired Dec 27 | Rock
 Sea Power – Instrument of Surrender | last aired Dec 27 | Soundtrack / Score
 Gigi Perez – Sailor Song | last aired Dec 27 | Folk / Singer-Songwriter
 This Mortal Coil – Song To The Siren | last aired Dec 27 | Alternative / Indie
@@ -12,7 +11,6 @@ Sea Power – Polyhedrons | last aired Dec 27 | Soundtrack / Score
 Tycho – Awake | last aired Dec 27 | Electronic
 Bonobo – Kiara | last aired Dec 27 | Trip-Hop
 Ride – Vapour Trail | last aired Dec 27 | Alternative / Indie
-Nils Frahm – Familiar | last aired Dec 27 | Classical / Neo-Classical
 Björk – Hyperballad | last aired Dec 27 | Electronic
 Sigur Rós – Untitled #3 (Samskeyti) | last aired Dec 27 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 27 |
 Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
 Nat King Cole – Autumn Leaves | last aired Dec 27 | Pop
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 27 | Folk / Singer-Songwriter
+Kim Carnes – More Love | last aired Dec 27 | Rock
+Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 5:30pm PT.
+Your whole library in one list – 2065 titles, longest unplayed first (titles 1601-1700). Updated Dec 29, 5:45pm PT.
 
-Cocteau Twins – Whales Tails | last aired Dec 28 | Electronic
-Robert Plant – Please Read The Letter | last aired Dec 28 | Country / Americana
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 28 | Folk / Singer-Songwriter
 Pink Floyd – Wish You Were Here | last aired Dec 28 | Rock
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28 | Soul / R&B
@@ -100,5 +97,8 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 Nina Simone – Feeling Good | last aired Dec 28 | Jazz
 Stevie Wonder – Golden Lady | last aired Dec 28 | Soul / R&B
 The Supremes – Automatically Sunshine | last aired Dec 28 | Soul / R&B
+Boney M. – Sunny | last aired Dec 28 | Disco / Dance
+John Mayer – New Light | last aired Dec 28 | Rock
+Stevie Wonder – Summer Soft | last aired Dec 28 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
