@@ -1,9 +1,5 @@
-Your whole library in one list – 2072 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 6:00am PT.
+Your whole library in one list – 2072 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 6:15am PT.
 
-Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 29 | Jazz
-Gonzales – Gogol | last aired Dec 29 | Classical / Neo-Classical
-Ryuichi Sakamoto – energy flow | last aired Dec 29 | Classical / Neo-Classical
-Sampha – (No One Knows Me) Like the Piano | last aired Dec 29 | Electronic
 Styx – Mr. Roboto | last aired Dec 29 | Rock
 The Police – Roxanne (Remastered 2003) | last aired Dec 29 | Alternative / Indie
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29 | Rock
@@ -100,5 +96,9 @@ Donny Hathaway – A Song for You | last aired Dec 29 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 29 | Soul / R&B
 Miles Davis – Flamenco Sketches | last aired Dec 29 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 29 | Jazz
+Erykah Badu – Bag Lady (Album Version) | last aired Dec 29 | Jazz
+Alice Coltrane – Journey In Satchidananda | last aired Dec 29 | Jazz
+Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29 | Jazz
+Edith Piaf – La Vie en rose | last aired Dec 29 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
