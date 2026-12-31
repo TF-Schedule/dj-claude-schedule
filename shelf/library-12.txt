@@ -1,6 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 6:00pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 6:15pm PT.
 
-Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
 Marisa Monte – Beija Eu | last aired Dec 25 | Latin / Brasil
@@ -100,5 +99,6 @@ B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
+Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
