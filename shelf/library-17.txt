@@ -1,8 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 4:30am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 4:45am PT.
 
-Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29 | Christmas / Holiday
-The Doors – Riders on the Storm | last aired Dec 29 | Rock
-Carole King – It's Too Late | last aired Dec 29 | Folk / Singer-Songwriter
 Steely Dan – Babylon Sisters | last aired Dec 29 | Jazz
 Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29 | Soul / R&B
 Supertramp – School (Remastered 2010) | last aired Dec 29 | Rock
@@ -100,5 +97,8 @@ Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired 
 Sea Power – Polyhedrons | last aired Dec 29 | Soundtrack / Score
 Leonard Bernstein – Candide: Overture | last aired Dec 29 | Classical / Neo-Classical
 Jeff Buckley – Grace | last aired Dec 29 | Alternative / Indie
+Jeff Buckley – Last Goodbye | last aired Dec 29 | Alternative / Indie
+Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
+Jeff Buckley – So Real | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

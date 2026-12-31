@@ -1,8 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 4:30am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 4:45am PT.
 
-Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 30 | Alternative / Indie
-José González – Heartbeats | last aired Dec 30 | Folk / Singer-Songwriter
-Nick Drake – Northern Sky | last aired Dec 30 | Folk / Singer-Songwriter
 Hania Rani – Glass | last aired Dec 30 | Classical / Neo-Classical
 Iron & Wine – Naked as We Came | last aired Dec 30 | Folk / Singer-Songwriter
 Claire Chevallier – Je te veux | last aired Dec 30 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Betty Carter – Moonlight in Vermont | last aired Dec 30 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 30 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 30 | Jazz
 Patricia Kaas – La mer | last aired Dec 30 | Jazz
+Fela Kuti – Water No Get Enemy | last aired Dec 30 | World / Global
+Gene Kelly – Singin' in the Rain | last aired Dec 30 | Soundtrack / Score
+Diana Krall – How Deep Is The Ocean | last aired Dec 30 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
