@@ -1,7 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 801-900). Updated Dec 31, 5:30am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 801-900). Updated Dec 31, 5:45am PT.
 
-Marija Šerifović – Molitva | last aired Dec 18 | World / Global
-Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Tenacious D – Tribute | last aired Dec 22 | Rock
 Jill Scott – Golden | last aired Dec 22 | Soul / R&B
 Elvis Costello – Watching The Detectives (Single Version) | last aired Dec 22 | Alternative / Indie
 Etta James – At Last | last aired Dec 22 | Blues
+Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
+Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

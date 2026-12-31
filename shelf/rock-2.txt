@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 5:30am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 5:45am PT.
 
 Nine Inch Nails – Hurt | last aired Dec 17 | 34x
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | 37x
@@ -32,7 +32,6 @@ Al Stewart – Year of the Cat | last aired Dec 24 | 39x
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | 15x
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | 28x
 Journey – Lights (Album Version) | last aired Dec 25 | 30x
-AC/DC – Thunderstruck | last aired Dec 25 | 13x
 Benny Sings – Sailing | last aired Dec 25 | 33x
 Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 25 | 22x
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | 5x
@@ -100,5 +99,6 @@ Talk Talk – After The Flood | last aired Dec 29 | 37x
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29 | 23x
 Explosions In The Sky – Your Hand in Mine | last aired Dec 29 | 37x
 Sugadaisy – Apple of My Eye | last aired Dec 29 | 2x
+Grateful Dead – Eyes of the World | last aired Dec 29 | 40x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

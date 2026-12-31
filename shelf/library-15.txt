@@ -1,8 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 5:30am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 5:45am PT.
 
-Djivan Gasparyan – Together Forever | last aired Dec 28 | World / Global
-Sophie Hunger – Le vent nous portera | last aired Dec 28 | World / Global
-Cartola – As Rosas Não Falam | last aired Dec 28 | Latin / Brasil
 Mikis Theodorakis – Zorba the Greek: Zorba's Dance | last aired Dec 28 | Soundtrack / Score
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 28 | World / Global
 Nusantara Beat – Sifat Manusia | last aired Dec 28 | World / Global
@@ -100,5 +97,8 @@ David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Pop
 Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
 Fleet Foxes – White Winter Hymnal | last aired Dec 29 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 29 | Folk / Singer-Songwriter
+Boards of Canada – Dayvan Cowboy | last aired Dec 29 | Electronic
+Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29 | Electronic
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
