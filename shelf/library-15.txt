@@ -1,6 +1,5 @@
-Your whole library in one list – 2077 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 3:30pm PT.
+Your whole library in one list – 2077 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 3:45pm PT.
 
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 29 | Country / Americana
 Wax Tailor – Just a Candle | last aired Dec 29 | Trip-Hop
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29 | Folk / Singer-Songwriter
 Hans Tanz – Neues Land | last aired Dec 29 | Latin / Brasil
@@ -18,7 +17,6 @@ The Magnetic Fields – Born on a Train | last aired Dec 29 | Alternative / Indi
 Hem – Betting on Trains (Remastered 2025) | last aired Dec 29 | Country / Americana
 Phoebe Bridgers – Kyoto | last aired Dec 29 | Alternative / Indie
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 29 | Electronic
-Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 29 | Pop
 David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Soul / R&B
 Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
 Fleet Foxes – White Winter Hymnal | last aired Dec 29 | Country / Americana
@@ -100,5 +98,7 @@ The Cure – Plainsong (Remastered) | last aired Dec 29 | Alternative / Indie
 Nils Frahm – Ambre | last aired Dec 29 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 29 | Classical / Neo-Classical
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29 | Christmas / Holiday
+Steely Dan – Babylon Sisters | last aired Dec 29 | Jazz
+Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
