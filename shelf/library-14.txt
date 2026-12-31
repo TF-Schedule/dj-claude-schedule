@@ -1,6 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 11:00am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 11:15am PT.
 
-Daft Punk – Face to Face | last aired Dec 28 | Disco / Dance
 New Order – True Faith | last aired Dec 28 | Pop
 Steely Dan – Kid Charlemagne | last aired Dec 28 | Jazz
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Dec 28 | Rock
@@ -55,7 +54,6 @@ Wilson Pickett – In the Midnight Hour | last aired Dec 28 | Soul / R&B
 MGMT – Time to Pretend (Album Version) | last aired Dec 28 | Electronic
 Khruangbin – Time (You and I) | last aired Dec 28 | Soul / R&B
 Mariza – Ó gente da minha terra | last aired Dec 28 | Folk / Singer-Songwriter
-Azam Ali – La Serena | last aired Dec 28 | Folk / Singer-Songwriter
 Djivan Gasparyan – Together Forever | last aired Dec 28 | World / Global
 Sophie Hunger – Le vent nous portera | last aired Dec 28 | World / Global
 Cartola – As Rosas Não Falam | last aired Dec 28 | Latin / Brasil
@@ -100,5 +98,7 @@ Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 28 | Blue
 Stevie Wonder – Superstition (Album Version) | last aired Dec 28 | Soul / R&B
 Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Dec 28 | Rock
 The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 28 | Alternative / Indie
+Peggy Gou – Starry Night | last aired Dec 28 | Electronic
+Post Malone – Chemical | last aired Dec 28 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
