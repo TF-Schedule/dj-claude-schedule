@@ -1,8 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 1:45pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 2:00pm PT.
 
-The Cure – Lovesong (2010 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
-The Chills – Pink Frost | last aired Dec 29 | Pop
-Khruangbin – A Calf Born In Winter | last aired Dec 29 | Soul / R&B
 Fleet Foxes – Helplessness Blues | last aired Dec 29 | Folk / Singer-Songwriter
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 29 | Soul / R&B
 Ólafur Arnalds – Near Light | last aired Dec 29 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Jeff Buckley – Dream Brother | last aired Dec 29 | Alternative / Indie
 Leonard Cohen – Anthem | last aired Dec 29 | Folk / Singer-Songwriter
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 29 | Alternative / Indie
 Joni Mitchell – A Case of You | last aired Dec 29 | Folk / Singer-Songwriter
+Elliott Smith – Independence Day | last aired Dec 29 | Folk / Singer-Songwriter
+Cocteau Twins – Ivo | last aired Dec 29 | Alternative / Indie
+Miles Davis – Blue in Green | last aired Dec 29 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

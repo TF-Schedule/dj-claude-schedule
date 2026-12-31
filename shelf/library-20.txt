@@ -1,8 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 1:45pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 2:00pm PT.
 
-Max Richter – Dream 3 (in the midst of my life) | last aired Dec 30 | Classical / Neo-Classical
-Nils Frahm – Says | last aired Dec 30 | Classical / Neo-Classical
-Tilda Swinton – Richter: Shadow Journal | last aired Dec 30 | Classical / Neo-Classical
 Steve Roach – Living the Dream | last aired Dec 30 | Electronic
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 30 | Classical / Neo-Classical
 Hammock – Tape Recorder | last aired Dec 30 | Electronic
@@ -100,5 +97,8 @@ Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 31 | Classical / Neo-Classi
 SHINee – Married To The Music | last aired Dec 31 | World / Global
 Joe Hisaishi – Asian Dream Song | last aired Dec 31 | Soundtrack / Score
 9MUSES – Dolls | last aired Dec 31 | Disco / Dance
+Cornelius – Star Fruit Surf Rider (Damon Albarn Remix) | last aired Dec 31 | Electronic
+Joe Hisaishi – Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired Dec 31 | Soundtrack / Score
+ODD EYE CIRCLE (ARTMS) – My Secret Playlist | last aired Dec 31 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
