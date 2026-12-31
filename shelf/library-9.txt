@@ -1,6 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 801-900). Updated Dec 30, 3:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 801-900). Updated Dec 30, 4:00pm PT.
 
-Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
@@ -100,5 +99,6 @@ Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Sco
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
 Pedro Infante – Amorcito corazón | last aired Dec 21 | Latin / Brasil
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
+Caifanes – Afuera | last aired Dec 21 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
