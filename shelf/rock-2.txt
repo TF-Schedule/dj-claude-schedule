@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 3:45pm PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 3:54pm PT.
 
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | 49x
 Lindsey Buckingham – Trouble | last aired Dec 19 | 26x
@@ -60,7 +60,6 @@ U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 2
 Richard O Brien – The Time Warp | last aired Dec 27 | 9x
 Kim Carnes – More Love | last aired Dec 27 | 26x
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | 10x
-Pink Floyd – Coming Back to Life | last aired Dec 28 | 17x
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | 21x
 Fleetwood Mac – Sara | last aired Dec 28 | 39x
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | 19x
@@ -100,5 +99,6 @@ Queen – We Will Rock You | last aired Dec 29 | 9x
 The Beatles – Strawberry Fields Forever | last aired Dec 29 | 35x
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 29 | 76x
 Supertramp – School (Remastered 2010) | last aired Dec 29 | 2x
+Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 29 | 23x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
