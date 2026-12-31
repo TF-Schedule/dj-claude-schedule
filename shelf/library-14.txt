@@ -1,7 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 9:30pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 9:45pm PT.
 
-Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
-Nat King Cole – Autumn Leaves | last aired Dec 27 | Pop
 Kim Carnes – More Love | last aired Dec 27 | Rock
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
@@ -76,7 +74,6 @@ Electric Light Orchestra – Mr. Blue Sky | last aired Dec 28 | Rock
 Banners – Shine A Light | last aired Dec 28 | Alternative / Indie
 Erykah Badu – Window Seat | last aired Dec 28 | Soul / R&B
 The Tallest Man On Earth – The Gardener | last aired Dec 28 | Folk / Singer-Songwriter
-Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 28 | Folk / Singer-Songwriter
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 28 | Classical / Neo-Classical
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 28 | Rock
 Paul Simon – You Can Call Me Al | last aired Dec 28 | Country / Americana
@@ -100,5 +97,8 @@ Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | Rock
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 28 | Soul / R&B
 Toto – Rosanna (Album Version) | last aired Dec 28 | Rock
 Dire Straits – Sultans of Swing | last aired Dec 28 | Rock
+Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28 | Blues
+The Dave Brubeck Quartet – Take Five | last aired Dec 28 | Jazz
+Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired Dec 28 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
