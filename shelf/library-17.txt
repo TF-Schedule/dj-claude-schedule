@@ -1,7 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 12:00pm PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 12:10pm PT.
 
-Stevie Wonder – Isn't She Lovely | last aired Dec 29 | Soul / R&B
-The Civil Wars – Poison & Wine | last aired Dec 29 | Folk / Singer-Songwriter
 Alexi Murdoch – Orange Sky | last aired Dec 29 | Soul / R&B
 The Cinematic Orchestra – To Build A Home | last aired Dec 29 | Trip-Hop
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 29 | Soundtrack / Score
@@ -38,7 +36,6 @@ Alice Coltrane – Journey In Satchidananda | last aired Dec 29 | Jazz
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29 | Jazz
 Edith Piaf – La Vie en rose | last aired Dec 29 | Folk / Singer-Songwriter
 Laibach – The Whistleblowers | last aired Dec 29 | Rock
-Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 29 | Soundtrack / Score
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 29 | Classical / Neo-Classical
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29 | Rock
 Käärijä – Cha Cha Cha | last aired Dec 29 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ Neil Diamond – Sweet Caroline | last aired Dec 30 | Rock
 Hozier – Cherry Wine (Live) | last aired Dec 30 | Folk / Singer-Songwriter
 Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 30 | Folk / Singer-Songwriter
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 30 | Pop
+Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30 | Jazz
+Guns N' Roses – Sweet Child O' Mine | last aired Dec 30 | Folk / Singer-Songwriter
+Willie Nelson – On the Road Again | last aired Dec 30 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

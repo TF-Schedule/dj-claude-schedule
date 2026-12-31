@@ -1,7 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 12:00pm PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 12:10pm PT.
 
-Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
-José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +98,7 @@ Moby – Natural Blues | last aired Dec 26 | Electronic
 Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
+Beastie Boys – Sabotage | last aired Dec 26 | Hip-Hop / Rap
+U2 – Beautiful Day (Remastered 2020) | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

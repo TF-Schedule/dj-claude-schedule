@@ -1,6 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 12:00pm PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 12:10pm PT.
 
-Fireboy DML – GODDESS | last aired Dec 23 | Soul / R&B
 Maria McKee – Absolutely Barking Stars | last aired Dec 23 | Alternative / Indie
 Missio – I See You | last aired Dec 23 | Electronic
 Henry Cow – Beautiful as the Moon; Terrible as an Army with Banners | last aired Dec 23 | Electronic
@@ -51,7 +50,6 @@ The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 2
 Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
-John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
@@ -100,5 +98,7 @@ Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
+Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
+José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

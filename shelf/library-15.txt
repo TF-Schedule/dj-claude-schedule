@@ -1,7 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 12:00pm PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 12:10pm PT.
 
-Ryuichi Sakamoto – andata | last aired Dec 28 | Classical / Neo-Classical
-Jim Croce – Operator (That's Not the Way It Feels) | last aired Dec 28 | Rock
 The Replacements – Answering Machine | last aired Dec 28 | Rock
 Steely Dan – Rikki Don't Lose That Number | last aired Dec 28 | Jazz
 Kraftwerk – The Telephone Call (2009 Remaster) | last aired Dec 28 | Pop
@@ -100,5 +98,7 @@ Stevie Wonder – Higher Ground (Album Version) | last aired Dec 29 | Soul / R&B
 Erykah Badu – On & On | last aired Dec 29 | Jazz
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 29 | Soul / R&B
 Minnie Riperton – Lovin' You | last aired Dec 29 | Soul / R&B
+Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29 | Soul / R&B
+Aretha Franklin – I Say a Little Prayer | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
