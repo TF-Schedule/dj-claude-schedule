@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 5:15am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 5:30am PT.
 
 Nine Inch Nails – Hurt | last aired Dec 17 | 34x
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | 37x
@@ -82,7 +82,6 @@ Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | 29x
 John Mayer – New Light | last aired Dec 28 | 199x
 Smash Mouth – Walkin' On The Sun | last aired Dec 28 | 19x
 Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 28 | 45x
-Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 28 | 35x
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28 | 22x
 The Tragically Hip – Long Time Running | last aired Dec 28 | 25x
 The Rolling Stones – Paint It, Black | last aired Dec 28 | 175x
@@ -100,5 +99,6 @@ Peter Gabriel – Sky Blue | last aired Dec 29 | 43x
 Talk Talk – After The Flood | last aired Dec 29 | 37x
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29 | 23x
 Explosions In The Sky – Your Hand in Mine | last aired Dec 29 | 37x
+Sugadaisy – Apple of My Eye | last aired Dec 29 | 2x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
