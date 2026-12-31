@@ -1,8 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 5:00am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 5:15am PT.
 
-Caetano Veloso – Tropicália (Remastered 2006) | last aired Dec 27 | Latin / Brasil
-Mitski – My Love Mine All Mine | last aired Dec 27 | Folk / Singer-Songwriter
-A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 Dot Allison – Bleached By The Sun | last aired Dec 27 | Alternative / Indie
 Ludovico Einaudi – Primavera | last aired Dec 27 | Classical / Neo-Classical
 Tycho – Dive | last aired Dec 27 | Electronic
@@ -100,5 +97,8 @@ The Beatles – Yesterday (Remastered) | last aired Dec 28 | Folk / Singer-Songw
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28 | Rock
 Moloko – The Time Is Now | last aired Dec 28 | Trip-Hop
 Steely Dan – Time Out Of Mind | last aired Dec 28 | Jazz
+The Tragically Hip – Long Time Running | last aired Dec 28 | Rock
+Wilson Pickett – In the Midnight Hour | last aired Dec 28 | Soul / R&B
+MGMT – Time to Pretend (Album Version) | last aired Dec 28 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

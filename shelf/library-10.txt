@@ -1,6 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 5:00am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 5:15am PT.
 
-Etta James – At Last | last aired Dec 22 | Blues
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22 | Folk / Singer-Songwriter
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Soundtrack / Score
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
@@ -14,7 +13,6 @@ The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
-Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 23 | Alternative / Indie
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
 Marvin Gaye – Save The Children | last aired Dec 23 | Soul / R&B
 Haddaway – What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired Dec 23 | Disco / Dance
@@ -100,5 +98,7 @@ Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
+Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
+Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 5:00am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 5:15am PT.
 
-Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
-Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
 U2 – Angel Of Harlem | last aired Dec 24 | Soul / R&B
 Luis Alberto Spinetta – Muchacha Ojos De Papel (Live) | last aired Dec 24 | Rock
@@ -78,7 +76,6 @@ Nat King Cole – (I Love You) For Sentimental Reasons | last aired Dec 25 | Jaz
 Benny Sings – Sailing | last aired Dec 25 | Rock
 Bowling For Soup – 1985 | last aired Dec 25 | Alternative / Indie
 DEEN – Ride On Time | last aired Dec 25 | Pop
-Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
@@ -100,5 +97,8 @@ Mizuki Tomoda – Marunouchi sadistic (Cover) | last aired Dec 25 | World / Glob
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
+Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
+Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
+Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
