@@ -1,6 +1,5 @@
-Your whole library in one list – 2070 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 4:11am PT.
+Your whole library in one list – 2070 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 4:15am PT.
 
-Betty Carter – Moonlight in Vermont | last aired Dec 30 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Dec 30 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 30 | Jazz
 Patricia Kaas – La mer | last aired Dec 30 | Jazz
@@ -100,5 +99,6 @@ Tyla – Water | last aired Dec 30 | World / Global
 Amy Macdonald – This Is The Life | last aired Dec 30 | Folk / Singer-Songwriter
 Cesária Evora – Petit pays | last aired Dec 30 | World / Global
 Djivan Gasparyan – Fallen Star | last aired Dec 30 | World / Global
+Herbert Grönemeyer – Mensch | last aired Dec 30 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
