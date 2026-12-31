@@ -1,7 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 2:15pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 2:30pm PT.
 
-Donny Hathaway – A Song for You | last aired Dec 29 | Soul / R&B
-Roberta Flack – Killing Me Softly With His Song | last aired Dec 29 | Soul / R&B
 Miles Davis – Flamenco Sketches | last aired Dec 29 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 29 | Jazz
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 29 | Jazz
@@ -17,7 +15,6 @@ Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 
 Sigur Rós – Sé Lest | last aired Dec 29 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | Electronic
 Nils Frahm – All Melody | last aired Dec 29 | Classical / Neo-Classical
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 29 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 29 | Electronic
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 29 | Classical / Neo-Classical
 Brian Eno – Capsule | last aired Dec 29 | Electronic
@@ -100,5 +97,8 @@ Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30 | Alt
 The Kinks – Waterloo Sunset | last aired Dec 30 | Rock
 Little River Band – Cool Change | last aired Dec 30 | Rock
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 30 | Country / Americana
+Billy Joel – The River of Dreams (Album Version) | last aired Dec 30 | Soul / R&B
+Petra Haden – Moon River | last aired Dec 30 | Pop
+Geowulf – Saltwater | last aired Dec 30 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
