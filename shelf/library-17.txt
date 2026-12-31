@@ -1,8 +1,5 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 4:45am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 5:00am PT.
 
-Steely Dan – Babylon Sisters | last aired Dec 29 | Jazz
-Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29 | Soul / R&B
-Supertramp – School (Remastered 2010) | last aired Dec 29 | Rock
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 29 | Rock
 Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 29 | Electronic
@@ -100,5 +97,8 @@ Jeff Buckley – Grace | last aired Dec 29 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 29 | Alternative / Indie
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
 Jeff Buckley – So Real | last aired Dec 29 | Alternative / Indie
+Jeff Buckley – Dream Brother | last aired Dec 29 | Alternative / Indie
+Leonard Cohen – Anthem | last aired Dec 29 | Folk / Singer-Songwriter
+Radiohead – Weird Fishes / Arpeggi | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

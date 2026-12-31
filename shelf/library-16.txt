@@ -1,9 +1,6 @@
-Your whole library in one list – 2071 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 4:45am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 5:00am PT.
 
-The Magnetic Fields – Born on a Train | last aired Dec 29 | Alternative / Indie
-Hem – Betting on Trains (Remastered 2025) | last aired Dec 29 | Country / Americana
 Phoebe Bridgers – Kyoto | last aired Dec 29 | Alternative / Indie
-Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 29 | Other
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 29 | Electronic
 Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 29 | Pop
 David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Pop
@@ -100,5 +97,8 @@ Nils Frahm – Ambre | last aired Dec 29 | Classical / Neo-Classical
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29 | Christmas / Holiday
 The Doors – Riders on the Storm | last aired Dec 29 | Rock
 Carole King – It's Too Late | last aired Dec 29 | Folk / Singer-Songwriter
+Steely Dan – Babylon Sisters | last aired Dec 29 | Jazz
+Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29 | Soul / R&B
+Supertramp – School (Remastered 2010) | last aired Dec 29 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
