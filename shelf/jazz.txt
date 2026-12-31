@@ -1,10 +1,9 @@
-Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 8:15pm PT.
+Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 8:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
 Charles Mingus – Medley: Mode D - Trio And Group Dancers / Mode E - Single Solos And Group Dance / Mode F - Group And Solo Dance (Album Version) | last aired Nov 12 | 23x
 Bart&Baker – Stop Googling Me ! | last aired Nov 19 | 3x
-Jean-Luc Ponty – Computer Incantations for World Peace | last aired Nov 21 | 33x
 Donald Fagen – The Nightfly | last aired Nov 26 | 17x
 Mary Halvorson – About Ghosts | last aired Nov 29 | 24x
 Ben Allison – D.A.V.E. | last aired Nov 29 | 27x
@@ -17,7 +16,6 @@ Sun Ra Arkestra – It's After The End Of The World | last aired Dec 3 | 28x
 Bernard Purdie – Cool Down | last aired Dec 4 | 28x
 Luca Di Sabatino – Switched-on Wendy | last aired Dec 4 | 14x
 Tlahoun Gessesse – Tchuheten Betsemu | last aired Dec 4 | 39x
-Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Dec 4 | 28x
 The Smile – The Smoke | last aired Dec 4 | 11x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Dec 5 | 17x
 Squirrel Nut Zippers – Hell | last aired Dec 5 | 2x
@@ -100,5 +98,7 @@ Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired 
 Steely Dan – Babylon Sisters | last aired Dec 29 | 67x
 Herbie Hancock – Chameleon | last aired Dec 29 | 39x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 29 | 24x
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | 72x
+Zaz – Sous le ciel de Paris | last aired Dec 29 | 12x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

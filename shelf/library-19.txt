@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 8:15pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 8:30pm PT.
 
-John Coltrane – Lush Life | last aired Dec 29 | Jazz
-Donny Hathaway – A Song for You | last aired Dec 29 | Soul / R&B
-Roberta Flack – Killing Me Softly With His Song | last aired Dec 29 | Soul / R&B
 Miles Davis – Flamenco Sketches | last aired Dec 29 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 29 | Jazz
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 29 | Jazz
@@ -100,5 +97,8 @@ Shida Shahabi – Futō | last aired Dec 30 | Classical / Neo-Classical
 Sufjan Stevens – Mystery of Love | last aired Dec 30 | Folk / Singer-Songwriter
 Yann Tiersen – La valse d'Amélie | last aired Dec 30 | Soundtrack / Score
 Goldmund – Threnody | last aired Dec 30 | Classical / Neo-Classical
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 30 | Jazz
+Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30 | Alternative / Indie
+The Kinks – Waterloo Sunset | last aired Dec 30 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
