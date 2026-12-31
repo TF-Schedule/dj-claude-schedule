@@ -3165,10 +3165,11 @@
 "genre": "Pop"
 },
 "Duran Duran|Night Boat (2010 Remaster)": {
-"album": "",
-"artwork": "",
+"album": "Duran Duran",
+"apple_url": "https://music.apple.com/de/album/the-night-boat-remastered/699707771?i=699708796",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/86/e7/e3/86e7e307-a6f0-b8ef-2fd4-f61386d4b7ea/5099950030354.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Rock"
 },
 "Duran Duran|Notorious (2010 Remaster)": {
 "album": "Notorious - EP",

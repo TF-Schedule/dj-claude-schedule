@@ -1,7 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 11:45am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 12:00pm PT.
 
-Sting – Shape Of My Heart (My Songs Version) | last aired Dec 30 | Folk / Singer-Songwriter
-Fleetwood Mac – Tusk | last aired Dec 30 | Rock
 David Bowie – Lazarus | last aired Dec 30 | Jazz
 Jim James – St. James Infirmary | last aired Dec 30 | Blues
 Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Dec 30 | Jazz
@@ -100,5 +98,7 @@ GoGo Penguin – Raven | last aired Dec 30 | Jazz
 Ben Allison – D.A.V.E. | last aired Dec 30 | Jazz
 Snarky Puppy – Lingus (Alternate Take) | last aired Dec 30 | Jazz
 Geoffrey Oryema – Solitude | last aired Dec 30 | World / Global
+Ana Sofia Varela – Fado Vadio (Má Fama) | last aired Dec 30 | World / Global
+Tim Maia – Réu Confesso | last aired Dec 30 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
