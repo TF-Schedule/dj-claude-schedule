@@ -1,6 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 12:45am PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 1:00am PT.
 
-Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
 ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
 The Cure – Pictures of You | last aired Dec 27 | Folk / Singer-Songwriter
 Sister Rosetta Tharpe – Up Above My Head There's Music In The Air | last aired Dec 27 | Blues
@@ -79,7 +78,6 @@ Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired D
 Bonobo – Cirrus | last aired Dec 28 | Trip-Hop
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 28 | Soundtrack / Score
 Boards of Canada – Roygbiv | last aired Dec 28 | Electronic
-Max Richter – On the Nature of Daylight | last aired Dec 28 | Classical / Neo-Classical
 Sun's Signature – Golden Air | last aired Dec 28 | Alternative / Indie
 Sufjan Stevens – Should Have Known Better | last aired Dec 28 | Folk / Singer-Songwriter
 Ali Farka Touré – Soukora | last aired Dec 28 | Blues
@@ -100,5 +98,7 @@ Simple Minds – Someone Somewhere (In Summertime) | last aired Dec 28 | Alterna
 The Rah Band – Clouds Across the Moon | last aired Dec 28 | Disco / Dance
 Jvke – golden hour | last aired Dec 28 | Pop
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 28 | World / Global
+Petit Biscuit – Sunset Lover | last aired Dec 28 | Electronic
+Chet Atkins – Why Worry (Album Version) | last aired Dec 28 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

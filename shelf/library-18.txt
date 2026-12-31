@@ -1,7 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 12:45am PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 1:00am PT.
 
-Santana – Maria Maria | last aired Dec 29 | Latin / Brasil
-Mike Oldfield – Moonlight Shadow | last aired Dec 29 | Rock
 Portishead – Wandering Star | last aired Dec 29 | Trip-Hop
 John Denver – Take Me Home, Country Roads | last aired Dec 29 | Country / Americana
 Sleeping At Last – Saturn | last aired Dec 29 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30 | Pop
 Madness – Our House | last aired Dec 30 | Reggae / Dub
 The Clash – London Calling | last aired Dec 30 | Alternative / Indie
 Talk Talk – Such a Shame (1997 Remaster) | last aired Dec 30 | Pop
+Visage – Fade To Grey | last aired Dec 30 | Alternative / Indie
+Spandau Ballet – Gold (2003 Remaster) | last aired Dec 30 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
