@@ -1,6 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 4:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 5:00pm PT.
 
-Floating Points – Last Bloom | last aired Dec 27 | Electronic
 Lianne La Havas – Sour Flower | last aired Dec 27 | Soul / R&B
 Mark Hollis – The Colour Of Spring | last aired Dec 27 | Rock
 Ashra – Sunrain | last aired Dec 27 | Electronic
@@ -85,7 +84,6 @@ Aphex Twin – Rhubarb Orc. 19.53 Rev | last aired Dec 27 | Classical / Neo-Clas
 Cigarettes After Sex – Nothing's Gonna Hurt You Baby | last aired Dec 27 | Electronic
 Pink Floyd – Coming Back to Life | last aired Dec 28 | Rock
 Piotr Musial – Some Place We Called Home | last aired Dec 28 | Soundtrack / Score
-Simon & Garfunkel – Homeward Bound | last aired Dec 28 | Pop
 Mazzy Star – Fade Into You | last aired Dec 28 | Pop
 Neil Young – Harvest Moon (Album Version) | last aired Dec 28 | Country / Americana
 Bon Iver – Holocene | last aired Dec 28 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
 Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
 Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
+R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
+Tom Petty – Runnin' Down A Dream | last aired Dec 28 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
