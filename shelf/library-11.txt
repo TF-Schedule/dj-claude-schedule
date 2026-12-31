@@ -1,4 +1,4 @@
-Your whole library in one list – 2070 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:15am PT.
+Your whole library in one list – 2071 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:30am PT.
 
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
@@ -50,7 +50,6 @@ Journey – Lights (Album Version) | last aired Dec 25 | Rock
 Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
-Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
 Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 Elis Regina – Águas De Marco | last aired Dec 25 | Latin / Brasil
@@ -100,5 +99,6 @@ George Benson – Affirmation (Album Version) | last aired Dec 25 | Jazz
 Mizuki Tomoda – Marunouchi sadistic (Cover) | last aired Dec 25 | World / Global
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christmas / Holiday
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
+Angus & Julia Stone – You're The One That I Want | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
