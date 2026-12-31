@@ -1,6 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 9:45pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 10:00pm PT.
 
-Joni Mitchell – River | last aired Dec 24 | Christmas / Holiday
 Bobby Vinton – Blue Velvet | last aired Dec 24 | Folk / Singer-Songwriter
 I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
@@ -21,7 +20,6 @@ Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No.
 Al Stewart – Year of the Cat | last aired Dec 24 | Rock
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
 Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
-Herbert Grönemeyer – Mensch | last aired Dec 24 | Rock
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
 Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
+Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
+Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
