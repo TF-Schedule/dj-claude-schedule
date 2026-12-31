@@ -1,8 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 10:00pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 10:15pm PT.
 
-Miriam Makeba – Pata Pata | last aired Dec 29 | World / Global
-Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 29 | Classical / Neo-Classical
-Gipsy Kings – Bamboleo | last aired Dec 29 | Latin / Brasil
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 29 | Reggae / Dub
 Chris Snelling – Le onde | last aired Dec 29 | Classical / Neo-Classical
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 29 | Soul / R&B
@@ -100,5 +97,8 @@ Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 29 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Dec 29 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | Electronic
+Nils Frahm – All Melody | last aired Dec 29 | Classical / Neo-Classical
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 29 | Classical / Neo-Classical
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 29 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
