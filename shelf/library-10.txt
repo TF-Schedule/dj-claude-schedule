@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 8:00pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 8:15pm PT.
 
-Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | Rock
-Grethe & Jørgen Ingmann – Dansevise | last aired Dec 22 | Jazz
-Auringon Lapset – Etäpäivä | last aired Dec 22 | Disco / Dance
 The La's – There She Goes | last aired Dec 22 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
 Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
@@ -100,5 +97,8 @@ The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 2
 Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
+John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
+The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
+Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
