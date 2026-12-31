@@ -1,9 +1,5 @@
-Your whole library in one list – 2074 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 9:00am PT.
+Your whole library in one list – 2074 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 9:15am PT.
 
-Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30 | Pop
-The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30 | Reggae / Dub
-Gerry Rafferty – Baker Street | last aired Dec 30 | Rock
-Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30 | Pop
 Madness – Our House | last aired Dec 30 | Reggae / Dub
 The Clash – London Calling | last aired Dec 30 | Alternative / Indie
 Talk Talk – Such a Shame (1997 Remaster) | last aired Dec 30 | Pop
@@ -100,5 +96,9 @@ Blondie – Call Me | last aired Dec 30 | Disco / Dance
 Leonard Cohen – So Long, Marianne | last aired Dec 30 | Folk / Singer-Songwriter
 Toto – Africa | last aired Dec 30 | Rock
 Billy Joel – Vienna (Album Version) | last aired Dec 30 | Pop
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30 | Latin / Brasil
+Gary Moore – Parisienne Walkways | last aired Dec 30 | Blues
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30 | Rock
+Eagles – Hotel California (2013 Remaster) | last aired Dec 30 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
