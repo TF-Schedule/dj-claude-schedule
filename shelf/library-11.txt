@@ -1,6 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 5:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 6:00pm PT.
 
-Marvin Gaye – Distant Lover | last aired Dec 23 | Soul / R&B
 Gustavo Cerati – Crimen | last aired Dec 23 | Latin / Brasil
 Astor Piazzolla – Milonga Del Angel | last aired Dec 23 | Latin / Brasil
 Sufjan Stevens – Fourth of July | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Journey – Lights (Album Version) | last aired Dec 25 | Rock
 Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
 Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
+Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

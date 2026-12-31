@@ -1,4 +1,4 @@
-Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 5:45pm PT.
+Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 6:00pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -87,7 +87,6 @@ Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | 20x
 Al Di Meola – Red Moon | last aired Dec 28 | 27x
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 28 | 14x
 Steely Dan – Time Out Of Mind | last aired Dec 28 | 38x
-Paolo Conte – Via Con Me | last aired Dec 28 | 37x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 28 | 25x
 Nina Simone – Wild Is The Wind | last aired Dec 28 | 67x
 Blossom Dearie – It Amazes Me | last aired Dec 28 | 34x
@@ -100,5 +99,6 @@ Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 29 | 34x
 Fiona Apple – Slow Like Honey | last aired Dec 29 | 35x
 Anita Baker – Sweet Love | last aired Dec 29 | 136x
 Erykah Badu – On & On | last aired Dec 29 | 134x
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 29 | 91x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
