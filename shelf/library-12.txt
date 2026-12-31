@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 5:15pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 5:30pm PT.
 
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
-Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 25 | World / Global
 Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | Roc
 AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 26 | World / Global
 Os Mutantes – A Minha Menina | last aired Dec 26 | Pop
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
+B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
+Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
