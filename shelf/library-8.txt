@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 701-800). Updated Dec 30, 7:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 701-800). Updated Dec 30, 7:45pm PT.
 
-Tangerine Dream – Stratosfear (Digital Remastered) | last aired Dec 8 | Electronic
-Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | Jazz
 Milt Jackson – Bag's New Groove | last aired Dec 9 | Jazz
 Alfa Mist – Organic Rust | last aired Dec 9 | Trip-Hop
 Yes – Mood for a Day (2008 Remaster) | last aired Dec 9 | Classical / Neo-Classical
@@ -38,7 +36,6 @@ Kendrick Lamar – Not Like Us | last aired Dec 12 | Hip-Hop / Rap
 Cunninlynguists – My Habit (I Haven't Changed) | last aired Dec 12 | Hip-Hop / Rap
 Alvvays – Belinda Says | last aired Dec 12 | Alternative / Indie
 Wild Nothing – Chinatown | last aired Dec 12 | Alternative / Indie
-Cage The Elephant – What I'm Becoming | last aired Dec 12 | Alternative / Indie
 The Strokes – Last Nite | last aired Dec 12 | Rock
 Foster The People – Sit Next to Me | last aired Dec 12 | Alternative / Indie
 Arctic Monkeys – Do I Wanna Know? | last aired Dec 12 | Blues
@@ -100,5 +97,8 @@ Iration – Fly with Me | last aired Dec 17 | Reggae / Dub
 Slowdive – Alison | last aired Dec 17 | Alternative / Indie
 Lord Huron – Life Is Strange | last aired Dec 17 | Folk / Singer-Songwriter
 Colbie Caillat – Try | last aired Dec 17 | Folk / Singer-Songwriter
+Hozier – Take Me To Church | last aired Dec 17 | Blues
+Bobby Caldwell – Coming Down from Love | last aired Dec 17 | Soul / R&B
+Katy Perry – Roar | last aired Dec 17 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-9.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 7:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 7:45pm PT.
 
-Jack Johnson – Upside Down | last aired Dec 24 | Pop
-The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
-Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
 Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ AC/DC – Thunderstruck | last aired Dec 25 | Rock
 Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
 Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
+Crosby, Stills, Nash & Young – Helpless | last aired Dec 25 | Folk / Singer-Songwriter
+Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 25 | Christmas / Holiday
+Natalie Cole – At Last | last aired Dec 25 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
