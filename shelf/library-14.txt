@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 4:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 4:45pm PT.
 
-Takako Mamiya – Nagisade Dance | last aired Dec 27 | Pop
-Portishead – Roads | last aired Dec 27 | Trip-Hop
 Floating Points – Last Bloom | last aired Dec 27 | Electronic
 Lianne La Havas – Sour Flower | last aired Dec 27 | Soul / R&B
 Mark Hollis – The Colour Of Spring | last aired Dec 27 | Rock
@@ -74,7 +72,6 @@ Phosphorescent – Song for Zula | last aired Dec 27 | Country / Americana
 Cigarettes After Sex – Apocalypse | last aired Dec 27 | Electronic
 Dire Straits – Brothers in Arms | last aired Dec 27 | Folk / Singer-Songwriter
 Mazzy Star – Halah | last aired Dec 27 | Alternative / Indie
-Nightmares On Wax – Les Nuits | last aired Dec 27 | Trip-Hop
 Lisa Gerrard – Until We Meet Again | last aired Dec 27 | Classical / Neo-Classical
 Angélique Kidjo – Malaika | last aired Dec 27 | World / Global
 Susumu Yokota – Saku | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Men I Trust – Show Me How | last aired Dec 28 | Alternative / Indie
 Pixies – Ana | last aired Dec 28 | Alternative / Indie
 Patti Smith Group – Dancing Barefoot | last aired Dec 28 | Alternative / Indie
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | Rock
+Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
+Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
