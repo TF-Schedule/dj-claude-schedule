@@ -1,7 +1,5 @@
-Your whole library in one list – 2072 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 6:45am PT.
+Your whole library in one list – 2072 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 7:00am PT.
 
-Käärijä – Cha Cha Cha | last aired Dec 29 | Hip-Hop / Rap
-ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 29 | Disco / Dance
 Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 29 | Alternative / Indie
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 29 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Dec 29 | Rock
@@ -100,5 +98,7 @@ Groove Armada – At the River | last aired Dec 30 | Electronic
 Bruce Springsteen – The River | last aired Dec 30 | Country / Americana
 John Lee Hooker – I Cover the Waterfront | last aired Dec 30 | Blues
 Stevie Wonder – I Wish | last aired Dec 30 | Soul / R&B
+Dennis Edwards – Don't Look Any Further (Single Version) | last aired Dec 30 | Soul / R&B
+Mariya Takeuchi – Plastic Love | last aired Dec 30 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
