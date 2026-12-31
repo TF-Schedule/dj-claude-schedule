@@ -2451,10 +2451,11 @@
 "genre": "J-Pop"
 },
 "DIIV|Doused": {
-"album": "",
-"artwork": "",
+"album": "Oshin",
+"apple_url": "https://music.apple.com/de/album/doused/6789812613?i=6789813270",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/1e/29/461e29e2-5f73-8524-396e-70e123fe4031/cover.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Rock"
 },
 "DJ Benjii|Aykedashem Lebe": {
 "album": "Afro Experience Mix Vol. 1",
@@ -4886,10 +4887,11 @@
 "genre": "Jazz"
 },
 "Horace Silver|Opus De Funk (Remastered 1998/Rudy Van Gelder Edition)": {
-"album": "",
-"artwork": "",
+"album": "The Best of Horace Silver",
+"apple_url": "https://music.apple.com/de/album/opus-de-funk-1989-remaster-the-rudy-van-gelder-edition/724714703?i=724714832",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/e7/f2/4f/e7f24f68-8697-8be1-d971-ba97e011b807/00077779114351.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Jazz"
 },
 "Hotel Ugly|Mice City": {
 "album": "Mice City - Single",

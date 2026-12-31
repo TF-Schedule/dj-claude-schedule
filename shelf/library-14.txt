@@ -1,7 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 11:45pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 12:00am PT.
 
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
-The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
 Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
 Crowded House – Don't Dream It's Over | last aired Dec 27 | Rock
@@ -32,7 +30,6 @@ Neil Young – Harvest Moon (Album Version) | last aired Dec 28 | Country / Amer
 Bon Iver – Holocene | last aired Dec 28 | Folk / Singer-Songwriter
 Tracy Chapman – Fast Car (LP Version) | last aired Dec 28 | Folk / Singer-Songwriter
 Massive Attack – Teardrop | last aired Dec 28 | Trip-Hop
-Hammock – Tape Recorder | last aired Dec 28 | Electronic
 Boards of Canada – Olson | last aired Dec 28 | Electronic
 Men I Trust – Show Me How | last aired Dec 28 | Alternative / Indie
 Pixies – Ana | last aired Dec 28 | Alternative / Indie
@@ -100,5 +97,8 @@ Nina Simone – Feeling Good | last aired Dec 28 | Jazz
 Stevie Wonder – Golden Lady | last aired Dec 28 | Soul / R&B
 The Supremes – Automatically Sunshine | last aired Dec 28 | Soul / R&B
 Boney M. – Sunny | last aired Dec 28 | Disco / Dance
+John Mayer – New Light | last aired Dec 28 | Rock
+Stevie Wonder – Summer Soft | last aired Dec 28 | Soul / R&B
+Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 28 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
