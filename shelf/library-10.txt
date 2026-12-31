@@ -1,7 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 8:06am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 8:15am PT.
 
-Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
-Marvin Gaye – Save The Children | last aired Dec 23 | Soul / R&B
 Haddaway – What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired Dec 23 | Disco / Dance
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 23 | Rock
 Chuck Mangione – Feels So Good | last aired Dec 23 | Jazz
@@ -100,5 +98,7 @@ Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
 Eluvium – Surrounded by Illusion | last aired Dec 24 | Electronic
 A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 24 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 24 | Electronic
+Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24 | Christmas / Holiday
+Mariah Carey – All I Want for Christmas Is You | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

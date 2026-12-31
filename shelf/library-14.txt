@@ -1,7 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 8:06am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 8:15am PT.
 
-Neil Young – Heart of Gold | last aired Dec 28 | Country / Americana
-Chet Baker – Almost Blue | last aired Dec 28 | Jazz
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | Jazz
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28 | Alternative / Indie
 The Smashing Pumpkins – 1979 | last aired Dec 28 | Alternative / Indie
@@ -100,5 +98,7 @@ Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 28 | Rock
 Emancipator – Soon It Will Be Cold Enough to Build Fires | last aired Dec 28 | Trip-Hop
 Fleetwood Mac – The Ledge | last aired Dec 28 | Rock
 Johnny Cash – Ring of Fire | last aired Dec 28 | Country / Americana
+Josh Rouse – Street Lights | last aired Dec 28 | Folk / Singer-Songwriter
+Ben Harper – Yard Sale | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
