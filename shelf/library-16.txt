@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 6:15pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 6:30pm PT.
 
-Rihanna – Umbrella (Album Version) | last aired Dec 28 | Soul / R&B
-The Replacements – Left of the Dial (Ed Stasium Mix) | last aired Dec 28 | Alternative / Indie
-Chris Christodoulou – The Rain Formerly Known as Purple | last aired Dec 28 | Soundtrack / Score
 LP – Lost on You | last aired Dec 28 | Alternative / Indie
 Guns N' Roses – November Rain | last aired Dec 28 | Folk / Singer-Songwriter
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 28 | Electronic
@@ -100,5 +97,8 @@ Hem – Betting on Trains (Remastered 2025) | last aired Dec 29 | Country / Amer
 Phoebe Bridgers – Kyoto | last aired Dec 29 | Alternative / Indie
 Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 29 | Other
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 29 | Electronic
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 29 | Pop
+David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Pop
+Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
