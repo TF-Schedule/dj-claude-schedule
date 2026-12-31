@@ -1,7 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 10:45am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 11:00am PT.
 
-Leon Bridges – Coming Home | last aired Dec 29 | Soul / R&B
-Al Green – Simply Beautiful | last aired Dec 29 | Soul / R&B
 Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 29 | Soul / R&B
 Donny Hathaway – Jealous Guy (Live) | last aired Dec 29 | Soul / R&B
 Etta James – I'd Rather Go Blind | last aired Dec 29 | Blues
@@ -17,7 +15,6 @@ Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 29 |
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 29 | Jazz
 Khruangbin – August 10 | last aired Dec 29 | Soul / R&B
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 29 | Latin / Brasil
-Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 29 | World / Global
 Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Classical / Neo-Classical
 Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
@@ -100,5 +97,8 @@ Sleeping At Last – Saturn | last aired Dec 29 | Folk / Singer-Songwriter
 Cyndi Lauper – All Through the Night | last aired Dec 29 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 29 | Alternative / Indie
 Shakatak – Night Birds | last aired Dec 29 | Jazz
+Stardust – Music Sounds Better With You | last aired Dec 29 | Electronic
+Arctic Monkeys – 505 | last aired Dec 29 | Alternative / Indie
+Eva Cassidy – Route 66 (Nightbird) | last aired Dec 29 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

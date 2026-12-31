@@ -1,10 +1,9 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 10:45am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 11:00am PT.
 
 Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25 | Christmas / Holiday
 José Feliciano – Feliz Navidad | last aired Dec 25 | Christmas / Holiday
 Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25 | Christmas / Holiday
 Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 25 | Alternative / Indie
-Stevie Wonder – Happy Birthday | last aired Dec 25 | Soul / R&B
 Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Sleigh Ride | last aired Dec 25 | Christmas / Holiday
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25 | Disco / Dance
@@ -100,5 +99,6 @@ Beyoncé – Crazy In Love | last aired Dec 26 | Hip-Hop / Rap
 Moby – Natural Blues | last aired Dec 26 | Electronic
 Durand Jones & The Indications – Witchoo | last aired Dec 26 | Soul / R&B
 Dara – Bangaranga | last aired Dec 26 | Disco / Dance
+Donna Summer – MacArthur Park (Single Version) | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
