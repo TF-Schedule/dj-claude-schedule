@@ -1,4 +1,4 @@
-Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 2:15am PT.
+Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 2:30am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -64,7 +64,6 @@ Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired De
 Getatchèw Mèkurya – Shellela | last aired Dec 27 | 41x
 Hailu Mergia – Tezeta | last aired Dec 27 | 71x
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 27 | 7x
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 28 | 136x
 Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | 40x
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 28 | 52x
 Chet Baker – Almost Blue | last aired Dec 28 | 90x
@@ -100,5 +99,6 @@ Shakatak – Night Birds | last aired Dec 29 | 34x
 Steely Dan – Home At Last | last aired Dec 29 | 46x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 29 | 11x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 29 | 52x
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 29 | 63x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
