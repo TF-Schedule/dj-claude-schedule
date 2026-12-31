@@ -1,6 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 11:15pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 901-1000). Updated Dec 30, 11:30pm PT.
 
-David Bowie – Slip Away | last aired Dec 22 | Alternative / Indie
 Elvis Costello – Almost Blue | last aired Dec 22 | Jazz
 Paul Rodgers – Muddy Water Blues | last aired Dec 22 | Blues
 Tenacious D – Tribute | last aired Dec 22 | Rock
@@ -100,5 +99,6 @@ Bobby Vinton – Blue Velvet | last aired Dec 24 | Folk / Singer-Songwriter
 I Monster – Daydream In Blue | last aired Dec 24 | Trip-Hop
 The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
 Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
+Sting – Desert Rose (Album Version) | last aired Dec 24 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
