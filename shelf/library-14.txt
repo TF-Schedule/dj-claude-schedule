@@ -1,4 +1,4 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 11:00pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1301-1400). Updated Dec 30, 11:14pm PT.
 
 Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
 The Sundays – Folk Song | last aired Dec 27 | Pop
@@ -49,7 +49,6 @@ Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 28 | Jazz
 Khruangbin – White Gloves | last aired Dec 28 | Soul / R&B
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Dec 28 | Classical / Neo-Classical
 Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | Jazz
-Nils Frahm – Says | last aired Dec 28 | Classical / Neo-Classical
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28 | Soul / R&B
 Bon Iver – Skinny Love | last aired Dec 28 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | Rock
 Khruangbin – May Ninth | last aired Dec 28 | Soul / R&B
 Falco – Vienna Calling | last aired Dec 28 | Hip-Hop / Rap
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 28 | Pop
+Nina Simone – Feeling Good | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
