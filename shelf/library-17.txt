@@ -1,4 +1,4 @@
-Your whole library in one list – 2074 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 9:15am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 9:27am PT.
 
 James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
 Fleetwood Mac – That's All for Everyone | last aired Dec 29 | Rock
@@ -25,7 +25,6 @@ Steely Dan – Home At Last | last aired Dec 29 | Jazz
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 29 | Jazz
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 29 | Latin / Brasil
 Nat King Cole – L-O-V-E | last aired Dec 29 | Pop
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 29 | Jazz
 Booker T. Jones – Everything Is Everything | last aired Dec 29 | Soul / R&B
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 29 | Jazz
 Stevie Wonder – Isn't She Lovely | last aired Dec 29 | Soul / R&B
@@ -100,5 +99,6 @@ Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30 | Pop
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30 | Reggae / Dub
 Gerry Rafferty – Baker Street | last aired Dec 30 | Rock
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30 | Pop
+Madness – Our House | last aired Dec 30 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
