@@ -1,6 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 8:30am PT.
+Your whole library in one list – 2074 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 8:45am PT.
 
-David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
 Beyoncé – Crazy In Love | last aired Dec 26 | Hip-Hop / Rap
@@ -23,7 +22,6 @@ Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
 U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
-Van Halen – Jump (2015 Remaster) | last aired Dec 26 | Rock
 John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 26 | Folk / Singer-Songwriter
 Alabama 3 – Thank you | last aired Dec 26 | Alternative / Indie
 John Coltrane – My Favorite Things | last aired Dec 26 | Jazz
@@ -100,5 +98,7 @@ M83 – Midnight City | last aired Dec 27 | Alternative / Indie
 Gorillaz – Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired Dec 27 | Hip-Hop / Rap
 Takako Mamiya – Nagisade Dance | last aired Dec 27 | Pop
 Portishead – Roads | last aired Dec 27 | Trip-Hop
+Floating Points – Last Bloom | last aired Dec 27 | Electronic
+Lianne La Havas – Sour Flower | last aired Dec 27 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 8:30am PT.
+Your whole library in one list – 2074 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 8:45am PT.
 
-David Bowie – Starman (2012 Remaster) | last aired Dec 28 | Rock
-Dean Martin – Everybody Loves Somebody | last aired Dec 28 | Pop
 Nina Simone – Wild Is The Wind | last aired Dec 28 | Jazz
 Blossom Dearie – It Amazes Me | last aired Dec 28 | Jazz
 Laufey – Madwoman | last aired Dec 28 | Jazz
@@ -100,5 +98,7 @@ Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 29 | Alternative
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 29 | Rock
 The Doobie Brothers – What a Fool Believes | last aired Dec 29 | Rock
 Green Day – American Idiot (Album Version) | last aired Dec 29 | Alternative / Indie
+Boz Scaggs – JoJo (2023 Remaster) | last aired Dec 29 | Rock
+The Postal Service – Such Great Heights (Remastered) | last aired Dec 29 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
