@@ -1,7 +1,5 @@
-Your whole library in one list – 2069 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 2:30am PT.
+Your whole library in one list – 2069 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 2:44am PT.
 
-Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 29 | Blues
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 29 | Country / Americana
 Wax Tailor – Just a Candle | last aired Dec 29 | Trip-Hop
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29 | Folk / Singer-Songwriter
 Hans Tanz – Neues Land | last aired Dec 29 | Latin / Brasil
@@ -100,5 +98,7 @@ Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Clas
 Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
 Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
+Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
+The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
