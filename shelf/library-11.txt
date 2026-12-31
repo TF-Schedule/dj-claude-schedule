@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 8:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 8:45pm PT.
 
-Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
-Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
 The Hollyridge Strings – Yesterday | last aired Dec 24 | Pop
 Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired Dec 24 | Electronic
@@ -100,5 +98,7 @@ Melody Gardot – Over The Rainbow (Live) | last aired Dec 25 | Jazz
 Tom Jones – Cwm Rhondda | last aired Dec 25 | Classical / Neo-Classical
 Bing Crosby – White Christmas | last aired Dec 25 | Christmas / Holiday
 René Aubry – Steppe | last aired Dec 25 | Classical / Neo-Classical
+U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 25 | Alternative / Indie
+The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

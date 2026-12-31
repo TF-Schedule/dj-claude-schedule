@@ -1,4 +1,4 @@
-Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 8:30pm PT.
+Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 30, 8:45pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -19,7 +19,6 @@ Tlahoun Gessesse – Tchuheten Betsemu | last aired Dec 4 | 39x
 The Smile – The Smoke | last aired Dec 4 | 11x
 Roseanna Vitro – If I Didn't Have You (If I Didn't Have You) | last aired Dec 5 | 17x
 Squirrel Nut Zippers – Hell | last aired Dec 5 | 2x
-GoGo Penguin – Raven | last aired Dec 5 | 91x
 Glenn Miller & His Orchestra – At Last | last aired Dec 5 | 10x
 Michael Jackson – Jam | last aired Dec 5 | 8x
 Baby Face Willette – At Last | last aired Dec 6 | 15x
@@ -27,7 +26,6 @@ DJ Cam Quartet – Everybody Loves the Sunshine | last aired Dec 6 | 35x
 GoGo Penguin – Hopopono | last aired Dec 6 | 91x
 Charles Lloyd – You Are So Beautiful | last aired Dec 6 | 16x
 Glenn Miller & His Orchestra – (I've Got A Gal In) Kalamazoo | last aired Dec 7 | 25x
-Grover Washington Jr. – Mister Magic | last aired Dec 7 | 54x
 Ken Thomson And Slow/Fast – We Are Not All in This Together | last aired Dec 7 | 15x
 Bobby McFerrin – Common Threads | last aired Dec 8 | 26x
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9 | 3x
@@ -100,5 +98,7 @@ Herbie Hancock – Chameleon | last aired Dec 29 | 39x
 Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 29 | 24x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | 72x
 Zaz – Sous le ciel de Paris | last aired Dec 29 | 12x
+Melody Gardot – If You Love Me | last aired Dec 29 | 12x
+Herbie Hancock – Court And Spark | last aired Dec 29 | 5x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
