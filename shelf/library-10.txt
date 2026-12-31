@@ -1,6 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 10:00am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 10:15am PT.
 
-Richard Ashcroft – Break The Night With Colour | last aired Dec 23 | Classical / Neo-Classical
 Soundgarden – Black Hole Sun | last aired Dec 23 | Alternative / Indie
 Fireboy DML – GODDESS | last aired Dec 23 | Soul / R&B
 Maria McKee – Absolutely Barking Stars | last aired Dec 23 | Alternative / Indie
@@ -77,7 +76,6 @@ Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
 -M- – La bonne étoile (Live 2020) | last aired Dec 24 | Jazz
 Gotan Project – Queremos paz | last aired Dec 24 | Latin / Brasil
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 24 | Rock
 Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
@@ -100,5 +98,7 @@ Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Ra
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25 | Christmas / Holiday
 Nat King Cole – Nature Boy | last aired Dec 25 | Jazz
 Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
+The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
+John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

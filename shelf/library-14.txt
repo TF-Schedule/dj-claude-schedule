@@ -1,8 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 10:00am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 10:15am PT.
 
-The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 28 | Christmas / Holiday
-New Order – Blue Monday (2016 Remaster) | last aired Dec 28 | Pop
-Daft Punk – One More Time | last aired Dec 28 | Electronic
 Moby – In My Heart | last aired Dec 28 | Soul / R&B
 Phoenix – Lisztomania | last aired Dec 28 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 28 | Electronic
@@ -100,5 +97,8 @@ Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 28 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 28 | Pop
+Sheryl Crow – The First Cut Is The Deepest | last aired Dec 28 | Country / Americana
+Janis Joplin – Me and Bobby McGee | last aired Dec 28 | Blues
+Patsy Cline – Crazy (Single Version) | last aired Dec 28 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
