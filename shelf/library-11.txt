@@ -1,7 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 7:30am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 7:45am PT.
 
-Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
-Eluvium – Surrounded by Illusion | last aired Dec 24 | Electronic
 A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 24 | Electronic
 Tim Hecker – Black Refraction | last aired Dec 24 | Electronic
 Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24 | Christmas / Holiday
@@ -100,5 +98,7 @@ Talk Talk – New Grass | last aired Dec 26 | Rock
 Shearwater – Empty Orchestra | last aired Dec 26 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26 | Jazz
 Sun's Signature – Underwater | last aired Dec 26 | Alternative / Indie
+Jockstrap – Concrete Over Water | last aired Dec 26 | Alternative / Indie
+Tarkan – Şımarık | last aired Dec 26 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

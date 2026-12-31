@@ -1,7 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 7:30am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 7:45am PT.
 
-The Temptations – At Last (Album Version) | last aired Dec 23 | Soul / R&B
-Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23 | Folk / Singer-Songwriter
 The War On Drugs – Under The Pressure | last aired Dec 23 | Country / Americana
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23 | Rock
 Nancy Wilson – Guess Who I Saw Today | last aired Dec 23 | Jazz
@@ -100,5 +98,7 @@ The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | R
 Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
+Leonard Cohen – Treaty | last aired Dec 24 | Folk / Singer-Songwriter
+Eluvium – Surrounded by Illusion | last aired Dec 24 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

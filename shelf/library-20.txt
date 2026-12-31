@@ -1,8 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 7:30am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 7:45am PT.
 
-Bonobo – Kiara | last aired Dec 30 | Trip-Hop
-Morcheeba – Trigger Hippie | last aired Dec 30 | Trip-Hop
-Simon & Garfunkel – Homeward Bound | last aired Dec 30 | Pop
 The Impressions – People Get Ready (Single Version) | last aired Dec 30 | Soul / R&B
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 30 | Soundtrack / Score
 Canned Heat – On The Road Again | last aired Dec 30 | Blues
@@ -100,5 +97,8 @@ Echo And The Bunnymen – The Killing Moon | last aired Dec 31 | Alternative / I
 Duran Duran – Night Boat (2010 Remaster) | last aired Dec 31 | Alternative / Indie
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 31 | Electronic
 Air – La femme d'argent | last aired Dec 31 | Trip-Hop
+Phoebe Bridgers – Moon Song | last aired Dec 31 | Folk / Singer-Songwriter
+Mike Oldfield – Moonlight Shadow | last aired Dec 31 | Rock
+The Rah Band – Messages from the Stars (Remaster) | last aired Dec 31 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 7:30am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 7:45am PT.
 
-R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
-Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 28 | Latin / Brasil
-Khruangbin – White Gloves | last aired Dec 28 | Soul / R&B
 Nusrat Fateh Ali Khan – Longing | last aired Dec 28 | Jazz
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28 | Soul / R&B
@@ -100,5 +97,8 @@ Guns N' Roses – November Rain | last aired Dec 28 | Folk / Singer-Songwriter
 Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 28 | Electronic
 Clannad – Theme From Harry's Game | last aired Dec 28 | Pop
 Ben E. King – Stand By Me | last aired Dec 28 | Soul / R&B
+10,000 Maniacs – Like the Weather | last aired Dec 28 | Alternative / Indie
+The Rolling Stones – Paint It, Black | last aired Dec 28 | Rock
+Jan Hammer – Crockett's Theme | last aired Dec 28 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
