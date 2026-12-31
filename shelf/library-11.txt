@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 7:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 8:00pm PT.
 
-Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
-Leonard Cohen – Hallelujah | last aired Dec 24 | Folk / Singer-Songwriter
 John Lennon – Imagine (Remastered 2010) | last aired Dec 24 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
@@ -100,5 +98,7 @@ Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 25 | Folk / Singer-Songwriter
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 25 | Christmas / Holiday
 Natalie Cole – At Last | last aired Dec 25 | Jazz
+Marvin Gaye – I Want To Come Home For Christmas (Long Version) | last aired Dec 25 | Christmas / Holiday
+Bulgarian State Television Female Choir – Nazdrave ti, Chorbadjiio (Cheers to You, Master of the House) | last aired Dec 25 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
