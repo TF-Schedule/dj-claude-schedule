@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 6:30pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1501-1600). Updated Dec 30, 6:45pm PT.
 
-LP – Lost on You | last aired Dec 28 | Alternative / Indie
-Guns N' Roses – November Rain | last aired Dec 28 | Folk / Singer-Songwriter
-Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 28 | Electronic
 The Magnetic Fields – The Book of Love | last aired Dec 28 | Classical / Neo-Classical
 Clannad – Theme From Harry's Game | last aired Dec 28 | Pop
 Ben E. King – Stand By Me | last aired Dec 28 | Soul / R&B
@@ -59,7 +56,6 @@ Joe Hisaishi – a Wish to the Moon | last aired Dec 28 | Jazz
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 28 | Folk / Singer-Songwriter
 Crowded House – Weather With You | last aired Dec 28 | Rock
 Fleet Foxes – Mykonos | last aired Dec 28 | Classical / Neo-Classical
-Fabrizio De Andrè – Bocca di rosa | last aired Dec 28 | Folk / Singer-Songwriter
 Djivan Gasparyan – Fallen Star | last aired Dec 28 | World / Global
 Olatunji – Jin-Go-Lo-Ba (Jin-Go-Low-Bah) (Album Version) | last aired Dec 28 | World / Global
 The Bulgarian Voices Angelite – Utopia | last aired Dec 28 | World / Global
@@ -100,5 +96,9 @@ Eluvium – Indoor Swimming At The Space Station | last aired Dec 29 | Electroni
 Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 29 | Pop
 David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Pop
 Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
+Fleet Foxes – White Winter Hymnal | last aired Dec 29 | Country / Americana
+Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 29 | Alternative / Indie
+Simon & Garfunkel – The Boxer | last aired Dec 29 | Folk / Singer-Songwriter
+Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 29 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
