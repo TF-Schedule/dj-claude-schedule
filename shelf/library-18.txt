@@ -1,7 +1,5 @@
-Your whole library in one list – 2072 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 7:00am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 7:14am PT.
 
-Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 29 | Alternative / Indie
-Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 29 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Dec 29 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | Electronic
 Nils Frahm – All Melody | last aired Dec 29 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ John Lee Hooker – I Cover the Waterfront | last aired Dec 30 | Blues
 Stevie Wonder – I Wish | last aired Dec 30 | Soul / R&B
 Dennis Edwards – Don't Look Any Further (Single Version) | last aired Dec 30 | Soul / R&B
 Mariya Takeuchi – Plastic Love | last aired Dec 30 | Pop
+Masego – Tadow | last aired Dec 30 | Jazz
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 30 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2072 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 7:00am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 7:14am PT.
 
-The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24 | Rock
 Bruce Springsteen – No Surrender | last aired Dec 24 | Country / Americana
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24 | Rock
 Vinicius Cantuaria – Lua e Estrela | last aired Dec 24 | Latin / Brasil
@@ -100,5 +99,6 @@ The Undertones – Teenage Kicks | last aired Dec 26 | Alternative / Indie
 Bicep – Apricots | last aired Dec 26 | Electronic
 Damien Rice – The Blower's Daughter | last aired Dec 26 | Folk / Singer-Songwriter
 Johnny Logan – Hold Me Now (Album Version) | last aired Dec 26 | Pop
+Talk Talk – New Grass | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

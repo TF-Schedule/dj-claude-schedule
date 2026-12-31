@@ -1,4 +1,4 @@
-Your whole library in one list – 2072 titles, longest unplayed first (titles 701-800). Updated Dec 31, 7:00am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 701-800). Updated Dec 31, 7:14am PT.
 
 Frank Ocean – Pyramids | last aired Dec 11 | Soul / R&B
 Glass Animals – Life Itself | last aired Dec 12 | Pop
@@ -53,7 +53,6 @@ Michael Jackson – Who Is It | last aired Dec 15 | Soul / R&B
 Lionel Richie – You Are | last aired Dec 15 | Soul / R&B
 Boz Scaggs – Simone (2023 Remaster) | last aired Dec 15 | Rock
 George Benson – Dreamin' (Album Version) | last aired Dec 15 | Jazz
-Hikaru Utada – First Love | last aired Dec 15 | World / Global
 Ideal – Blaue Augen | last aired Dec 16 | Rock
 Tom Misch – It Runs Through Me (feat. De La Soul) | last aired Dec 16 | Jazz
 Sade – The Sweetest Taboo (Remastered Version) | last aired Dec 16 | Jazz
@@ -100,5 +99,6 @@ Loreen – Euphoria | last aired Dec 18 | Disco / Dance
 ABBA – Waterloo (English Version) | last aired Dec 18 | Pop
 Jon Hopkins – Small Memory | last aired Dec 18 | Electronic
 Leonard Cohen – Avalanche | last aired Dec 18 | Folk / Singer-Songwriter
+Bruno Mars – I Just Might | last aired Dec 18 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-9.txt

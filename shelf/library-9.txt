@@ -1,6 +1,5 @@
-Your whole library in one list – 2072 titles, longest unplayed first (titles 801-900). Updated Dec 31, 7:00am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 801-900). Updated Dec 31, 7:14am PT.
 
-Bruno Mars – I Just Might | last aired Dec 18 | Pop
 Bruno Mars – Gorilla | last aired Dec 18 | Soul / R&B
 Prince – Adore (2020 Remaster) | last aired Dec 18 | Soul / R&B
 Queen – Flash (Remastered 2011) | last aired Dec 18 | Soundtrack / Score
@@ -100,5 +99,6 @@ Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23 | Sound
 The Orb – Spanish Castles In Space | last aired Dec 23 | Electronic
 Gerry Rafferty – Right Down the Line | last aired Dec 23 | Rock
 Joni Mitchell – At Last (LP Version) | last aired Dec 23 | Jazz
+The Weepies – Gotta Have You | last aired Dec 23 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

@@ -5001,6 +5001,12 @@
 "film_hint": "",
 "genre": "Rock"
 },
+"IU|Through the Night": {
+"album": "Palette",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/94/ec/24/94ec2442-5add-d1ca-5eba-37f1298abfbc/cover_KM0005225_1.jpg/100x100bb.jpg",
+"film_hint": "",
+"genre": "K-Pop"
+},
 "Icona Pop|I Love It (feat. Charli XCX)": {
 "album": "This Is... Icona Pop",
 "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/ce/28/6bce2887-cb07-4c45-940e-1c7ad3b7cc5a/075679942456.jpg/100x100bb.jpg",
@@ -7529,10 +7535,11 @@
 "genre": "Alternative"
 },
 "Mirai|I PŘES TO VŠECHNO": {
-"album": "",
-"artwork": "",
+"album": "ARIGATŌ",
+"apple_url": "https://music.apple.com/de/album/i-p%C5%99es-to-v%C5%A1echno/1479926638?i=1479926643",
+"artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/12/4b/43124b85-c08e-5a48-c718-e64086f7edbb/19UMGIM76090.rgb.jpg/100x100bb.jpg",
 "film_hint": "",
-"genre": ""
+"genre": "Pop"
 },
 "Mireille Mathieu|Together We're Strong": {
 "album": "Rendezvous",
