@@ -1,8 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 1:05pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 1:15pm PT.
 
-The Bulgarian Voices Angelite – Utopia | last aired Dec 28 | World / Global
-The Beatles – This Boy (Remastered) | last aired Dec 28 | Rock
-Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 28 | Christmas / Holiday
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 28 | Electronic
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 28 | Electronic
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 28 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
 Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
 The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29 | Rock
+Kate Bush – Under The Ivy | last aired Dec 29 | Pop
+Pink Floyd – Money | last aired Dec 29 | Rock
+David Bowie – Warszawa (2017 Remaster) | last aired Dec 29 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

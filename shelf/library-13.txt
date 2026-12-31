@@ -1,7 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 1:05pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 1:15pm PT.
 
-Tomaso Albinoni – Adagio in G Minor | last aired Dec 27 | Classical / Neo-Classical
-Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Dec 27 | Classical / Neo-Classical
 Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 27 | Classical / Neo-Classical
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 27 | Classical / Neo-Classical
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 27 | Soundtrack / Score
@@ -23,7 +21,6 @@ Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
 Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
 Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 27 | Alternative / Indie
-Rufus Wainwright – Dinner At Eight | last aired Dec 27 | Classical / Neo-Classical
 Luther Vandross – A House Is Not A Home | last aired Dec 27 | Soul / R&B
 Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
 The Sundays – Folk Song | last aired Dec 27 | Pop
@@ -100,5 +97,8 @@ Dire Straits – Sultans of Swing | last aired Dec 28 | Rock
 Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28 | Blues
 The Dave Brubeck Quartet – Take Five | last aired Dec 28 | Jazz
 Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired Dec 28 | Soundtrack / Score
+Boards of Canada – Roygbiv | last aired Dec 28 | Electronic
+Sun's Signature – Golden Air | last aired Dec 28 | Alternative / Indie
+Sufjan Stevens – Should Have Known Better | last aired Dec 28 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
