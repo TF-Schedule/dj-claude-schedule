@@ -1,6 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 10:15am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 10:30am PT.
 
-Moby – In My Heart | last aired Dec 28 | Soul / R&B
 Phoenix – Lisztomania | last aired Dec 28 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 28 | Electronic
 Michael Jackson – Rock with You (Single Version) | last aired Dec 28 | Disco / Dance
@@ -100,5 +99,6 @@ Jeff Buckley – Hallelujah | last aired Dec 28 | Pop
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 28 | Country / Americana
 Janis Joplin – Me and Bobby McGee | last aired Dec 28 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Dec 28 | Country / Americana
+Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 28 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
