@@ -1,7 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 9:45am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 10:00am PT.
 
-Bill Callahan – Riding For The Feeling | last aired Dec 29 | Folk / Singer-Songwriter
-Soul Coughing – Screenwriter's Blues | last aired Dec 29 | Trip-Hop
 ODESZA – Say My Name (feat. Zyra) | last aired Dec 29 | Electronic
 The Magnetic Fields – All My Little Words | last aired Dec 29 | Alternative / Indie
 Al Green – Love and Happiness | last aired Dec 29 | Soul / R&B
@@ -74,7 +72,6 @@ Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 29 | Rock
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 29 | Rock
 Beck – Loser | last aired Dec 29 | Hip-Hop / Rap
 Nirvana – Smells Like Teen Spirit | last aired Dec 29 | Alternative / Indie
-Donna Summer – I Feel Love | last aired Dec 29 | Disco / Dance
 Black Sabbath – Paranoid | last aired Dec 29 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
@@ -100,5 +97,8 @@ James Taylor – Fire and Rain (2019 Remaster) | last aired Dec 29 | Folk / Sing
 Fleetwood Mac – That's All for Everyone | last aired Dec 29 | Rock
 Khruangbin – People Everywhere ii | last aired Dec 29 | Soul / R&B
 Melody Gardot – If You Love Me | last aired Dec 29 | Jazz
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 29 | Rock
+Sting – Fragile | last aired Dec 29 | Alternative / Indie
+Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

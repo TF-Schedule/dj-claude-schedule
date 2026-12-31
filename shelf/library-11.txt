@@ -1,6 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 9:45am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 10:00am PT.
 
-Chuck Berry – Run Rudolph Run | last aired Dec 25 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25 | Christmas / Holiday
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 25 | Christmas / Holiday
 Eartha Kitt – Santa Baby | last aired Dec 25 | Christmas / Holiday
@@ -58,7 +57,6 @@ Benny Sings – Sailing | last aired Dec 25 | Rock
 Bowling For Soup – 1985 | last aired Dec 25 | Alternative / Indie
 DEEN – Ride On Time | last aired Dec 25 | Pop
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
-Melody Gardot – If I Tell You I Love You | last aired Dec 25 | Jazz
 Al Green – The Lord Will Make a Way | last aired Dec 25 | Soul / R&B
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25 | Christmas / Holiday
 Alestorm – Captain Morgan`s Revenge | last aired Dec 25 | Metal
@@ -100,5 +98,7 @@ Portishead – Glory Box (Album Version) | last aired Dec 26 | Trip-Hop
 Björk – Venus As A Boy (Live) | last aired Dec 26 | Alternative / Indie
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
+Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
+Beyoncé – Crazy In Love | last aired Dec 26 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

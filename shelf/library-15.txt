@@ -1,7 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 9:45am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 10:00am PT.
 
-Johnny Cash – Hurt (Album Version) | last aired Dec 28 | Blues
-Jeff Buckley – Hallelujah | last aired Dec 28 | Pop
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 28 | Country / Americana
 Janis Joplin – Me and Bobby McGee | last aired Dec 28 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Dec 28 | Country / Americana
@@ -100,5 +98,7 @@ The Cure – Just Like Heaven (Album Version) | last aired Dec 29 | Alternative 
 Sam Cooke – A Change Is Gonna Come | last aired Dec 29 | Soul / R&B
 THE TEARDROP EXPLODES – Reward | last aired Dec 29 | Alternative / Indie
 The Psychedelic Furs – The Ghost In You | last aired Dec 29 | Alternative / Indie
+Bill Callahan – Riding For The Feeling | last aired Dec 29 | Folk / Singer-Songwriter
+Soul Coughing – Screenwriter's Blues | last aired Dec 29 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
