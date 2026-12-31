@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 7:15pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1001-1100). Updated Dec 30, 7:30pm PT.
 
-Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | Rock
-Peter Fox – Haus am See | last aired Dec 24 | Reggae / Dub
-France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
 Jack Johnson – Upside Down | last aired Dec 24 | Pop
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
 Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Bobby Helms – Jingle Bell Rock | last aired Dec 25 | Christmas / Holiday
 Andra Day – Carol of the Bells | last aired Dec 25 | Christmas / Holiday
 Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) | last aired Dec 25 | Christmas / Holiday
 AC/DC – Thunderstruck | last aired Dec 25 | Rock
+Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
+Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
+Leonard Cohen – Suzanne | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
