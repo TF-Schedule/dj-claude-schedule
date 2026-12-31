@@ -1,9 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 12:45pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 1:00pm PT.
 
-Charles Mingus – Track A - Solo Dancer (Stop! Look! And Listen, Sinner Jim Whitney!) (Album Version) | last aired Dec 30 | Jazz
-Betty Carter – Moonlight in Vermont | last aired Dec 30 | Jazz
-Chet Baker – You Don't Know What Love Is | last aired Dec 30 | Jazz
-Horace Silver Quintet – Peace | last aired Dec 30 | Jazz
 Patricia Kaas – La mer | last aired Dec 30 | Jazz
 Fela Kuti – Water No Get Enemy | last aired Dec 30 | World / Global
 Gene Kelly – Singin' in the Rain | last aired Dec 30 | Soundtrack / Score
@@ -100,5 +96,9 @@ Jesse Cook – Breathing Below Surface (Rerecorded) | last aired Dec 30 | Latin 
 Tyla – Water | last aired Dec 30 | World / Global
 Amy Macdonald – This Is The Life | last aired Dec 30 | Folk / Singer-Songwriter
 Cesária Evora – Petit pays | last aired Dec 30 | World / Global
+Djivan Gasparyan – Fallen Star | last aired Dec 30 | World / Global
+Herbert Grönemeyer – Mensch | last aired Dec 30 | Rock
+Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 30 | Pop
+Jack Johnson – Better Together | last aired Dec 30 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

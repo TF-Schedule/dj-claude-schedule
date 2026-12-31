@@ -1,9 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 12:45pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 1:00pm PT.
 
-Djivan Gasparyan – Fallen Star | last aired Dec 30 | World / Global
-Herbert Grönemeyer – Mensch | last aired Dec 30 | Rock
-Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 30 | Pop
-Jack Johnson – Better Together | last aired Dec 30 | Folk / Singer-Songwriter
 Wonder Girls – Rewind | last aired Dec 30 | World / Global
 Joker Out – Novi Val | last aired Dec 30 | Alternative / Indie
 Peter Fox – Haus am See | last aired Dec 30 | Reggae / Dub
@@ -100,5 +96,9 @@ Dead Can Dance – Bird | last aired Dec 31 | World / Global
 Mort Garson – Plantasia | last aired Dec 31 | Electronic
 Milton Nascimento – Bridges (Travessia) | last aired Dec 31 | Latin / Brasil
 Vangelis – Conquest of Paradise | last aired Dec 31 | Soundtrack / Score
+Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 31 | Rock
+Rufus – Ain't Nobody (Album Version) | last aired Dec 31 | Disco / Dance
+Chic – Good Times (2018 Remaster) | last aired Dec 31 | Disco / Dance
+Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 31 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

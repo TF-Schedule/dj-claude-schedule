@@ -1,12 +1,8 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 12:45pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 1:00pm PT.
 
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 27 | Latin / Brasil
-Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 27 | Soundtrack / Score
-Chavela Vargas – La llorona | last aired Dec 27 | Latin / Brasil
 Tomaso Albinoni – Adagio in G Minor | last aired Dec 27 | Classical / Neo-Classical
 Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Dec 27 | Classical / Neo-Classical
 Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 27 | Classical / Neo-Classical
-Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 27 | Classical / Neo-Classical
 Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 27 | Classical / Neo-Classical
 Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 27 | Soundtrack / Score
 Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Lou Reed – Perfect Day | last aired Dec 28 | Rock
 Queen – Under Pressure (Remastered 2011) | last aired Dec 28 | Rock
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 28 | Soul / R&B
 Toto – Rosanna (Album Version) | last aired Dec 28 | Rock
+Dire Straits – Sultans of Swing | last aired Dec 28 | Rock
+Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28 | Blues
+The Dave Brubeck Quartet – Take Five | last aired Dec 28 | Jazz
+Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired Dec 28 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
