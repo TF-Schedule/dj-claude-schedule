@@ -1,6 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 501-600). Updated Dec 30, 7:04pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 501-600). Updated Dec 30, 7:15pm PT.
 
-The xx – Intro | last aired Dec 5 | Alternative / Indie
 Burial – Ghost Hardware | last aired Dec 5 | Electronic
 Royal Blood – Boilermaker | last aired Dec 5 | Rock
 Faith No More – Surprise! You're Dead! | last aired Dec 5 | Metal
@@ -24,7 +23,6 @@ John Lee Hooker – Boom Boom | last aired Dec 5 | Blues
 Stevie Ray Vaughan & Double Trouble – Pride and Joy | last aired Dec 5 | Blues
 SZA – Kill Bill | last aired Dec 5 | Soul / R&B
 Depeche Mode – Precious | last aired Dec 5 | Electronic
-DIIV – Doused | last aired Dec 5 | Alternative / Indie
 Seatbelts – Space Lion | last aired Dec 6 | Soundtrack / Score
 9MUSES – Dolls | last aired Dec 6 | Disco / Dance
 Voyager – Promise | last aired Dec 6 | Metal
@@ -100,5 +98,7 @@ Loverboy – Lovin' Every Minute of It | last aired Dec 7 | Rock
 Ministry – Just One Fix (Album Version) | last aired Dec 7 | Metal
 Supercell – Melt (feat. Hatsune Miku) | last aired Dec 7 | World / Global
 Dua Lipa – Houdini | last aired Dec 7 | Disco / Dance
+The Crystal Method – Cherry Twist | last aired Dec 7 | Electronic
+blink-182 – All The Small Things | last aired Dec 7 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-7.txt

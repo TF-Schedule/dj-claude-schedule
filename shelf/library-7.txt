@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 601-700). Updated Dec 30, 7:04pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 601-700). Updated Dec 30, 7:15pm PT.
 
-The Crystal Method – Cherry Twist | last aired Dec 7 | Electronic
-blink-182 – All The Small Things | last aired Dec 7 | Alternative / Indie
 Arctic Monkeys – No. 1 Party Anthem | last aired Dec 7 | Alternative / Indie
 Monster Magnet – Nod Scene | last aired Dec 7 | Rock
 Shellac – The End of Radio | last aired Dec 7 | Alternative / Indie
@@ -58,7 +56,6 @@ Cyndi Lauper – At Last (Album Version) | last aired Dec 8 | Pop
 The Verve – The Drugs Don't Work (Remastered 2016) | last aired Dec 8 | Folk / Singer-Songwriter
 EMF – Unbelievable | last aired Dec 8 | Alternative / Indie
 The Cure – Burn (Live) | last aired Dec 8 | Alternative / Indie
-Fugazi – Waiting Room | last aired Dec 8 | Alternative / Indie
 Charli XCX – 360 | last aired Dec 8 | Disco / Dance
 Ed Maverick – lagunas | last aired Dec 8 | Folk / Singer-Songwriter
 Breakbot – Baby I'm Yours | last aired Dec 8 | Disco / Dance
@@ -100,5 +97,8 @@ Nekrogoblikon – No One Survives | last aired Dec 8 | Metal
 Eric B. & Rakim – Paid In Full | last aired Dec 8 | Hip-Hop / Rap
 Scorpions – Still Loving You (2011 Version) | last aired Dec 8 | Folk / Singer-Songwriter
 Sabrina Carpenter – Taste | last aired Dec 8 | Pop
+John Carpenter – Halloween Theme | last aired Dec 8 | Soundtrack / Score
+The Brian Setzer Orchestra – Jump Jive An' Wail (Album Version) | last aired Dec 8 | Blues
+Filippo Beck Peccoz – Until Death Do Us Part | last aired Dec 8 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-8.txt
