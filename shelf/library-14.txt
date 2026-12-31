@@ -1,6 +1,5 @@
-Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 9:30am PT.
+Your whole library in one list – 2075 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 9:45am PT.
 
-Paul Simon – You Can Call Me Al | last aired Dec 28 | Country / Americana
 Chicane – Saltwater | last aired Dec 28 | Electronic
 Juli – Perfekte Welle | last aired Dec 28 | Rock
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 28 | Christmas / Holiday
@@ -37,7 +36,6 @@ John Mayer – New Light | last aired Dec 28 | Rock
 Stevie Wonder – Summer Soft | last aired Dec 28 | Soul / R&B
 Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Dec 28 | Pop
 Smash Mouth – Walkin' On The Sun | last aired Dec 28 | Rock
-Talk Talk – Life's What You Make It (1997 Remaster) | last aired Dec 28 | Rock
 Simple Minds – Someone Somewhere (In Summertime) | last aired Dec 28 | Alternative / Indie
 The Rah Band – Clouds Across the Moon | last aired Dec 28 | Disco / Dance
 Jvke – golden hour | last aired Dec 28 | Pop
@@ -100,5 +98,7 @@ Dean Martin – Everybody Loves Somebody | last aired Dec 28 | Pop
 Nina Simone – Wild Is The Wind | last aired Dec 28 | Jazz
 Blossom Dearie – It Amazes Me | last aired Dec 28 | Jazz
 Yussef Kamaal – Strings of Light | last aired Dec 28 | Jazz
+Fugees – Killing Me Softly | last aired Dec 28 | Hip-Hop / Rap
+Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
