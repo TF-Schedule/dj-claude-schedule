@@ -1,9 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 7:45am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 8:00am PT.
 
-Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29 | Pop
-Grateful Dead – Eyes of the World | last aired Dec 29 | Rock
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29 | Country / Americana
-Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29 | Soul / R&B
 Steve Miller Band – The Joker | last aired Dec 29 | Blues
 Huey Lewis And The News – The Power Of Love | last aired Dec 29 | Rock
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 29 | Alternative / Indie
@@ -100,5 +96,9 @@ Black Sabbath – Paranoid | last aired Dec 29 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
 Amadou & Mariam – M' Bife | last aired Dec 29 | World / Global
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | Jazz
+João Gilberto – Chega de Saudade | last aired Dec 29 | Latin / Brasil
+Zaz – Sous le ciel de Paris | last aired Dec 29 | Jazz
+Amália Rodrigues – Barco negro | last aired Dec 29 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
