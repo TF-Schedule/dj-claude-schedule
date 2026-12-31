@@ -1,8 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 12:30am PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 12:45am PT.
 
-Buena Vista Social Club – Chan Chan | last aired Dec 30 | World / Global
-Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 30 | Folk / Singer-Songwriter
-Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 30 | Jazz
 The Doors – Spanish Caravan | last aired Dec 30 | Latin / Brasil
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 30 | Folk / Singer-Songwriter
 Robert Johnson – Cross Road Blues | last aired Dec 30 | Blues
@@ -100,5 +97,8 @@ Gilbert Bécaud – Nathalie | last aired Dec 30 | Folk / Singer-Songwriter
 Pedro Infante – Amorcito corazón | last aired Dec 30 | Latin / Brasil
 Melody Gardot – La chanson des vieux amants | last aired Dec 30 | Jazz
 Fabrizio De Andrè – Bocca di rosa | last aired Dec 30 | Folk / Singer-Songwriter
+Gilberto Gil – Aquele Abraço | last aired Dec 30 | Latin / Brasil
+Barbara Pravi – Voilà | last aired Dec 30 | Folk / Singer-Songwriter
+Ricchi E Poveri – Sarà perché ti amo | last aired Dec 30 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
