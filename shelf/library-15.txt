@@ -1,8 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 10:19pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1401-1500). Updated Dec 30, 10:30pm PT.
 
-Ali Farka Touré – Soukora | last aired Dec 28 | Blues
-Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28 | Rock
-Khruangbin – May Ninth | last aired Dec 28 | Soul / R&B
 Falco – Vienna Calling | last aired Dec 28 | Hip-Hop / Rap
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 28 | Pop
 Nina Simone – Feeling Good | last aired Dec 28 | Jazz
@@ -100,5 +97,8 @@ Teresa Teng – 月亮代表我的心 | last aired Dec 28 | World / Global
 Post Malone – Circles | last aired Dec 28 | Rock
 Michael Jackson – Stranger in Moscow | last aired Dec 28 | Soul / R&B
 Blur – The Universal | last aired Dec 28 | Alternative / Indie
+Ryuichi Sakamoto – andata | last aired Dec 28 | Classical / Neo-Classical
+Jim Croce – Operator (That's Not the Way It Feels) | last aired Dec 28 | Rock
+The Replacements – Answering Machine | last aired Dec 28 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
