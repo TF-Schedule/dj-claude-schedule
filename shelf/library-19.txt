@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 6:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 7:00pm PT.
 
-Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 29 | Rock
-Sea Power – Polyhedrons | last aired Dec 29 | Soundtrack / Score
-Leonard Bernstein – Candide: Overture | last aired Dec 29 | Classical / Neo-Classical
 Jeff Buckley – Grace | last aired Dec 29 | Alternative / Indie
 Jeff Buckley – Lilac Wine | last aired Dec 29 | Folk / Singer-Songwriter
 This Mortal Coil – Song To The Siren | last aired Dec 29 | Alternative / Indie
@@ -100,5 +97,8 @@ Tycho – A Walk | last aired Dec 30 | Electronic
 Bruce Springsteen – Thunder Road | last aired Dec 30 | Country / Americana
 Mark Knopfler – The Long Road | last aired Dec 30 | Country / Americana
 Led Zeppelin – Going to California (Remaster) | last aired Dec 30 | Folk / Singer-Songwriter
+The Police – Walking On The Moon (Remastered 2003) | last aired Dec 30 | Reggae / Dub
+Ride – Vapour Trail | last aired Dec 30 | Alternative / Indie
+Train – Drops of Jupiter (Tell Me) | last aired Dec 30 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

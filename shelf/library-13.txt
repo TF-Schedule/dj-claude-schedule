@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1201-1300). Updated Dec 30, 6:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1201-1300). Updated Dec 30, 7:00pm PT.
 
-John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 26 | Folk / Singer-Songwriter
-Alabama 3 – Thank you | last aired Dec 26 | Alternative / Indie
-Mort Garson – Plantasia | last aired Dec 26 | Electronic
 John Coltrane – My Favorite Things | last aired Dec 26 | Jazz
 Club Nouveau – Lean On Me | last aired Dec 26 | Soul / R&B
 Kenny Rogers – The Gambler | last aired Dec 26 | Country / Americana
@@ -100,5 +97,8 @@ Vitamin String Quartet – Kiss From a Rose | last aired Dec 27 | Pop
 Ednaswap – Torn | last aired Dec 27 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27 | Rock
 Gary Jules – Mad World | last aired Dec 27 | Rock
+Tears For Fears – Mad World | last aired Dec 27 | Pop
+Ike & Tina Turner – Proud Mary | last aired Dec 27 | Soul / R&B
+Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

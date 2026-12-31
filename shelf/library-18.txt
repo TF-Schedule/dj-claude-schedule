@@ -1,8 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 6:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 7:00pm PT.
 
-Carole King – It's Too Late | last aired Dec 29 | Folk / Singer-Songwriter
-Steely Dan – Babylon Sisters | last aired Dec 29 | Jazz
-Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29 | Soul / R&B
 Supertramp – School (Remastered 2010) | last aired Dec 29 | Rock
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 29 | Rock
 Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 29 | Wor
 Johnny Flynn – Detectorists (Original Soundtrack from the TV Series) | last aired Dec 29 | Folk / Singer-Songwriter
 Angèle Dubeau – The Mission – Buona Fortuna Jack (Live) | last aired Dec 29 | Classical / Neo-Classical
 John T. Williams – Anything Goes | last aired Dec 29 | Jazz
+Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 29 | Rock
+Sea Power – Polyhedrons | last aired Dec 29 | Soundtrack / Score
+Leonard Bernstein – Candide: Overture | last aired Dec 29 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
