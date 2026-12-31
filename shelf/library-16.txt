@@ -1,6 +1,5 @@
-Your whole library in one list – 2069 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 3:30am PT.
+Your whole library in one list – 2069 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 3:45am PT.
 
-Federico Aubele – Postales | last aired Dec 29 | Trip-Hop
 Astor Piazzolla – Adiós Nonino | last aired Dec 29 | Latin / Brasil
 Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 29 | Blues
 Lena – Satellite | last aired Dec 29 | Pop
@@ -18,7 +17,6 @@ David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Pop
 Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
 Fleet Foxes – White Winter Hymnal | last aired Dec 29 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 29 | Folk / Singer-Songwriter
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 29 | Electronic
 Boards of Canada – Dayvan Cowboy | last aired Dec 29 | Electronic
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29 | Electronic
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29 | Rock
@@ -84,7 +82,6 @@ Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 29 |
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 29 | Jazz
 Khruangbin – August 10 | last aired Dec 29 | Soul / R&B
 Gotan Project – Santa María (del Buen Ayre) | last aired Dec 29 | Latin / Brasil
-Sigur Rós – Hoppípolla | last aired Dec 29 | Alternative / Indie
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 29 | World / Global
 Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 29 | Classical / Neo-Classical
 Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
@@ -100,5 +97,8 @@ The Beatles – Strawberry Fields Forever | last aired Dec 29 | Rock
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 29 | Rock
 The Cure – Lovesong (2010 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
 The Chills – Pink Frost | last aired Dec 29 | Pop
+Khruangbin – A Calf Born In Winter | last aired Dec 29 | Soul / R&B
+Fleet Foxes – Helplessness Blues | last aired Dec 29 | Folk / Singer-Songwriter
+Prince – Sometimes It Snows in April (LP Version) | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

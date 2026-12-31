@@ -1,8 +1,5 @@
-Your whole library in one list – 2069 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 3:30am PT.
+Your whole library in one list – 2069 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 3:45am PT.
 
-John Williams – Theme From Superman (Concert Version) | last aired Dec 29 | Soundtrack / Score
-Berlin – Take My Breath Away | last aired Dec 29 | Soundtrack / Score
-Vangelis – Conquest of Paradise | last aired Dec 29 | Soundtrack / Score
 Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 29 | Soundtrack / Score
 Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 29 | World / Global
 Johnny Flynn – Detectorists (Original Soundtrack from the TV Series) | last aired Dec 29 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 30 | Folk /
 Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Dec 30 | Pop
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30 | Jazz
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 30 | Folk / Singer-Songwriter
+Willie Nelson – On the Road Again | last aired Dec 30 | Country / Americana
+Tycho – A Walk | last aired Dec 30 | Electronic
+Bruce Springsteen – Thunder Road | last aired Dec 30 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
