@@ -1,7 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 8:17am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 8:30am PT.
 
-Björk – Venus As A Boy (Live) | last aired Dec 26 | Alternative / Indie
-Daft Punk – Around the World | last aired Dec 26 | Electronic
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26 | Soul / R&B
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26 | Pop
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | Rock
@@ -69,7 +67,6 @@ David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26 | Rock
 Queen – Somebody To Love | last aired Dec 26 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26 | Rock
 Radiohead – Paranoid Android | last aired Dec 26 | Alternative / Indie
-Tame Impala – The Less I Know The Better | last aired Dec 26 | Disco / Dance
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26 | Blues
 The Beatles – Get Back (2021 Mix) | last aired Dec 26 | Country / Americana
@@ -100,5 +97,8 @@ City – Am Fenster | last aired Dec 27 | Rock
 Bob Dylan – Girl from the North Country | last aired Dec 27 | Country / Americana
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 27 | Soul / R&B
 M83 – Midnight City | last aired Dec 27 | Alternative / Indie
+Gorillaz – Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired Dec 27 | Hip-Hop / Rap
+Takako Mamiya – Nagisade Dance | last aired Dec 27 | Pop
+Portishead – Roads | last aired Dec 27 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
