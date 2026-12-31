@@ -1,6 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 1:30pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 1:45pm PT.
 
-Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 29 | Rock
 The Cure – Lovesong (2010 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
 The Chills – Pink Frost | last aired Dec 29 | Pop
 Khruangbin – A Calf Born In Winter | last aired Dec 29 | Soul / R&B
@@ -13,7 +12,6 @@ Alexander Malter – Pärt: Für Alina | last aired Dec 29 | Classical / Neo-Cla
 Nils Frahm – Ambre | last aired Dec 29 | Classical / Neo-Classical
 Ólafur Arnalds – saman | last aired Dec 29 | Classical / Neo-Classical
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29 | Christmas / Holiday
-Carole King – It's Too Late | last aired Dec 29 | Folk / Singer-Songwriter
 Steely Dan – Babylon Sisters | last aired Dec 29 | Jazz
 Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29 | Soul / R&B
 Supertramp – School (Remastered 2010) | last aired Dec 29 | Rock
@@ -41,11 +39,9 @@ Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
 Amadou & Mariam – M' Bife | last aired Dec 29 | World / Global
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | Jazz
-João Gilberto – Chega de Saudade | last aired Dec 29 | Latin / Brasil
 Amália Rodrigues – Barco negro | last aired Dec 29 | World / Global
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 29 | Latin / Brasil
 Sigur Rós – Starálfur | last aired Dec 29 | Alternative / Indie
-Gipsy Kings – Bamboleo | last aired Dec 29 | Latin / Brasil
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 29 | Reggae / Dub
 Chris Snelling – Le onde | last aired Dec 29 | Classical / Neo-Classical
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 29 | Soul / R&B
@@ -100,5 +96,9 @@ Jeff Buckley – Grace | last aired Dec 29 | Alternative / Indie
 Jeff Buckley – Last Goodbye | last aired Dec 29 | Alternative / Indie
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
 Jeff Buckley – So Real | last aired Dec 29 | Alternative / Indie
+Jeff Buckley – Dream Brother | last aired Dec 29 | Alternative / Indie
+Leonard Cohen – Anthem | last aired Dec 29 | Folk / Singer-Songwriter
+Radiohead – Weird Fishes / Arpeggi | last aired Dec 29 | Alternative / Indie
+Joni Mitchell – A Case of You | last aired Dec 29 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
