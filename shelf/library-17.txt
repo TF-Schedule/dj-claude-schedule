@@ -1,8 +1,5 @@
-Your whole library in one list – 2076 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 12:15pm PT.
+Your whole library in one list – 2076 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 12:30pm PT.
 
-Alexi Murdoch – Orange Sky | last aired Dec 29 | Soul / R&B
-The Cinematic Orchestra – To Build A Home | last aired Dec 29 | Trip-Hop
-Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 29 | Soundtrack / Score
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 29 | Soundtrack / Score
 John Williams – Theme From Superman (Concert Version) | last aired Dec 29 | Soundtrack / Score
 Berlin – Take My Breath Away | last aired Dec 29 | Soundtrack / Score
@@ -100,5 +97,8 @@ Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30 | Jazz
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 30 | Folk / Singer-Songwriter
 Willie Nelson – On the Road Again | last aired Dec 30 | Country / Americana
+Tycho – A Walk | last aired Dec 30 | Electronic
+Bruce Springsteen – Thunder Road | last aired Dec 30 | Country / Americana
+Mark Knopfler – The Long Road | last aired Dec 30 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
