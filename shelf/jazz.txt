@@ -1,4 +1,4 @@
-Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 2:00am PT.
+Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 2:15am PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -71,7 +71,6 @@ Chet Baker – Almost Blue | last aired Dec 28 | 90x
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28 | 113x
 Steely Dan – Kid Charlemagne | last aired Dec 28 | 29x
 The Dave Brubeck Quartet – Take Five | last aired Dec 28 | 75x
-Nina Simone – Feeling Good | last aired Dec 28 | 183x
 Julian Lage – Emily | last aired Dec 28 | 16x
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | 20x
 Al Di Meola – Red Moon | last aired Dec 28 | 27x
@@ -100,5 +99,6 @@ Herbie Hancock – Court And Spark | last aired Dec 29 | 5x
 Shakatak – Night Birds | last aired Dec 29 | 34x
 Steely Dan – Home At Last | last aired Dec 29 | 46x
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 29 | 11x
+Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 29 | 52x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2069 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 2:00am PT.
+Your whole library in one list – 2069 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 2:15am PT.
 
-Tom Waits – House Where Nobody Lives | last aired Dec 30 | Blues
-Dire Straits – Money for Nothing | last aired Dec 30 | Rock
-Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 30 | Electronic
-Portishead – Sour Times | last aired Dec 30 | Trip-Hop
 Zaz – Champs-Elysées | last aired Dec 30 | Jazz
 Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 30 | Electronic
 Nick Drake – Pink Moon | last aired Dec 30 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Depeche Mode – Precious | last aired Dec 30 | Electronic
 Sophie Hunger – Shape | last aired Dec 30 | Folk / Singer-Songwriter
 Alice In Chains – Man in the Box | last aired Dec 30 | Metal
 Cage The Elephant – What I'm Becoming | last aired Dec 30 | Alternative / Indie
+Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 30 | Rock
+Enjambre – Vida En El Espejo | last aired Dec 30 | Rock
+Pink Floyd – Welcome to the Machine | last aired Dec 30 | Electronic
+Milt Jackson – Bag's New Groove | last aired Dec 30 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
