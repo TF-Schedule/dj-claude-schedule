@@ -1,4 +1,4 @@
-Electronic – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 3:15am PT.
+Electronic – 201 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 3:30am PT.
 
 James Blake – Retrograde | last aired Dec 11 | 80x
 Floating Points – Birth4000 | last aired Dec 14 | 77x
@@ -6,7 +6,6 @@ Fred again.. – Victory Lap | last aired Dec 17 | 22x
 Rhye – Open | last aired Dec 17 | 51x
 Jungle – Keep Moving | last aired Dec 17 | 64x
 Jon Hopkins – Small Memory | last aired Dec 18 | 34x
-Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 18 | 67x
 Grouper – Holding | last aired Dec 18 | 125x
 Loscil – Estuarine | last aired Dec 19 | 159x
 David Bowie – Subterraneans (2017 Remaster) | last aired Dec 19 | 46x
@@ -63,7 +62,6 @@ Boards of Canada – Dayvan Cowboy | last aired Dec 29 | 76x
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29 | 157x
 Aphex Twin – Avril 14th | last aired Dec 29 | 99x
 Aphex Twin – Xtal | last aired Dec 29 | 47x
-Ashra – Midnight On Mars | last aired Dec 29 | 21x
 Moby – One of These Mornings | last aired Dec 29 | 16x
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 29 | 20x
 Kavinsky – Nightcall | last aired Dec 29 | 32x
@@ -100,5 +98,7 @@ Steve Roach – Living the Dream | last aired Dec 30 | 56x
 Hammock – Tape Recorder | last aired Dec 30 | 151x
 Hiroshi Yoshimura – Feel | last aired Dec 30 | 46x
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 31 | 38x
+Ashra – Sunrain | last aired Dec 31 | 39x
+Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 31 | 67x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/electronic-3.txt
