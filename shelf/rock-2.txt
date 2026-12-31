@@ -1,6 +1,5 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 2:45am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 3:00am PT.
 
-David Bowie – Let's Dance (2018 Remaster) | last aired Dec 17 | 32x
 Nine Inch Nails – Hurt | last aired Dec 17 | 34x
 Queens Of The Stone Age – No One Knows | last aired Dec 18 | 37x
 Bruce Springsteen – Born in the U.S.A. | last aired Dec 19 | 32x
@@ -69,7 +68,6 @@ Richard O Brien – The Time Warp | last aired Dec 27 | 9x
 Kim Carnes – More Love | last aired Dec 27 | 26x
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | 10x
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 27 | 40x
-Crowded House – Don't Dream It's Over | last aired Dec 27 | 23x
 Pink Floyd – Coming Back to Life | last aired Dec 28 | 17x
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28 | 21x
 Fleetwood Mac – Sara | last aired Dec 28 | 39x
@@ -100,5 +98,7 @@ The Replacements – Answering Machine | last aired Dec 28 | 24x
 The Beatles – This Boy (Remastered) | last aired Dec 28 | 23x
 Peter Gabriel – Sky Blue | last aired Dec 29 | 43x
 Talk Talk – After The Flood | last aired Dec 29 | 37x
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29 | 23x
+Explosions In The Sky – Your Hand in Mine | last aired Dec 29 | 37x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

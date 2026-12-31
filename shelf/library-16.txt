@@ -1,8 +1,5 @@
-Your whole library in one list – 2069 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 2:45am PT.
+Your whole library in one list – 2069 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 3:00am PT.
 
-Wax Tailor – Just a Candle | last aired Dec 29 | Trip-Hop
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29 | Folk / Singer-Songwriter
-Hans Tanz – Neues Land | last aired Dec 29 | Latin / Brasil
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29 | Jazz
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 29 | Classical / Neo-Classical
 Los Rodriguez – Milonga del marinero y el capitán | last aired Dec 29 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
 Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
 The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29 | Rock
+Kate Bush – Under The Ivy | last aired Dec 29 | Pop
+Pink Floyd – Money | last aired Dec 29 | Rock
+David Bowie – Warszawa (2017 Remaster) | last aired Dec 29 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
