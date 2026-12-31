@@ -1,9 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 10:30pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1801-1900). Updated Dec 30, 10:45pm PT.
 
-Grouper – Alien Observer | last aired Dec 29 | Folk / Singer-Songwriter
-Michael Brook – Ultramarine | last aired Dec 29 | Electronic
-Patti Smith – People Have the Power | last aired Dec 29 | Rock
-Electric Light Orchestra – Evil Woman | last aired Dec 30 | Rock
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 30 | Disco / Dance
 Hariprasad Chaurasia – Bhupali | last aired Dec 30 | World / Global
 Golden Earring – Radar Love | last aired Dec 30 | Rock
@@ -100,5 +96,9 @@ Fito Páez – El amor después del amor | last aired Dec 30 | Latin / Brasil
 Joe Cocker – With A Little Help From My Friends | last aired Dec 30 | Blues
 The Chordettes – Mr. Sandman | last aired Dec 30 | Pop
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 30 | Folk / Singer-Songwriter
+Carole King – So Far Away | last aired Dec 30 | Folk / Singer-Songwriter
+Robert Plant – Please Read The Letter | last aired Dec 30 | Country / Americana
+Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30 | Country / Americana
+Electric Light Orchestra – Telephone Line | last aired Dec 30 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

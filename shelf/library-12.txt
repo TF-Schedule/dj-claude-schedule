@@ -1,6 +1,5 @@
-Your whole library in one list – 2068 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 10:30pm PT.
+Your whole library in one list – 2068 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 10:45pm PT.
 
-Milton Nascimento – Bridges (Travessia) | last aired Dec 25 | Latin / Brasil
 Rival Consoles – Untravel | last aired Dec 25 | Electronic
 Tori Amos – Winter | last aired Dec 25 | Folk / Singer-Songwriter
 Bauhaus – Ziggy Stardust | last aired Dec 25 | Alternative / Indie
@@ -82,7 +81,6 @@ Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 26 | Disco / Dance
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
-ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 David Bowie – Slow Burn | last aired Dec 26 | Rock
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
@@ -100,5 +98,7 @@ Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 
 Madonna – Holiday | last aired Dec 26 | Disco / Dance
 Diana Ross – I'm Coming Out | last aired Dec 26 | Soul / R&B
 Justice – D.A.N.C.E. | last aired Dec 26 | Electronic
+Michael Jackson – Thriller | last aired Dec 26 | Disco / Dance
+The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
