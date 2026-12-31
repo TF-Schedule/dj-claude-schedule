@@ -1,7 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 801-900). Updated Dec 30, 8:45pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 801-900). Updated Dec 30, 9:00pm PT.
 
-Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17 | Pop
-George Michael – Somebody to Love (Album Version) | last aired Dec 17 | Soul / R&B
 Tate McRae – Miss possessive | last aired Dec 17 | Disco / Dance
 Bonobo – Terrapin | last aired Dec 17 | Trip-Hop
 Jungle – Keep Moving | last aired Dec 17 | Electronic
@@ -100,5 +98,7 @@ The Stone Roses – I Wanna Be Adored | last aired Dec 22 | Alternative / Indie
 Brijean – Counting Sheep | last aired Dec 22 | Alternative / Indie
 The Ray Charles Singers – Sweet Little Mountain Bird | last aired Dec 22 | Pop
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | Rock
+Sneaker Pimps – 6 Underground | last aired Dec 22 | Trip-Hop
+SWV – Weak | last aired Dec 22 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
