@@ -1,8 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 7:15am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 7:30am PT.
 
-Nirvana – Smells Like Teen Spirit | last aired Dec 29 | Alternative / Indie
-Donna Summer – I Feel Love | last aired Dec 29 | Disco / Dance
-Black Sabbath – Paranoid | last aired Dec 29 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
 Amadou & Mariam – M' Bife | last aired Dec 29 | World / Global
@@ -12,7 +9,6 @@ Zaz – Sous le ciel de Paris | last aired Dec 29 | Jazz
 Amália Rodrigues – Barco negro | last aired Dec 29 | World / Global
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 29 | Latin / Brasil
 Sigur Rós – Starálfur | last aired Dec 29 | Alternative / Indie
-Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 29 | Classical / Neo-Classical
 Gipsy Kings – Bamboleo | last aired Dec 29 | Latin / Brasil
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 29 | Reggae / Dub
 Chris Snelling – Le onde | last aired Dec 29 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Käärijä – Cha Cha Cha | last aired Dec 29 | Hip-Hop / Rap
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 29 | Disco / Dance
 Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 29 | Alternative / Indie
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 29 | Classical / Neo-Classical
+Sigur Rós – Sé Lest | last aired Dec 29 | Rock
+Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | Electronic
+Nils Frahm – All Melody | last aired Dec 29 | Classical / Neo-Classical
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 29 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

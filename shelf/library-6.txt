@@ -1,7 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 501-600). Updated Dec 31, 7:15am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 501-600). Updated Dec 31, 7:30am PT.
 
-Stevie Ray Vaughan & Double Trouble – Pride and Joy | last aired Dec 5 | Blues
-SZA – Kill Bill | last aired Dec 5 | Soul / R&B
 Seatbelts – Space Lion | last aired Dec 6 | Soundtrack / Score
 9MUSES – Dolls | last aired Dec 6 | Disco / Dance
 Voyager – Promise | last aired Dec 6 | Metal
@@ -31,7 +29,6 @@ Maxwell – This Woman's Work (Uncut) | last aired Dec 6 | Soul / R&B
 Sarah McLachlan – Building a Mystery | last aired Dec 6 | Folk / Singer-Songwriter
 Billie Eilish – Lo Vas A Olvidar | last aired Dec 6 | Alternative / Indie
 Pulp – Common People (Full Length Version; Album Version) | last aired Dec 6 | Alternative / Indie
-Minako Yoshida – I'll Teach You All About Love | last aired Dec 6 | Disco / Dance
 Gustavo Cerati – Puente | last aired Dec 6 | Alternative / Indie
 Suede – Animal Nitrate | last aired Dec 6 | Alternative / Indie
 John Lennon – Instant Karma! (We All Shine On) (Ultimate Mix) | last aired Dec 6 | Rock
@@ -100,5 +97,8 @@ Fat Bard – Crashlands! | last aired Dec 7 | Soundtrack / Score
 Metallica – Enter Sandman | last aired Dec 7 | Metal
 AWOLNATION – Burn It Down | last aired Dec 7 | Alternative / Indie
 T. Rex – Children Of The Revolution | last aired Dec 7 | Rock
+Gorillaz – Hong Kong | last aired Dec 7 | Alternative / Indie
+RÜFÜS DU SOL – Innerbloom (Live from Joshua Tree) | last aired Dec 7 | Electronic
+Grace Jones – Slave To The Rhythm (Hot Blooded Version) | last aired Dec 7 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-7.txt

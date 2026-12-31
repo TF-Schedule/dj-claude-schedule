@@ -1,9 +1,5 @@
-Your whole library in one list – 2073 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 7:15am PT.
+Your whole library in one list – 2073 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 7:30am PT.
 
-Sigur Rós – Sé Lest | last aired Dec 29 | Rock
-Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | Electronic
-Nils Frahm – All Melody | last aired Dec 29 | Classical / Neo-Classical
-Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 29 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 29 | Electronic
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 29 | Classical / Neo-Classical
 Brian Eno – Capsule | last aired Dec 29 | Electronic
@@ -50,7 +46,7 @@ Cibo Matto – Sugar Water (Album Version) | last aired Dec 30 | Trip-Hop
 Kate Bush – Coffee Homeground | last aired Dec 30 | Alternative / Indie
 Maria McKee – Life Is Sweet | last aired Dec 30 | Alternative / Indie
 Portishead – It Could Be Sweet | last aired Dec 30 | Trip-Hop
-Peggy Lee – Black Coffee (Single Version) | last aired Dec 30 | Jazz
+Peggy Lee – Black Coffee (Single Version) | last aired Dec 30 | Blues
 Khruangbin – Friday Morning | last aired Dec 30 | Soul / R&B
 Neil Diamond – Sweet Caroline | last aired Dec 30 | Rock
 Hozier – Cherry Wine (Live) | last aired Dec 30 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Dennis Edwards – Don't Look Any Further (Single Version) | last aired Dec 30 |
 Mariya Takeuchi – Plastic Love | last aired Dec 30 | Pop
 Masego – Tadow | last aired Dec 30 | Jazz
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 30 | Soul / R&B
+Cyndi Lauper – Time After Time | last aired Dec 30 | Folk / Singer-Songwriter
+Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 30 | Rock
+Breakestra – Back At The Boathouse | last aired Dec 30 | Soul / R&B
+Tina Turner – The Best | last aired Dec 30 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
