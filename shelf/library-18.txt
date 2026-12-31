@@ -1,9 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 9:00pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1701-1800). Updated Dec 30, 9:15pm PT.
 
-Nirvana – Smells Like Teen Spirit | last aired Dec 29 | Alternative / Indie
-Donna Summer – I Feel Love | last aired Dec 29 | Disco / Dance
-Black Sabbath – Paranoid | last aired Dec 29 | Metal
-Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
 Amadou & Mariam – M' Bife | last aired Dec 29 | World / Global
 Angélique Kidjo – Agolo | last aired Dec 29 | World / Global
@@ -100,5 +96,9 @@ Miles Davis – Flamenco Sketches | last aired Dec 29 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 29 | Jazz
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 29 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 29 | Jazz
+Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29 | Jazz
+Edith Piaf – La Vie en rose | last aired Dec 29 | Folk / Singer-Songwriter
+Laibach – The Whistleblowers | last aired Dec 29 | Rock
+Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 29 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

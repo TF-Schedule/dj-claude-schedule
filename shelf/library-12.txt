@@ -1,9 +1,5 @@
-Your whole library in one list – 2067 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 9:00pm PT.
+Your whole library in one list – 2067 titles, longest unplayed first (titles 1101-1200). Updated Dec 30, 9:15pm PT.
 
-Bowling For Soup – 1985 | last aired Dec 25 | Alternative / Indie
-DEEN – Ride On Time | last aired Dec 25 | Pop
-Split Enz – I Got You | last aired Dec 25 | Alternative / Indie
-Tame Impala – Is It True | last aired Dec 25 | Soul / R&B
 Chet Atkins – Silent Night | last aired Dec 25 | Christmas / Holiday
 INXS – Never Tear Us Apart | last aired Dec 25 | Folk / Singer-Songwriter
 Kylie Minogue – Spinning Around | last aired Dec 25 | Disco / Dance
@@ -100,5 +96,9 @@ Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 ABBA – Don't Shut Me Down | last aired Dec 26 | Pop
 David Bowie – Slow Burn | last aired Dec 26 | Rock
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
+Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
+Stealers Wheel – Stuck In The Middle With You | last aired Dec 26 | Folk / Singer-Songwriter
+Simple Minds – Don't You (Forget About Me) | last aired Dec 26 | Alternative / Indie
+Hans Zimmer – Cornfield Chase | last aired Dec 26 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
