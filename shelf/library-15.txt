@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 6:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 7:00am PT.
 
-Black Sabbath – Paranoid | last aired Dec 29, 2026 | Metal
-Peter Gabriel – Sledgehammer | last aired Dec 29, 2026 | Rock
-Depeche Mode – Enjoy the Silence | last aired Dec 29, 2026 | Pop
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 29, 2026 | Jazz
 Amália Rodrigues – Barco negro | last aired Dec 29, 2026 | World / Global
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 29, 2026 | Soul / R&B
@@ -100,5 +97,8 @@ Martha And The Muffins – Echo Beach | last aired Dec 30, 2026 | Alternative / 
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 30, 2026 | Soundtrack / Score
 Sea Power – Instrument of Surrender | last aired Dec 30, 2026 | Soundtrack / Score
 Bear McCreary – Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired Dec 30, 2026 | Soundtrack / Score
+Gigi Perez – Sailor Song | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Home – We're Finally Landing | last aired Dec 30, 2026 | Electronic
+Cibo Matto – Sugar Water (Album Version) | last aired Dec 30, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

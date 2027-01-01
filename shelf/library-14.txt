@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 6:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 7:00am PT.
 
-Joe Hisaishi – a Wish to the Moon | last aired Dec 28, 2026 | Jazz
-The Bulgarian Voices Angelite – Utopia | last aired Dec 28, 2026 | World / Global
-The Beatles – This Boy (Remastered) | last aired Dec 28, 2026 | Rock
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 28, 2026 | Christmas / Holiday
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 28, 2026 | Classical / Neo-Classical
 Tim Hecker – Harmony in Blue I | last aired Dec 28, 2026 | Electronic
@@ -100,5 +97,8 @@ Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29, 2026 | 
 Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 29, 2026 | Rock
 Beck – Loser | last aired Dec 29, 2026 | Hip-Hop / Rap
 Nirvana – Smells Like Teen Spirit | last aired Dec 29, 2026 | Alternative / Indie
+Black Sabbath – Paranoid | last aired Dec 29, 2026 | Metal
+Peter Gabriel – Sledgehammer | last aired Dec 29, 2026 | Rock
+Depeche Mode – Enjoy the Silence | last aired Dec 29, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

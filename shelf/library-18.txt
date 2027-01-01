@@ -1,9 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 6:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 7:00am PT.
 
-Djivan Gasparyan – Fallen Star | last aired Dec 30, 2026 | World / Global
-Herbert Grönemeyer – Mensch | last aired Dec 30, 2026 | Rock
-Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 30, 2026 | Pop
-Wonder Girls – Rewind | last aired Dec 30, 2026 | World / Global
 Joker Out – Novi Val | last aired Dec 30, 2026 | Alternative / Indie
 Peter Fox – Haus am See | last aired Dec 30, 2026 | Reggae / Dub
 Camille – Ta douleur | last aired Dec 30, 2026 | Electronic
@@ -100,5 +96,9 @@ Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 31, 20
 Hikaru Utada – First Love | last aired Dec 31, 2026 | World / Global
 IU – Through the Night | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – energy flow | last aired Dec 31, 2026 | Classical / Neo-Classical
+Red Velvet – Stupid Cupid | last aired Dec 31, 2026 | World / Global
+Yellow Magic Orchestra – Behind the Mask (2018 Bob Ludwig Remastering) | last aired Dec 31, 2026 | Electronic
+Minako Yoshida – I'll Teach You All About Love | last aired Dec 31, 2026 | Disco / Dance
+Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 31, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

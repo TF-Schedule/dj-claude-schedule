@@ -1,9 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 6:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 7:00am PT.
 
-Red Velvet – Stupid Cupid | last aired Dec 31, 2026 | World / Global
-Yellow Magic Orchestra – Behind the Mask (2018 Bob Ludwig Remastering) | last aired Dec 31, 2026 | Electronic
-Minako Yoshida – I'll Teach You All About Love | last aired Dec 31, 2026 | Disco / Dance
-Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 31, 2026 | Classical / Neo-Classical
 SHINee – Married To The Music | last aired Dec 31, 2026 | World / Global
 Joe Hisaishi – Asian Dream Song | last aired Dec 31, 2026 | Soundtrack / Score
 9MUSES – Dolls | last aired Dec 31, 2026 | Disco / Dance
@@ -100,5 +96,9 @@ Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 
 Edith Piaf – La Vie en rose | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 31, 2026 | Electronic
 -M- – La bonne étoile (Live 2020) | last aired Dec 31, 2026 | Jazz
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 31, 2026 | Pop
+Falco – Vienna Calling | last aired Dec 31, 2026 | Hip-Hop / Rap
+Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 31, 2026 | Classical / Neo-Classical
+ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 31, 2026 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
