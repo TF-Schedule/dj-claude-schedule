@@ -1,6 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 12:45am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 1:00am PT.
 
-Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26, 2026 | Rock
 Radiohead – Paranoid Android | last aired Dec 26, 2026 | Alternative / Indie
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26, 2026 | Rock
 Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26, 2026 | Blues
@@ -100,5 +99,6 @@ Boards of Canada – Olson | last aired Dec 28, 2026 | Electronic
 Pixies – Ana | last aired Dec 28, 2026 | Alternative / Indie
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28, 2026 | Rock
 Patti LaBelle – If Only You Knew | last aired Dec 28, 2026 | Soul / R&B
+Marvin Gaye – What's Going On | last aired Dec 28, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

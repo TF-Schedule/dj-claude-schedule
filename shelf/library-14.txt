@@ -1,6 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 12:45am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 1:00am PT.
 
-Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28, 2026 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 28, 2026 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 28, 2026 | Pop
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 28, 2026 | Country / Americana
@@ -31,7 +30,6 @@ Tim Hecker – Harmony in Blue I | last aired Dec 28, 2026 | Electronic
 Eluvium – Taken | last aired Dec 28, 2026 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 29, 2026 | Electronic
 Robert Fripp – Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) | last aired Dec 29, 2026 | Electronic
-Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Dec 29, 2026 | Country / Americana
 Wax Tailor – Just a Candle | last aired Dec 29, 2026 | Trip-Hop
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Hans Tanz – Neues Land | last aired Dec 29, 2026 | Latin / Brasil
@@ -100,5 +98,7 @@ Aretha Franklin – I Say a Little Prayer | last aired Dec 29, 2026 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 29, 2026 | Soul / R&B
 Khruangbin – August 10 | last aired Dec 29, 2026 | Soul / R&B
 Soft Cell – Tainted Love | last aired Dec 29, 2026 | Alternative / Indie
+Pearl Jam – Yellow Ledbetter | last aired Dec 29, 2026 | Alternative / Indie
+The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
