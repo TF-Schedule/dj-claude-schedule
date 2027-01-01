@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 10:45pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 11:00pm PT.
 
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 29 | Soul / R&B
 Donny Hathaway – Jealous Guy (Live) | last aired Dec 29 | Soul / R&B
 Etta James – I'd Rather Go Blind | last aired Dec 29 | Blues
 Stevie Wonder – Higher Ground (Album Version) | last aired Dec 29 | Soul / R&B
@@ -80,7 +79,6 @@ Nat King Cole – L-O-V-E | last aired Dec 29 | Pop
 Booker T. Jones – Everything Is Everything | last aired Dec 29 | Soul / R&B
 Stevie Wonder – Isn't She Lovely | last aired Dec 29 | Soul / R&B
 The Civil Wars – Poison & Wine | last aired Dec 29 | Folk / Singer-Songwriter
-Alexi Murdoch – Orange Sky | last aired Dec 29 | Soul / R&B
 The Cinematic Orchestra – To Build A Home | last aired Dec 29 | Trip-Hop
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 29 | Soundtrack / Score
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 29 | Soundtrack / Score
@@ -100,5 +98,7 @@ Jeff Buckley – So Real | last aired Dec 29 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 29 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 29 | Alternative / Indie
 Joni Mitchell – A Case of You | last aired Dec 29 | Folk / Singer-Songwriter
+Elliott Smith – Independence Day | last aired Dec 29 | Folk / Singer-Songwriter
+Cocteau Twins – Ivo | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
