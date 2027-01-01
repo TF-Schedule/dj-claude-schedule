@@ -1,7 +1,5 @@
-Your whole library in one list – 2082 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 7:30am PT.
+Your whole library in one list – 2082 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 7:45am PT.
 
-Tim Hecker – In the Fog I | last aired Dec 29, 2026 | Electronic
-Wax Tailor – Just a Candle | last aired Dec 29, 2026 | Trip-Hop
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Hans Tanz – Neues Land | last aired Dec 29, 2026 | Latin / Brasil
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29, 2026 | Jazz
@@ -100,5 +98,7 @@ Amália Rodrigues – Barco negro | last aired Dec 29, 2026 | World / Global
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 29, 2026 | Soul / R&B
 James Brown – I Got You (I Feel Good) | last aired Dec 29, 2026 | Soul / R&B
 Earth, Wind & Fire – Let's Groove (Album Version) | last aired Dec 29, 2026 | Disco / Dance
+Prince – Kiss (LP Version) | last aired Dec 29, 2026 | Soul / R&B
+Stevie Wonder – Master Blaster (Jammin') | last aired Dec 29, 2026 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2082 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 7:30am PT.
+Your whole library in one list – 2082 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 7:45am PT.
 
-Creedence Clearwater Revival – Cotton Fields | last aired Dec 27, 2026 | Country / Americana
 Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 27, 2026 | Soundtrack / Score
 La Fenice – Le Chant des oiseaux | last aired Dec 27, 2026 | Classical / Neo-Classical
 Solange – Cranes in the Sky | last aired Dec 27, 2026 | Trip-Hop
@@ -38,7 +37,6 @@ Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired 
 Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27, 2026 | Classical / Neo-Classical
 Claude Debussy – Clair de Lune: I | last aired Dec 27, 2026 | Classical / Neo-Classical
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27, 2026 | Soul / R&B
-The Band – The Weight (Remastered 2000) | last aired Dec 27, 2026 | Country / Americana
 Richard O Brien – The Time Warp | last aired Dec 27, 2026 | Rock
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 27, 2026 | Pop
 Tim Cappello – I Still Believe | last aired Dec 27, 2026 | Soundtrack / Score
@@ -100,5 +98,7 @@ Daft Punk – One More Time | last aired Dec 28, 2026 | Electronic
 Moby – In My Heart | last aired Dec 28, 2026 | Soul / R&B
 Phoenix – Lisztomania | last aired Dec 28, 2026 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 28, 2026 | Electronic
+Michael Jackson – Rock with You (Single Version) | last aired Dec 28, 2026 | Disco / Dance
+Daft Punk – Face to Face | last aired Dec 28, 2026 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
