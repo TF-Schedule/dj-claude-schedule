@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Jan 1, 10:00am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Jan 1, 10:15am PT.
 
 Bon Jovi – Livin' On A Prayer | last aired Dec 19, 2026 | 156x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22, 2026 | 1x
@@ -31,7 +31,6 @@ Tina Turner – Private Dancer (Single Edit) | last aired Dec 26, 2026 | 4x
 Roy Orbison – Oh, Pretty Woman | last aired Dec 26, 2026 | 35x
 David Bowie – Slow Burn | last aired Dec 26, 2026 | 11x
 Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26, 2026 | 21x
-Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26, 2026 | 107x
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26, 2026 | 12x
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26, 2026 | 1x
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26, 2026 | 125x
@@ -100,5 +99,6 @@ Pink Floyd – Wish You Were Here | last aired Dec 30, 2026 | 30x
 Toto – Africa | last aired Dec 30, 2026 | 107x
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | 21x
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 30, 2026 | 47x
+Dire Straits – Money for Nothing | last aired Dec 30, 2026 | 30x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
