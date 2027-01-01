@@ -1,8 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 8:30am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 8:45am PT.
 
-Ride – Vapour Trail | last aired Dec 30, 2026 | Alternative / Indie
-Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 30, 2026 | Rock
-10,000 Maniacs – Can't Ignore the Train (LP Version) | last aired Dec 30, 2026 | Rock
 Anne Clark – Hope Road (A-Z Route) | last aired Dec 30, 2026 | Electronic
 Claire Chevallier – Je te veux | last aired Dec 30, 2026 | Classical / Neo-Classical
 Sufjan Stevens – Mystery of Love | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ King Crimson – 21st Century Schizoid Man (Including 'Mirrors') | last aired De
 Iggy Pop – Mass Production | last aired Dec 30, 2026 | Rock
 Soundgarden – Holy Water (Album Version) | last aired Dec 30, 2026 | Alternative / Indie
 Kate Bush – Get Out Of My House (2018 Remaster) | last aired Dec 30, 2026 | Alternative / Indie
+Wolf Alice – Don't Delete The Kisses | last aired Dec 30, 2026 | Alternative / Indie
+Bikini Kill – Rebel Girl | last aired Dec 30, 2026 | Alternative / Indie
+The Cure – The Last Day Of Summer | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

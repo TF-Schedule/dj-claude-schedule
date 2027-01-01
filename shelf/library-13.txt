@@ -1,7 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 8:30am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 8:45am PT.
 
-Queen – Under Pressure (Remastered 2011) | last aired Dec 28, 2026 | Rock
-Stevie Wonder – Living For The City (Album Version) | last aired Dec 28, 2026 | Soul / R&B
 Toto – Rosanna (Album Version) | last aired Dec 28, 2026 | Rock
 Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28, 2026 | Blues
 The Dave Brubeck Quartet – Take Five | last aired Dec 28, 2026 | Jazz
@@ -100,5 +98,7 @@ Wax Tailor – Just a Candle | last aired Dec 29, 2026 | Trip-Hop
 John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Hans Tanz – Neues Land | last aired Dec 29, 2026 | Latin / Brasil
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29, 2026 | Jazz
+Rodrigo Leão – Pasión (Album Version) | last aired Dec 29, 2026 | Classical / Neo-Classical
+Los Rodriguez – Milonga del marinero y el capitán | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

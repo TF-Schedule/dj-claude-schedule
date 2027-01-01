@@ -1,8 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:30am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:45am PT.
 
-Ngo Hong Quang – Núi Xưa | last aired Dec 31, 2026 | Jazz
-Lang Lang – Joe Hisaishi: Spring | last aired Dec 31, 2026 | Soundtrack / Score
-Khruangbin – White Gloves | last aired Dec 31, 2026 | Soul / R&B
 Santana – Put Your Lights On | last aired Dec 31, 2026 | Blues
 Enya – Journey of the Angels | last aired Dec 31, 2026 | Christmas / Holiday
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 31, 2026 | Jazz
@@ -100,5 +97,8 @@ Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired
 Amadou & Mariam – M' Bife | last aired Dec 31, 2026 | World / Global
 Tinariwen – Sastanàqqàm | last aired Dec 31, 2026 | Blues
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 31, 2026 | Electronic
+Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 31, 2026 | Jazz
+Paul Simon – You Can Call Me Al | last aired Dec 31, 2026 | Country / Americana
+Fleetwood Mac – Albatross | last aired Dec 31, 2026 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

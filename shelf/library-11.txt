@@ -1,4 +1,4 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 8:30am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 8:45am PT.
 
 Bauhaus – Ziggy Stardust | last aired Dec 25, 2026 | Alternative / Indie
 Tori Amos – Rattlesnakes | last aired Dec 25, 2026 | Folk / Singer-Songwriter
@@ -41,7 +41,6 @@ B.B. King – The Thrill Is Gone | last aired Dec 26, 2026 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26, 2026 | Alternative / Indie
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26, 2026 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26, 2026 | Country / Americana
-Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26, 2026 | Rock
 U2 – When Love Comes To Town (Album Version) | last aired Dec 26, 2026 | Blues
 Alabama 3 – Thank you | last aired Dec 26, 2026 | Alternative / Indie
 John Coltrane – My Favorite Things | last aired Dec 26, 2026 | Jazz
@@ -100,5 +99,6 @@ Creedence Clearwater Revival – Cotton Fields | last aired Dec 27, 2026 | Count
 Sea Power – Whirling-In-Rags, 8 AM | last aired Dec 27, 2026 | Soundtrack / Score
 La Fenice – Le Chant des oiseaux | last aired Dec 27, 2026 | Classical / Neo-Classical
 Solange – Cranes in the Sky | last aired Dec 27, 2026 | Trip-Hop
+Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27, 2026 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
