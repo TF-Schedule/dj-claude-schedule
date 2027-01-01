@@ -1,9 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 12:15pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 12:30pm PT.
 
-Gotan Project – Queremos paz | last aired Dec 31, 2026 | Latin / Brasil
-John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 31, 2026 | Pop
-Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 31, 2026 | Classical / Neo-Classical
 Antonio Carlos Jobim – Wave | last aired Dec 31, 2026 | Latin / Brasil
 Europe – The Final Countdown (Album Version) | last aired Dec 31, 2026 | Metal
 Tarkan – Şımarık | last aired Dec 31, 2026 | World / Global
@@ -100,5 +96,9 @@ Men I Trust – Show Me How | last aired Dec 31, 2026 | Alternative / Indie
 Steely Dan – Home At Last | last aired Dec 31, 2026 | Jazz
 Mac DeMarco – My Kind of Woman | last aired Dec 31, 2026 | Alternative / Indie
 Gorillaz – Hong Kong | last aired Dec 31, 2026 | Alternative / Indie
+John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 31, 2026 | Christmas / Holiday
+Simon & Garfunkel – The Boxer | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Lou Reed – Perfect Day | last aired Dec 31, 2026 | Rock
+Alicia Keys – Fallin' (Album Version) | last aired Dec 31, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
