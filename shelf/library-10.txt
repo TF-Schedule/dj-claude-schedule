@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 6:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 6:30pm PT.
 
-Meat Loaf – Dead Ringer For Love (Album Version) | last aired Dec 23 | Rock
 The Magnetic Fields – Papa Was a Rodeo | last aired Dec 23 | Alternative / Indie
 Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 23 | Folk / Singer-Songwriter
 The Avett Brothers – The Ballad of Love and Hate | last aired Dec 23 | Country / Americana
@@ -63,7 +62,6 @@ The Weeknd – Blinding Lights | last aired Dec 24 | Disco / Dance
 Edie Brickell & New Bohemians – Circle (Album Version) | last aired Dec 24 | Folk / Singer-Songwriter
 Yazoo – Only You (Remastered 2008) | last aired Dec 24 | Pop
 Dire Straits – Your Latest Trick | last aired Dec 24 | Rock
-Röyksopp – Eple | last aired Dec 24 | Trip-Hop
 Billie Eilish – What Was I Made For? [From The Motion Picture "Barbie"] | last aired Dec 24 | Folk / Singer-Songwriter
 Coldplay – Yellow | last aired Dec 24 | Alternative / Indie
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24 | Country / Americana
@@ -100,5 +98,7 @@ David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
 La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
+Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
+Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
