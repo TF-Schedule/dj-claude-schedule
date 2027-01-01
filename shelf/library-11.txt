@@ -1,4 +1,4 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:30pm PT.
 
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
@@ -64,7 +64,6 @@ Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songw
 Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
-Thin Lizzy – Emerald | last aired Dec 26 | Rock
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26 | Disco / Dance
 U2 – New Year's Day (Remastered 2008) | last aired Dec 26 | Alternative / Indie
@@ -100,5 +99,6 @@ B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
+Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

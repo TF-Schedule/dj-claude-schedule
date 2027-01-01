@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 4:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 4:30pm PT.
 
-Bert Kaempfert – A Swingin' Safari | last aired Dec 29 | Jazz
-Rodrigo Leão – Pasión (Album Version) | last aired Dec 29 | Classical / Neo-Classical
-Los Rodriguez – Milonga del marinero y el capitán | last aired Dec 29 | Folk / Singer-Songwriter
 Astor Piazzolla – Adiós Nonino | last aired Dec 29 | Latin / Brasil
 Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 29 | Blues
 Lena – Satellite | last aired Dec 29 | Pop
@@ -100,5 +97,8 @@ Supertramp – School (Remastered 2010) | last aired Dec 29 | Rock
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 29 | Rock
 Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
 Herbie Hancock – Chameleon | last aired Dec 29 | Jazz
+Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 29 | Classical / Neo-Classical
+Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 29 | Classical / Neo-Classical
+Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 29 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
