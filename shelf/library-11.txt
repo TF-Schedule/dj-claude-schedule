@@ -1,6 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 1:00am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 1:15am PT.
 
-Bing Crosby – White Christmas | last aired Dec 25, 2026 | Christmas / Holiday
 René Aubry – Steppe | last aired Dec 25, 2026 | Classical / Neo-Classical
 U2 – Where The Streets Have No Name (Remastered 2007) | last aired Dec 25, 2026 | Alternative / Indie
 The English Concert – Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale | last aired Dec 25, 2026 | Christmas / Holiday
@@ -100,5 +99,6 @@ Queen – Killer Queen (Remastered 2011) | last aired Dec 26, 2026 | Rock
 David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26, 2026 | Rock
 Queen – Somebody To Love | last aired Dec 26, 2026 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26, 2026 | Rock
+Radiohead – Paranoid Android | last aired Dec 26, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

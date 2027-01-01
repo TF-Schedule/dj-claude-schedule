@@ -1,7 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 1:00am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 1:15am PT.
 
-Pink Floyd – Money | last aired Dec 29, 2026 | Rock
-David Bowie – Warszawa (2017 Remaster) | last aired Dec 29, 2026 | Electronic
 Queen – We Will Rock You | last aired Dec 29, 2026 | Rock
 The Beatles – Strawberry Fields Forever | last aired Dec 29, 2026 | Rock
 Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Dec 29, 2026 | Rock
@@ -100,5 +98,7 @@ Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
 Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 29, 2026 | Alternative / Indie
 Sigur Rós – Sé Lest | last aired Dec 29, 2026 | Rock
 Nils Frahm – All Melody | last aired Dec 29, 2026 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 29, 2026 | Electronic
+Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 29, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

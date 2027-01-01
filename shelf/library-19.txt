@@ -1,8 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 1:00am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 1:15am PT.
 
-The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Nina Simone – Feeling Good | last aired Dec 31, 2026 | Jazz
-Earth, Wind & Fire – September | last aired Dec 31, 2026 | Disco / Dance
 Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 31, 2026 | Alternative / Indie
 Electric Light Orchestra – Mr. Blue Sky | last aired Dec 31, 2026 | Rock
 Angélique Kidjo – Agolo | last aired Dec 31, 2026 | World / Global
@@ -100,5 +97,8 @@ Melody Gardot – If I Tell You I Love You | last aired Dec 31, 2026 | Jazz
 Santana – Maria Maria | last aired Dec 31, 2026 | Latin / Brasil
 Alestorm – Keelhauled | last aired Dec 31, 2026 | Metal
 Donna Summer – I Feel Love | last aired Dec 31, 2026 | Disco / Dance
+Aerosmith – Dream On | last aired Dec 31, 2026 | Rock
+Def Leppard – Photograph | last aired Dec 31, 2026 | Rock
+Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

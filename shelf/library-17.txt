@@ -1,8 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:00am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:15am PT.
 
-The Chordettes – Mr. Sandman | last aired Dec 30, 2026 | Pop
-Leonard Cohen – Famous Blue Raincoat | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Carole King – So Far Away | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Robert Plant – Please Read The Letter | last aired Dec 30, 2026 | Country / Americana
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30, 2026 | Country / Americana
 Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ Nightmares On Wax – Les Nuits | last aired Dec 30, 2026 | Trip-Hop
 Bonobo – Kiara | last aired Dec 30, 2026 | Trip-Hop
 Morcheeba – Trigger Hippie | last aired Dec 30, 2026 | Trip-Hop
 Simon & Garfunkel – Homeward Bound | last aired Dec 30, 2026 | Pop
+The Impressions – People Get Ready (Single Version) | last aired Dec 30, 2026 | Soul / R&B
+Joe Hisaishi – Departures (from 'Departures') | last aired Dec 30, 2026 | Soundtrack / Score
+Canned Heat – On The Road Again | last aired Dec 30, 2026 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

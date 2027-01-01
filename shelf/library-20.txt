@@ -1,8 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 1:00am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 1:15am PT.
 
-Aerosmith – Dream On | last aired Dec 31, 2026 | Rock
-Def Leppard – Photograph | last aired Dec 31, 2026 | Rock
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 31, 2026 | Rock
 John Denver – Take Me Home, Country Roads | last aired Dec 31, 2026 | Country / Americana
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 31, 2026 | Soundtrack / Score
 Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 31, 2026 | World / Global
@@ -71,7 +68,6 @@ Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in 
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 31, 2026 | Disco / Dance
 Pink Floyd – Coming Back to Life | last aired Dec 31, 2026 | Rock
 Rod Stewart – Auld Lang Syne | last aired Dec 31, 2026 | Christmas / Holiday
-The Proclaimers – I'm Gonna Be (500 Miles) | last aired Dec 31, 2026 | World / Global
 Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 31, 2026 | Alternative / Indie
 Kate Bush – Under The Ivy | last aired Dec 31, 2026 | Pop
 Thin Lizzy – Emerald | last aired Dec 31, 2026 | Rock
@@ -100,5 +96,9 @@ Björk – Unravel | last aired Dec 31, 2026 | Alternative / Indie
 Fleet Foxes – White Winter Hymnal | last aired Dec 31, 2026 | Country / Americana
 Tori Amos – Winter | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 31, 2026 | Soul / R&B
+A-Ha – Take On Me (MTV Unplugged) | last aired Dec 31, 2026 | World / Global
+Röyksopp – Eple | last aired Dec 31, 2026 | Trip-Hop
+Khruangbin – A Calf Born In Winter | last aired Dec 31, 2026 | Soul / R&B
+Bon Iver – Skinny Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
