@@ -1,6 +1,5 @@
-Your whole library in one list – 2082 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 7:48am PT.
+Your whole library in one list – 2083 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 8:00am PT.
 
-Caifanes – La Negra Tomasa (Bilongo - Version Tropical) | last aired Dec 30, 2026 | Latin / Brasil
 King Crimson – 21st Century Schizoid Man (Including 'Mirrors') | last aired Dec 30, 2026 | Metal
 Iggy Pop – Mass Production | last aired Dec 30, 2026 | Rock
 Soundgarden – Holy Water (Album Version) | last aired Dec 30, 2026 | Alternative / Indie
@@ -16,7 +15,6 @@ Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last air
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Dolly Parton – 9 to 5 | last aired Dec 30, 2026 | Soundtrack / Score
 Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
-Dolly Parton – I Will Always Love You | last aired Dec 30, 2026 | Country / Americana
 Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
 Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
 Wax Tailor – Seize The Day | last aired Dec 30, 2026 | Trip-Hop
@@ -100,5 +98,7 @@ Hooverphonic – 2 Wicky | last aired Dec 30, 2026 | Trip-Hop
 Paco de Lucía – Entre Dos Aguas | last aired Dec 30, 2026 | Latin / Brasil
 Steve Roach – Living the Dream | last aired Dec 30, 2026 | Electronic
 Hammock – Tape Recorder | last aired Dec 30, 2026 | Electronic
+Hiroshi Yoshimura – Feel | last aired Dec 30, 2026 | Electronic
+Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

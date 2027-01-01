@@ -1,7 +1,5 @@
-Your whole library in one list – 2082 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 7:48am PT.
+Your whole library in one list – 2083 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:00am PT.
 
-Daft Punk – Around the World | last aired Dec 31, 2026 | Electronic
-Wings – Goodnight Tonight (Single Version) | last aired Dec 31, 2026 | Disco / Dance
 Jhayco – Habibi | last aired Dec 31, 2026 | Reggae / Dub
 Brian Eno – Spinning Away | last aired Dec 31, 2026 | Electronic
 Van Halen – Jump (2015 Remaster) | last aired Dec 31, 2026 | Rock
@@ -100,5 +98,7 @@ Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 31, 2026 | 
 Blur – Song 2 | last aired Dec 31, 2026 | Alternative / Indie
 Salvador Sobral – Amar pelos Dois | last aired Dec 31, 2026 | World / Global
 The Cure – Plainsong (Remastered) | last aired Dec 31, 2026 | Alternative / Indie
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 31, 2026 | Rock
+The Cure – Lovesong (2010 Remaster) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
