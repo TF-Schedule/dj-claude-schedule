@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 8:45pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 9:00pm PT.
 
-Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 29 | Alternative / Indie
-The Doobie Brothers – What a Fool Believes | last aired Dec 29 | Rock
-Green Day – American Idiot (Album Version) | last aired Dec 29 | Alternative / Indie
 Boz Scaggs – JoJo (2023 Remaster) | last aired Dec 29 | Rock
 The Postal Service – Such Great Heights (Remastered) | last aired Dec 29 | Electronic
 Jeff Buckley – Calling You (Live) | last aired Dec 29 | Alternative / Indie
@@ -100,5 +97,8 @@ Nils Frahm – Familiar | last aired Dec 29 | Classical / Neo-Classical
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 29 | Soul / R&B
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 29 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 29 | Pop
+Booker T. Jones – Everything Is Everything | last aired Dec 29 | Soul / R&B
+Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 29 | Jazz
+Stevie Wonder – Isn't She Lovely | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
