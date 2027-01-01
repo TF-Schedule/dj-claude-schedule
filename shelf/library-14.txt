@@ -1,7 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 8:45am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 9:00am PT.
 
-Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 29, 2026 | Blues
-Lena – Satellite | last aired Dec 29, 2026 | Pop
 Kraftwerk – Computer Love (2009 Remaster) | last aired Dec 29, 2026 | Pop
 Claudio Constantini – Noctilune No. 1 (Bandoneon Solo) | last aired Dec 29, 2026 | Latin / Brasil
 Tangerine Dream – Love On A Real Train | last aired Dec 29, 2026 | Soundtrack / Score
@@ -100,5 +98,7 @@ The Isley Brothers – Between the Sheets | last aired Dec 29, 2026 | Soul / R&B
 Fleetwood Mac – That's All for Everyone | last aired Dec 29, 2026 | Rock
 Khruangbin – People Everywhere ii | last aired Dec 29, 2026 | Soul / R&B
 Melody Gardot – If You Love Me | last aired Dec 29, 2026 | Jazz
+The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 29, 2026 | Rock
+Sting – Fragile | last aired Dec 29, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

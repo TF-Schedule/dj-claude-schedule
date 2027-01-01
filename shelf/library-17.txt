@@ -1,8 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 8:45am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 9:00am PT.
 
-Almendra – Plegaria para un Niño Dormido | last aired Dec 30, 2026 | Rock
-Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 30, 2026 | Rock
-Duran Duran – Ordinary World | last aired Dec 30, 2026 | Alternative / Indie
 Tim Curry – Sweet Transvestite | last aired Dec 30, 2026 | Rock
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 30, 2026 | Soul / R&B
@@ -100,5 +97,8 @@ Sigur Rós – Untitled #3 (Samskeyti) | last aired Dec 31, 2026 | Classical / N
 This Mortal Coil – Song To The Siren | last aired Dec 31, 2026 | Alternative / Indie
 Jeff Buckley – Lilac Wine | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Mazzy Star – Fade Into You | last aired Dec 31, 2026 | Pop
+Leonard Cohen – Suzanne | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Max Richter – On the Nature of Daylight | last aired Dec 31, 2026 | Classical / Neo-Classical
+Keola Beamer – E Ku'u Morning Dew | last aired Dec 31, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

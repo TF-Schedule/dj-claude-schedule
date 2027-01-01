@@ -1,8 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 8:45am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 9:00am PT.
 
-Leonard Cohen – Suzanne | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Max Richter – On the Nature of Daylight | last aired Dec 31, 2026 | Classical / Neo-Classical
-Keola Beamer – E Ku'u Morning Dew | last aired Dec 31, 2026 | World / Global
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 31, 2026 | Soundtrack / Score
 Echo And The Bunnymen – The Killing Moon | last aired Dec 31, 2026 | Alternative / Indie
 Duran Duran – Night Boat (2010 Remaster) | last aired Dec 31, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ Bruno Mars – I Just Might | last aired Dec 31, 2026 | Pop
 Ngo Hong Quang – Núi Xưa | last aired Dec 31, 2026 | Jazz
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 31, 2026 | Soundtrack / Score
 Khruangbin – White Gloves | last aired Dec 31, 2026 | Soul / R&B
+Santana – Put Your Lights On | last aired Dec 31, 2026 | Blues
+Enya – Journey of the Angels | last aired Dec 31, 2026 | Christmas / Holiday
+Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 31, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

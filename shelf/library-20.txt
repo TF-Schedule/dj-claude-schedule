@@ -1,8 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 8:45am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:00am PT.
 
-Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 31, 2026 | Reggae / Dub
-Miles Davis – Blue in Green | last aired Dec 31, 2026 | Jazz
-Ólafur Arnalds – Near Light | last aired Dec 31, 2026 | Classical / Neo-Classical
 Talk Talk – After The Flood | last aired Dec 31, 2026 | Rock
 Sigur Rós – Starálfur | last aired Dec 31, 2026 | Alternative / Indie
 Björk – Unravel | last aired Dec 31, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ Al Green – Let's Stay Together | last aired Jan 1 | Soul / R&B
 Sleeping At Last – Saturn | last aired Jan 1 | Folk / Singer-Songwriter
 Moby – One of These Mornings | last aired Jan 1 | Electronic
 Robert Fripp – Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) | last aired Jan 1 | Electronic
+Jack Johnson – Better Together | last aired Jan 1 | Folk / Singer-Songwriter
+The Green – Love I | last aired Jan 1 | Reggae / Dub
+Gabby Pahinui – Hi'ilawe | last aired Jan 1 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
