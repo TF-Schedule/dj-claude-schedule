@@ -1,8 +1,5 @@
-Your whole library in one list – 2080 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 2:45am PT.
+Your whole library in one list – 2080 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 3:00am PT.
 
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 31, 2026 | Rock
-Carlos Gardel – Por una Cabeza | last aired Dec 31, 2026 | Latin / Brasil
-John Lennon – Imagine (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 31, 2026 | Soundtrack / Score
 The Hu – Yuve Yuve Yu | last aired Dec 31, 2026 | Metal
 Tan Dun – The Eternal Vow | last aired Dec 31, 2026 | Soundtrack / Score
@@ -100,5 +97,8 @@ Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 31, 2026 
 Luis Fonsi – Despacito | last aired Dec 31, 2026 | Reggae / Dub
 José Feliciano – Feliz Navidad | last aired Dec 31, 2026 | Christmas / Holiday
 Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 31, 2026 | Latin / Brasil
+Barrington Levy – Black Roses | last aired Dec 31, 2026 | Reggae / Dub
+Tribal Seeds – In Your Eyes | last aired Dec 31, 2026 | Reggae / Dub
+Iration – Fly with Me | last aired Dec 31, 2026 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2080 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 2:45am PT.
+Your whole library in one list – 2080 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 3:00am PT.
 
-Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 31, 2026 | Jazz
-Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 31, 2026 | Electronic
-Sigur Rós – Hoppípolla | last aired Dec 31, 2026 | Alternative / Indie
 Khruangbin – May Ninth | last aired Dec 31, 2026 | Soul / R&B
 Beach House – Space Song | last aired Dec 31, 2026 | Alternative / Indie
 Daniel Rae Costello – Dark Moon | last aired Dec 31, 2026 | Reggae / Dub
@@ -100,5 +97,8 @@ Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 31, 2026 |
 Gorillaz – Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired Dec 31, 2026 | Hip-Hop / Rap
 Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired Dec 31, 2026 | Hip-Hop / Rap
 Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 31, 2026 | Classical / Neo-Classical
+Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 31, 2026 | Rock
+Carlos Gardel – Por una Cabeza | last aired Dec 31, 2026 | Latin / Brasil
+John Lennon – Imagine (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
