@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 5:00am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 5:15am PT.
 
-King Crimson – The Sheltering Sky | last aired Dec 30, 2026 | Rock
-Patti Smith – Wing | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 30, 2026 | Classical / Neo-Classical
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30, 2026 | Pop
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30, 2026 | Reggae / Dub
 Gerry Rafferty – Baker Street | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ The Doors – Spanish Caravan | last aired Dec 30, 2026 | Latin / Brasil
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Robert Johnson – Cross Road Blues | last aired Dec 30, 2026 | Blues
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 30, 2026 | Rock
+Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 30, 2026 | Soundtrack / Score
+Bobby McFerrin – Don't Worry Be Happy | last aired Dec 30, 2026 | Jazz
+Kraftwerk – Das Model | last aired Dec 30, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

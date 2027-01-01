@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 5:00am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 5:15am PT.
 
-The National – Bloodbuzz Ohio (Live in Rome) | last aired Dec 28, 2026 | Alternative / Indie
-Peggy Gou – Starry Night | last aired Dec 28, 2026 | Electronic
-Post Malone – Chemical | last aired Dec 28, 2026 | Pop
 Sampagne – 365 | last aired Dec 28, 2026 | Electronic
 Post Malone – Circles | last aired Dec 28, 2026 | Rock
 Michael Jackson – Stranger in Moscow | last aired Dec 28, 2026 | Soul / R&B
@@ -100,5 +97,8 @@ Jackie Gleason – Snowfall (Remastered 1990) | last aired Dec 29, 2026 | Christ
 Nils Frahm – Ambre | last aired Dec 29, 2026 | Classical / Neo-Classical
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29, 2026 | Christmas / Holiday
 Steely Dan – Babylon Sisters | last aired Dec 29, 2026 | Jazz
+Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29, 2026 | Soul / R&B
+Supertramp – School (Remastered 2010) | last aired Dec 29, 2026 | Rock
+Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
