@@ -1,9 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 5:15am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 5:30am PT.
 
-Laurie Anderson – Sharkey's Day (Album Version) | last aired Dec 30, 2026 | Alternative / Indie
-Björk – Pagan Poetry | last aired Dec 30, 2026 | Alternative / Indie
-Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 30, 2026 | Electronic
-Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 30, 2026 | Electronic
 Tom Waits – House Where Nobody Lives | last aired Dec 30, 2026 | Blues
 Dire Straits – Money for Nothing | last aired Dec 30, 2026 | Rock
 Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired Dec 30, 2026 | Electronic
@@ -100,5 +96,9 @@ Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 30, 2026 | Rock
 Enjambre – Vida En El Espejo | last aired Dec 30, 2026 | Rock
 Pink Floyd – Welcome to the Machine | last aired Dec 30, 2026 | Electronic
 Milt Jackson – Bag's New Groove | last aired Dec 30, 2026 | Jazz
+Alfa Mist – Organic Rust | last aired Dec 30, 2026 | Trip-Hop
+John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30, 2026 | Jazz
+Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
+Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Dec 30, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
