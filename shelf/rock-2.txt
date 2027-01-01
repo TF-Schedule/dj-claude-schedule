@@ -1,8 +1,7 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 10:10pm PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 10:15pm PT.
 
 Supertramp – Even In The Quietest Moments | last aired Dec 19 | 30x
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | 156x
-Café Tacvba – Eres (Album Version) | last aired Dec 21 | 46x
 Caifanes – Afuera | last aired Dec 21 | 18x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22 | 1x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22 | 20x
@@ -100,5 +99,6 @@ The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 29 | 18x
 Laibach – The Whistleblowers | last aired Dec 29 | 26x
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29 | 27x
+Sigur Rós – Sé Lest | last aired Dec 29 | 78x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

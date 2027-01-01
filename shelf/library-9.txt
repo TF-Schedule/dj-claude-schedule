@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 801-900). Updated Dec 31, 10:10pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 801-900). Updated Dec 31, 10:15pm PT.
 
-Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
 Lana Del Rey – Young And Beautiful | last aired Dec 20 | Pop
 Sade – Kiss of Life (Remastered Version) | last aired Dec 20 | Jazz
@@ -9,7 +8,6 @@ Lady Gaga – Just Dance | last aired Dec 20 | Disco / Dance
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20 | Soul / R&B
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20 | Folk / Singer-Songwriter
 Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Score
-Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
 Caifanes – Afuera | last aired Dec 21 | Rock
 Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
@@ -100,5 +98,7 @@ FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alterna
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
+Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
+Mavis Staples – We're Gonna Make It | last aired Dec 23 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
