@@ -1,7 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 9:33pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 9:45pm PT.
 
-Ben E. King – Stand By Me | last aired Dec 28 | Soul / R&B
-10,000 Maniacs – Like the Weather | last aired Dec 28 | Alternative / Indie
 The Rolling Stones – Paint It, Black | last aired Dec 28 | Rock
 Jan Hammer – Crockett's Theme | last aired Dec 28 | Pop
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 28 | Rock
@@ -100,5 +98,7 @@ The Postal Service – Such Great Heights (Remastered) | last aired Dec 29 | Ele
 Jeff Buckley – Calling You (Live) | last aired Dec 29 | Alternative / Indie
 Jim White – Static on the Radio | last aired Dec 29 | Country / Americana
 Kavinsky – Nightcall | last aired Dec 29 | Electronic
+The Cure – Just Like Heaven (Album Version) | last aired Dec 29 | Alternative / Indie
+Sam Cooke – A Change Is Gonna Come | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
