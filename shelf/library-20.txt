@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 12:00pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 12:15pm PT.
 
-Mac DeMarco – My Kind of Woman | last aired Dec 31, 2026 | Alternative / Indie
-Gorillaz – Hong Kong | last aired Dec 31, 2026 | Alternative / Indie
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 31, 2026 | Christmas / Holiday
 Simon & Garfunkel – The Boxer | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Lou Reed – Perfect Day | last aired Dec 31, 2026 | Rock
@@ -100,5 +98,7 @@ Arctic Monkeys – Fake Tales Of San Francisco | last aired Jan 1 | Alternative 
 Whitney Houston – Saving All My Love for You | last aired Jan 1 | Soul / R&B
 Jeff Buckley – Last Goodbye | last aired Jan 1 | Alternative / Indie
 Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Jan 1 | Alternative / Indie
+Elvis Presley – Can't Help Falling in Love | last aired Jan 1 | Folk / Singer-Songwriter
+Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Jan 1 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 12:00pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 12:15pm PT.
 
-Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
-Jeff Buckley – So Real | last aired Dec 29, 2026 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 29, 2026 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 29, 2026 | Alternative / Indie
 Joni Mitchell – A Case of You | last aired Dec 29, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Carole King – So Far Away | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Robert Plant – Please Read The Letter | last aired Dec 30, 2026 | Country / Americana
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30, 2026 | Country / Americana
 Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
+Todd Rundgren – Hello It's Me | last aired Dec 30, 2026 | Rock
+David Bowie – Space Oddity | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
