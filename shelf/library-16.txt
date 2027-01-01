@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 10:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 10:30pm PT.
 
-Jeff Buckley – Last Goodbye | last aired Dec 29 | Alternative / Indie
-Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
-Jeff Buckley – So Real | last aired Dec 29 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 29 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 29 | Alternative / Indie
 Joni Mitchell – A Case of You | last aired Dec 29 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Claire Chevallier – Je te veux | last aired Dec 30 | Classical / Neo-Classical
 Kings Of Convenience – Rocky Trail | last aired Dec 30 | Folk / Singer-Songwriter
 Shida Shahabi – Futō | last aired Dec 30 | Classical / Neo-Classical
 Sufjan Stevens – Mystery of Love | last aired Dec 30 | Folk / Singer-Songwriter
+Yann Tiersen – La valse d'Amélie | last aired Dec 30 | Soundtrack / Score
+Goldmund – Threnody | last aired Dec 30 | Classical / Neo-Classical
+Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 30 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

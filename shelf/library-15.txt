@@ -1,7 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 10:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 10:30pm PT.
 
-Al Green – Love and Happiness | last aired Dec 29 | Soul / R&B
-The Staple Singers – I'll Take You There | last aired Dec 29 | Soul / R&B
 Curtis Mayfield – The Makings of You (2019 Remaster) (Remastered) | last aired Dec 29 | Soul / R&B
 Leon Bridges – Coming Home | last aired Dec 29 | Soul / R&B
 Al Green – Simply Beautiful | last aired Dec 29 | Soul / R&B
@@ -16,7 +14,6 @@ Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 29 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 29 | Soul / R&B
 Khruangbin – August 10 | last aired Dec 29 | Soul / R&B
-Rodrigo y Gabriela – Libertango | last aired Dec 29 | Latin / Brasil
 Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
 The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29 | Rock
@@ -100,5 +97,8 @@ Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired 
 Sea Power – Polyhedrons | last aired Dec 29 | Soundtrack / Score
 Leonard Bernstein – Candide: Overture | last aired Dec 29 | Classical / Neo-Classical
 Jeff Buckley – Grace | last aired Dec 29 | Alternative / Indie
+Jeff Buckley – Last Goodbye | last aired Dec 29 | Alternative / Indie
+Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
+Jeff Buckley – So Real | last aired Dec 29 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
