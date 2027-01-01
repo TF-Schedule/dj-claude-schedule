@@ -1,9 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 7:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 7:15pm PT.
 
-Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
-Nat King Cole – Autumn Leaves | last aired Dec 27 | Pop
-Kim Carnes – More Love | last aired Dec 27 | Rock
-Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
 Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
 Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 27 | Alternative / Indie
@@ -100,5 +96,9 @@ Roland Dyens – Fuoco (Libra Sonatine) | last aired Dec 28 | Classical / Neo-Cl
 Jeff Beck – Where Were You (Live) | last aired Dec 28 | Electronic
 Al Di Meola – Passion, Grace & Fire (Album Version) | last aired Dec 28 | Jazz
 Al Di Meola – Red Moon | last aired Dec 28 | Jazz
+Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 28 | Classical / Neo-Classical
+Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 28 | Soundtrack / Score
+Aaliyah – Rock The Boat | last aired Dec 28 | Soul / R&B
+Helen Forrest – It's Been A Long, Long Time | last aired Dec 28 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 7:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 7:15pm PT.
 
-Cage The Elephant – What I'm Becoming | last aired Dec 30 | Alternative / Indie
-Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 30 | Rock
-Enjambre – Vida En El Espejo | last aired Dec 30 | Rock
-Pink Floyd – Welcome to the Machine | last aired Dec 30 | Electronic
 Milt Jackson – Bag's New Groove | last aired Dec 30 | Jazz
 Alfa Mist – Organic Rust | last aired Dec 30 | Trip-Hop
 John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30 | Jazz
@@ -100,5 +96,9 @@ Santana – Oye Como Va | last aired Dec 31 | Latin / Brasil
 Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 31 | World / Global
 Mirai – I PŘES TO VŠECHNO | last aired Dec 31 | Folk / Singer-Songwriter
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 31 | World / Global
+Santana – Samba Pa Ti | last aired Dec 31 | Latin / Brasil
+Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 31 | Soul / R&B
+Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 31 | World / Global
+Bonobo – Cirrus | last aired Dec 31 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

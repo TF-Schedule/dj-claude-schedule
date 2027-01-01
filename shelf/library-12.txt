@@ -1,9 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 7:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 7:15pm PT.
 
-R.E.M. – Endgame | last aired Dec 26 | Alternative / Indie
-The Moody Blues – A Simple Game | last aired Dec 26 | Rock
-Queen – Another One Bites The Dust | last aired Dec 26 | Disco / Dance
-Player – Baby Come Back | last aired Dec 26 | Rock
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
 Tina Turner – Private Dancer (Single Edit) | last aired Dec 26 | Rock
@@ -100,5 +96,9 @@ Iron & Wine – Such Great Heights | last aired Dec 27 | Folk / Singer-Songwrite
 Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 27 | Folk / Singer-Songwriter
 The Temprees – At Last | last aired Dec 27 | Soul / R&B
 Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 27 | Alternative / Indie
+Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / Americana
+Nat King Cole – Autumn Leaves | last aired Dec 27 | Pop
+Kim Carnes – More Love | last aired Dec 27 | Rock
+Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

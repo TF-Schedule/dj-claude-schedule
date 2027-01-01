@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 7:00pm PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Dec 31, 7:15pm PT.
 
 Chicago – Hard to Say I'M Sorry / Get Away | last aired Dec 19 | 49x
 Lindsey Buckingham – Trouble | last aired Dec 19 | 26x
@@ -35,7 +35,6 @@ Lou Reed – Goodnight Ladies | last aired Dec 25 | 22x
 Chris De Burgh – The Getaway | last aired Dec 26 | 16x
 Talk Talk – New Grass | last aired Dec 26 | 32x
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26 | 75x
-Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 26 | 40x
 The Rolling Stones – Street Fighting Man | last aired Dec 26 | 32x
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | 88x
 The Moody Blues – A Simple Game | last aired Dec 26 | 4x
@@ -100,5 +99,6 @@ Supertramp – School (Remastered 2010) | last aired Dec 29 | 2x
 Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 29 | 23x
 Styx – Mr. Roboto | last aired Dec 29 | 26x
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29 | 16x
+Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 29 | 4x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
