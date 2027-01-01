@@ -1,6 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 8:15am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 8:30am PT.
 
-Kate Bush – Get Out Of My House (2018 Remaster) | last aired Dec 30, 2026 | Alternative / Indie
 Wolf Alice – Don't Delete The Kisses | last aired Dec 30, 2026 | Alternative / Indie
 Bikini Kill – Rebel Girl | last aired Dec 30, 2026 | Alternative / Indie
 The Cure – The Last Day Of Summer | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -28,7 +27,6 @@ Canned Heat – On The Road Again | last aired Dec 30, 2026 | Blues
 ABBA – I Wonder (Departure) | last aired Dec 30, 2026 | Soundtrack / Score
 Tom Petty – Runnin' Down A Dream | last aired Dec 30, 2026 | Country / Americana
 Little Axe – Ride On (Fight On) | last aired Dec 30, 2026 | Reggae / Dub
-Paul Simon – Further to Fly | last aired Dec 30, 2026 | Country / Americana
 Arthur Russell – This Is How We Walk On The Moon | last aired Dec 30, 2026 | Alternative / Indie
 Randy Crawford – One Day I'll Fly Away | last aired Dec 30, 2026 | Soul / R&B
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 30, 2026 | Pop
@@ -100,5 +98,7 @@ Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 31, 2026
 Neil Young – Harvest Moon (Album Version) | last aired Dec 31, 2026 | Country / Americana
 Bon Iver – Holocene | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Massive Attack – Teardrop | last aired Dec 31, 2026 | Trip-Hop
+Melody Gardot – Over The Rainbow (Live) | last aired Dec 31, 2026 | Jazz
+Sigur Rós – Untitled #3 (Samskeyti) | last aired Dec 31, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

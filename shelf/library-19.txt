@@ -1,7 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:15am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:30am PT.
 
-Journey – Don't Stop Believin' (Album Version) | last aired Dec 31, 2026 | Rock
-Bruno Mars – I Just Might | last aired Dec 31, 2026 | Pop
 Ngo Hong Quang – Núi Xưa | last aired Dec 31, 2026 | Jazz
 Lang Lang – Joe Hisaishi: Spring | last aired Dec 31, 2026 | Soundtrack / Score
 Khruangbin – White Gloves | last aired Dec 31, 2026 | Soul / R&B
@@ -100,5 +98,7 @@ The Cure – Lovesong (2010 Remaster) | last aired Dec 31, 2026 | Folk / Singer-
 Cesária Evora – Sodade | last aired Dec 31, 2026 | World / Global
 Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 31, 2026 | World / Global
 Amadou & Mariam – M' Bife | last aired Dec 31, 2026 | World / Global
+Tinariwen – Sastanàqqàm | last aired Dec 31, 2026 | Blues
+Mory Kante – Yeke Yeke (Album Version) | last aired Dec 31, 2026 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

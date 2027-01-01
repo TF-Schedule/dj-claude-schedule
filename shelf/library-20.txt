@@ -1,7 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 8:15am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 8:30am PT.
 
-Tinariwen – Sastanàqqàm | last aired Dec 31, 2026 | Blues
-Mory Kante – Yeke Yeke (Album Version) | last aired Dec 31, 2026 | Electronic
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 31, 2026 | Jazz
 Paul Simon – You Can Call Me Al | last aired Dec 31, 2026 | Country / Americana
 Fleetwood Mac – Albatross | last aired Dec 31, 2026 | Blues
@@ -100,5 +98,7 @@ The Proclaimers – I'm Gonna Be (500 Miles) | last aired Jan 1 | World / Global
 Leonard Cohen – Bird on the Wire | last aired Jan 1 | Folk / Singer-Songwriter
 Neuro-sama – NEVER | last aired Jan 1 | Electronic
 Gorillaz – Pac-Man (feat. ScHoolboy Q) | last aired Jan 1 | Hip-Hop / Rap
+The Rolling Stones – You Can't Always Get What You Want | last aired Jan 1 | Rock
+Al Green – Let's Stay Together | last aired Jan 1 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
