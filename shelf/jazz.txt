@@ -1,4 +1,4 @@
-Jazz – 145 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 9:15pm PT.
+Jazz – 145 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 9:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -70,7 +70,6 @@ Al Di Meola – Red Moon | last aired Dec 28 | 27x
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 28 | 14x
 Steely Dan – Time Out Of Mind | last aired Dec 28 | 38x
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 28 | 25x
-Nina Simone – Wild Is The Wind | last aired Dec 28 | 67x
 Blossom Dearie – It Amazes Me | last aired Dec 28 | 34x
 Yussef Kamaal – Strings of Light | last aired Dec 28 | 115x
 Steely Dan – Rikki Don't Lose That Number | last aired Dec 28 | 1x
@@ -100,5 +99,6 @@ Acker Bilk – Stranger On The Shore | last aired Dec 30 | 23x
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30 | 43x
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 30 | 37x
 Masego – Tadow | last aired Dec 30 | 80x
+Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 30 | 29x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

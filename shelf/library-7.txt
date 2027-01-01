@@ -1,4 +1,4 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 601-700). Updated Dec 31, 9:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 601-700). Updated Dec 31, 9:30pm PT.
 
 Beyoncé – TEXAS HOLD 'EM | last aired Dec 8 | Country / Americana
 The Weeknd – Gasoline | last aired Dec 8 | Soul / R&B
@@ -26,7 +26,6 @@ The Rolling Stones – Sweet Sounds Of Heaven | last aired Dec 8 | Soul / R&B
 Nickelback – How You Remind Me (- LP Mix) | last aired Dec 8 | Rock
 Love and Rockets – Saudade | last aired Dec 8 | Alternative / Indie
 Haute & Freddy – Dance The Pain Away | last aired Dec 8 | Electronic
-The Velvet Underground – Sweet Jane (Full Length Version; 2015 Remaster) | last aired Dec 8 | Rock
 Lyres – Help You Ann | last aired Dec 8 | Rock
 Tubeway Army – Are 'Friends' Electric? (1998 Remaster) | last aired Dec 8 | Electronic
 Al Di Meola – Libertango | last aired Dec 8 | Latin / Brasil
@@ -100,5 +99,6 @@ Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
 Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
+Sade – Is It a Crime (Remastered Version) | last aired Dec 13 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-8.txt
