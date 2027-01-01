@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 10:30am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 10:45am PT.
 
-Boards of Canada – Dayvan Cowboy | last aired Dec 29, 2026 | Electronic
-Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29, 2026 | Electronic
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29, 2026 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 29, 2026 | Rock
 Aphex Twin – Avril 14th | last aired Dec 29, 2026 | Electronic
@@ -46,7 +44,6 @@ Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29, 2026 | Soul / 
 Aretha Franklin – I Say a Little Prayer | last aired Dec 29, 2026 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 29, 2026 | Soul / R&B
 Khruangbin – August 10 | last aired Dec 29, 2026 | Soul / R&B
-Soft Cell – Tainted Love | last aired Dec 29, 2026 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29, 2026 | Alternative / Indie
 David Bowie – Warszawa (2017 Remaster) | last aired Dec 29, 2026 | Electronic
 Queen – We Will Rock You | last aired Dec 29, 2026 | Rock
@@ -100,5 +97,8 @@ Stardust – Music Sounds Better With You | last aired Dec 29, 2026 | Electronic
 Arctic Monkeys – 505 | last aired Dec 29, 2026 | Alternative / Indie
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 29, 2026 | Blues
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 29, 2026 | Soul / R&B
+Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 29, 2026 | Jazz
+Nat King Cole – L-O-V-E | last aired Dec 29, 2026 | Pop
+Booker T. Jones – Everything Is Everything | last aired Dec 29, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
