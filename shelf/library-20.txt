@@ -1,9 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 8:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 8:15pm PT.
 
-Kylie Minogue – Spinning Around | last aired Dec 31 | Disco / Dance
-Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 31 | Rock
-Hiatus Kaiyote – By Fire | last aired Dec 31 | Jazz
-Eiffel 65 – Blue (Flume Remix) | last aired Dec 31 | Electronic
 AC/DC – Thunderstruck | last aired Dec 31 | Rock
 King Gizzard & The Lizard Wizard – Crumbling Castle | last aired Dec 31 | Rock
 George Telek – Midal | last aired Dec 31 | World / Global
@@ -100,5 +96,9 @@ Rufus Wainwright – Dinner At Eight | last aired Dec 31 | Classical / Neo-Class
 Judy Collins – Bread and Roses | last aired Dec 31 | Folk / Singer-Songwriter
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 31 | Jazz
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 31 | Latin / Brasil
+Gipsy Kings – Bamboleo | last aired Dec 31 | Latin / Brasil
+Carole King – It's Too Late | last aired Dec 31 | Folk / Singer-Songwriter
+João Gilberto – Chega de Saudade | last aired Dec 31 | Latin / Brasil
+Fiona Apple – Slow Like Honey | last aired Dec 31 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

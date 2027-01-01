@@ -1,9 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 8:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 8:15pm PT.
 
-Cocteau Twins – Whales Tails | last aired Dec 30 | Electronic
-Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 30 | Christmas / Holiday
-Anne Clark – Our Darkness | last aired Dec 30 | Electronic
-Sting – Shape Of My Heart (My Songs Version) | last aired Dec 30 | Folk / Singer-Songwriter
 Fleetwood Mac – Tusk | last aired Dec 30 | Rock
 David Bowie – Lazarus | last aired Dec 30 | Jazz
 Jim James – St. James Infirmary | last aired Dec 30 | Blues
@@ -100,5 +96,9 @@ Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last 
 Kat Edmonson – All The Way | last aired Dec 30 | Pop
 Grover Washington Jr. – Mister Magic | last aired Dec 30 | Jazz
 GoGo Penguin – Raven | last aired Dec 30 | Jazz
+Ben Allison – D.A.V.E. | last aired Dec 30 | Jazz
+Snarky Puppy – Lingus (Alternate Take) | last aired Dec 30 | Jazz
+Geoffrey Oryema – Solitude | last aired Dec 30 | World / Global
+Ana Sofia Varela – Fado Vadio (Má Fama) | last aired Dec 30 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 8:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1201-1300). Updated Dec 31, 8:15pm PT.
 
-The Sundays – Folk Song | last aired Dec 27 | Pop
-A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
-The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 Depeche Mode – Just Can't Get Enough | last aired Dec 27 | Pop
 Bruce Springsteen – Born to Run | last aired Dec 27 | Country / Americana
 ABBA – Dancing Queen | last aired Dec 27 | Disco / Dance
@@ -31,7 +28,6 @@ Patti LaBelle – If Only You Knew | last aired Dec 28 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 28 | Soul / R&B
 Beach House – Bluebird | last aired Dec 28 | Alternative / Indie
 R.E.M. – Orange Crush (Remastered) | last aired Dec 28 | Alternative / Indie
-Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 28 | Latin / Brasil
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28 | Folk / Singer-Songwriter
 Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28 | Soul / R&B
 Fleetwood Mac – Sara | last aired Dec 28 | Rock
@@ -100,5 +96,9 @@ Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28 | Rock
 Moloko – The Time Is Now | last aired Dec 28 | Trip-Hop
 Steely Dan – Time Out Of Mind | last aired Dec 28 | Jazz
 The Tragically Hip – Long Time Running | last aired Dec 28 | Rock
+Wilson Pickett – In the Midnight Hour | last aired Dec 28 | Soul / R&B
+MGMT – Time to Pretend (Album Version) | last aired Dec 28 | Electronic
+Khruangbin – Time (You and I) | last aired Dec 28 | Soul / R&B
+Djivan Gasparyan – Together Forever | last aired Dec 28 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

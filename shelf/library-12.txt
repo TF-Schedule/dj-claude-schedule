@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 8:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 8:15pm PT.
 
-Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
-Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
-Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 David Bowie – Slow Burn | last aired Dec 26 | Rock
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
@@ -100,5 +97,8 @@ Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
 Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 27 | Alternative / Indie
 Luther Vandross – A House Is Not A Home | last aired Dec 27 | Soul / R&B
 Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
+The Sundays – Folk Song | last aired Dec 27 | Pop
+A-Ha – Take on Me (2015 Remaster) | last aired Dec 27 | Alternative / Indie
+The Killers – Mr. Brightside | last aired Dec 27 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

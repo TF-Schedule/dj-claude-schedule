@@ -1,7 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 701-800). Updated Dec 31, 8:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 701-800). Updated Dec 31, 8:15pm PT.
 
-Lana Del Rey – Venice Bitch | last aired Dec 13 | Alternative / Indie
-Mercury Rev – Little Rhymes | last aired Dec 13 | Alternative / Indie
 Lana Del Rey – Heroin | last aired Dec 13 | Pop
 Sade – No Ordinary Love (Remastered Version) | last aired Dec 13 | Soul / R&B
 Sade – By Your Side (Remastered Version) | last aired Dec 13 | Alternative / Indie
@@ -100,5 +98,7 @@ Supertramp – Even In The Quietest Moments | last aired Dec 19 | Rock
 Eric Clapton – Change the World | last aired Dec 19 | Blues
 Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
 Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
+Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
+Human League – Don't You Want Me | last aired Dec 19 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-9.txt
