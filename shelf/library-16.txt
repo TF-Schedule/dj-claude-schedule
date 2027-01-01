@@ -1,8 +1,5 @@
-Your whole library in one list – 2083 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 8:00am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 8:15am PT.
 
-Tycho – A Walk | last aired Dec 30, 2026 | Electronic
-Mark Knopfler – The Long Road | last aired Dec 30, 2026 | Country / Americana
-Led Zeppelin – Going to California (Remaster) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 30, 2026 | Reggae / Dub
 Ride – Vapour Trail | last aired Dec 30, 2026 | Alternative / Indie
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ Garbage – Only Happy When It Rains | last aired Dec 30, 2026 | Alternative / I
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Siouxsie & The Banshees – Cities In Dust (Single Version) | last aired Dec 30, 2026 | Alternative / Indie
 Caifanes – La Negra Tomasa (Bilongo - Version Tropical) | last aired Dec 30, 2026 | Latin / Brasil
+King Crimson – 21st Century Schizoid Man (Including 'Mirrors') | last aired Dec 30, 2026 | Metal
+Iggy Pop – Mass Production | last aired Dec 30, 2026 | Rock
+Soundgarden – Holy Water (Album Version) | last aired Dec 30, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

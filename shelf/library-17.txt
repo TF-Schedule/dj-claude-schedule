@@ -1,8 +1,5 @@
-Your whole library in one list – 2083 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 8:00am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 8:15am PT.
 
-King Crimson – 21st Century Schizoid Man (Including 'Mirrors') | last aired Dec 30, 2026 | Metal
-Iggy Pop – Mass Production | last aired Dec 30, 2026 | Rock
-Soundgarden – Holy Water (Album Version) | last aired Dec 30, 2026 | Alternative / Indie
 Kate Bush – Get Out Of My House (2018 Remaster) | last aired Dec 30, 2026 | Alternative / Indie
 Wolf Alice – Don't Delete The Kisses | last aired Dec 30, 2026 | Alternative / Indie
 Bikini Kill – Rebel Girl | last aired Dec 30, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ Steve Roach – Living the Dream | last aired Dec 30, 2026 | Electronic
 Hammock – Tape Recorder | last aired Dec 30, 2026 | Electronic
 Hiroshi Yoshimura – Feel | last aired Dec 30, 2026 | Electronic
 Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Neil Young – Harvest Moon (Album Version) | last aired Dec 31, 2026 | Country / Americana
+Bon Iver – Holocene | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Massive Attack – Teardrop | last aired Dec 31, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
