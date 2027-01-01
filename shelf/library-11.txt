@@ -1,4 +1,4 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 12:00am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 12:15am PT.
 
 Camille Thomas – Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra ) | last aired Dec 25, 2026 | Classical / Neo-Classical
 Tom Jones – Cwm Rhondda | last aired Dec 25, 2026 | Classical / Neo-Classical
@@ -31,7 +31,6 @@ Tim Hecker – In the Fog II | last aired Dec 25, 2026 | Electronic
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26, 2026 | Folk / Singer-Songwriter
 Chris De Burgh – The Getaway | last aired Dec 26, 2026 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26, 2026 | Disco / Dance
-U2 – New Year's Day (Remastered 2008) | last aired Dec 26, 2026 | Alternative / Indie
 The Undertones – Teenage Kicks | last aired Dec 26, 2026 | Alternative / Indie
 Bicep – Apricots | last aired Dec 26, 2026 | Electronic
 Damien Rice – The Blower's Daughter | last aired Dec 26, 2026 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Justice – D.A.N.C.E. | last aired Dec 26, 2026 | Electronic
 Michael Jackson – Thriller | last aired Dec 26, 2026 | Disco / Dance
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26, 2026 | Rock
 Queen – Killer Queen (Remastered 2011) | last aired Dec 26, 2026 | Rock
+David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
