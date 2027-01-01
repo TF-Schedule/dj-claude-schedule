@@ -1,9 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 2:45pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 3:00pm PT.
 
-Hikaru Utada – First Love | last aired Dec 31, 2026 | World / Global
-IU – Through the Night | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Ryuichi Sakamoto – energy flow | last aired Dec 31, 2026 | Classical / Neo-Classical
-Red Velvet – Stupid Cupid | last aired Dec 31, 2026 | World / Global
 Yellow Magic Orchestra – Behind the Mask (2018 Bob Ludwig Remastering) | last aired Dec 31, 2026 | Electronic
 Minako Yoshida – I'll Teach You All About Love | last aired Dec 31, 2026 | Disco / Dance
 Ryuichi Sakamoto – Bibo no Aozora | last aired Dec 31, 2026 | Classical / Neo-Classical
@@ -100,5 +96,9 @@ Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Dec 31, 2026 | Ro
 Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 31, 2026 | Classical / Neo-Classical
 Edith Piaf – La Vie en rose | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 31, 2026 | Electronic
+-M- – La bonne étoile (Live 2020) | last aired Dec 31, 2026 | Jazz
+Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 31, 2026 | Pop
+Falco – Vienna Calling | last aired Dec 31, 2026 | Hip-Hop / Rap
+Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 31, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

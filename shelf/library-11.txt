@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 2:45pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 3:00pm PT.
 
-David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26, 2026 | Pop
-Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26, 2026 | Rock
-Beyoncé – Crazy In Love | last aired Dec 26, 2026 | Hip-Hop / Rap
 Moby – Natural Blues | last aired Dec 26, 2026 | Electronic
 Durand Jones & The Indications – Witchoo | last aired Dec 26, 2026 | Soul / R&B
 Dara – Bangaranga | last aired Dec 26, 2026 | Disco / Dance
@@ -100,5 +97,8 @@ Richard O Brien – The Time Warp | last aired Dec 27, 2026 | Rock
 Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 27, 2026 | Pop
 Tim Cappello – I Still Believe | last aired Dec 27, 2026 | Soundtrack / Score
 Iron & Wine – Such Great Heights | last aired Dec 27, 2026 | Folk / Singer-Songwriter
+Benjamin Francis Leftwich – Ticket To Ride | last aired Dec 27, 2026 | Folk / Singer-Songwriter
+The Temprees – At Last | last aired Dec 27, 2026 | Soul / R&B
+Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired Dec 27, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
