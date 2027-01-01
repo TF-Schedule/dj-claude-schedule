@@ -1,4 +1,4 @@
-Your whole library in one list – 2080 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 2:30am PT.
+Your whole library in one list – 2080 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 2:45am PT.
 
 Hariprasad Chaurasia – Bhupali | last aired Dec 30, 2026 | World / Global
 Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
@@ -23,12 +23,9 @@ Bryan Ferry – Reason or Rhyme | last aired Dec 30, 2026 | Electronic
 Bobby Darin – Beyond the Sea | last aired Dec 30, 2026 | Jazz
 Martha And The Muffins – Echo Beach | last aired Dec 30, 2026 | Alternative / Indie
 Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 30, 2026 | Soundtrack / Score
-Christopher Cross – Sailing | last aired Dec 30, 2026 | Rock
 Sea Power – Instrument of Surrender | last aired Dec 30, 2026 | Soundtrack / Score
-Peter Broderick – A Little Lost | last aired Dec 30, 2026 | Reggae / Dub
 Bear McCreary – Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired Dec 30, 2026 | Soundtrack / Score
 Gigi Perez – Sailor Song | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Frank Ocean – Pink + White | last aired Dec 30, 2026 | Soul / R&B
 Home – We're Finally Landing | last aired Dec 30, 2026 | Electronic
 Cibo Matto – Sugar Water (Album Version) | last aired Dec 30, 2026 | Trip-Hop
 Kate Bush – Coffee Homeground | last aired Dec 30, 2026 | Alternative / Indie
@@ -65,7 +62,6 @@ Yann Tiersen – La valse d'Amélie | last aired Dec 30, 2026 | Soundtrack / Sco
 Goldmund – Threnody | last aired Dec 30, 2026 | Classical / Neo-Classical
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 30, 2026 | Jazz
 Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30, 2026 | Alternative / Indie
-The Kinks – Waterloo Sunset | last aired Dec 30, 2026 | Rock
 Little River Band – Cool Change | last aired Dec 30, 2026 | Rock
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Dec 30, 2026 | Country / Americana
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 30, 2026 | Soul / R&B
@@ -100,5 +96,9 @@ Miracles of Modern Science – Dear Pressure | last aired Dec 30, 2026 | Alterna
 Don McLean – Vincent | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Pink Floyd – Wish You Were Here | last aired Dec 30, 2026 | Rock
 Dolly Parton – Jolene | last aired Dec 30, 2026 | Country / Americana
+Blondie – Call Me | last aired Dec 30, 2026 | Disco / Dance
+Leonard Cohen – So Long, Marianne | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Toto – Africa | last aired Dec 30, 2026 | Rock
+Billy Joel – Vienna (Album Version) | last aired Dec 30, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
