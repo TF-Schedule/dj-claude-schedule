@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 5:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1701-1800). Updated Dec 31, 5:45pm PT.
 
-Billy Joel – Vienna (Album Version) | last aired Dec 30 | Pop
-Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30 | Latin / Brasil
-Gary Moore – Parisienne Walkways | last aired Dec 30 | Blues
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 30 | Country / Americana
 Buena Vista Social Club – Chan Chan | last aired Dec 30 | World / Global
@@ -100,5 +97,8 @@ Dalida – Paroles paroles (Album Version) | last aired Dec 30 | Folk / Singer-S
 Adriano Celentano – Prisencolinensinainciusol | last aired Dec 30 | Hip-Hop / Rap
 Bebel Gilberto – Samba Da Benção | last aired Dec 30 | Latin / Brasil
 Gilbert Bécaud – Nathalie | last aired Dec 30 | Folk / Singer-Songwriter
+Pedro Infante – Amorcito corazón | last aired Dec 30 | Latin / Brasil
+Melody Gardot – La chanson des vieux amants | last aired Dec 30 | Jazz
+Fabrizio De Andrè – Bocca di rosa | last aired Dec 30 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

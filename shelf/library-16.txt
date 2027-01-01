@@ -1,12 +1,10 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 5:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 5:45pm PT.
 
-Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | Jazz
 Amália Rodrigues – Barco negro | last aired Dec 29 | World / Global
 Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 29 | Latin / Brasil
 Sigur Rós – Starálfur | last aired Dec 29 | Alternative / Indie
-Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 29 | Reggae / Dub
 Chris Snelling – Le onde | last aired Dec 29 | Classical / Neo-Classical
 Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 29 | Soul / R&B
 James Brown – I Got You (I Feel Good) | last aired Dec 29 | Soul / R&B
@@ -65,7 +63,6 @@ Radiohead – Weird Fishes / Arpeggi | last aired Dec 29 | Alternative / Indie
 Joni Mitchell – A Case of You | last aired Dec 29 | Folk / Singer-Songwriter
 Elliott Smith – Independence Day | last aired Dec 29 | Folk / Singer-Songwriter
 Cocteau Twins – Ivo | last aired Dec 29 | Alternative / Indie
-Miles Davis – Blue in Green | last aired Dec 29 | Jazz
 Al Green – Let's Stay Together | last aired Dec 29 | Soul / R&B
 Julie London – Cry Me A River | last aired Dec 29 | Jazz
 John Coltrane – Lush Life | last aired Dec 29 | Jazz
@@ -100,5 +97,8 @@ Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 30 |
 Survivor – Eye of the Tiger | last aired Dec 30 | Rock
 King Crimson – The Sheltering Sky | last aired Dec 30 | Rock
 Patti Smith – Wing | last aired Dec 30 | Folk / Singer-Songwriter
+Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 30 | Classical / Neo-Classical
+Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30 | Pop
+The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

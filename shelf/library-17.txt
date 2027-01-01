@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 5:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 5:45pm PT.
 
-Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 30 | Classical / Neo-Classical
-Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30 | Pop
-The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30 | Reggae / Dub
 Gerry Rafferty – Baker Street | last aired Dec 30 | Rock
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30 | Pop
 Madness – Our House | last aired Dec 30 | Reggae / Dub
@@ -100,5 +97,8 @@ Dolly Parton – Jolene | last aired Dec 30 | Country / Americana
 Blondie – Call Me | last aired Dec 30 | Disco / Dance
 Leonard Cohen – So Long, Marianne | last aired Dec 30 | Folk / Singer-Songwriter
 Toto – Africa | last aired Dec 30 | Rock
+Billy Joel – Vienna (Album Version) | last aired Dec 30 | Pop
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30 | Latin / Brasil
+Gary Moore – Parisienne Walkways | last aired Dec 30 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
