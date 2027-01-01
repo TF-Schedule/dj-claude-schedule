@@ -1,6 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 1:41pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 1:45pm PT.
 
-Eiffel 65 – Blue (Flume Remix) | last aired Dec 31, 2026 | Electronic
 AC/DC – Thunderstruck | last aired Dec 31, 2026 | Rock
 King Gizzard & The Lizard Wizard – Crumbling Castle | last aired Dec 31, 2026 | Rock
 George Telek – Midal | last aired Dec 31, 2026 | World / Global
@@ -100,5 +99,6 @@ João Gilberto – Chega de Saudade | last aired Dec 31, 2026 | Latin / Brasil
 Fiona Apple – Slow Like Honey | last aired Dec 31, 2026 | Jazz
 Mitski – My Love Mine All Mine | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Lana Del Rey – Salvatore | last aired Dec 31, 2026 | Pop
+Mikis Theodorakis – Zorba the Greek: Zorba's Dance | last aired Dec 31, 2026 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
