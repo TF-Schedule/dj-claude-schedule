@@ -1,9 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 12:45pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:00pm PT.
 
-Eskimo Joe – Black Fingernails, Red Wine | last aired Dec 30, 2026 | Alternative / Indie
-Depeche Mode – Precious | last aired Dec 30, 2026 | Electronic
-Sophie Hunger – Shape | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Alice In Chains – Man in the Box | last aired Dec 30, 2026 | Metal
 Cage The Elephant – What I'm Becoming | last aired Dec 30, 2026 | Alternative / Indie
 Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 30, 2026 | Rock
 Enjambre – Vida En El Espejo | last aired Dec 30, 2026 | Rock
@@ -100,5 +96,9 @@ Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 31, 20
 Santana – Samba Pa Ti | last aired Dec 31, 2026 | Latin / Brasil
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 31, 2026 | Soul / R&B
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 31, 2026 | World / Global
+Bonobo – Cirrus | last aired Dec 31, 2026 | Trip-Hop
+Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 31, 2026 | Other
+Federico Aubele – Postales | last aired Dec 31, 2026 | Trip-Hop
+Angus & Julia Stone – You're The One That I Want | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

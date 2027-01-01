@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 12:45pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 1:00pm PT.
 
-Jockstrap – Concrete Over Water | last aired Dec 26, 2026 | Alternative / Indie
-Djivan Gasparyan – Take My Heart | last aired Dec 26, 2026 | World / Global
 Yo-Yo Ma – Libertango | last aired Dec 26, 2026 | Latin / Brasil
 Simon & Garfunkel – The Sound of Silence (Acoustic Version) | last aired Dec 26, 2026 | Folk / Singer-Songwriter
 Portishead – Glory Box (Album Version) | last aired Dec 26, 2026 | Trip-Hop
@@ -19,7 +17,6 @@ AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 
 The Rolling Stones – Street Fighting Man | last aired Dec 26, 2026 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26, 2026 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26, 2026 | Alternative / Indie
-Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26, 2026 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26, 2026 | Country / Americana
 Alabama 3 – Thank you | last aired Dec 26, 2026 | Alternative / Indie
 John Coltrane – My Favorite Things | last aired Dec 26, 2026 | Jazz
@@ -91,7 +88,6 @@ Ednaswap – Torn | last aired Dec 27, 2026 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27, 2026 | Rock
 Gary Jules – Mad World | last aired Dec 27, 2026 | Rock
 Tears For Fears – Mad World | last aired Dec 27, 2026 | Pop
-Ike & Tina Turner – Proud Mary | last aired Dec 27, 2026 | Soul / R&B
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27, 2026 | Rock
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27, 2026 | Alternative / Indie
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27, 2026 | Rock
@@ -100,5 +96,9 @@ Glass Animals – Heat Waves (Stripped Back) | last aired Dec 27, 2026 | Alterna
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 27, 2026 | Latin / Brasil
 Lubomyr Melnyk – The Six Day Moment | last aired Dec 27, 2026 | Classical / Neo-Classical
 Tomaso Albinoni – Adagio in G Minor | last aired Dec 27, 2026 | Classical / Neo-Classical
+Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Dec 27, 2026 | Classical / Neo-Classical
+Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 27, 2026 | Classical / Neo-Classical
+Khatia Buniatishvili – Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired Dec 27, 2026 | Classical / Neo-Classical
+Orchestra Italiana – Barcarola - J. Offenbach (La Vita È Bella) | last aired Dec 27, 2026 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

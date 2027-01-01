@@ -1,4 +1,4 @@
-Soul / R&B – 181 titles in your library. Longest unplayed first (titles 1-100). Updated Jan 1, 12:45pm PT.
+Soul / R&B – 181 titles in your library. Longest unplayed first (titles 1-100). Updated Jan 1, 1:00pm PT.
 
 THE FATBACK BAND – At Last | last aired Oct 20, 2026 | 9x
 Tom Novy – Superstar (The Jason Nevins' Live Peep Show Mix) | last aired Nov 14, 2026 | 3x
@@ -6,7 +6,6 @@ The Weeknd – Call Out My Name | last aired Nov 24, 2026 | 8x
 Marc Rebillet – Late To Work | last aired Nov 25, 2026 | 10x
 Toni Braxton – Un-Break My Heart | last aired Nov 29, 2026 | 34x
 Moes Haven – Shut Up Your Monkey | last aired Nov 30, 2026 | 10x
-Screamin' Jay Hawkins – I Put a Spell On You | last aired Nov 30, 2026 | 17x
 Red Hot Chili Peppers – Higher Ground (2014 Remaster) | last aired Dec 1, 2026 | 36x
 Janelle Monáe – Make Me Feel | last aired Dec 1, 2026 | 70x
 Brainstory – Mnemophobia | last aired Dec 1, 2026 | 28x
@@ -77,7 +76,6 @@ Hozier – Wasteland, Baby! | last aired Dec 25, 2026 | 24x
 Al Green – The Lord Will Make a Way | last aired Dec 25, 2026 | 41x
 David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26, 2026 | 13x
 Durand Jones & The Indications – Witchoo | last aired Dec 26, 2026 | 61x
-Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26, 2026 | 76x
 Club Nouveau – Lean On Me | last aired Dec 26, 2026 | 27x
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26, 2026 | 62x
 Aretha Franklin – Wholy Holy | last aired Dec 26, 2026 | 34x
@@ -87,7 +85,6 @@ Queen – Somebody To Love | last aired Dec 26, 2026 | 17x
 Mahmoud Ahmed – Ere Mela Mela / Meche Neu | last aired Dec 27, 2026 | 48x
 Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 27, 2026 | 147x
 Lianne La Havas – Sour Flower | last aired Dec 27, 2026 | 83x
-Ike & Tina Turner – Proud Mary | last aired Dec 27, 2026 | 3x
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27, 2026 | 28x
 The Temprees – At Last | last aired Dec 27, 2026 | 11x
 Luther Vandross – A House Is Not A Home | last aired Dec 27, 2026 | 102x
@@ -100,5 +97,8 @@ Erykah Badu – Window Seat | last aired Dec 28, 2026 | 94x
 Moby – In My Heart | last aired Dec 28, 2026 | 7x
 Stevie Wonder – Living For The City (Album Version) | last aired Dec 28, 2026 | 31x
 The Supremes – Automatically Sunshine | last aired Dec 28, 2026 | 36x
+Stevie Wonder – Summer Soft | last aired Dec 28, 2026 | 51x
+Aaliyah – Rock The Boat | last aired Dec 28, 2026 | 15x
+Booker T. & The M.G.'s – Time Is Tight (Live) | last aired Dec 28, 2026 | 23x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/soul-r-b-2.txt
