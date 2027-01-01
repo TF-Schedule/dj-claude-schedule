@@ -1,4 +1,4 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 801-900). Updated Dec 31, 10:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 801-900). Updated Dec 31, 10:10pm PT.
 
 Boards of Canada – Blood In The Labyrinth | last aired Dec 20 | Electronic
 Bob Dylan – The Lonesome Death of Hattie Carroll | last aired Dec 20 | Country / Americana
@@ -12,7 +12,6 @@ Joe Hisaishi – Summer (from 'Kikujiro') | last aired Dec 20 | Soundtrack / Sco
 Café Tacvba – Eres (Album Version) | last aired Dec 21 | Rock
 Vicente Fernández – El Rey | last aired Dec 21 | Latin / Brasil
 Caifanes – Afuera | last aired Dec 21 | Rock
-Zoé – Vía Láctea | last aired Dec 21 | Pop
 Siddhartha – 00:00 | last aired Dec 21 | Alternative / Indie
 Mana – Rayando el Sol | last aired Dec 21 | Latin / Brasil
 William Fitzsimmons – I Don't Feel It Anymore (Song of the Sparrow) (Remastered) | last aired Dec 21 | Folk / Singer-Songwriter
@@ -100,5 +99,6 @@ Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | 
 FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
+Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
