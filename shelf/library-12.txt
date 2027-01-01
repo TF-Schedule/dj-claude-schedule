@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 7:45pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 8:00pm PT.
 
-Tina Turner – Private Dancer (Single Edit) | last aired Dec 26 | Rock
-Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
-Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer-Songwriter
 Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
@@ -100,5 +97,8 @@ Kim Carnes – More Love | last aired Dec 27 | Rock
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
 Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
 Bruce Kaphan – Clouds | last aired Dec 27 | Electronic
+Talk Talk – I Believe in You (1997 Remaster) | last aired Dec 27 | Alternative / Indie
+Luther Vandross – A House Is Not A Home | last aired Dec 27 | Soul / R&B
+Stevie Wonder – Go Home | last aired Dec 27 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

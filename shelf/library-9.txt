@@ -1,7 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 801-900). Updated Dec 31, 7:45pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 801-900). Updated Dec 31, 8:00pm PT.
 
-Gal Costa – Baby (Original Album) | last aired Dec 19 | Latin / Brasil
-Marvin Gaye – Let's Get It On | last aired Dec 19 | Soul / R&B
 Michael Jackson – You Are Not Alone | last aired Dec 19 | Soul / R&B
 Human League – Don't You Want Me | last aired Dec 19 | Pop
 Bon Jovi – Livin' On A Prayer | last aired Dec 19 | Rock
@@ -34,7 +32,6 @@ Dana International – Diva (English Version) | last aired Dec 21 | Pop
 Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21 | Pop
 JJ – Wasted Love | last aired Dec 21 | Pop
 KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21 | Hip-Hop / Rap
-Sergio Mendes – Berimbau/Consolacao (Album Version) | last aired Dec 21 | Latin / Brasil
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21 | Pop
 Bill Withers – Lovely Day | last aired Dec 21 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21 | Soul / R&B
@@ -100,5 +97,8 @@ Hem – Half Acre (Remastered 2025) | last aired Dec 23 | Country / Americana
 Kris Kristofferson – Me and Bobby McGee | last aired Dec 23 | Country / Americana
 Diana Krall – A Case Of You (Live) | last aired Dec 23 | Jazz
 Meat Loaf – Dead Ringer For Love (Album Version) | last aired Dec 23 | Rock
+The Magnetic Fields – Papa Was a Rodeo | last aired Dec 23 | Alternative / Indie
+Nick Cave & The Bad Seeds – Henry Lee (Remastered 2011) | last aired Dec 23 | Folk / Singer-Songwriter
+The Avett Brothers – The Ballad of Love and Hate | last aired Dec 23 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

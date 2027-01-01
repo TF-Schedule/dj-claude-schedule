@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 7:45pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 8:00pm PT.
 
-Norah Jones – The Christmas Waltz | last aired Dec 25 | Christmas / Holiday
-Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25 | Christmas / Holiday
-Alexander Rybak – Fairytale | last aired Dec 25 | Pop
 Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
 INXS – Don't Change | last aired Dec 25 | Alternative / Indie
 Journey – Lights (Album Version) | last aired Dec 25 | Rock
@@ -100,5 +97,8 @@ Queen – Another One Bites The Dust | last aired Dec 26 | Disco / Dance
 Player – Baby Come Back | last aired Dec 26 | Rock
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
+Tina Turner – Private Dancer (Single Edit) | last aired Dec 26 | Rock
+Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
+Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
