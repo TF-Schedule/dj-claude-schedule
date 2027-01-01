@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 12:30pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 12:45pm PT.
 
-Shearwater – Empty Orchestra | last aired Dec 26, 2026 | Alternative / Indie
-Melody Gardot – Moon River | last aired Dec 26, 2026 | Jazz
-Sun's Signature – Underwater | last aired Dec 26, 2026 | Alternative / Indie
 Jockstrap – Concrete Over Water | last aired Dec 26, 2026 | Alternative / Indie
 Djivan Gasparyan – Take My Heart | last aired Dec 26, 2026 | World / Global
 Yo-Yo Ma – Libertango | last aired Dec 26, 2026 | Latin / Brasil
@@ -100,5 +97,8 @@ Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27, 2026 | Alterna
 U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27, 2026 | Rock
 Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 27, 2026 | Classical / Neo-Classical
 Glass Animals – Heat Waves (Stripped Back) | last aired Dec 27, 2026 | Alternative / Indie
+Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 27, 2026 | Latin / Brasil
+Lubomyr Melnyk – The Six Day Moment | last aired Dec 27, 2026 | Classical / Neo-Classical
+Tomaso Albinoni – Adagio in G Minor | last aired Dec 27, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

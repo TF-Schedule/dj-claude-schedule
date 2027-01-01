@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 12:30pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 12:45pm PT.
 
-Al Di Meola – Red Moon | last aired Dec 28, 2026 | Jazz
-Yo-Yo Ma – Carnival of the Animals, R. 125: XIII. The Swan | last aired Dec 28, 2026 | Classical / Neo-Classical
-Shira Kammen – Downstream (Remastered, 2024) | last aired Dec 28, 2026 | Soundtrack / Score
 Aaliyah – Rock The Boat | last aired Dec 28, 2026 | Soul / R&B
 Helen Forrest – It's Been A Long, Long Time | last aired Dec 28, 2026 | Jazz
 Booker T. & The M.G.'s – Time Is Tight (Live) | last aired Dec 28, 2026 | Soul / R&B
@@ -100,5 +97,8 @@ Sugadaisy – Apple of My Eye | last aired Dec 29, 2026 | Rock
 Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29, 2026 | Pop
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29, 2026 | Country / Americana
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29, 2026 | Soul / R&B
+Steve Miller Band – The Joker | last aired Dec 29, 2026 | Blues
+The Doobie Brothers – What a Fool Believes | last aired Dec 29, 2026 | Rock
+Green Day – American Idiot (Album Version) | last aired Dec 29, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

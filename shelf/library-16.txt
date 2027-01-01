@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 12:30pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 12:45pm PT.
 
-Leonard Cohen – So Long, Marianne | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Toto – Africa | last aired Dec 30, 2026 | Rock
-Billy Joel – Vienna (Album Version) | last aired Dec 30, 2026 | Pop
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30, 2026 | Latin / Brasil
 Gary Moore – Parisienne Walkways | last aired Dec 30, 2026 | Blues
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ Zoé – Labios Rotos (Live 8.11.14) | last aired Dec 30, 2026 | Latin / Brasil
 Gianna Nannini – La differenza (Gold) | last aired Dec 30, 2026 | Rock
 Grand Corps Malade – Mais je t'aime | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Cardiacs – Big Ship | last aired Dec 30, 2026 | Alternative / Indie
+DIIV – Doused | last aired Dec 30, 2026 | Alternative / Indie
+Fugazi – Waiting Room | last aired Dec 30, 2026 | Alternative / Indie
+Virus – Imágenes Paganas | last aired Dec 30, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
