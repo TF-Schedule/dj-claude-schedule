@@ -1,4 +1,4 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 9:52pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 9:59pm PT.
 
 Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) | last aired Dec 26 | Soul / R&B
 Diana Ross – I'm Coming Out | last aired Dec 26 | Soul / R&B
@@ -58,7 +58,6 @@ Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 27 | Classical
 Glass Animals – Heat Waves (Stripped Back) | last aired Dec 27 | Alternative / Indie
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Dec 27 | Latin / Brasil
 Lubomyr Melnyk – The Six Day Moment | last aired Dec 27 | Classical / Neo-Classical
-Chavela Vargas – La llorona | last aired Dec 27 | Latin / Brasil
 Tomaso Albinoni – Adagio in G Minor | last aired Dec 27 | Classical / Neo-Classical
 Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Dec 27 | Classical / Neo-Classical
 Mstislav Rostropovich – Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato | last aired Dec 27 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Mazzy Star – Halah | last aired Dec 27 | Alternative / Indie
 Lisa Gerrard – Until We Meet Again | last aired Dec 27 | Classical / Neo-Classical
 Angélique Kidjo – Malaika | last aired Dec 27 | World / Global
 Susumu Yokota – Saku | last aired Dec 27 | Classical / Neo-Classical
+A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 27 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
