@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 1:45pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 2:00pm PT.
 
-Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
-Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026 | Rock
 Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
 Nils Frahm – All Melody | last aired Dec 29, 2026 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 29, 2026 | Electronic
@@ -88,7 +86,6 @@ Dolly Parton – Jolene | last aired Dec 30, 2026 | Country / Americana
 Blondie – Call Me | last aired Dec 30, 2026 | Disco / Dance
 Leonard Cohen – So Long, Marianne | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Toto – Africa | last aired Dec 30, 2026 | Rock
-Billy Joel – Vienna (Album Version) | last aired Dec 30, 2026 | Pop
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30, 2026 | Latin / Brasil
 Gary Moore – Parisienne Walkways | last aired Dec 30, 2026 | Blues
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ The Doors – Spanish Caravan | last aired Dec 30, 2026 | Latin / Brasil
 The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Robert Johnson – Cross Road Blues | last aired Dec 30, 2026 | Blues
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 30, 2026 | Rock
+Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 30, 2026 | Soundtrack / Score
+Bobby McFerrin – Don't Worry Be Happy | last aired Dec 30, 2026 | Jazz
+Kraftwerk – Das Model | last aired Dec 30, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

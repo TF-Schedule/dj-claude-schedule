@@ -1,4 +1,4 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 801-900). Updated Jan 1, 1:45pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 801-900). Updated Jan 1, 2:00pm PT.
 
 D'Angelo – Untitled (How Does It Feel) | last aired Dec 21, 2026 | Soul / R&B
 Sarah McLachlan – Fallen (Album Mix) | last aired Dec 21, 2026 | Folk / Singer-Songwriter
@@ -32,7 +32,6 @@ Etta James – At Last | last aired Dec 22, 2026 | Blues
 Eva Cassidy – At Last (Acoustic) | last aired Dec 22, 2026 | Folk / Singer-Songwriter
 Joe Hisaishi – Innocent (from 'Castle in the Sky') | last aired Dec 23, 2026 | Soundtrack / Score
 The Orb – Spanish Castles In Space | last aired Dec 23, 2026 | Electronic
-Gerry Rafferty – Right Down the Line | last aired Dec 23, 2026 | Rock
 Joni Mitchell – At Last (LP Version) | last aired Dec 23, 2026 | Jazz
 The Weepies – Gotta Have You | last aired Dec 23, 2026 | Folk / Singer-Songwriter
 Herbie Hancock – River | last aired Dec 23, 2026 | Christmas / Holiday
@@ -100,5 +99,6 @@ Herbert Waltl – Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | 
 Belcea Quartet – Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato | last aired Dec 24, 2026 | Classical / Neo-Classical
 The Korgis – Everybody's Got To Learn Sometime | last aired Dec 24, 2026 | Pop
 The Temptations – Papa Was A Rollin' Stone (Full Version) | last aired Dec 24, 2026 | Soul / R&B
+Bobby Vinton – Blue Velvet | last aired Dec 24, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

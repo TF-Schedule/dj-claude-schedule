@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:45pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 2:00pm PT.
 
-Kat Edmonson – All The Way | last aired Dec 30, 2026 | Pop
-Grover Washington Jr. – Mister Magic | last aired Dec 30, 2026 | Jazz
-GoGo Penguin – Raven | last aired Dec 30, 2026 | Jazz
 Ben Allison – D.A.V.E. | last aired Dec 30, 2026 | Jazz
 Snarky Puppy – Lingus (Alternate Take) | last aired Dec 30, 2026 | Jazz
 Geoffrey Oryema – Solitude | last aired Dec 30, 2026 | World / Global
@@ -100,5 +97,8 @@ Kylie Minogue – Spinning Around | last aired Dec 31, 2026 | Disco / Dance
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 31, 2026 | Rock
 Hiatus Kaiyote – By Fire | last aired Dec 31, 2026 | Jazz
 Eiffel 65 – Blue (Flume Remix) | last aired Dec 31, 2026 | Electronic
+AC/DC – Thunderstruck | last aired Dec 31, 2026 | Rock
+King Gizzard & The Lizard Wizard – Crumbling Castle | last aired Dec 31, 2026 | Rock
+George Telek – Midal | last aired Dec 31, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
