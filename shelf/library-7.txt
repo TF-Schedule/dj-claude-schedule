@@ -1,6 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 601-700). Updated Jan 1, 11:00am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 601-700). Updated Jan 1, 11:15am PT.
 
-Breakbot – Baby I'm Yours | last aired Dec 8, 2026 | Disco / Dance
 Shaboozey – A Bar Song (Tipsy) | last aired Dec 8, 2026 | Country / Americana
 David Soul – Silver Lady | last aired Dec 8, 2026 | Rock
 The Crystal Method – Busy Child | last aired Dec 8, 2026 | Electronic
@@ -33,7 +32,6 @@ Autechre – Clipper | last aired Dec 8, 2026 | Electronic
 Noisia – Pleasure Model (Rohaan Remix) | last aired Dec 8, 2026 | Soul / R&B
 Martin Garrix – Carry You | last aired Dec 8, 2026 | Electronic
 Nekrogoblikon – No One Survives | last aired Dec 8, 2026 | Metal
-Eric B. & Rakim – Paid In Full | last aired Dec 8, 2026 | Hip-Hop / Rap
 Scorpions – Still Loving You (2011 Version) | last aired Dec 8, 2026 | Folk / Singer-Songwriter
 Sabrina Carpenter – Taste | last aired Dec 8, 2026 | Pop
 John Carpenter – Halloween Theme | last aired Dec 8, 2026 | Soundtrack / Score
@@ -100,5 +98,7 @@ Thievery Corporation – Facing East | last aired Dec 14, 2026 | Trip-Hop
 Coldplay – Talk | last aired Dec 14, 2026 | Alternative / Indie
 Foo Fighters – Everlong | last aired Dec 14, 2026 | Alternative / Indie
 Thievery Corporation – Le Coeur | last aired Dec 14, 2026 | Latin / Brasil
+Moloko – Being Is Bewildering | last aired Dec 14, 2026 | Trip-Hop
+Muddy Waters – Mannish Boy | last aired Dec 15, 2026 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-8.txt

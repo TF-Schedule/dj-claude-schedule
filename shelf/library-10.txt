@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 11:00am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 11:15am PT.
 
-Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24, 2026 | Rock
-France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24, 2026 | Pop
 Gregory Alan Isakov – Big Black Car | last aired Dec 24, 2026 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24, 2026 | Soul / R&B
 Henry Mancini – Moon River (Remastered) | last aired Dec 24, 2026 | Soundtrack / Score
@@ -100,5 +98,7 @@ George Benson – Affirmation (Album Version) | last aired Dec 25, 2026 | Jazz
 Mizuki Tomoda – Marunouchi sadistic (Cover) | last aired Dec 25, 2026 | World / Global
 Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25, 2026 | Christmas / Holiday
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25, 2026 | Rock
+Kate Bush – Delius (2018 Remaster) | last aired Dec 25, 2026 | Electronic
+Conchita Wurst – Rise Like a Phoenix | last aired Dec 25, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

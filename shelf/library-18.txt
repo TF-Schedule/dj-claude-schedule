@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 11:00am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 11:15am PT.
 
-Olivia Foa'i – Aulelei | last aired Dec 31, 2026 | World / Global
-Howard Shore – Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired Dec 31, 2026 | Soundtrack / Score
-Cocteau Twins – Cherry-coloured Funk | last aired Dec 31, 2026 | Alternative / Indie
 The Magnetic Fields – The Book of Love | last aired Dec 31, 2026 | Classical / Neo-Classical
 Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 31, 2026 | Electronic
 Ashra – Midnight On Mars | last aired Dec 31, 2026 | Electronic
@@ -100,5 +97,8 @@ Patti Smith Group – Dancing Barefoot | last aired Dec 31, 2026 | Alternative /
 Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 31, 2026 | World / Global
 Nusrat Fateh Ali Khan – Longing | last aired Dec 31, 2026 | Jazz
 Azam Ali – La Serena | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Ali Farka Touré – Soukora | last aired Dec 31, 2026 | Blues
+Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 31, 2026 | Classical / Neo-Classical
+Gorillaz – Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired Dec 31, 2026 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 11:00am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 11:15am PT.
 
-Smash Mouth – Walkin' On The Sun | last aired Dec 28, 2026 | Rock
-Simple Minds – Someone Somewhere (In Summertime) | last aired Dec 28, 2026 | Alternative / Indie
 The Rah Band – Clouds Across the Moon | last aired Dec 28, 2026 | Disco / Dance
 Jvke – golden hour | last aired Dec 28, 2026 | Pop
 Petit Biscuit – Sunset Lover | last aired Dec 28, 2026 | Electronic
@@ -36,7 +34,6 @@ Chris Christodoulou – The Rain Formerly Known as Purple | last aired Dec 28, 2
 LP – Lost on You | last aired Dec 28, 2026 | Alternative / Indie
 Guns N' Roses – November Rain | last aired Dec 28, 2026 | Folk / Singer-Songwriter
 Clannad – Theme From Harry's Game | last aired Dec 28, 2026 | Pop
-Ben E. King – Stand By Me | last aired Dec 28, 2026 | Soul / R&B
 10,000 Maniacs – Like the Weather | last aired Dec 28, 2026 | Alternative / Indie
 Jan Hammer – Crockett's Theme | last aired Dec 28, 2026 | Pop
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 28, 2026 | Rock
@@ -100,5 +97,8 @@ Boards of Canada – Dayvan Cowboy | last aired Dec 29, 2026 | Electronic
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29, 2026 | Electronic
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29, 2026 | Rock
 Explosions In The Sky – Your Hand in Mine | last aired Dec 29, 2026 | Rock
+Aphex Twin – Avril 14th | last aired Dec 29, 2026 | Electronic
+Aphex Twin – Xtal | last aired Dec 29, 2026 | Electronic
+Cowboy Junkies – Sweet Jane | last aired Dec 29, 2026 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

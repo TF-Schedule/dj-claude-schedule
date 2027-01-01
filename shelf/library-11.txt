@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 11:00am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 11:15am PT.
 
-Kate Bush – Delius (2018 Remaster) | last aired Dec 25, 2026 | Electronic
-Conchita Wurst – Rise Like a Phoenix | last aired Dec 25, 2026 | Folk / Singer-Songwriter
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26, 2026 | Folk / Singer-Songwriter
 Chris De Burgh – The Getaway | last aired Dec 26, 2026 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26, 2026 | Disco / Dance
@@ -100,5 +98,7 @@ Cults – Gilded Lily | last aired Dec 27, 2026 | Alternative / Indie
 St Germain – Rose rouge | last aired Dec 27, 2026 | Trip-Hop
 Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 27, 2026 | Pop
 Vitamin String Quartet – Kiss From a Rose | last aired Dec 27, 2026 | Pop
+Ednaswap – Torn | last aired Dec 27, 2026 | Alternative / Indie
+Natalie Imbruglia – Torn | last aired Dec 27, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
