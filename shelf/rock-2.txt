@@ -1,6 +1,5 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Jan 1, 9:45am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Jan 1, 10:00am PT.
 
-Supertramp – Even In The Quietest Moments | last aired Dec 19, 2026 | 30x
 Bon Jovi – Livin' On A Prayer | last aired Dec 19, 2026 | 156x
 Soda Stereo – Un Millón De Años Luz (Remasterizado 2007) | last aired Dec 22, 2026 | 1x
 Tom Lehrer – Poisoning Pigeons in the Park | last aired Dec 22, 2026 | 20x
@@ -100,5 +99,6 @@ David Bowie – Space Oddity | last aired Dec 30, 2026 | 124x
 Pink Floyd – Wish You Were Here | last aired Dec 30, 2026 | 30x
 Toto – Africa | last aired Dec 30, 2026 | 107x
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | 21x
+The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 30, 2026 | 47x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt
