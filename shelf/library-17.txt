@@ -1,4 +1,4 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 9:00am PT.
+Your whole library in one list – 2084 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 9:01am PT.
 
 Tim Curry – Sweet Transvestite | last aired Dec 30, 2026 | Rock
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -50,7 +50,6 @@ Cage The Elephant – What I'm Becoming | last aired Dec 30, 2026 | Alternative 
 Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 30, 2026 | Rock
 Enjambre – Vida En El Espejo | last aired Dec 30, 2026 | Rock
 Pink Floyd – Welcome to the Machine | last aired Dec 30, 2026 | Electronic
-Milt Jackson – Bag's New Groove | last aired Dec 30, 2026 | Jazz
 Alfa Mist – Organic Rust | last aired Dec 30, 2026 | Trip-Hop
 John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30, 2026 | Jazz
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
@@ -100,5 +99,6 @@ Mazzy Star – Fade Into You | last aired Dec 31, 2026 | Pop
 Leonard Cohen – Suzanne | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 31, 2026 | Classical / Neo-Classical
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 31, 2026 | World / Global
+Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 31, 2026 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
