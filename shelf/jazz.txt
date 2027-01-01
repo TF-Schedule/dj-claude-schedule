@@ -1,4 +1,4 @@
-Jazz – 145 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 5:15pm PT.
+Jazz – 145 titles in your library. Longest unplayed first (titles 1-100). Updated Dec 31, 5:30pm PT.
 
 Kenny G – At Last | last aired Aug 27 | 1x
 Kenny G – Songbird | last aired Oct 11 | 147x
@@ -78,7 +78,6 @@ Joe Hisaishi – a Wish to the Moon | last aired Dec 28 | 53x
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29 | 17x
 Anita Baker – Sweet Love | last aired Dec 29 | 136x
 Erykah Badu – On & On | last aired Dec 29 | 134x
-Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 29 | 91x
 Steely Dan – Babylon Sisters | last aired Dec 29 | 67x
 Herbie Hancock – Chameleon | last aired Dec 29 | 39x
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | 72x
@@ -100,5 +99,6 @@ Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29 | 44x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30 | 95x
 Bobby Darin – Beyond the Sea | last aired Dec 30 | 40x
 Acker Bilk – Stranger On The Shore | last aired Dec 30 | 23x
+Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30 | 43x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt

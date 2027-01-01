@@ -1,7 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 5:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 5:30pm PT.
 
-Nirvana – Smells Like Teen Spirit | last aired Dec 29 | Alternative / Indie
-Black Sabbath – Paranoid | last aired Dec 29 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
 Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | Jazz
@@ -100,5 +98,7 @@ Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30 | Jaz
 David Bowie – Rebel Rebel | last aired Dec 30 | Rock
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 30 | Blues
 Survivor – Eye of the Tiger | last aired Dec 30 | Rock
+King Crimson – The Sheltering Sky | last aired Dec 30 | Rock
+Patti Smith – Wing | last aired Dec 30 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
