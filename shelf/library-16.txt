@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 1:30pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 1:41pm PT.
 
-The Mamas & The Papas – California Dreamin' (Single Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Robert Johnson – Cross Road Blues | last aired Dec 30, 2026 | Blues
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 30, 2026 | Rock
 Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 30, 2026 | Soundtrack / Score
 Bobby McFerrin – Don't Worry Be Happy | last aired Dec 30, 2026 | Jazz
@@ -18,7 +16,6 @@ Zaz – Champs-Elysées | last aired Dec 30, 2026 | Jazz
 Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 30, 2026 | Electronic
 Santana – Black Magic Woman | last aired Dec 30, 2026 | Latin / Brasil
 Norah Jones – Summertime Blue | last aired Dec 30, 2026 | Jazz
-Cocteau Twins – Whales Tails | last aired Dec 30, 2026 | Electronic
 Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 30, 2026 | Christmas / Holiday
 Anne Clark – Our Darkness | last aired Dec 30, 2026 | Electronic
 Sting – Shape Of My Heart (My Songs Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Cage The Elephant – What I'm Becoming | last aired Dec 30, 2026 | Alternative 
 Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 30, 2026 | Rock
 Enjambre – Vida En El Espejo | last aired Dec 30, 2026 | Rock
 Pink Floyd – Welcome to the Machine | last aired Dec 30, 2026 | Electronic
+Alfa Mist – Organic Rust | last aired Dec 30, 2026 | Trip-Hop
+John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30, 2026 | Jazz
+Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

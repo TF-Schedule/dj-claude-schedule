@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 1:30pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 1:41pm PT.
 
-Kylie Minogue – Spinning Around | last aired Dec 31, 2026 | Disco / Dance
-Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 31, 2026 | Rock
-Hiatus Kaiyote – By Fire | last aired Dec 31, 2026 | Jazz
 Eiffel 65 – Blue (Flume Remix) | last aired Dec 31, 2026 | Electronic
 AC/DC – Thunderstruck | last aired Dec 31, 2026 | Rock
 King Gizzard & The Lizard Wizard – Crumbling Castle | last aired Dec 31, 2026 | Rock
@@ -100,5 +97,8 @@ Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 31, 2026 
 Gipsy Kings – Bamboleo | last aired Dec 31, 2026 | Latin / Brasil
 Carole King – It's Too Late | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 João Gilberto – Chega de Saudade | last aired Dec 31, 2026 | Latin / Brasil
+Fiona Apple – Slow Like Honey | last aired Dec 31, 2026 | Jazz
+Mitski – My Love Mine All Mine | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Lana Del Rey – Salvatore | last aired Dec 31, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
