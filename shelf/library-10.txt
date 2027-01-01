@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 9:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 9:15pm PT.
 
-Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
 Eagles – Take It Easy | last aired Dec 23 | Country / Americana
 Rick Springfield – Jessie's Girl | last aired Dec 23 | Pop
 Tom Petty & The Heartbreakers – American Girl | last aired Dec 23 | Country / Americana
@@ -36,7 +35,6 @@ The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24 | Soul / R&B
 Henry Mancini – Moon River (Remastered) | last aired Dec 24 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 24 | Country / Americana
 Lauryn Hill – Ex-Factor | last aired Dec 24 | Soul / R&B
-Alicia Keys – Fallin' (Album Version) | last aired Dec 24 | Soul / R&B
 Whitney Houston – I Have Nothing | last aired Dec 24 | Soul / R&B
 Nelson Freire – Bachianas brasileiras No. 4, W. 264: I. Preludio (Introduçao). Lento | last aired Dec 24 | Latin / Brasil
 Louis Clark – Teo Torriatte (Let Us Cling Together) | last aired Dec 24 | Pop
@@ -100,5 +98,7 @@ Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
+The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
+Gary Numan – Cars | last aired Dec 25 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
