@@ -1,7 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 6:30am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 6:45am PT.
 
-DEEN – Ride On Time | last aired Dec 25, 2026 | Pop
-Chet Atkins – Silent Night | last aired Dec 25, 2026 | Christmas / Holiday
 Al Green – The Lord Will Make a Way | last aired Dec 25, 2026 | Soul / R&B
 Dresdner Kreuzchor – Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) | last aired Dec 25, 2026 | Christmas / Holiday
 Alestorm – Captain Morgan`s Revenge | last aired Dec 25, 2026 | Metal
@@ -44,7 +42,6 @@ Durand Jones & The Indications – Witchoo | last aired Dec 26, 2026 | Soul / R&
 Dara – Bangaranga | last aired Dec 26, 2026 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26, 2026 | Disco / Dance
 Beastie Boys – Sabotage | last aired Dec 26, 2026 | Hip-Hop / Rap
-Modest Mouse – Float On | last aired Dec 26, 2026 | Alternative / Indie
 AUN J-Classic Orchestra – Kimi Wo Nosete (Castle in the Sky) | last aired Dec 26, 2026 | World / Global
 The Rolling Stones – Street Fighting Man | last aired Dec 26, 2026 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26, 2026 | Blues
@@ -100,5 +97,8 @@ Cat Power – The Greatest | last aired Dec 27, 2026 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 27, 2026 | Folk / Singer-Songwriter
 Melody Gardot – Perhaps You'll Wonder Why (The Paris Sessions) | last aired Dec 27, 2026 | Jazz
 Mahmoud Ahmed – Ere Mela Mela / Meche Neu | last aired Dec 27, 2026 | Soul / R&B
+Getatchèw Mèkurya – Shellela | last aired Dec 27, 2026 | Jazz
+Hailu Mergia – Tezeta | last aired Dec 27, 2026 | Jazz
+Aster Aweke – Tizita | last aired Dec 27, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 6:30am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 6:45am PT.
 
-Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 31, 2026 | Soundtrack / Score
-Hikaru Utada – First Love | last aired Dec 31, 2026 | World / Global
-IU – Through the Night | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Ryuichi Sakamoto – energy flow | last aired Dec 31, 2026 | Classical / Neo-Classical
 Red Velvet – Stupid Cupid | last aired Dec 31, 2026 | World / Global
 Yellow Magic Orchestra – Behind the Mask (2018 Bob Ludwig Remastering) | last aired Dec 31, 2026 | Electronic
 Minako Yoshida – I'll Teach You All About Love | last aired Dec 31, 2026 | Disco / Dance
@@ -100,5 +96,9 @@ U2 – Beautiful Day (Remastered 2020) | last aired Dec 31, 2026 | Alternative /
 Leonard Cohen – Anthem | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Academy of St. Martin in the Fields – Music for the Royal Fireworks, HWV 351 - Handel: Music for the Royal Fireworks, HWV 351: III. La Paix. Largo alla siciliana | last aired Dec 31, 2026 | Classical / Neo-Classical
 Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Dec 31, 2026 | Rock
+Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 31, 2026 | Classical / Neo-Classical
+Edith Piaf – La Vie en rose | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 31, 2026 | Electronic
+-M- – La bonne étoile (Live 2020) | last aired Dec 31, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
