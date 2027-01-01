@@ -1,7 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 1:15am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 1:28am PT.
 
-ABBA – I Wonder (Departure) | last aired Dec 30, 2026 | Soundtrack / Score
-Tom Petty – Runnin' Down A Dream | last aired Dec 30, 2026 | Country / Americana
 Little Axe – Ride On (Fight On) | last aired Dec 30, 2026 | Reggae / Dub
 Paul Simon – Further to Fly | last aired Dec 30, 2026 | Country / Americana
 Arthur Russell – This Is How We Walk On The Moon | last aired Dec 30, 2026 | Alternative / Indie
@@ -100,5 +98,7 @@ Lemon Jelly – Ramblin' Man | last aired Dec 31, 2026 | Trip-Hop
 The Beatles – Here Comes The Sun (2019 Mix) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Nina Simone – Feeling Good | last aired Dec 31, 2026 | Jazz
 Earth, Wind & Fire – September | last aired Dec 31, 2026 | Disco / Dance
+Talking Heads – This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired Dec 31, 2026 | Alternative / Indie
+Electric Light Orchestra – Mr. Blue Sky | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
