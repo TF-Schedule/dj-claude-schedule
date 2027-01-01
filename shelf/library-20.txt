@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 2:00pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 2:06pm PT.
 
-Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 31, 2026 | Electronic
-Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 31, 2026 | Electronic
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 31, 2026 | Classical / Neo-Classical
 Tilda Swinton – Richter: Shadow Journal | last aired Dec 31, 2026 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 31, 2026 | Electronic
@@ -100,5 +98,7 @@ Johnny Cash – Folsom Prison Blues | last aired Jan 1 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Jan 1 | Country / Americana
 Tyler Childers – Feathered Indians | last aired Jan 1 | Country / Americana
 Bob Dylan – Girl from the North Country | last aired Jan 1 | Country / Americana
+Johnny Cash – Hurt (Album Version) | last aired Jan 1 | Blues
+Bruce Springsteen – The River | last aired Jan 1 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
