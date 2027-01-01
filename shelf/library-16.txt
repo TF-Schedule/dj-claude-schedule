@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 4:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1501-1600). Updated Dec 31, 4:15pm PT.
 
-Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 29 | Rock
-Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
-Herbie Hancock – Chameleon | last aired Dec 29 | Jazz
 Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 29 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 29 | Classical / Neo-Classical
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 29 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Käärijä – Cha Cha Cha | last aired Dec 29 | Hip-Hop / Rap
 Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 29 | Alternative / Indie
 Sigur Rós – Sé Lest | last aired Dec 29 | Rock
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 29 | Electronic
+Nils Frahm – All Melody | last aired Dec 29 | Classical / Neo-Classical
+Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 29 | Electronic
+Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 29 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

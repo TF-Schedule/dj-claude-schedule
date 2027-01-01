@@ -1,7 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 4:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 4:15pm PT.
 
-John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29 | Folk / Singer-Songwriter
-Hans Tanz – Neues Land | last aired Dec 29 | Latin / Brasil
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29 | Jazz
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 29 | Classical / Neo-Classical
 Los Rodriguez – Milonga del marinero y el capitán | last aired Dec 29 | Folk / Singer-Songwriter
@@ -80,7 +78,6 @@ The Beach Boys – God Only Knows (Stereo) | last aired Dec 29 | Pop
 Soft Cell – Tainted Love | last aired Dec 29 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29 | Alternative / Indie
 The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29 | Rock
-Kate Bush – Under The Ivy | last aired Dec 29 | Pop
 Pink Floyd – Money | last aired Dec 29 | Rock
 David Bowie – Warszawa (2017 Remaster) | last aired Dec 29 | Electronic
 Queen – We Will Rock You | last aired Dec 29 | Rock
@@ -100,5 +97,8 @@ Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29 | Chr
 Steely Dan – Babylon Sisters | last aired Dec 29 | Jazz
 Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29 | Soul / R&B
 Supertramp – School (Remastered 2010) | last aired Dec 29 | Rock
+Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 29 | Rock
+Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 29 | Folk / Singer-Songwriter
+Herbie Hancock – Chameleon | last aired Dec 29 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

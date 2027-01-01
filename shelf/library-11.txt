@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:15pm PT.
 
-Ben Howard – Only Love | last aired Dec 25 | Folk / Singer-Songwriter
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
 Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +99,6 @@ The Rolling Stones – Street Fighting Man | last aired Dec 26 | Rock
 B.B. King – The Thrill Is Gone | last aired Dec 26 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative / Indie
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
+Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
