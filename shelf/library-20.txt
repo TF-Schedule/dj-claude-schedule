@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 5:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 5:15pm PT.
 
-Ashra – Sunrain | last aired Dec 31 | Electronic
-Leonard Cohen – Dance Me to the End of Love | last aired Dec 31 | Folk / Singer-Songwriter
-David Bowie – Let's Dance (2018 Remaster) | last aired Dec 31 | Rock
 Crowded House – Don't Dream It's Over | last aired Dec 31 | Rock
 Split Enz – I Got You | last aired Dec 31 | Alternative / Indie
 Olivia Foa'i – Aulelei | last aired Dec 31 | World / Global
@@ -20,7 +17,6 @@ Daniel Rae Costello – Dark Moon | last aired Dec 31 | Reggae / Dub
 Olatunji – Jin-Go-Lo-Ba (Jin-Go-Low-Bah) (Album Version) | last aired Dec 31 | World / Global
 Miriam Makeba – Pata Pata | last aired Dec 31 | World / Global
 Santana – Oye Como Va | last aired Dec 31 | Latin / Brasil
-Tinariwen – Sastanàqqàm | last aired Dec 31 | Blues
 Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 31 | World / Global
 Mirai – I PŘES TO VŠECHNO | last aired Dec 31 | Folk / Singer-Songwriter
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 31 | World / Global
@@ -100,5 +96,9 @@ Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 31 | Rock
 John Denver – Take Me Home, Country Roads | last aired Dec 31 | Country / Americana
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 31 | Soundtrack / Score
 Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 31 | World / Global
+The Doors – Riders on the Storm | last aired Dec 31 | Rock
+Q Lazzarus – Goodbye Horses - Single | last aired Dec 31 | Pop
+The Police – Roxanne (Remastered 2003) | last aired Dec 31 | Alternative / Indie
+Stevie Wonder – Happy Birthday | last aired Dec 31 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
