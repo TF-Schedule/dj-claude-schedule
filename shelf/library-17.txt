@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:15pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:30pm PT.
 
-Enjambre – Vida En El Espejo | last aired Dec 30, 2026 | Rock
-Pink Floyd – Welcome to the Machine | last aired Dec 30, 2026 | Electronic
 Alfa Mist – Organic Rust | last aired Dec 30, 2026 | Trip-Hop
 John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30, 2026 | Jazz
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
@@ -21,7 +19,6 @@ Robbie Robertson – Coyote Dance | last aired Dec 30, 2026 | Electronic
 Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Jesse Cook – Breathing Below Surface (Rerecorded) | last aired Dec 30, 2026 | Latin / Brasil
 Tyla – Water | last aired Dec 30, 2026 | World / Global
-Amy Macdonald – This Is The Life | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Cesária Evora – Petit pays | last aired Dec 30, 2026 | World / Global
 Djivan Gasparyan – Fallen Star | last aired Dec 30, 2026 | World / Global
 Herbert Grönemeyer – Mensch | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ Federico Aubele – Postales | last aired Dec 31, 2026 | Trip-Hop
 Angus & Julia Stone – You're The One That I Want | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Parcels – Overnight - from Hansa Studios, Berlin | last aired Dec 31, 2026 | Disco / Dance
 Tame Impala – Is It True | last aired Dec 31, 2026 | Soul / R&B
+Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 31, 2026 | Alternative / Indie
+INXS – Never Tear Us Apart | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Men At Work – Overkill | last aired Dec 31, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
