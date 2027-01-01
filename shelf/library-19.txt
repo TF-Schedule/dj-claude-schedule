@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 11:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 11:45pm PT.
 
-This Mortal Coil – Song To The Siren | last aired Dec 31 | Alternative / Indie
-Jeff Buckley – Lilac Wine | last aired Dec 31 | Folk / Singer-Songwriter
-Mazzy Star – Fade Into You | last aired Dec 31 | Pop
 Leonard Cohen – Suzanne | last aired Dec 31 | Folk / Singer-Songwriter
 Max Richter – On the Nature of Daylight | last aired Dec 31 | Classical / Neo-Classical
 Keola Beamer – E Ku'u Morning Dew | last aired Dec 31 | World / Global
@@ -100,5 +97,8 @@ Jhayco – Habibi | last aired Dec 31 | Reggae / Dub
 Brian Eno – Spinning Away | last aired Dec 31 | Electronic
 Van Halen – Jump (2015 Remaster) | last aired Dec 31 | Rock
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 31 | Rock
+Bruno Mars – I Just Might | last aired Dec 31 | Pop
+Ngo Hong Quang – Núi Xưa | last aired Dec 31 | Jazz
+Lang Lang – Joe Hisaishi: Spring | last aired Dec 31 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
