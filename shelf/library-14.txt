@@ -1,10 +1,9 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 12:36am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 12:45am PT.
 
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28, 2026 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 28, 2026 | Blues
 Jeff Buckley – Hallelujah | last aired Dec 28, 2026 | Pop
 Sheryl Crow – The First Cut Is The Deepest | last aired Dec 28, 2026 | Country / Americana
-Janis Joplin – Me and Bobby McGee | last aired Dec 28, 2026 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Dec 28, 2026 | Country / Americana
 Jeff Beck – I Put a Spell on You (feat. Joss Stone) | last aired Dec 28, 2026 | Blues
 Stevie Wonder – Superstition (Album Version) | last aired Dec 28, 2026 | Soul / R&B
@@ -68,7 +67,6 @@ Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29, 2026 | Po
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29, 2026 | Country / Americana
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29, 2026 | Soul / R&B
 Steve Miller Band – The Joker | last aired Dec 29, 2026 | Blues
-Huey Lewis And The News – The Power Of Love | last aired Dec 29, 2026 | Rock
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 29, 2026 | Alternative / Indie
 The Doobie Brothers – What a Fool Believes | last aired Dec 29, 2026 | Rock
 Green Day – American Idiot (Album Version) | last aired Dec 29, 2026 | Alternative / Indie
@@ -100,5 +98,7 @@ Minnie Riperton – Lovin' You | last aired Dec 29, 2026 | Soul / R&B
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29, 2026 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 29, 2026 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 29, 2026 | Soul / R&B
+Khruangbin – August 10 | last aired Dec 29, 2026 | Soul / R&B
+Soft Cell – Tainted Love | last aired Dec 29, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

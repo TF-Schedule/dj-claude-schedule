@@ -1,7 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 12:36am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 12:45am PT.
 
-Khruangbin – August 10 | last aired Dec 29, 2026 | Soul / R&B
-Soft Cell – Tainted Love | last aired Dec 29, 2026 | Alternative / Indie
 Pearl Jam – Yellow Ledbetter | last aired Dec 29, 2026 | Alternative / Indie
 The Rolling Stones – You Can't Always Get What You Want | last aired Dec 29, 2026 | Rock
 Pink Floyd – Money | last aired Dec 29, 2026 | Rock
@@ -100,5 +98,7 @@ Alice Coltrane – Journey In Satchidananda | last aired Dec 29, 2026 | Jazz
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29, 2026 | Jazz
 Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026 | Rock
+Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
+Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 29, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

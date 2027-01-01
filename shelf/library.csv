@@ -1303,7 +1303,6 @@ Procol Harum,A Whiter Shade of Pale (Original Single Version (2007 Remaster)),20
 Johnny Cash,Hurt (Album Version),2026-12-28 19:10,1,Blues
 Jeff Buckley,Hallelujah,2026-12-28 19:14,3,Pop
 Sheryl Crow,The First Cut Is The Deepest,2026-12-28 19:31,0,Country / Americana
-Janis Joplin,Me and Bobby McGee,2026-12-28 19:35,0,Blues
 Patsy Cline,Crazy (Single Version),2026-12-28 19:40,0,Country / Americana
 Jeff Beck,I Put a Spell on You (feat. Joss Stone),2026-12-28 19:43,0,Blues
 Stevie Wonder,Superstition (Album Version),2026-12-28 19:47,12,Soul / R&B
@@ -1367,7 +1366,6 @@ Vince Guaraldi Trio,Skating (Remastered 2012),2026-12-29 04:57,0,Pop
 Creedence Clearwater Revival,Bad Moon Rising (Remastered 1985),2026-12-29 05:11,3,Country / Americana
 Boz Scaggs,Lowdown (2023 Remaster),2026-12-29 05:14,0,Soul / R&B
 Steve Miller Band,The Joker,2026-12-29 05:20,0,Blues
-Huey Lewis And The News,The Power Of Love,2026-12-29 05:25,0,Rock
 Arctic Monkeys,Fake Tales Of San Francisco,2026-12-29 05:29,0,Alternative / Indie
 The Doobie Brothers,What a Fool Believes,2026-12-29 05:37,1,Rock
 Green Day,American Idiot (Album Version),2026-12-29 05:41,0,Alternative / Indie
@@ -2027,54 +2025,56 @@ Luis Fonsi,Despacito,2026-12-31 19:58,0,Reggae / Dub
 José Feliciano,Feliz Navidad,2026-12-31 20:02,0,Christmas / Holiday
 Gloria Estefan,Rhythm Is Gonna Get You,2026-12-31 20:06,0,Latin / Brasil
 Barrington Levy,Black Roses,2026-12-31 20:10,0,Reggae / Dub
-Tribal Seeds,In Your Eyes,2026-12-31 20:13,0,Reggae / Dub
+Tribal Seeds,In Your Eyes,2026-12-31 20:14,0,Reggae / Dub
 Iration,Fly with Me,2026-12-31 20:19,0,Reggae / Dub
-Grace Jones,I've Seen That Face Before (Libertango),2026-12-31 20:23,0,Latin / Brasil
+Grace Jones,I've Seen That Face Before (Libertango),2026-12-31 20:24,0,Latin / Brasil
 Jack Johnson,Upside Down,2026-12-31 20:28,2,Pop
 The Beach Boys,God Only Knows (Stereo),2026-12-31 20:32,0,Pop
 Men I Trust,Show Me How,2026-12-31 20:35,0,Alternative / Indie
 Steely Dan,Home At Last,2026-12-31 20:39,2,Jazz
 Mac DeMarco,My Kind of Woman,2026-12-31 20:45,0,Alternative / Indie
-Gorillaz,Hong Kong,2026-12-31 20:48,0,Alternative / Indie
-John Lennon,Happy Xmas (War Is Over) (Ultimate Mix),2026-12-31 20:56,1,Christmas / Holiday
+Gorillaz,Hong Kong,2026-12-31 20:49,0,Alternative / Indie
+John Lennon,Happy Xmas (War Is Over) (Ultimate Mix),2026-12-31 20:57,1,Christmas / Holiday
 Simon & Garfunkel,The Boxer,2026-12-31 21:00,19,Folk / Singer-Songwriter
-Lou Reed,Perfect Day,2026-12-31 21:05,0,Rock
+Lou Reed,Perfect Day,2026-12-31 21:06,0,Rock
 Alicia Keys,Fallin' (Album Version),2026-12-31 21:10,0,Soul / R&B
-The Strokes,Last Nite,2026-12-31 21:13,0,Rock
+The Strokes,Last Nite,2026-12-31 21:14,0,Rock
 The Velvet Underground,Sweet Jane (Full Length Version; 2015 Remaster),2026-12-31 21:17,2,Rock
-Billy Joel,Scenes from an Italian Restaurant (Album Version),2026-12-31 21:21,0,Rock
-Nina Simone,Wild Is The Wind,2026-12-31 21:29,18,Jazz
+Billy Joel,Scenes from an Italian Restaurant (Album Version),2026-12-31 21:22,0,Rock
+Nina Simone,Wild Is The Wind,2026-12-31 21:30,18,Jazz
 U2,Angel Of Harlem,2026-12-31 21:37,0,Soul / R&B
 Ella Fitzgerald,"Bewitched, Bothered And Bewildered",2026-12-31 21:41,12,Jazz
-Frank Sinatra,Have Yourself A Merry Little Christmas (Remastered 1999),2026-12-31 21:44,3,Christmas / Holiday
+Frank Sinatra,Have Yourself A Merry Little Christmas (Remastered 1999),2026-12-31 21:45,3,Christmas / Holiday
 Norah Jones,The Christmas Waltz,2026-12-31 21:48,8,Christmas / Holiday
-Lou Reed,Goodnight Ladies,2026-12-31 21:51,0,Rock
+Lou Reed,Goodnight Ladies,2026-12-31 21:52,0,Rock
 Chavela Vargas,La llorona,2026-12-31 21:57,0,Latin / Brasil
-Zoé,Vía Láctea,2026-12-31 22:05,0,Pop
-Luis Miguel,La Mentira,2026-12-31 22:10,0,Latin / Brasil
-Café Tacvba,Eres (Album Version),2026-12-31 22:14,0,Rock
-Caifanes,Afuera,2026-12-31 22:19,0,Rock
-Rodrigo y Gabriela,Libertango,2026-12-31 22:24,1,Latin / Brasil
+Zoé,Vía Láctea,2026-12-31 22:06,0,Pop
+Luis Miguel,La Mentira,2026-12-31 22:11,0,Latin / Brasil
+Café Tacvba,Eres (Album Version),2026-12-31 22:15,0,Rock
+Caifanes,Afuera,2026-12-31 22:20,0,Rock
+Rodrigo y Gabriela,Libertango,2026-12-31 22:25,1,Latin / Brasil
 Bobby Hutcherson,Stardust,2026-12-31 22:28,0,Jazz
 David Bowie,Starman (2012 Remaster),2026-12-31 22:34,1,Rock
-Chris Whitley,Big Sky Country (Album Version),2026-12-31 22:38,0,Blues
+Chris Whitley,Big Sky Country (Album Version),2026-12-31 22:39,0,Blues
 Peter Gabriel,Sky Blue,2026-12-31 22:44,0,Rock
 Alexi Murdoch,Orange Sky,2026-12-31 22:51,0,Soul / R&B
 Brian Eno,An Ending (Ascent) (Remastered 2019),2026-12-31 22:57,5,Electronic
-Harold Budd,A Stream With Bright Fish (2005 Digital Remaster),2026-12-31 23:01,1,Electronic
-Ludovico Einaudi,Nuvole Bianche,2026-12-31 23:05,6,Classical / Neo-Classical
+Harold Budd,A Stream With Bright Fish (2005 Digital Remaster),2026-12-31 23:02,1,Electronic
+Ludovico Einaudi,Nuvole Bianche,2026-12-31 23:06,6,Classical / Neo-Classical
 Tilda Swinton,Richter: Shadow Journal,2026-12-31 23:11,3,Classical / Neo-Classical
-Stars of the Lid,"Requiem for Dying Mothers, Pt. 1",2026-12-31 23:19,9,Electronic
+Stars of the Lid,"Requiem for Dying Mothers, Pt. 1",2026-12-31 23:20,9,Electronic
 Ludovico Einaudi,Primavera,2026-12-31 23:26,1,Classical / Neo-Classical
-Nils Frahm,Familiar,2026-12-31 23:33,13,Classical / Neo-Classical
+Nils Frahm,Familiar,2026-12-31 23:34,13,Classical / Neo-Classical
 Harold Budd,Lost In The Humming Air (2005 Digital Remaster),2026-12-31 23:39,2,Electronic
-Chris Snelling,Le onde,2026-12-31 23:43,3,Classical / Neo-Classical
-Hania Rani,Eden,2026-12-31 23:48,0,Classical / Neo-Classical
-Brian Eno,Capsule,2026-12-31 23:53,2,Electronic
-Ólafur Arnalds,saman,2026-12-31 23:56,4,Classical / Neo-Classical
-Journey,Lights (Album Version),2026-12-31 23:59,1,Rock
-U2,New Year's Day (Remastered 2008),2027-01-01 00:03,0,Alternative / Indie
-Nathan Milstein,"Partita No. 2 for Solo Violin in D Minor, BWV 1004 - J.S. Bach: Partita No. 2 for Solo Violin in D Minor, BWV 1004: V. Chaconne",2027-01-01 00:10,0,Other
-Otis Redding,(Sittin' On) the Dock of the Bay,2027-01-01 00:24,20,Soul / R&B
+Chris Snelling,Le onde,2026-12-31 23:44,3,Classical / Neo-Classical
+Hania Rani,Eden,2026-12-31 23:49,0,Classical / Neo-Classical
+Brian Eno,Capsule,2026-12-31 23:54,2,Electronic
+Ólafur Arnalds,saman,2026-12-31 23:57,4,Classical / Neo-Classical
+Journey,Lights (Album Version),2027-01-01 00:00,1,Rock
+U2,New Year's Day (Remastered 2008),2027-01-01 00:04,0,Alternative / Indie
+Nathan Milstein,"Partita No. 2 for Solo Violin in D Minor, BWV 1004 - J.S. Bach: Partita No. 2 for Solo Violin in D Minor, BWV 1004: V. Chaconne",2027-01-01 00:11,0,Other
+Otis Redding,(Sittin' On) the Dock of the Bay,2027-01-01 00:25,20,Soul / R&B
 The Cranberries,Dreams,2027-01-01 00:28,0,Alternative / Indie
-Grateful Dead,Eyes of the World,2027-01-01 00:32,0,Rock
+Grateful Dead,Eyes of the World,2027-01-01 00:33,0,Rock
+Janis Joplin,Me and Bobby McGee,2027-01-01 00:39,0,Blues
+Huey Lewis And The News,The Power Of Love,2027-01-01 00:43,0,Rock
