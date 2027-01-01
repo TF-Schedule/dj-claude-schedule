@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 11:30am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1201-1300). Updated Jan 1, 11:45am PT.
 
-Petit Biscuit – Sunset Lover | last aired Dec 28, 2026 | Electronic
-Chet Atkins – Why Worry (Album Version) | last aired Dec 28, 2026 | Country / Americana
-Julian Lage – Emily | last aired Dec 28, 2026 | Jazz
 Jimi Hendrix – Hey Joe (Live At Winterland, San Francisco, CA) | last aired Dec 28, 2026 | Blues
 Roland Dyens – Fuoco (Libra Sonatine) | last aired Dec 28, 2026 | Classical / Neo-Classical
 Jeff Beck – Where Were You (Live) | last aired Dec 28, 2026 | Electronic
@@ -100,5 +97,8 @@ Aphex Twin – Xtal | last aired Dec 29, 2026 | Electronic
 Cowboy Junkies – Sweet Jane | last aired Dec 29, 2026 | Country / Americana
 Anita Baker – Sweet Love | last aired Dec 29, 2026 | Jazz
 The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Dec 29, 2026 | Soul / R&B
+Alabama 3 – Woke Up This Morning | last aired Dec 29, 2026 | Blues
+Dope Lemon – Honey Bones | last aired Dec 29, 2026 | Alternative / Indie
+Harry Styles – Watermelon Sugar | last aired Dec 29, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

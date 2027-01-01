@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 801-900). Updated Jan 1, 11:30am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 801-900). Updated Jan 1, 11:45am PT.
 
-Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album Version) | last aired Dec 21, 2026 | Pop
-JJ – Wasted Love | last aired Dec 21, 2026 | Pop
-KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21, 2026 | Hip-Hop / Rap
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21, 2026 | Pop
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21, 2026 | Soul / R&B
 Burial – Near Dark | last aired Dec 21, 2026 | Electronic
@@ -100,5 +97,8 @@ Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24, 2026 |
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24, 2026 | Pop
 Gregory Alan Isakov – Big Black Car | last aired Dec 24, 2026 | Folk / Singer-Songwriter
 The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24, 2026 | Soul / R&B
+Henry Mancini – Moon River (Remastered) | last aired Dec 24, 2026 | Soundtrack / Score
+Emmylou Harris – Mister Sandman | last aired Dec 24, 2026 | Country / Americana
+Lauryn Hill – Ex-Factor | last aired Dec 24, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

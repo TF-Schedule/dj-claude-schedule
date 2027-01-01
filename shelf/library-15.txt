@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 11:30am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 11:45am PT.
 
-Johnny Flynn – Detectorists (Original Soundtrack from the TV Series) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
-Angèle Dubeau – The Mission – Buona Fortuna Jack (Live) | last aired Dec 29, 2026 | Classical / Neo-Classical
-John T. Williams – Anything Goes | last aired Dec 29, 2026 | Jazz
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 29, 2026 | Rock
 Sea Power – Polyhedrons | last aired Dec 29, 2026 | Soundtrack / Score
 Leonard Bernstein – Candide: Overture | last aired Dec 29, 2026 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Zucchero – Senza Una Donna (Remastered 2007) | last aired Dec 30, 2026 | Rock
 Breakestra – Back At The Boathouse | last aired Dec 30, 2026 | Soul / R&B
 Tina Turner – The Best | last aired Dec 30, 2026 | Rock
 Fito Páez – El amor después del amor | last aired Dec 30, 2026 | Latin / Brasil
+Joe Cocker – With A Little Help From My Friends | last aired Dec 30, 2026 | Blues
+The Chordettes – Mr. Sandman | last aired Dec 30, 2026 | Pop
+Leonard Cohen – Famous Blue Raincoat | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

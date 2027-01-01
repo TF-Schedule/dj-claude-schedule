@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 11:30am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 11:45am PT.
 
-Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26, 2026 | Disco / Dance
-The Undertones – Teenage Kicks | last aired Dec 26, 2026 | Alternative / Indie
-Bicep – Apricots | last aired Dec 26, 2026 | Electronic
 Damien Rice – The Blower's Daughter | last aired Dec 26, 2026 | Folk / Singer-Songwriter
 Johnny Logan – Hold Me Now (Album Version) | last aired Dec 26, 2026 | Pop
 Shearwater – Empty Orchestra | last aired Dec 26, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ Ednaswap – Torn | last aired Dec 27, 2026 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27, 2026 | Rock
 Gary Jules – Mad World | last aired Dec 27, 2026 | Rock
 Tears For Fears – Mad World | last aired Dec 27, 2026 | Pop
+Ike & Tina Turner – Proud Mary | last aired Dec 27, 2026 | Soul / R&B
+Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27, 2026 | Rock
+Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
