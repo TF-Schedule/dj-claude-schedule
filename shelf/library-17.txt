@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 5:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 6:00am PT.
 
-Zaz – Champs-Elysées | last aired Dec 30, 2026 | Jazz
-Enya – Caribbean Blue (2009 Remaster) (Remastered 2009) | last aired Dec 30, 2026 | Electronic
-Santana – Black Magic Woman | last aired Dec 30, 2026 | Latin / Brasil
 Sting – Fields Of Gold (My Songs Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Norah Jones – Summertime Blue | last aired Dec 30, 2026 | Jazz
 Cocteau Twins – Whales Tails | last aired Dec 30, 2026 | Electronic
@@ -100,5 +97,8 @@ Kat Edmonson – All The Way | last aired Dec 30, 2026 | Pop
 Grover Washington Jr. – Mister Magic | last aired Dec 30, 2026 | Jazz
 GoGo Penguin – Raven | last aired Dec 30, 2026 | Jazz
 Ben Allison – D.A.V.E. | last aired Dec 30, 2026 | Jazz
+Snarky Puppy – Lingus (Alternate Take) | last aired Dec 30, 2026 | Jazz
+Geoffrey Oryema – Solitude | last aired Dec 30, 2026 | World / Global
+Ana Sofia Varela – Fado Vadio (Má Fama) | last aired Dec 30, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

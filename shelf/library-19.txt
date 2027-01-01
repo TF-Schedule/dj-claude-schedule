@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 5:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 6:00am PT.
 
-Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 31, 2026 | Disco / Dance
-Dead Can Dance – Bird | last aired Dec 31, 2026 | World / Global
-Mort Garson – Plantasia | last aired Dec 31, 2026 | Electronic
 Milton Nascimento – Bridges (Travessia) | last aired Dec 31, 2026 | Latin / Brasil
 Vangelis – Conquest of Paradise | last aired Dec 31, 2026 | Soundtrack / Score
 Ambrosia – Biggest Part of Me (Album Version) | last aired Dec 31, 2026 | Rock
@@ -100,5 +97,8 @@ Mitski – My Love Mine All Mine | last aired Dec 31, 2026 | Folk / Singer-Songw
 Lana Del Rey – Salvatore | last aired Dec 31, 2026 | Pop
 Mikis Theodorakis – Zorba the Greek: Zorba's Dance | last aired Dec 31, 2026 | Soundtrack / Score
 Vangelis – La petite fille de la mer | last aired Dec 31, 2026 | Soundtrack / Score
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 31, 2026 | Jazz
+George Michael Duet with Mary J. Blige – As (Album Version) | last aired Dec 31, 2026 | Soul / R&B
+Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 31, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

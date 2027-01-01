@@ -1,7 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 5:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 6:00am PT.
 
-France Clidat – Pièces froides No.1 "Trois airs à faire fuir" | last aired Dec 29, 2026 | Classical / Neo-Classical
-Gonzales – Gogol | last aired Dec 29, 2026 | Classical / Neo-Classical
 Sampha – (No One Knows Me) Like the Piano | last aired Dec 29, 2026 | Electronic
 Styx – Mr. Roboto | last aired Dec 29, 2026 | Rock
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29, 2026 | Rock
@@ -100,5 +98,7 @@ Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30, 2026 | Pop
 Madness – Our House | last aired Dec 30, 2026 | Reggae / Dub
 The Clash – London Calling | last aired Dec 30, 2026 | Alternative / Indie
 Talk Talk – Such a Shame (1997 Remaster) | last aired Dec 30, 2026 | Pop
+Visage – Fade To Grey | last aired Dec 30, 2026 | Alternative / Indie
+Spandau Ballet – Gold (2003 Remaster) | last aired Dec 30, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
