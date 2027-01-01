@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 1:00pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 1:15pm PT.
 
-Judy Collins – Bread and Roses | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Dec 31, 2026 | Jazz
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 31, 2026 | Latin / Brasil
 Gipsy Kings – Bamboleo | last aired Dec 31, 2026 | Latin / Brasil
 Carole King – It's Too Late | last aired Dec 31, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Nina Simone – Wild Is The Wind | last aired Dec 31, 2026 | Jazz
 U2 – Angel Of Harlem | last aired Dec 31, 2026 | Soul / R&B
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 31, 2026 | Jazz
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 31, 2026 | Christmas / Holiday
+Norah Jones – The Christmas Waltz | last aired Dec 31, 2026 | Christmas / Holiday
+Lou Reed – Goodnight Ladies | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

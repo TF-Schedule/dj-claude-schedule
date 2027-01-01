@@ -1,6 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 1:00pm PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 1:15pm PT.
 
-Erykah Badu – Bag Lady (Album Version) | last aired Dec 29, 2026 | Jazz
 Alice Coltrane – Journey In Satchidananda | last aired Dec 29, 2026 | Jazz
 Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29, 2026 | Jazz
 Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
@@ -25,7 +24,6 @@ Patti Smith – Wing | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 30, 2026 | Classical / Neo-Classical
 Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30, 2026 | Pop
 The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30, 2026 | Reggae / Dub
-Gerry Rafferty – Baker Street | last aired Dec 30, 2026 | Rock
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30, 2026 | Pop
 Madness – Our House | last aired Dec 30, 2026 | Reggae / Dub
 The Clash – London Calling | last aired Dec 30, 2026 | Alternative / Indie
@@ -100,5 +98,7 @@ Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30, 2026 | Latin
 Gary Moore – Parisienne Walkways | last aired Dec 30, 2026 | Blues
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 30, 2026 | Country / Americana
+Buena Vista Social Club – Chan Chan | last aired Dec 30, 2026 | World / Global
+Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
