@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 8:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 8:45pm PT.
 
-Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
 The Cranberries – Dreams | last aired Dec 25 | Alternative / Indie
@@ -100,5 +99,6 @@ Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
 David Bowie – Slow Burn | last aired Dec 26 | Rock
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
 Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
+Stealers Wheel – Stuck In The Middle With You | last aired Dec 26 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
