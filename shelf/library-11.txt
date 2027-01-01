@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 11:15am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 11:30am PT.
 
-Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26, 2026 | Folk / Singer-Songwriter
-Chris De Burgh – The Getaway | last aired Dec 26, 2026 | Rock
 Róisín Murphy – Murphy's Law (Album Version) | last aired Dec 26, 2026 | Disco / Dance
 The Undertones – Teenage Kicks | last aired Dec 26, 2026 | Alternative / Indie
 Bicep – Apricots | last aired Dec 26, 2026 | Electronic
@@ -100,5 +98,7 @@ Paul Mauriat – Love Is Blue (Album Version) | last aired Dec 27, 2026 | Pop
 Vitamin String Quartet – Kiss From a Rose | last aired Dec 27, 2026 | Pop
 Ednaswap – Torn | last aired Dec 27, 2026 | Alternative / Indie
 Natalie Imbruglia – Torn | last aired Dec 27, 2026 | Rock
+Gary Jules – Mad World | last aired Dec 27, 2026 | Rock
+Tears For Fears – Mad World | last aired Dec 27, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

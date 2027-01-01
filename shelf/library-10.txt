@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 11:15am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 11:30am PT.
 
-Gregory Alan Isakov – Big Black Car | last aired Dec 24, 2026 | Folk / Singer-Songwriter
-The Blind Boys Of Alabama – Amazing Grace | last aired Dec 24, 2026 | Soul / R&B
 Henry Mancini – Moon River (Remastered) | last aired Dec 24, 2026 | Soundtrack / Score
 Emmylou Harris – Mister Sandman | last aired Dec 24, 2026 | Country / Americana
 Lauryn Hill – Ex-Factor | last aired Dec 24, 2026 | Soul / R&B
@@ -100,5 +98,7 @@ Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25, 2026 | 
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25, 2026 | Rock
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25, 2026 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25, 2026 | Folk / Singer-Songwriter
+Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26, 2026 | Folk / Singer-Songwriter
+Chris De Burgh – The Getaway | last aired Dec 26, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
