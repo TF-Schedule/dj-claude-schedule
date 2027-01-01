@@ -1,4 +1,4 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 3:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 3:45pm PT.
 
 Dara – Bangaranga | last aired Dec 26, 2026 | Disco / Dance
 Donna Summer – MacArthur Park (Single Version) | last aired Dec 26, 2026 | Disco / Dance
@@ -18,7 +18,6 @@ The Moody Blues – A Simple Game | last aired Dec 26, 2026 | Rock
 Queen – Another One Bites The Dust | last aired Dec 26, 2026 | Disco / Dance
 Player – Baby Come Back | last aired Dec 26, 2026 | Rock
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26, 2026 | Jazz
-Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26, 2026 | Blues
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26, 2026 | Jazz
 Roy Orbison – Oh, Pretty Woman | last aired Dec 26, 2026 | Rock
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26, 2026 | Alternative / Indie
@@ -100,5 +99,6 @@ Duran Duran – PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired D
 Johnny Cash – Redemption Day (Album Version) | last aired Dec 27, 2026 | Country / Americana
 Nat King Cole – Autumn Leaves | last aired Dec 27, 2026 | Pop
 Kim Carnes – More Love | last aired Dec 27, 2026 | Rock
+Erik Grönwall – House of the Rising Sun | last aired Dec 27, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

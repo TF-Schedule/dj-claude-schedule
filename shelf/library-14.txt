@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 3:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 3:45pm PT.
 
-David Bowie – Warszawa (2017 Remaster) | last aired Dec 29, 2026 | Electronic
 Queen – We Will Rock You | last aired Dec 29, 2026 | Rock
 The Beatles – Strawberry Fields Forever | last aired Dec 29, 2026 | Rock
 The Chills – Pink Frost | last aired Dec 29, 2026 | Pop
@@ -21,7 +20,6 @@ Gonzales – Gogol | last aired Dec 29, 2026 | Classical / Neo-Classical
 Sampha – (No One Knows Me) Like the Piano | last aired Dec 29, 2026 | Electronic
 Styx – Mr. Roboto | last aired Dec 29, 2026 | Rock
 Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29, 2026 | Rock
-Led Zeppelin – Whole Lotta Love (Remaster) | last aired Dec 29, 2026 | Rock
 Nirvana – Smells Like Teen Spirit | last aired Dec 29, 2026 | Alternative / Indie
 Black Sabbath – Paranoid | last aired Dec 29, 2026 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29, 2026 | Rock
@@ -100,5 +98,7 @@ Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
 David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 30, 2026 | Blues
+Survivor – Eye of the Tiger | last aired Dec 30, 2026 | Rock
+King Crimson – The Sheltering Sky | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
