@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 9:30am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 9:45am PT.
 
-Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
-Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
-Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
 Wax Tailor – Seize The Day | last aired Dec 30, 2026 | Trip-Hop
 Sneaker Pimps – How Do | last aired Dec 30, 2026 | Trip-Hop
 Tricky – Hell Is Round The Corner | last aired Dec 30, 2026 | Trip-Hop
@@ -100,5 +97,8 @@ Echo And The Bunnymen – The Killing Moon | last aired Dec 31, 2026 | Alternati
 Duran Duran – Night Boat (2010 Remaster) | last aired Dec 31, 2026 | Alternative / Indie
 Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 31, 2026 | Electronic
 Air – La femme d'argent | last aired Dec 31, 2026 | Trip-Hop
+Phoebe Bridgers – Moon Song | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Mike Oldfield – Moonlight Shadow | last aired Dec 31, 2026 | Rock
+The Rah Band – Messages from the Stars (Remaster) | last aired Dec 31, 2026 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
