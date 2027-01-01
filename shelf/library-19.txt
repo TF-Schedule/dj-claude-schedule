@@ -1,7 +1,5 @@
-Your whole library in one list – 2080 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 3:00am PT.
+Your whole library in one list – 2080 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 3:15am PT.
 
-Khruangbin – May Ninth | last aired Dec 31, 2026 | Soul / R&B
-Beach House – Space Song | last aired Dec 31, 2026 | Alternative / Indie
 Daniel Rae Costello – Dark Moon | last aired Dec 31, 2026 | Reggae / Dub
 Olatunji – Jin-Go-Lo-Ba (Jin-Go-Low-Bah) (Album Version) | last aired Dec 31, 2026 | World / Global
 Miriam Makeba – Pata Pata | last aired Dec 31, 2026 | World / Global
@@ -100,5 +98,7 @@ Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 31, 2026 
 Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 31, 2026 | Rock
 Carlos Gardel – Por una Cabeza | last aired Dec 31, 2026 | Latin / Brasil
 John Lennon – Imagine (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 31, 2026 | Soundtrack / Score
+The Hu – Yuve Yuve Yu | last aired Dec 31, 2026 | Metal
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

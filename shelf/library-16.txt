@@ -1,6 +1,5 @@
-Your whole library in one list – 2080 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 3:00am PT.
+Your whole library in one list – 2080 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 3:15am PT.
 
-Hariprasad Chaurasia – Bhupali | last aired Dec 30, 2026 | World / Global
 Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
 David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
@@ -100,5 +99,6 @@ Blondie – Call Me | last aired Dec 30, 2026 | Disco / Dance
 Leonard Cohen – So Long, Marianne | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Toto – Africa | last aired Dec 30, 2026 | Rock
 Billy Joel – Vienna (Album Version) | last aired Dec 30, 2026 | Pop
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30, 2026 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
