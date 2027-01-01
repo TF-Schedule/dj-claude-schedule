@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 9:45pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 9:52pm PT.
 
-Mariah Carey – O Holy Night | last aired Dec 25 | Christmas / Holiday
 Ella Fitzgerald – Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired Dec 25 | Jazz
 Crosby, Stills, Nash & Young – Helpless | last aired Dec 25 | Folk / Singer-Songwriter
 Darlene Love – Christmas (Baby Please Come Home) | last aired Dec 25 | Christmas / Holiday
@@ -34,7 +33,6 @@ Simon & Garfunkel – 7 O'clock News / Silent Night | last aired Dec 25 | Christ
 Rio Reiser – Für immer und dich (Album Version) | last aired Dec 25 | Rock
 Kate Bush – Delius (2018 Remaster) | last aired Dec 25 | Electronic
 Conchita Wurst – Rise Like a Phoenix | last aired Dec 25 | Folk / Singer-Songwriter
-Lou Reed – Goodnight Ladies | last aired Dec 25 | Rock
 Tim Hecker – In the Fog II | last aired Dec 25 | Electronic
 Sufjan Stevens – Casimir Pulaski Day | last aired Dec 26 | Folk / Singer-Songwriter
 Chris De Burgh – The Getaway | last aired Dec 26 | Rock
@@ -100,5 +98,7 @@ Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26 | 
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Dec 26 | Rock
 Bruce Springsteen – Streets of Philadelphia (Single Edit) | last aired Dec 26 | Country / Americana
 Hans Zimmer – S.T.A.Y. | last aired Dec 26 | Soundtrack / Score
+Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 26 | Disco / Dance
+Dua Lipa – Don't Start Now | last aired Dec 26 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
