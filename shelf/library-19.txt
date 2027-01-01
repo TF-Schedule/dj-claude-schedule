@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 7:00am PT.
+Your whole library in one list – 2082 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 7:15am PT.
 
-SHINee – Married To The Music | last aired Dec 31, 2026 | World / Global
-Joe Hisaishi – Asian Dream Song | last aired Dec 31, 2026 | Soundtrack / Score
-9MUSES – Dolls | last aired Dec 31, 2026 | Disco / Dance
 Cornelius – Star Fruit Surf Rider (Damon Albarn Remix) | last aired Dec 31, 2026 | Electronic
 Joe Hisaishi – Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired Dec 31, 2026 | Soundtrack / Score
 ODD EYE CIRCLE (ARTMS) – My Secret Playlist | last aired Dec 31, 2026 | World / Global
@@ -100,5 +97,8 @@ Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 31, 2026 | P
 Falco – Vienna Calling | last aired Dec 31, 2026 | Hip-Hop / Rap
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 31, 2026 | Classical / Neo-Classical
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 31, 2026 | Disco / Dance
+Pink Floyd – Coming Back to Life | last aired Dec 31, 2026 | Rock
+Rod Stewart – Auld Lang Syne | last aired Dec 31, 2026 | Christmas / Holiday
+Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 31, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 7:00am PT.
+Your whole library in one list – 2082 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 7:15am PT.
 
-Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 28, 2026 | Christmas / Holiday
-Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Dec 28, 2026 | Classical / Neo-Classical
 Tim Hecker – Harmony in Blue I | last aired Dec 28, 2026 | Electronic
 Eluvium – Taken | last aired Dec 28, 2026 | Electronic
 Tim Hecker – In the Fog I | last aired Dec 29, 2026 | Electronic
@@ -22,7 +20,6 @@ Hem – Betting on Trains (Remastered 2025) | last aired Dec 29, 2026 | Country 
 Phoebe Bridgers – Kyoto | last aired Dec 29, 2026 | Alternative / Indie
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 29, 2026 | Electronic
 David Bowie – Golden Years (2016 Remaster) | last aired Dec 29, 2026 | Soul / R&B
-Johnny Cash – Folsom Prison Blues | last aired Dec 29, 2026 | Blues
 Boards of Canada – Dayvan Cowboy | last aired Dec 29, 2026 | Electronic
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29, 2026 | Electronic
 David Bowie – Moonage Daydream (2012 Remaster) | last aired Dec 29, 2026 | Rock
@@ -100,5 +97,8 @@ Nirvana – Smells Like Teen Spirit | last aired Dec 29, 2026 | Alternative / In
 Black Sabbath – Paranoid | last aired Dec 29, 2026 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29, 2026 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29, 2026 | Pop
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 29, 2026 | Jazz
+Amália Rodrigues – Barco negro | last aired Dec 29, 2026 | World / Global
+Parliament – Give Up The Funk (Tear The Roof Off The Sucker) | last aired Dec 29, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

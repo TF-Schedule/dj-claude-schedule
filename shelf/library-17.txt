@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 7:00am PT.
+Your whole library in one list – 2082 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 7:15am PT.
 
-Miles Davis – So What | last aired Dec 30, 2026 | Jazz
-Charles Mingus – Track A - Solo Dancer (Stop! Look! And Listen, Sinner Jim Whitney!) (Album Version) | last aired Dec 30, 2026 | Jazz
-Chet Baker – You Don't Know What Love Is | last aired Dec 30, 2026 | Jazz
 Horace Silver Quintet – Peace | last aired Dec 30, 2026 | Jazz
 Patricia Kaas – La mer | last aired Dec 30, 2026 | Jazz
 Fela Kuti – Water No Get Enemy | last aired Dec 30, 2026 | World / Global
@@ -100,5 +97,8 @@ Djivan Gasparyan – Fallen Star | last aired Dec 30, 2026 | World / Global
 Herbert Grönemeyer – Mensch | last aired Dec 30, 2026 | Rock
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 30, 2026 | Pop
 Wonder Girls – Rewind | last aired Dec 30, 2026 | World / Global
+Joker Out – Novi Val | last aired Dec 30, 2026 | Alternative / Indie
+Peter Fox – Haus am See | last aired Dec 30, 2026 | Reggae / Dub
+Camille – Ta douleur | last aired Dec 30, 2026 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
