@@ -1,8 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 6:15am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 6:30am PT.
 
-Rufus – Ain't Nobody (Album Version) | last aired Dec 31, 2026 | Disco / Dance
-Chic – Good Times (2018 Remaster) | last aired Dec 31, 2026 | Disco / Dance
-Stevie Ray Vaughan & Double Trouble – Riviera Paradise | last aired Dec 31, 2026 | Blues
 Joe Hisaishi – One Summer's Day (from 'Spirited Away') | last aired Dec 31, 2026 | Soundtrack / Score
 Hikaru Utada – First Love | last aired Dec 31, 2026 | World / Global
 IU – Through the Night | last aired Dec 31, 2026 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Alexandre Tharaud – Gnossienne No.1 - Gnossienne: No. 1 | last aired Dec 31, 2
 Alexander Malter – Pärt: Für Alina | last aired Dec 31, 2026 | Classical / Neo-Classical
 Sting – Desert Rose (Album Version) | last aired Dec 31, 2026 | World / Global
 U2 – Beautiful Day (Remastered 2020) | last aired Dec 31, 2026 | Alternative / Indie
+Leonard Cohen – Anthem | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Academy of St. Martin in the Fields – Music for the Royal Fireworks, HWV 351 - Handel: Music for the Royal Fireworks, HWV 351: III. La Paix. Largo alla siciliana | last aired Dec 31, 2026 | Classical / Neo-Classical
+Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
