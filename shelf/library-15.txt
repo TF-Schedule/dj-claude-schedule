@@ -1,12 +1,9 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 6:00pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 6:15pm PT.
 
-The Magnetic Fields – Born on a Train | last aired Dec 29 | Alternative / Indie
-Hem – Betting on Trains (Remastered 2025) | last aired Dec 29 | Country / Americana
 Phoebe Bridgers – Kyoto | last aired Dec 29 | Alternative / Indie
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 29 | Electronic
 David Bowie – Golden Years (2016 Remaster) | last aired Dec 29 | Soul / R&B
 Johnny Cash – Folsom Prison Blues | last aired Dec 29 | Blues
-Fleet Foxes – White Winter Hymnal | last aired Dec 29 | Country / Americana
 Simon & Garfunkel – The Boxer | last aired Dec 29 | Folk / Singer-Songwriter
 Boards of Canada – Dayvan Cowboy | last aired Dec 29 | Electronic
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29 | Electronic
@@ -100,5 +97,8 @@ Nirvana – Smells Like Teen Spirit | last aired Dec 29 | Alternative / Indie
 Black Sabbath – Paranoid | last aired Dec 29 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29 | Pop
+Mulatu Astatke – Yègellé Tezeta | last aired Dec 29 | Jazz
+Amália Rodrigues – Barco negro | last aired Dec 29 | World / Global
+Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 29 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
