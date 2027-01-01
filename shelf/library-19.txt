@@ -1,6 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 5:30am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 5:33am PT.
 
-Eiffel 65 – Blue (Flume Remix) | last aired Dec 31, 2026 | Electronic
 AC/DC – Thunderstruck | last aired Dec 31, 2026 | Rock
 King Gizzard & The Lizard Wizard – Crumbling Castle | last aired Dec 31, 2026 | Rock
 George Telek – Midal | last aired Dec 31, 2026 | World / Global
@@ -100,5 +99,6 @@ Gipsy Kings – Bamboleo | last aired Dec 31, 2026 | Latin / Brasil
 Carole King – It's Too Late | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 João Gilberto – Chega de Saudade | last aired Dec 31, 2026 | Latin / Brasil
 Fiona Apple – Slow Like Honey | last aired Dec 31, 2026 | Jazz
+Mitski – My Love Mine All Mine | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
