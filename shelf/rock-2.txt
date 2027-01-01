@@ -1,4 +1,4 @@
-Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Jan 1, 9:15am PT.
+Rock – 264 titles in your library. Longest unplayed first (titles 101-200). Updated Jan 1, 9:30am PT.
 
 Supertramp – Even In The Quietest Moments | last aired Dec 19, 2026 | 30x
 Bon Jovi – Livin' On A Prayer | last aired Dec 19, 2026 | 156x
@@ -56,7 +56,6 @@ John Mayer – New Light | last aired Dec 28, 2026 | 199x
 Smash Mouth – Walkin' On The Sun | last aired Dec 28, 2026 | 19x
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28, 2026 | 22x
 The Tragically Hip – Long Time Running | last aired Dec 28, 2026 | 25x
-The Rolling Stones – Paint It, Black | last aired Dec 28, 2026 | 175x
 Pink Floyd – Another Brick in the Wall, Pt. 2 | last aired Dec 28, 2026 | 143x
 Fleetwood Mac – The Ledge | last aired Dec 28, 2026 | 24x
 P!nk – Raise Your Glass | last aired Dec 28, 2026 | 3x
@@ -100,5 +99,6 @@ Todd Rundgren – Hello It's Me | last aired Dec 30, 2026 | 2x
 David Bowie – Space Oddity | last aired Dec 30, 2026 | 124x
 Pink Floyd – Wish You Were Here | last aired Dec 30, 2026 | 30x
 Toto – Africa | last aired Dec 30, 2026 | 107x
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | 21x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/rock-3.txt

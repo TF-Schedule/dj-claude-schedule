@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 9:15am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 9:30am PT.
 
-Roberta Flack – The First Time Ever I Saw Your Face (2020 Remaster) | last aired Dec 30, 2026 | Soul / R&B
-Dolly Parton – 9 to 5 | last aired Dec 30, 2026 | Soundtrack / Score
 Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
 Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
@@ -100,5 +98,7 @@ Keola Beamer – E Ku'u Morning Dew | last aired Dec 31, 2026 | World / Global
 Joe Hisaishi – A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired Dec 31, 2026 | Soundtrack / Score
 Echo And The Bunnymen – The Killing Moon | last aired Dec 31, 2026 | Alternative / Indie
 Duran Duran – Night Boat (2010 Remaster) | last aired Dec 31, 2026 | Alternative / Indie
+Brian Eno – The Big Ship (2004 Remaster) | last aired Dec 31, 2026 | Electronic
+Air – La femme d'argent | last aired Dec 31, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

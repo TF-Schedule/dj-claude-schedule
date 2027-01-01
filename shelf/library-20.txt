@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:15am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:30am PT.
 
-Fleet Foxes – White Winter Hymnal | last aired Dec 31, 2026 | Country / Americana
-Tori Amos – Winter | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Prince – Sometimes It Snows in April (LP Version) | last aired Dec 31, 2026 | Soul / R&B
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 31, 2026 | World / Global
 Röyksopp – Eple | last aired Dec 31, 2026 | Trip-Hop
 Khruangbin – A Calf Born In Winter | last aired Dec 31, 2026 | Soul / R&B
@@ -100,5 +97,8 @@ Gabby Pahinui – Hi'ilawe | last aired Jan 1 | World / Global
 Acker Bilk – Stranger On The Shore | last aired Jan 1 | Jazz
 Suzanne Ciani – Oceanium | last aired Jan 1 | Electronic
 Diana Krall – How Deep Is The Ocean | last aired Jan 1 | Jazz
+Helios – First Dream Called Ocean | last aired Jan 1 | Electronic
+Peter Broderick – A Little Lost | last aired Jan 1 | Reggae / Dub
+Frank Ocean – Pink + White | last aired Jan 1 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
