@@ -1,7 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 9:01am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 9:15am PT.
 
-Sufjan Stevens – Mystery of Love | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Yann Tiersen – La valse d'Amélie | last aired Dec 30, 2026 | Soundtrack / Score
 Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 30, 2026 | Jazz
 Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30, 2026 | Alternative / Indie
 Little River Band – Cool Change | last aired Dec 30, 2026 | Rock
@@ -100,5 +98,7 @@ The Cure – The Last Day Of Summer | last aired Dec 30, 2026 | Folk / Singer-So
 Almendra – Plegaria para un Niño Dormido | last aired Dec 30, 2026 | Rock
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 30, 2026 | Rock
 Duran Duran – Ordinary World | last aired Dec 30, 2026 | Alternative / Indie
+Tim Curry – Sweet Transvestite | last aired Dec 30, 2026 | Rock
+Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

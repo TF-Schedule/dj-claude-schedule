@@ -1,7 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 9:01am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 9:15am PT.
 
-Tori Amos – Rattlesnakes | last aired Dec 25, 2026 | Folk / Singer-Songwriter
-Perrie – Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) | last aired Dec 25, 2026 | Pop
 Joan Jett & The Blackhearts – I Love Rock 'N Roll | last aired Dec 25, 2026 | Rock
 George Benson – Affirmation (Album Version) | last aired Dec 25, 2026 | Jazz
 Mizuki Tomoda – Marunouchi sadistic (Cover) | last aired Dec 25, 2026 | World / Global
@@ -100,5 +98,7 @@ La Fenice – Le Chant des oiseaux | last aired Dec 27, 2026 | Classical / Neo-C
 Solange – Cranes in the Sky | last aired Dec 27, 2026 | Trip-Hop
 Thorsten Quaeschning – Rain On Dry Concrete | last aired Dec 27, 2026 | Electronic
 Bart&Baker – The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired Dec 27, 2026 | Jazz
+City – Am Fenster | last aired Dec 27, 2026 | Rock
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | last aired Dec 27, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

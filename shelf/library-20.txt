@@ -1,7 +1,5 @@
-Your whole library in one list – 2084 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:01am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:15am PT.
 
-Sigur Rós – Starálfur | last aired Dec 31, 2026 | Alternative / Indie
-Björk – Unravel | last aired Dec 31, 2026 | Alternative / Indie
 Fleet Foxes – White Winter Hymnal | last aired Dec 31, 2026 | Country / Americana
 Tori Amos – Winter | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 31, 2026 | Soul / R&B
@@ -100,5 +98,7 @@ Jack Johnson – Better Together | last aired Jan 1 | Folk / Singer-Songwriter
 The Green – Love I | last aired Jan 1 | Reggae / Dub
 Gabby Pahinui – Hi'ilawe | last aired Jan 1 | World / Global
 Acker Bilk – Stranger On The Shore | last aired Jan 1 | Jazz
+Suzanne Ciani – Oceanium | last aired Jan 1 | Electronic
+Diana Krall – How Deep Is The Ocean | last aired Jan 1 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
