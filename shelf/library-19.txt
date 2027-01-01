@@ -1,8 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 1:30am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 1:45am PT.
 
-Angélique Kidjo – Agolo | last aired Dec 31, 2026 | World / Global
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 31, 2026 | Jazz
-Ashra – Sunrain | last aired Dec 31, 2026 | Electronic
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 31, 2026 | Rock
 Crowded House – Don't Dream It's Over | last aired Dec 31, 2026 | Rock
@@ -100,5 +97,8 @@ Def Leppard – Photograph | last aired Dec 31, 2026 | Rock
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 31, 2026 | Rock
 John Denver – Take Me Home, Country Roads | last aired Dec 31, 2026 | Country / Americana
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 31, 2026 | Soundtrack / Score
+Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 31, 2026 | World / Global
+The Doors – Riders on the Storm | last aired Dec 31, 2026 | Rock
+Q Lazzarus – Goodbye Horses - Single | last aired Dec 31, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 1:30am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 1:45am PT.
 
-Michael Brook – Ultramarine | last aired Dec 29, 2026 | Electronic
-Patti Smith – People Have the Power | last aired Dec 29, 2026 | Rock
-Electric Light Orchestra – Evil Woman | last aired Dec 30, 2026 | Rock
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 30, 2026 | Disco / Dance
 Hariprasad Chaurasia – Bhupali | last aired Dec 30, 2026 | World / Global
 Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ Leonard Cohen – Famous Blue Raincoat | last aired Dec 30, 2026 | Folk / Singer
 Carole King – So Far Away | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Robert Plant – Please Read The Letter | last aired Dec 30, 2026 | Country / Americana
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30, 2026 | Country / Americana
+Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
+Todd Rundgren – Hello It's Me | last aired Dec 30, 2026 | Rock
+David Bowie – Space Oddity | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

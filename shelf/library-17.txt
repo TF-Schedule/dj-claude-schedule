@@ -1,8 +1,5 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:30am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 1:45am PT.
 
-Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
-Todd Rundgren – Hello It's Me | last aired Dec 30, 2026 | Rock
-David Bowie – Space Oddity | last aired Dec 30, 2026 | Rock
 Miracles of Modern Science – Dear Pressure | last aired Dec 30, 2026 | Alternative / Indie
 Don McLean – Vincent | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Pink Floyd – Wish You Were Here | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ Joe Hisaishi – Departures (from 'Departures') | last aired Dec 30, 2026 | Soun
 Canned Heat – On The Road Again | last aired Dec 30, 2026 | Blues
 ABBA – I Wonder (Departure) | last aired Dec 30, 2026 | Soundtrack / Score
 Tom Petty – Runnin' Down A Dream | last aired Dec 30, 2026 | Country / Americana
+Little Axe – Ride On (Fight On) | last aired Dec 30, 2026 | Reggae / Dub
+Paul Simon – Further to Fly | last aired Dec 30, 2026 | Country / Americana
+Arthur Russell – This Is How We Walk On The Moon | last aired Dec 30, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
