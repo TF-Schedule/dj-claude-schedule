@@ -1,4 +1,4 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 4:30am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 4:42am PT.
 
 Dean Martin – Let It Snow! Let It Snow! Let It Snow! | last aired Dec 29, 2026 | Christmas / Holiday
 Steely Dan – Babylon Sisters | last aired Dec 29, 2026 | Jazz
@@ -88,7 +88,6 @@ Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026 | Rock
 Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
 Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Dec 29, 2026 | Alternative / Indie
-Sigur Rós – Sé Lest | last aired Dec 29, 2026 | Rock
 Nils Frahm – All Melody | last aired Dec 29, 2026 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 29, 2026 | Electronic
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 29, 2026 | Classical / Neo-Classical
@@ -100,5 +99,6 @@ Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 30, 2026 | Disco /
 Hariprasad Chaurasia – Bhupali | last aired Dec 30, 2026 | World / Global
 Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
+David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
