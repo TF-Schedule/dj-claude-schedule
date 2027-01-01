@@ -1,6 +1,5 @@
-Your whole library in one list – 2080 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 2:15am PT.
+Your whole library in one list – 2080 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 2:30am PT.
 
-Dolly Parton – Jolene | last aired Dec 30, 2026 | Country / Americana
 Blondie – Call Me | last aired Dec 30, 2026 | Disco / Dance
 Leonard Cohen – So Long, Marianne | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Toto – Africa | last aired Dec 30, 2026 | Rock
@@ -54,7 +53,6 @@ Horace Silver Quintet – Peace | last aired Dec 30, 2026 | Jazz
 Patricia Kaas – La mer | last aired Dec 30, 2026 | Jazz
 Fela Kuti – Water No Get Enemy | last aired Dec 30, 2026 | World / Global
 Gene Kelly – Singin' in the Rain | last aired Dec 30, 2026 | Soundtrack / Score
-Diana Krall – How Deep Is The Ocean | last aired Dec 30, 2026 | Jazz
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Dec 30, 2026 | Electronic
 Garbage – Only Happy When It Rains | last aired Dec 30, 2026 | Alternative / Indie
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 30, 2026 | Soul / R&B
@@ -100,5 +98,7 @@ Arthur Russell – This Is How We Walk On The Moon | last aired Dec 30, 2026 | A
 Randy Crawford – One Day I'll Fly Away | last aired Dec 30, 2026 | Soul / R&B
 Orchestral Manoeuvres in the dark (OMD) – If You Leave (From "Pretty In Pink" Soundtrack) | last aired Dec 30, 2026 | Pop
 Paolo Conte – Via Con Me | last aired Dec 30, 2026 | Jazz
+Dalida – Paroles paroles (Album Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Adriano Celentano – Prisencolinensinainciusol | last aired Dec 30, 2026 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
