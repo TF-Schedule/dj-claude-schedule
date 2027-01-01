@@ -1,7 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 3:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 3:15pm PT.
 
-Anne Clark – Our Darkness | last aired Dec 30, 2026 | Electronic
-Sting – Shape Of My Heart (My Songs Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Fleetwood Mac – Tusk | last aired Dec 30, 2026 | Rock
 David Bowie – Lazarus | last aired Dec 30, 2026 | Jazz
 Jim James – St. James Infirmary | last aired Dec 30, 2026 | Blues
@@ -100,5 +98,7 @@ Jesse Cook – Breathing Below Surface (Rerecorded) | last aired Dec 30, 2026 | 
 Tyla – Water | last aired Dec 30, 2026 | World / Global
 Cesária Evora – Petit pays | last aired Dec 30, 2026 | World / Global
 Djivan Gasparyan – Fallen Star | last aired Dec 30, 2026 | World / Global
+Herbert Grönemeyer – Mensch | last aired Dec 30, 2026 | Rock
+Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 30, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
