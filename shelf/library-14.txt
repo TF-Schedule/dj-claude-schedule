@@ -1,4 +1,4 @@
-Your whole library in one list – 2079 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 12:30am PT.
+Your whole library in one list – 2079 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 12:36am PT.
 
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Dec 28, 2026 | Rock
 Johnny Cash – Hurt (Album Version) | last aired Dec 28, 2026 | Blues
@@ -65,7 +65,6 @@ Dope Lemon – Honey Bones | last aired Dec 29, 2026 | Alternative / Indie
 Harry Styles – Watermelon Sugar | last aired Dec 29, 2026 | Pop
 Sugadaisy – Apple of My Eye | last aired Dec 29, 2026 | Rock
 Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29, 2026 | Pop
-Grateful Dead – Eyes of the World | last aired Dec 29, 2026 | Rock
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29, 2026 | Country / Americana
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29, 2026 | Soul / R&B
 Steve Miller Band – The Joker | last aired Dec 29, 2026 | Blues
@@ -100,5 +99,6 @@ The Soul Stirrers – Touch The Hem Of His Garment | last aired Dec 29, 2026 | S
 Minnie Riperton – Lovin' You | last aired Dec 29, 2026 | Soul / R&B
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29, 2026 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 29, 2026 | Soul / R&B
+Stevie Wonder – Sir Duke | last aired Dec 29, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
