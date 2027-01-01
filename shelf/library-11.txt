@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 8:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 8:30pm PT.
 
-Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
-Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
-Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 Dresdner Kreuzchor – Stille Nacht, heilige Nacht | last aired Dec 25 | Christmas / Holiday
 Chico Buarque – Construção | last aired Dec 25 | Folk / Singer-Songwriter
 Wham! – Last Christmas (Single Version) | last aired Dec 25 | Christmas / Holiday
@@ -100,5 +97,8 @@ Elvis Presley – Can't Help Falling in Love | last aired Dec 26 | Folk / Singer
 Roy Orbison – Oh, Pretty Woman | last aired Dec 26 | Rock
 Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26 | Alternative / Indie
 Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26 | Soul / R&B
+David Bowie – Slow Burn | last aired Dec 26 | Rock
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26 | Disco / Dance
+Aretha Franklin – Wholy Holy | last aired Dec 26 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

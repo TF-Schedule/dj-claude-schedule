@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 8:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1301-1400). Updated Dec 31, 8:30pm PT.
 
-Sophie Hunger – Le vent nous portera | last aired Dec 28 | World / Global
-Cartola – As Rosas Não Falam | last aired Dec 28 | Latin / Brasil
-Nusantara Beat – Sifat Manusia | last aired Dec 28 | World / Global
 Go_A – SHUM | last aired Dec 28 | Folk / Singer-Songwriter
 Rihanna – Umbrella (Album Version) | last aired Dec 28 | Soul / R&B
 The Replacements – Left of the Dial (Ed Stasium Mix) | last aired Dec 28 | Alternative / Indie
@@ -100,5 +97,8 @@ Dope Lemon – Honey Bones | last aired Dec 29 | Alternative / Indie
 Harry Styles – Watermelon Sugar | last aired Dec 29 | Pop
 Sugadaisy – Apple of My Eye | last aired Dec 29 | Rock
 Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29 | Pop
+Grateful Dead – Eyes of the World | last aired Dec 29 | Rock
+Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29 | Country / Americana
+Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

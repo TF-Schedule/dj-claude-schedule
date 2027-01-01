@@ -1,7 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 8:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 901-1000). Updated Dec 31, 8:30pm PT.
 
-Pink Floyd – Breathe (In the Air) | last aired Dec 23 | Rock
-Prince – Moonbeam Levels (2019 Remaster) | last aired Dec 23 | Rock
 Paul McCartney – Monkberry Moon Delight (2012 Remaster) | last aired Dec 23 | Blues
 FINNEAS – My Moon My Man (Amazon Music Original) | last aired Dec 23 | Alternative / Indie
 Bobby Hutcherson – Stardust | last aired Dec 23 | Jazz
@@ -32,7 +30,6 @@ The Tragically Hip – New Orleans Is Sinking | last aired Dec 24 | Rock
 David Byrne – Everybody's Coming to My House (Live) | last aired Dec 24 | Soul / R&B
 Bachman-Turner Overdrive – Takin' Care Of Business | last aired Dec 24 | Rock
 France Gall – Ella, elle l'a (Remasterisé en 2004) | last aired Dec 24 | Pop
-Jack Johnson – Upside Down | last aired Dec 24 | Pop
 The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Dec 24 | Pop
 Gregory Alan Isakov – Big Black Car | last aired Dec 24 | Folk / Singer-Songwriter
 Lianne La Havas – Unstoppable | last aired Dec 24 | Jazz
@@ -100,5 +97,8 @@ Alexander Rybak – Fairytale | last aired Dec 25 | Pop
 Queen – Thank God It's Christmas | last aired Dec 25 | Christmas / Holiday
 INXS – Don't Change | last aired Dec 25 | Alternative / Indie
 Journey – Lights (Album Version) | last aired Dec 25 | Rock
+Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25 | Alternative / Indie
+Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 25 | Christmas / Holiday
+Coldplay – Christmas Lights | last aired Dec 25 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

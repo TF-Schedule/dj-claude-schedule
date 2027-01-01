@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 8:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1901-2000). Updated Dec 31, 8:30pm PT.
 
-AC/DC – Thunderstruck | last aired Dec 31 | Rock
-King Gizzard & The Lizard Wizard – Crumbling Castle | last aired Dec 31 | Rock
-George Telek – Midal | last aired Dec 31 | World / Global
 Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 31 | Disco / Dance
 The Green – Love I | last aired Dec 31 | Reggae / Dub
 Dead Can Dance – Bird | last aired Dec 31 | World / Global
@@ -100,5 +97,8 @@ Gipsy Kings – Bamboleo | last aired Dec 31 | Latin / Brasil
 Carole King – It's Too Late | last aired Dec 31 | Folk / Singer-Songwriter
 João Gilberto – Chega de Saudade | last aired Dec 31 | Latin / Brasil
 Fiona Apple – Slow Like Honey | last aired Dec 31 | Jazz
+Mitski – My Love Mine All Mine | last aired Dec 31 | Folk / Singer-Songwriter
+Lana Del Rey – Salvatore | last aired Dec 31 | Pop
+Mikis Theodorakis – Zorba the Greek: Zorba's Dance | last aired Dec 31 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

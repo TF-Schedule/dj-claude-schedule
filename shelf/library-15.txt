@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 8:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1401-1500). Updated Dec 31, 8:30pm PT.
 
-Grateful Dead – Eyes of the World | last aired Dec 29 | Rock
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29 | Country / Americana
-Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29 | Soul / R&B
 Steve Miller Band – The Joker | last aired Dec 29 | Blues
 Huey Lewis And The News – The Power Of Love | last aired Dec 29 | Rock
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Dec 29 | Alternative / Indie
@@ -100,5 +97,8 @@ Cyndi Lauper – All Through the Night | last aired Dec 29 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 29 | Alternative / Indie
 Shakatak – Night Birds | last aired Dec 29 | Jazz
 Stardust – Music Sounds Better With You | last aired Dec 29 | Electronic
+Arctic Monkeys – 505 | last aired Dec 29 | Alternative / Indie
+Eva Cassidy – Route 66 (Nightbird) | last aired Dec 29 | Blues
+Nils Frahm – Familiar | last aired Dec 29 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
