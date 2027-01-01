@@ -1,8 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 10:45am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 11:00am PT.
 
-David Bowie – Let's Dance (2018 Remaster) | last aired Dec 31, 2026 | Rock
-Crowded House – Don't Dream It's Over | last aired Dec 31, 2026 | Rock
-Split Enz – I Got You | last aired Dec 31, 2026 | Alternative / Indie
 Olivia Foa'i – Aulelei | last aired Dec 31, 2026 | World / Global
 Howard Shore – Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired Dec 31, 2026 | Soundtrack / Score
 Cocteau Twins – Cherry-coloured Funk | last aired Dec 31, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ Q Lazzarus – Goodbye Horses - Single | last aired Dec 31, 2026 | Pop
 The Police – Roxanne (Remastered 2003) | last aired Dec 31, 2026 | Alternative / Indie
 Stevie Wonder – Happy Birthday | last aired Dec 31, 2026 | Soul / R&B
 Patti Smith Group – Dancing Barefoot | last aired Dec 31, 2026 | Alternative / Indie
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 31, 2026 | World / Global
+Nusrat Fateh Ali Khan – Longing | last aired Dec 31, 2026 | Jazz
+Azam Ali – La Serena | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
