@@ -1,4 +1,4 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 801-900). Updated Jan 1, 5:36am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 801-900). Updated Jan 1, 5:45am PT.
 
 The Edwin Hawkins Singers – Oh Happy Day | last aired Dec 20, 2026 | Soul / R&B
 The Leeward Fits – Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired Dec 20, 2026 | Folk / Singer-Songwriter
@@ -16,7 +16,6 @@ Céline Dion – Ne partez pas sans moi (Grand Prix de L'Eurovision 1988) (Album
 JJ – Wasted Love | last aired Dec 21, 2026 | Pop
 KALUSH – Stefania (Kalush Orchestra) | last aired Dec 21, 2026 | Hip-Hop / Rap
 The Carpenters – (They Long To Be) Close To You | last aired Dec 21, 2026 | Pop
-Bill Withers – Lovely Day | last aired Dec 21, 2026 | Soul / R&B
 Bill Withers – Ain't No Sunshine (Album Version) | last aired Dec 21, 2026 | Soul / R&B
 Burial – Near Dark | last aired Dec 21, 2026 | Electronic
 Lucy Dacus – Night Shift | last aired Dec 21, 2026 | Alternative / Indie
@@ -100,5 +99,6 @@ Chuck Berry – Johnny B. Goode | last aired Dec 23, 2026 | Rock
 Sun Ra – Images | last aired Dec 23, 2026 | Jazz
 Peeping Tom – Your Neighborhood Spaceman | last aired Dec 23, 2026 | Alternative / Indie
 Jon Hopkins – Open Eye Signal (Remaster 2023) | last aired Dec 23, 2026 | Electronic
+John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Dec 23, 2026 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
