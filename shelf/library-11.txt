@@ -1,6 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 11:45am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 12:00pm PT.
 
-Damien Rice – The Blower's Daughter | last aired Dec 26, 2026 | Folk / Singer-Songwriter
 Johnny Logan – Hold Me Now (Album Version) | last aired Dec 26, 2026 | Pop
 Shearwater – Empty Orchestra | last aired Dec 26, 2026 | Alternative / Indie
 Melody Gardot – Moon River | last aired Dec 26, 2026 | Jazz
@@ -26,7 +25,6 @@ B.B. King – The Thrill Is Gone | last aired Dec 26, 2026 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26, 2026 | Alternative / Indie
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26, 2026 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26, 2026 | Country / Americana
-U2 – When Love Comes To Town (Album Version) | last aired Dec 26, 2026 | Blues
 Alabama 3 – Thank you | last aired Dec 26, 2026 | Alternative / Indie
 John Coltrane – My Favorite Things | last aired Dec 26, 2026 | Jazz
 Club Nouveau – Lean On Me | last aired Dec 26, 2026 | Soul / R&B
@@ -100,5 +98,7 @@ Tears For Fears – Mad World | last aired Dec 27, 2026 | Pop
 Ike & Tina Turner – Proud Mary | last aired Dec 27, 2026 | Soul / R&B
 Manfred Mann's Earth Band – Blinded by the Light | last aired Dec 27, 2026 | Rock
 Cyndi Lauper – Girls Just Want to Have Fun | last aired Dec 27, 2026 | Alternative / Indie
+U2 – All Along The Watchtower (Live - Rattle & Hum Version) | last aired Dec 27, 2026 | Rock
+Colin Currie – Music for 18 Musicians - Pulses | last aired Dec 27, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

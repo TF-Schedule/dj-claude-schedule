@@ -1,9 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 11:45am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 12:00pm PT.
 
-Pedro Infante – Amorcito corazón | last aired Dec 30, 2026 | Latin / Brasil
-Melody Gardot – La chanson des vieux amants | last aired Dec 30, 2026 | Jazz
-Fabrizio De Andrè – Bocca di rosa | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Gilberto Gil – Aquele Abraço | last aired Dec 30, 2026 | Latin / Brasil
 Barbara Pravi – Voilà | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 30, 2026 | Disco / Dance
 Zoé – Labios Rotos (Live 8.11.14) | last aired Dec 30, 2026 | Latin / Brasil
@@ -100,5 +96,9 @@ Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 31, 2026 |
 Ashra – Midnight On Mars | last aired Dec 31, 2026 | Electronic
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 31, 2026 | Jazz
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 31, 2026 | Electronic
+Sigur Rós – Hoppípolla | last aired Dec 31, 2026 | Alternative / Indie
+Khruangbin – May Ninth | last aired Dec 31, 2026 | Soul / R&B
+Beach House – Space Song | last aired Dec 31, 2026 | Alternative / Indie
+Daniel Rae Costello – Dark Moon | last aired Dec 31, 2026 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

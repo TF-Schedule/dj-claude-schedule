@@ -1,9 +1,5 @@
-Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 11:45am PT.
+Your whole library in one list – 2085 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 12:00pm PT.
 
-Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 29, 2026 | Rock
-Sea Power – Polyhedrons | last aired Dec 29, 2026 | Soundtrack / Score
-Leonard Bernstein – Candide: Overture | last aired Dec 29, 2026 | Classical / Neo-Classical
-Jeff Buckley – Grace | last aired Dec 29, 2026 | Alternative / Indie
 Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Jeff Buckley – So Real | last aired Dec 29, 2026 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 29, 2026 | Alternative / Indie
@@ -100,5 +96,9 @@ Fito Páez – El amor después del amor | last aired Dec 30, 2026 | Latin / Bra
 Joe Cocker – With A Little Help From My Friends | last aired Dec 30, 2026 | Blues
 The Chordettes – Mr. Sandman | last aired Dec 30, 2026 | Pop
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Carole King – So Far Away | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Robert Plant – Please Read The Letter | last aired Dec 30, 2026 | Country / Americana
+Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30, 2026 | Country / Americana
+Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
