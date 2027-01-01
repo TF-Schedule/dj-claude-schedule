@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 4:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 4:45pm PT.
 
-Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
-U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
-Alabama 3 – Thank you | last aired Dec 26 | Alternative / Indie
 John Coltrane – My Favorite Things | last aired Dec 26 | Jazz
 Club Nouveau – Lean On Me | last aired Dec 26 | Soul / R&B
 Kenny Rogers – The Gambler | last aired Dec 26 | Country / Americana
@@ -100,5 +97,8 @@ Berliner Philharmoniker – Boléro, M. 81 | last aired Dec 27 | Classical / Neo
 Claude Debussy – Clair de Lune: I | last aired Dec 27 | Classical / Neo-Classical
 Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Dec 27 | Soul / R&B
 The Band – The Weight (Remastered 2000) | last aired Dec 27 | Country / Americana
+Richard O Brien – The Time Warp | last aired Dec 27 | Rock
+Ray Parker Junior – Ghostbusters (Album Version) | last aired Dec 27 | Pop
+Tim Cappello – I Still Believe | last aired Dec 27 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1001-1100). Updated Dec 31, 4:45pm PT.
 
-David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25 | Pop
-Hozier – Wasteland, Baby! | last aired Dec 25 | Soul / R&B
-Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25 | Christmas / Holiday
 La Zarra – Santa Baby | last aired Dec 25 | Christmas / Holiday
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25 | Christmas / Holiday
 Big Thief – Mary | last aired Dec 25 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26 | Alternative /
 Aretha Franklin – Rock Steady (Album Version) | last aired Dec 26 | Soul / R&B
 Tom Petty – I Won't Back Down | last aired Dec 26 | Country / Americana
 Queen – Don't Stop Me Now (Remastered 2011) | last aired Dec 26 | Rock
+Jorge Ben Jor – Mas, Que Nada! | last aired Dec 26 | Latin / Brasil
+U2 – When Love Comes To Town (Album Version) | last aired Dec 26 | Blues
+Alabama 3 – Thank you | last aired Dec 26 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

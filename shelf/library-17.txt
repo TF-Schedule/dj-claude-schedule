@@ -1,9 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 4:30pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1601-1700). Updated Dec 31, 4:45pm PT.
 
-Michael Brook – Ultramarine | last aired Dec 29 | Electronic
-Patti Smith – People Have the Power | last aired Dec 29 | Rock
-Electric Light Orchestra – Evil Woman | last aired Dec 30 | Rock
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 30 | Disco / Dance
 Hariprasad Chaurasia – Bhupali | last aired Dec 30 | World / Global
 Golden Earring – Radar Love | last aired Dec 30 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30 | Jazz
@@ -100,5 +96,9 @@ Joe Cocker – With A Little Help From My Friends | last aired Dec 30 | Blues
 The Chordettes – Mr. Sandman | last aired Dec 30 | Pop
 Leonard Cohen – Famous Blue Raincoat | last aired Dec 30 | Folk / Singer-Songwriter
 Carole King – So Far Away | last aired Dec 30 | Folk / Singer-Songwriter
+Robert Plant – Please Read The Letter | last aired Dec 30 | Country / Americana
+Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30 | Country / Americana
+Electric Light Orchestra – Telephone Line | last aired Dec 30 | Rock
+Todd Rundgren – Hello It's Me | last aired Dec 30 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
