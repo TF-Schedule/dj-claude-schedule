@@ -1,6 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 3:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 4:00am PT.
 
-Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
 David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
 Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 30, 2026 | Blues
@@ -51,7 +50,6 @@ Anne Clark – Hope Road (A-Z Route) | last aired Dec 30, 2026 | Electronic
 Penguin Cafe Orchestra – Perpetuum Mobile | last aired Dec 30, 2026 | Alternative / Indie
 José González – Heartbeats | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Hania Rani – Glass | last aired Dec 30, 2026 | Classical / Neo-Classical
 Iron & Wine – Naked as We Came | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Claire Chevallier – Je te veux | last aired Dec 30, 2026 | Classical / Neo-Classical
 Kings Of Convenience – Rocky Trail | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Leonard Cohen – So Long, Marianne | last aired Dec 30, 2026 | Folk / Singer-So
 Toto – Africa | last aired Dec 30, 2026 | Rock
 Billy Joel – Vienna (Album Version) | last aired Dec 30, 2026 | Pop
 Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30, 2026 | Latin / Brasil
+Gary Moore – Parisienne Walkways | last aired Dec 30, 2026 | Blues
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 3:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 4:00am PT.
 
-Gary Moore – Parisienne Walkways | last aired Dec 30, 2026 | Blues
-Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 30, 2026 | Country / Americana
 Buena Vista Social Club – Chan Chan | last aired Dec 30, 2026 | World / Global
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Gilberto Gil – Aquele Abraço | last aired Dec 30, 2026 | Latin / Brasil
 Barbara Pravi – Voilà | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 30, 2026 | Disco / Dance
 Zoé – Labios Rotos (Live 8.11.14) | last aired Dec 30, 2026 | Latin / Brasil
+Gianna Nannini – La differenza (Gold) | last aired Dec 30, 2026 | Rock
+Grand Corps Malade – Mais je t'aime | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

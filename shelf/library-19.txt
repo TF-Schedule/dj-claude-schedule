@@ -1,7 +1,5 @@
-Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 3:45am PT.
+Your whole library in one list – 2081 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 4:00am PT.
 
-Miriam Makeba – Pata Pata | last aired Dec 31, 2026 | World / Global
-Santana – Oye Como Va | last aired Dec 31, 2026 | Latin / Brasil
 Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 31, 2026 | World / Global
 Mirai – I PŘES TO VŠECHNO | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 31, 2026 | World / Global
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 31, 2026 | So
 The Hu – Yuve Yuve Yu | last aired Dec 31, 2026 | Metal
 Tan Dun – The Eternal Vow | last aired Dec 31, 2026 | Soundtrack / Score
 Swan Dive – Circle | last aired Dec 31, 2026 | World / Global
+Teresa Teng – 月亮代表我的心 | last aired Dec 31, 2026 | World / Global
+Ryuichi Sakamoto – andata | last aired Dec 31, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
