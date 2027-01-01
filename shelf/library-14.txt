@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 3:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 3:30pm PT.
 
-Stevie Wonder – Sir Duke | last aired Dec 29, 2026 | Soul / R&B
-Khruangbin – August 10 | last aired Dec 29, 2026 | Soul / R&B
-Pearl Jam – Yellow Ledbetter | last aired Dec 29, 2026 | Alternative / Indie
 David Bowie – Warszawa (2017 Remaster) | last aired Dec 29, 2026 | Electronic
 Queen – We Will Rock You | last aired Dec 29, 2026 | Rock
 The Beatles – Strawberry Fields Forever | last aired Dec 29, 2026 | Rock
@@ -100,5 +97,8 @@ Electric Light Orchestra – Evil Woman | last aired Dec 30, 2026 | Rock
 Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 30, 2026 | Disco / Dance
 Hariprasad Chaurasia – Bhupali | last aired Dec 30, 2026 | World / Global
 Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
+Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
+David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
+Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 30, 2026 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

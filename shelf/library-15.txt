@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 3:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 3:30pm PT.
 
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
-David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
-Joe Cocker – The Letter (Live At The Fillmore East/1970) | last aired Dec 30, 2026 | Blues
 Survivor – Eye of the Tiger | last aired Dec 30, 2026 | Rock
 King Crimson – The Sheltering Sky | last aired Dec 30, 2026 | Rock
 Patti Smith – Wing | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Santana – Black Magic Woman | last aired Dec 30, 2026 | Latin / Brasil
 Loreena McKennitt – The Holly and the Ivy (Live) | last aired Dec 30, 2026 | Christmas / Holiday
 Anne Clark – Our Darkness | last aired Dec 30, 2026 | Electronic
 Sting – Shape Of My Heart (My Songs Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Fleetwood Mac – Tusk | last aired Dec 30, 2026 | Rock
+David Bowie – Lazarus | last aired Dec 30, 2026 | Jazz
+Benny Goodman – Sing Sing Sing (With A Swing) (live) | last aired Dec 30, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

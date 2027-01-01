@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 3:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 3:30pm PT.
 
-Coldplay – Yellow | last aired Dec 24, 2026 | Alternative / Indie
 Eagles – Desperado (Live On MTV, 1994) | last aired Dec 24, 2026 | Country / Americana
 Sol Gabetta – Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired Dec 24, 2026 | Classical / Neo-Classical
 Al Stewart – Year of the Cat | last aired Dec 24, 2026 | Rock
@@ -16,7 +15,6 @@ Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 25, 2026 | Christmas / Holiday
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25, 2026 | Christmas / Holiday
 Luciano Pavarotti – Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired Dec 25, 2026 | Christmas / Holiday
-Nat King Cole – Nature Boy | last aired Dec 25, 2026 | Jazz
 Chuck Berry – Run Rudolph Run | last aired Dec 25, 2026 | Christmas / Holiday
 The Waitresses – Christmas Wrapping | last aired Dec 25, 2026 | Christmas / Holiday
 Eartha Kitt – Santa Baby | last aired Dec 25, 2026 | Christmas / Holiday
@@ -100,5 +98,7 @@ David Bowie – Dancing in the Street (2002 Remaster) | last aired Dec 26, 2026 
 David Bowie – Wild Is the Wind (2016 Remaster) | last aired Dec 26, 2026 | Pop
 Michael McDonald – I Keep Forgettin' (Every Time You're Near) | last aired Dec 26, 2026 | Rock
 Beyoncé – Crazy In Love | last aired Dec 26, 2026 | Hip-Hop / Rap
+Moby – Natural Blues | last aired Dec 26, 2026 | Electronic
+Durand Jones & The Indications – Witchoo | last aired Dec 26, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
