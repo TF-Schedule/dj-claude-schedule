@@ -1,8 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 7:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1801-1900). Updated Dec 31, 7:30pm PT.
 
-Milt Jackson – Bag's New Groove | last aired Dec 30 | Jazz
-Alfa Mist – Organic Rust | last aired Dec 30 | Trip-Hop
-John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30 | Jazz
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30 | Jazz
 Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Dec 30 | Jazz
 Kat Edmonson – All The Way | last aired Dec 30 | Pop
@@ -100,5 +97,8 @@ Santana – Samba Pa Ti | last aired Dec 31 | Latin / Brasil
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 31 | Soul / R&B
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 31 | World / Global
 Bonobo – Cirrus | last aired Dec 31 | Trip-Hop
+Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 31 | Other
+Federico Aubele – Postales | last aired Dec 31 | Trip-Hop
+Angus & Julia Stone – You're The One That I Want | last aired Dec 31 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

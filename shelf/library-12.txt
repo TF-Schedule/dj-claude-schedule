@@ -1,6 +1,5 @@
-Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 7:15pm PT.
+Your whole library in one list – 2078 titles, longest unplayed first (titles 1101-1200). Updated Dec 31, 7:30pm PT.
 
-Steely Dan – Jack of Speed (Album Version) | last aired Dec 26 | Jazz
 Howlin' Wolf – Smokestack Lightnin' | last aired Dec 26 | Blues
 Tina Turner – Private Dancer (Single Edit) | last aired Dec 26 | Rock
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26 | Jazz
@@ -100,5 +99,6 @@ Johnny Cash – Redemption Day (Album Version) | last aired Dec 27 | Country / A
 Nat King Cole – Autumn Leaves | last aired Dec 27 | Pop
 Kim Carnes – More Love | last aired Dec 27 | Rock
 Erik Grönwall – House of the Rising Sun | last aired Dec 27 | Rock
+Ailbhe Mcdonagh – Apres Un Reve | last aired Dec 27 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
