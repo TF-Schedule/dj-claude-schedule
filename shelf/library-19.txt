@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 7:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 7:41am PT.
 
-John Prine – Your Flag Decal Won't Get You into Heaven Anymore | last aired Jan 1 | Country / Americana
-Bruce Springsteen – Thunder Road | last aired Jan 1 | Country / Americana
-Townes Van Zandt – If I Needed You | last aired Jan 1 | Country / Americana
 Dolly Parton – I Will Always Love You | last aired Jan 1 | Country / Americana
 David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Jan 1 | Rock
 Stevie Wonder – Higher Ground (Album Version) | last aired Jan 1 | Soul / R&B
@@ -100,5 +97,8 @@ Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - Sep
 The Blind Boys Of Alabama – Amazing Grace | last aired Jan 1 | Soul / R&B
 Jim James – St. James Infirmary | last aired Jan 1 | Blues
 Nat King Cole – Nature Boy | last aired Jan 1 | Jazz
+Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Jan 1 | Latin / Brasil
+Howlin' Wolf – Smokestack Lightnin' | last aired Jan 1 | Blues
+Led Zeppelin – Whole Lotta Love (Remaster) | last aired Jan 1 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

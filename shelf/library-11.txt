@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 2, 7:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 2, 7:41am PT.
 
-Jimi Hendrix – Voodoo Child (Slight Return) | last aired Dec 26, 2026 | Blues
-Djivan Gasparyan – They Took My Love Away | last aired Dec 26, 2026 | World / Global
 Joe Hisaishi – アシタカとサン (from 'Princess Mononoke') | last aired Dec 26, 2026 | Soundtrack / Score
 Cat Power – The Greatest | last aired Dec 27, 2026 | Folk / Singer-Songwriter
 Elliott Smith – Angeles | last aired Dec 27, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Stevie Wonder – Living For The City (Album Version) | last aired Dec 28, 2026 
 Toto – Rosanna (Album Version) | last aired Dec 28, 2026 | Rock
 Derek & The Dominos – Layla (40th Anniversary Version / 2010 Remastered) | last aired Dec 28, 2026 | Blues
 Joe Hisaishi – The Path of the Wind (from 'My Neighbor Totoro') | last aired Dec 28, 2026 | Soundtrack / Score
+Boards of Canada – Roygbiv | last aired Dec 28, 2026 | Electronic
+Sufjan Stevens – Should Have Known Better | last aired Dec 28, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

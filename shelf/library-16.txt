@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 7:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 7:41am PT.
 
-INXS – Never Tear Us Apart | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Men At Work – Overkill | last aired Dec 31, 2026 | Alternative / Indie
-Kylie Minogue – Spinning Around | last aired Dec 31, 2026 | Disco / Dance
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 31, 2026 | Rock
 Hiatus Kaiyote – By Fire | last aired Dec 31, 2026 | Jazz
 Eiffel 65 – Blue (Flume Remix) | last aired Dec 31, 2026 | Electronic
@@ -100,5 +97,8 @@ Fiona Apple – Slow Like Honey | last aired Dec 31, 2026 | Jazz
 Mitski – My Love Mine All Mine | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Lana Del Rey – Salvatore | last aired Dec 31, 2026 | Pop
 Mikis Theodorakis – Zorba the Greek: Zorba's Dance | last aired Dec 31, 2026 | Soundtrack / Score
+Vangelis – La petite fille de la mer | last aired Dec 31, 2026 | Soundtrack / Score
+Abdullah Ibrahim – Water From An Ancient Well | last aired Dec 31, 2026 | Jazz
+George Michael Duet with Mary J. Blige – As (Album Version) | last aired Dec 31, 2026 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
