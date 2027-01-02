@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 11:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 11:30pm PT.
 
-Kraftwerk – Trans-Europe Express (2009 Remaster) | last aired Dec 31, 2026 | Pop
-Falco – Vienna Calling | last aired Dec 31, 2026 | Hip-Hop / Rap
 Peter Jablonski – Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired Dec 31, 2026 | Classical / Neo-Classical
 ABBA – Gimme! Gimme! Gimme! (A Man After Midnight) | last aired Dec 31, 2026 | Disco / Dance
 Pink Floyd – Coming Back to Life | last aired Dec 31, 2026 | Rock
@@ -100,5 +98,7 @@ Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec
 Chris Snelling – Le onde | last aired Dec 31, 2026 | Classical / Neo-Classical
 Hania Rani – Eden | last aired Dec 31, 2026 | Classical / Neo-Classical
 Brian Eno – Capsule | last aired Dec 31, 2026 | Electronic
+Ólafur Arnalds – saman | last aired Dec 31, 2026 | Classical / Neo-Classical
+Journey – Lights (Album Version) | last aired Jan 1 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
