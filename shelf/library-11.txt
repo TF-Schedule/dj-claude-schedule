@@ -1,4 +1,4 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 2, 3:39am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 2, 3:45am PT.
 
 Sister Sledge – Lost in Music (1995 Remaster) (LP Version) | last aired Dec 26, 2026 | Disco / Dance
 Dua Lipa – Don't Start Now | last aired Dec 26, 2026 | Disco / Dance
@@ -7,7 +7,6 @@ Diana Ross – I'm Coming Out | last aired Dec 26, 2026 | Soul / R&B
 Justice – D.A.N.C.E. | last aired Dec 26, 2026 | Electronic
 Michael Jackson – Thriller | last aired Dec 26, 2026 | Disco / Dance
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26, 2026 | Rock
-David Bowie – Life on Mars? (2015 Remaster) | last aired Dec 26, 2026 | Rock
 Queen – Somebody To Love | last aired Dec 26, 2026 | Soul / R&B
 Led Zeppelin – Stairway to Heaven (Remaster) | last aired Dec 26, 2026 | Rock
 Herbert Grönemeyer – Mensch (Remastered 2016) | last aired Dec 26, 2026 | Rock
@@ -100,5 +99,6 @@ The Tallest Man On Earth – The Gardener | last aired Dec 28, 2026 | Folk / Sin
 The Beatles – Octopus's Garden (Remastered) | last aired Dec 28, 2026 | Rock
 Chicane – Saltwater | last aired Dec 28, 2026 | Electronic
 Juli – Perfekte Welle | last aired Dec 28, 2026 | Rock
+The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 28, 2026 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
