@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 11:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 11:45pm PT.
 
-Arctic Monkeys – 505 | last aired Dec 29, 2026 | Alternative / Indie
-Eva Cassidy – Route 66 (Nightbird) | last aired Dec 29, 2026 | Blues
 Boyz II Men – End Of The Road (Album Version) | last aired Dec 29, 2026 | Soul / R&B
 Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 29, 2026 | Jazz
 Nat King Cole – L-O-V-E | last aired Dec 29, 2026 | Pop
@@ -34,7 +32,6 @@ Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026
 Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
 Nils Frahm – All Melody | last aired Dec 29, 2026 | Classical / Neo-Classical
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 29, 2026 | Classical / Neo-Classical
-Grouper – Alien Observer | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Michael Brook – Ultramarine | last aired Dec 29, 2026 | Electronic
 Patti Smith – People Have the Power | last aired Dec 29, 2026 | Rock
 Electric Light Orchestra – Evil Woman | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ David Bowie – Space Oddity | last aired Dec 30, 2026 | Rock
 Dolly Parton – Jolene | last aired Dec 30, 2026 | Country / Americana
 Blondie – Call Me | last aired Dec 30, 2026 | Disco / Dance
 Toto – Africa | last aired Dec 30, 2026 | Rock
+Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30, 2026 | Latin / Brasil
+Gary Moore – Parisienne Walkways | last aired Dec 30, 2026 | Blues
+Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
