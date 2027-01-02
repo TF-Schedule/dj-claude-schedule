@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 7:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 8:00am PT.
 
-Los Enanitos Verdes – Lamento Boliviano | last aired Dec 28, 2026 | Rock
-The Supremes – Automatically Sunshine | last aired Dec 28, 2026 | Soul / R&B
 Boney M. – Sunny | last aired Dec 28, 2026 | Disco / Dance
 John Mayer – New Light | last aired Dec 28, 2026 | Rock
 Smash Mouth – Walkin' On The Sun | last aired Dec 28, 2026 | Rock
@@ -100,5 +98,7 @@ Erykah Badu – On & On | last aired Dec 29, 2026 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29, 2026 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 29, 2026 | Soul / R&B
 Stevie Wonder – Sir Duke | last aired Dec 29, 2026 | Soul / R&B
+Pearl Jam – Yellow Ledbetter | last aired Dec 29, 2026 | Alternative / Indie
+David Bowie – Warszawa (2017 Remaster) | last aired Dec 29, 2026 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

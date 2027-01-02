@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 7:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 8:00am PT.
 
-Home – We're Finally Landing | last aired Dec 30, 2026 | Electronic
-Kate Bush – Coffee Homeground | last aired Dec 30, 2026 | Alternative / Indie
-Maria McKee – Life Is Sweet | last aired Dec 30, 2026 | Alternative / Indie
 Portishead – It Could Be Sweet | last aired Dec 30, 2026 | Trip-Hop
 Neil Diamond – Sweet Caroline | last aired Dec 30, 2026 | Rock
 Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Gilberto Gil – Aquele Abraço | last aired Dec 30, 2026 | Latin / Brasil
 Barbara Pravi – Voilà | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Ricchi E Poveri – Sarà perché ti amo | last aired Dec 30, 2026 | Disco / Dance
 Zoé – Labios Rotos (Live 8.11.14) | last aired Dec 30, 2026 | Latin / Brasil
+Gianna Nannini – La differenza (Gold) | last aired Dec 30, 2026 | Rock
+Grand Corps Malade – Mais je t'aime | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Cardiacs – Big Ship | last aired Dec 30, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 7:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 8:00am PT.
 
-Dolly Parton – I Will Always Love You | last aired Jan 1 | Country / Americana
-David Bowie – Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired Jan 1 | Rock
-Stevie Wonder – Higher Ground (Album Version) | last aired Jan 1 | Soul / R&B
-Fleetwood Mac – Go Your Own Way (2004 Remaster) | last aired Jan 1 | Rock
 Pornophonique – Son Of A Preacher Man | last aired Jan 1 | Alternative / Indie
 Talk Talk – New Grass | last aired Jan 1 | Rock
 Paul Simon – Further to Fly | last aired Jan 1 | Country / Americana
@@ -100,5 +96,9 @@ Nat King Cole – Nature Boy | last aired Jan 1 | Jazz
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Jan 1 | Latin / Brasil
 Howlin' Wolf – Smokestack Lightnin' | last aired Jan 1 | Blues
 Led Zeppelin – Whole Lotta Love (Remaster) | last aired Jan 1 | Rock
+Queen – Under Pressure (Remastered 2011) | last aired Jan 1 | Rock
+Claire Chevallier – Je te veux | last aired Jan 1 | Classical / Neo-Classical
+Sun's Signature – Golden Air | last aired Jan 1 | Alternative / Indie
+Booker T. & The M.G.'s – Time Is Tight (Live) | last aired Jan 1 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

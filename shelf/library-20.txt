@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 7:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 8:00am PT.
 
-Queen – Under Pressure (Remastered 2011) | last aired Jan 1 | Rock
-Claire Chevallier – Je te veux | last aired Jan 1 | Classical / Neo-Classical
-Sun's Signature – Golden Air | last aired Jan 1 | Alternative / Indie
-Booker T. & The M.G.'s – Time Is Tight (Live) | last aired Jan 1 | Soul / R&B
 David Bowie – Golden Years (2016 Remaster) | last aired Jan 1 | Soul / R&B
 The Beatles – Golden Slumbers (Remastered) | last aired Jan 1 | Classical / Neo-Classical
 Petit Biscuit – Sunset Lover | last aired Jan 1 | Electronic
@@ -100,5 +96,9 @@ The Rah Band – Clouds Across the Moon | last aired Jan 2 | Disco / Dance
 Portishead – Wandering Star | last aired Jan 2 | Trip-Hop
 David Sylvian – Darkest Dreaming | last aired Jan 2 | World / Global
 Sophie Hunger – Supermoon | last aired Jan 2 | Alternative / Indie
+Bill Monroe & His Blue Grass Boys – Blue Moon Of Kentucky | last aired Jan 2 | Country / Americana
+M83 – Midnight City | last aired Jan 2 | Alternative / Indie
+David Bowie – Moonage Daydream (2012 Remaster) | last aired Jan 2 | Rock
+Shakatak – Night Birds | last aired Jan 2 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
