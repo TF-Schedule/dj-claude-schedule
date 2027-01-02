@@ -1,4 +1,4 @@
-Threads – 256 records on your shelf whose story leads to another artist you also have. Follow a thread: play the record, then one by the artist it points to, and tell the connection. Most visited crossroads: Etta James (6), Mark Knopfler (6), Michael McDonald (6), Stevie Wonder (5), Booker T. Jones (4), David Bowie (4), Freddie Mercury (4), Gorillaz (4), John Coltrane (4), John Lennon (4), Mark Hollis (4), Nina Simone (4), Aretha Franklin (3), Bill Evans (3), Brian Eno (3). Updated Jan 1, 4:30pm PT.
+Threads – 260 records on your shelf whose story leads to another artist you also have. Follow a thread: play the record, then one by the artist it points to, and tell the connection. Most visited crossroads: Etta James (6), Mark Knopfler (6), Michael McDonald (6), Stevie Wonder (5), Booker T. Jones (4), David Bowie (4), Freddie Mercury (4), Gorillaz (4), John Coltrane (4), John Lennon (4), Mark Hollis (4), Nina Simone (4), Aretha Franklin (3), Bill Evans (3), Brian Eno (3). Updated Jan 1, 4:45pm PT.
 
 8-Bit Arcade – The Moon Cave (8-Bit Gorillaz, Asha Puthli, Bobby Womack, Dave Jolicoeur, Jalen Ngonda & Black Thought Emulation)
   → Gorillaz → then De La Soul (on the shelf: Gorillaz – Souk Eye · Gorillaz – Empire Ants (feat. Little Dragon) · Gorillaz – Rock the House)
@@ -124,7 +124,7 @@ Crazy Town – Butterfly
   → Red Hot Chili Peppers (on the shelf: Red Hot Chili Peppers – Californication · Red Hot Chili Peppers – Higher Ground (2014 Remaster))
 
 Crosby, Stills, Nash & Young – Helpless
-  → Joni Mitchell → then Etta James (on the shelf: Joni Mitchell – At Last (LP Version) · Joni Mitchell – A Case of You · Joni Mitchell – River)
+  → Joni Mitchell → then Etta James (on the shelf: Joni Mitchell – At Last (LP Version) · Joni Mitchell – River · Joni Mitchell – A Case of You)
 
 Cyndi Lauper – At Last (Album Version)
   → Lou Rawls → then Baby Face Willette, Etta James (on the shelf: Lou Rawls – At Last)
@@ -211,7 +211,7 @@ Electric Light Orchestra – Telephone Line
   → Jeff Lynne (on the shelf: Jeff Lynne – At Last)
 
 Elvis Costello – Almost Blue
-  → Chet Baker (on the shelf: Chet Baker – Almost Blue · Chet Baker – My Funny Valentine · Chet Baker – You Don't Know What Love Is)
+  → Chet Baker (on the shelf: Chet Baker – My Funny Valentine · Chet Baker – You Don't Know What Love Is · Chet Baker – Almost Blue)
 
 Elvis Presley – Can't Help Falling in Love
   → David Bowie → then Brian Eno, Frank Sinatra, John Lennon, Marvin Gaye (on the shelf: David Bowie – Breaking Glass (2017 Remaster) · David Bowie – Dollar Days · David Bowie – Subterraneans (2017 Remaster))
@@ -292,6 +292,9 @@ George Michael – Somebody to Love (Album Version)
 George Michael Duet with Mary J. Blige – As (Album Version)
   → Stevie Wonder → then Bob Marley & The Wailers, Duke Ellington, Jeff Beck, Red Hot Chili Peppers (on the shelf: Stevie Wonder – As · Stevie Wonder – Go Home · Stevie Wonder – Living For The City (Album Version))
 
+Georgijs Osokins – Pärt: Fratres (Transc. Osokins for Piano)
+  → Arvo Pärt → then Angèle Dubeau (on the shelf: Arvo Pärt – Spiegel im spiegel)
+
 Geraint Watkins – At Last
   → Mark Knopfler (on the shelf: Mark Knopfler – The Long Road)
   → Paul McCartney (on the shelf: Paul McCartney – Monkberry Moon Delight (2012 Remaster) · Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) · Paul McCartney – Maybe I’m Amazed (2011 Remaster))
@@ -324,7 +327,7 @@ Her's – Blue Lips
   → Roy Orbison (on the shelf: Roy Orbison – Oh, Pretty Woman)
 
 Herbie Hancock – Court And Spark
-  → Joni Mitchell → then Etta James (on the shelf: Joni Mitchell – At Last (LP Version) · Joni Mitchell – A Case of You · Joni Mitchell – River)
+  → Joni Mitchell → then Etta James (on the shelf: Joni Mitchell – At Last (LP Version) · Joni Mitchell – River · Joni Mitchell – A Case of You)
   → Norah Jones (on the shelf: Norah Jones – The Christmas Waltz · Norah Jones – Summertime Blue)
 
 Icona Pop – I Love It (feat. Charli XCX)
@@ -405,7 +408,7 @@ LeAnn Rimes – Blue
   → Patsy Cline → then Willie Nelson (on the shelf: Patsy Cline – Strange · Patsy Cline – Crazy (Single Version))
 
 Led Zeppelin – Going to California (Remaster)
-  → Joni Mitchell → then Etta James (on the shelf: Joni Mitchell – At Last (LP Version) · Joni Mitchell – A Case of You · Joni Mitchell – River)
+  → Joni Mitchell → then Etta James (on the shelf: Joni Mitchell – At Last (LP Version) · Joni Mitchell – River · Joni Mitchell – A Case of You)
 
 Led Zeppelin – Whole Lotta Love (Remaster)
   → Jeff Buckley → then Jeff Beck, Nina Simone (on the shelf: Jeff Buckley – Lover, You Should've Come Over · Jeff Buckley – Hallelujah · Jeff Buckley – Calling You (Live))
@@ -773,6 +776,13 @@ Tina Turner – The Best
 Tom Misch – It Runs Through Me (feat. De La Soul)
   → De La Soul (on the shelf: De La Soul – Me Myself and I)
 
+Townes Van Zandt – If I Needed You
+  → Emmylou Harris → then Dolly Parton (on the shelf: Emmylou Harris – Mister Sandman)
+
+Townes Van Zandt – Pancho and Lefty (2015 Remaster)
+  → Emmylou Harris → then Dolly Parton (on the shelf: Emmylou Harris – Mister Sandman)
+  → Willie Nelson (on the shelf: Willie Nelson – On the Road Again)
+
 Tracy Chapman – Fast Car (LP Version)
   → Stevie Wonder → then Bob Marley & The Wailers, Duke Ellington, Jeff Beck, Red Hot Chili Peppers (on the shelf: Stevie Wonder – As · Stevie Wonder – Go Home · Stevie Wonder – Living For The City (Album Version))
 
@@ -793,6 +803,9 @@ Vinicius Cantuaria – Lua e Estrela
 
 Wings – Goodnight Tonight (Single Version)
   → Paul McCartney (on the shelf: Paul McCartney – Monkberry Moon Delight (2012 Remaster) · Paul McCartney – Wonderful Christmastime [Full Length Version] (Remastered) · Paul McCartney – Maybe I’m Amazed (2011 Remaster))
+
+Wynton Marsalis – Heebie Jeebies
+  → Louis Armstrong (on the shelf: Louis Armstrong – 'Zat You, Santa Claus? (Single Version))
 
 Yellow Magic Orchestra – Behind the Mask (2018 Bob Ludwig Remastering)
   → Eric Clapton (on the shelf: Eric Clapton – Change the World)

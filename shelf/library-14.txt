@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 4:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 4:45pm PT.
 
-Stevie Wonder – You Haven't Done Nothin' | last aired Dec 29, 2026 | Soul / R&B
 Supertramp – School (Remastered 2010) | last aired Dec 29, 2026 | Rock
 Tori Amos – A Sorta Fairytale (2023 Remaster) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Herbie Hancock – Chameleon | last aired Dec 29, 2026 | Jazz
@@ -47,7 +46,6 @@ Louis Prima – Jump, Jive, An' Wail (Remastered) | last aired Dec 29, 2026 | Ja
 Nat King Cole – L-O-V-E | last aired Dec 29, 2026 | Pop
 The Civil Wars – Poison & Wine | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 The Cinematic Orchestra – To Build A Home | last aired Dec 29, 2026 | Trip-Hop
-Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Dec 29, 2026 | Soundtrack / Score
 Ennio Morricone – The Ecstasy of Gold | last aired Dec 29, 2026 | Soundtrack / Score
 John Williams – Theme From Superman (Concert Version) | last aired Dec 29, 2026 | Soundtrack / Score
 Berlin – Take My Breath Away | last aired Dec 29, 2026 | Soundtrack / Score
@@ -63,7 +61,6 @@ Led Zeppelin – Over the Hills and Far Away (Remaster) | last aired Dec 29, 202
 Jeff Buckley – So Real | last aired Dec 29, 2026 | Alternative / Indie
 Jeff Buckley – Dream Brother | last aired Dec 29, 2026 | Alternative / Indie
 Radiohead – Weird Fishes / Arpeggi | last aired Dec 29, 2026 | Alternative / Indie
-Joni Mitchell – A Case of You | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Elliott Smith – Independence Day | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Cocteau Twins – Ivo | last aired Dec 29, 2026 | Alternative / Indie
 Julie London – Cry Me A River | last aired Dec 29, 2026 | Jazz
@@ -100,5 +97,8 @@ The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30, 2026 |
 Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30, 2026 | Pop
 Madness – Our House | last aired Dec 30, 2026 | Reggae / Dub
 The Clash – London Calling | last aired Dec 30, 2026 | Alternative / Indie
+Talk Talk – Such a Shame (1997 Remaster) | last aired Dec 30, 2026 | Pop
+Visage – Fade To Grey | last aired Dec 30, 2026 | Alternative / Indie
+Spandau Ballet – Gold (2003 Remaster) | last aired Dec 30, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

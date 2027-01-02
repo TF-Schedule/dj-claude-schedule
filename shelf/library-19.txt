@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 4:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 4:45pm PT.
 
-Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 31, 2026 | Jazz
-Paul Simon – You Can Call Me Al | last aired Dec 31, 2026 | Country / Americana
-Fleetwood Mac – Albatross | last aired Dec 31, 2026 | Blues
-Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 31, 2026 | Reggae / Dub
 Miles Davis – Blue in Green | last aired Dec 31, 2026 | Jazz
 Ólafur Arnalds – Near Light | last aired Dec 31, 2026 | Classical / Neo-Classical
 Talk Talk – After The Flood | last aired Dec 31, 2026 | Rock
@@ -82,7 +78,7 @@ Brian Eno – Capsule | last aired Dec 31, 2026 | Electronic
 Ólafur Arnalds – saman | last aired Dec 31, 2026 | Classical / Neo-Classical
 Journey – Lights (Album Version) | last aired Jan 1 | Rock
 U2 – New Year's Day (Remastered 2008) | last aired Jan 1 | Alternative / Indie
-Nathan Milstein – Partita No. 2 for Solo Violin in D Minor, BWV 1004 - J.S. Bach: Partita No. 2 for Solo Violin in D Minor, BWV 1004: V. Chaconne | last aired Jan 1 | Other
+Nathan Milstein – Partita No. 2 for Solo Violin in D Minor, BWV 1004 - J.S. Bach: Partita No. 2 for Solo Violin in D Minor, BWV 1004: V. Chaconne | last aired Jan 1 | Classical / Neo-Classical
 Otis Redding – (Sittin' On) the Dock of the Bay | last aired Jan 1 | Soul / R&B
 The Cranberries – Dreams | last aired Jan 1 | Alternative / Indie
 Grateful Dead – Eyes of the World | last aired Jan 1 | Rock
@@ -100,5 +96,9 @@ Neuro-sama – NEVER | last aired Jan 1 | Electronic
 Gorillaz – Pac-Man (feat. ScHoolboy Q) | last aired Jan 1 | Hip-Hop / Rap
 The Rolling Stones – You Can't Always Get What You Want | last aired Jan 1 | Rock
 Al Green – Let's Stay Together | last aired Jan 1 | Soul / R&B
+Sleeping At Last – Saturn | last aired Jan 1 | Folk / Singer-Songwriter
+Moby – One of These Mornings | last aired Jan 1 | Electronic
+Robert Fripp – Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) | last aired Jan 1 | Electronic
+Jack Johnson – Better Together | last aired Jan 1 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
