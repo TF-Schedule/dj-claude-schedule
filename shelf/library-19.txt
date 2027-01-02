@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 9:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 9:15pm PT.
 
-Norah Jones – The Christmas Waltz | last aired Dec 31, 2026 | Christmas / Holiday
-Lou Reed – Goodnight Ladies | last aired Dec 31, 2026 | Rock
 Chavela Vargas – La llorona | last aired Dec 31, 2026 | Latin / Brasil
 Zoé – Vía Láctea | last aired Dec 31, 2026 | Pop
 Luis Miguel – La Mentira | last aired Dec 31, 2026 | Latin / Brasil
@@ -100,5 +98,7 @@ Kings Of Convenience – Rocky Trail | last aired Jan 1 | Folk / Singer-Songwrit
 Stevie Wonder – Golden Lady | last aired Jan 1 | Soul / R&B
 Fleetwood Mac – Dreams (2004 Remaster) | last aired Jan 1 | Rock
 The Sundays – Wild Horses | last aired Jan 1 | Alternative / Indie
+Jill Scott – Golden | last aired Jan 1 | Soul / R&B
+The Postal Service – Such Great Heights (Remastered) | last aired Jan 1 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
