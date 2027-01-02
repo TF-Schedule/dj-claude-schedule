@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 1:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 1:15am PT.
 
-Daft Punk – Around the World | last aired Dec 31, 2026 | Electronic
-Wings – Goodnight Tonight (Single Version) | last aired Dec 31, 2026 | Disco / Dance
-Jhayco – Habibi | last aired Dec 31, 2026 | Reggae / Dub
-Brian Eno – Spinning Away | last aired Dec 31, 2026 | Electronic
 Van Halen – Jump (2015 Remaster) | last aired Dec 31, 2026 | Rock
 Journey – Don't Stop Believin' (Album Version) | last aired Dec 31, 2026 | Rock
 Bruno Mars – I Just Might | last aired Dec 31, 2026 | Pop
@@ -100,5 +96,9 @@ The Cure – Plainsong (Remastered) | last aired Dec 31, 2026 | Alternative / In
 David Bowie – "Heroes" (2017 Remaster) | last aired Dec 31, 2026 | Rock
 The Cure – Lovesong (2010 Remaster) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Cesária Evora – Sodade | last aired Dec 31, 2026 | World / Global
+Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 31, 2026 | World / Global
+Amadou & Mariam – M' Bife | last aired Dec 31, 2026 | World / Global
+Tinariwen – Sastanàqqàm | last aired Dec 31, 2026 | Blues
+Mory Kante – Yeke Yeke (Album Version) | last aired Dec 31, 2026 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

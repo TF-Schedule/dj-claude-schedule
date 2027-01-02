@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 2, 1:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 2, 1:15am PT.
 
-Louis Armstrong – 'Zat You, Santa Claus? (Single Version) | last aired Dec 25, 2026 | Christmas / Holiday
-Sufjan Stevens – That Was the Worst Christmas Ever! | last aired Dec 25, 2026 | Christmas / Holiday
-Brenda Lee – Rockin' Around The Christmas Tree | last aired Dec 25, 2026 | Christmas / Holiday
-Ella Fitzgerald – Sleigh Ride | last aired Dec 25, 2026 | Christmas / Holiday
 Nek – Fatti avanti amore (feat. Jovanotti) (5030 version) | last aired Dec 25, 2026 | Disco / Dance
 Diana Krall – Christmas Time Is Here | last aired Dec 25, 2026 | Christmas / Holiday
 Ben Howard – Only Love | last aired Dec 25, 2026 | Folk / Singer-Songwriter
@@ -100,5 +96,9 @@ Player – Baby Come Back | last aired Dec 26, 2026 | Rock
 Steely Dan – Jack of Speed (Album Version) | last aired Dec 26, 2026 | Jazz
 Steely Dan – Almost Gothic (Album Version) | last aired Dec 26, 2026 | Jazz
 Roy Orbison – Oh, Pretty Woman | last aired Dec 26, 2026 | Rock
+Kate Bush – Suspended In Gaffa (2018 Remaster) | last aired Dec 26, 2026 | Alternative / Indie
+Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26, 2026 | Soul / R&B
+David Bowie – Slow Burn | last aired Dec 26, 2026 | Rock
+Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26, 2026 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

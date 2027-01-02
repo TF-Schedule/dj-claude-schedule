@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 1:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 1:15am PT.
 
-Marvin Gaye – What's Going On | last aired Dec 28, 2026 | Soul / R&B
-R.E.M. – Orange Crush (Remastered) | last aired Dec 28, 2026 | Alternative / Indie
-Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28, 2026 | Folk / Singer-Songwriter
-Sinéad O'Connor – Nothing Compares 2 U (2009 Remaster) | last aired Dec 28, 2026 | Soul / R&B
 Anita Baker – Caught Up in the Rapture (LP Version) | last aired Dec 28, 2026 | Jazz
 Fiona Apple – Better Version Of Me (Album Version) | last aired Dec 28, 2026 | Alternative / Indie
 The Smashing Pumpkins – 1979 | last aired Dec 28, 2026 | Alternative / Indie
@@ -100,5 +96,9 @@ Joe Hisaishi – a Wish to the Moon | last aired Dec 28, 2026 | Jazz
 The Bulgarian Voices Angelite – Utopia | last aired Dec 28, 2026 | World / Global
 The Beatles – This Boy (Remastered) | last aired Dec 28, 2026 | Rock
 Vince Guaraldi Trio – Christmas Time Is Here (Instrumental) | last aired Dec 28, 2026 | Christmas / Holiday
+Tim Hecker – Harmony in Blue I | last aired Dec 28, 2026 | Electronic
+Eluvium – Taken | last aired Dec 28, 2026 | Electronic
+Tim Hecker – In the Fog I | last aired Dec 29, 2026 | Electronic
+John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
