@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 5:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 5:15pm PT.
 
-Martha And The Muffins – Echo Beach | last aired Dec 30, 2026 | Alternative / Indie
-Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 30, 2026 | Soundtrack / Score
 Sea Power – Instrument of Surrender | last aired Dec 30, 2026 | Soundtrack / Score
 Gigi Perez – Sailor Song | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Home – We're Finally Landing | last aired Dec 30, 2026 | Electronic
@@ -100,5 +98,7 @@ Iggy Pop – Mass Production | last aired Dec 30, 2026 | Rock
 Soundgarden – Holy Water (Album Version) | last aired Dec 30, 2026 | Alternative / Indie
 Kate Bush – Get Out Of My House (2018 Remaster) | last aired Dec 30, 2026 | Alternative / Indie
 Wolf Alice – Don't Delete The Kisses | last aired Dec 30, 2026 | Alternative / Indie
+Bikini Kill – Rebel Girl | last aired Dec 30, 2026 | Alternative / Indie
+The Cure – The Last Day Of Summer | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

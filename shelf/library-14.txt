@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 5:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 5:15pm PT.
 
-Igor Levit – Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, "Moonlight" - I. Adagio sostenuto | last aired Dec 29, 2026 | Classical / Neo-Classical
 Igor Levit – Piano Sonata No. 17 in D minor, Op. 31, No. 2, "Tempest" - III. Allegretto | last aired Dec 29, 2026 | Classical / Neo-Classical
 Beatrice Rana – Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired Dec 29, 2026 | Classical / Neo-Classical
 Victor Babin – Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) | last aired Dec 29, 2026 | Classical / Neo-Classical
@@ -62,7 +61,6 @@ Elliott Smith – Independence Day | last aired Dec 29, 2026 | Folk / Singer-Son
 Cocteau Twins – Ivo | last aired Dec 29, 2026 | Alternative / Indie
 Julie London – Cry Me A River | last aired Dec 29, 2026 | Jazz
 John Coltrane – Lush Life | last aired Dec 29, 2026 | Jazz
-Donny Hathaway – A Song for You | last aired Dec 29, 2026 | Soul / R&B
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 29, 2026 | Soul / R&B
 Miles Davis – Flamenco Sketches | last aired Dec 29, 2026 | Jazz
 Chet Baker – My Funny Valentine | last aired Dec 29, 2026 | Jazz
@@ -100,5 +98,7 @@ Spandau Ballet – Gold (2003 Remaster) | last aired Dec 30, 2026 | Alternative 
 The Orb – Blue Room (Live) | last aired Dec 30, 2026 | Electronic
 Bryan Ferry – Reason or Rhyme | last aired Dec 30, 2026 | Electronic
 Bobby Darin – Beyond the Sea | last aired Dec 30, 2026 | Jazz
+Martha And The Muffins – Echo Beach | last aired Dec 30, 2026 | Alternative / Indie
+Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 30, 2026 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
