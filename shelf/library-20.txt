@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 2:36am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 2:45am PT.
 
-Eric B. & Rakim – Paid In Full | last aired Jan 1 | Hip-Hop / Rap
-Ben E. King – Stand By Me | last aired Jan 1 | Soul / R&B
 Arcadia – The Promise (2010 Remaster) | last aired Jan 1 | Pop
 Extreme – More Than Words | last aired Jan 1 | Folk / Singer-Songwriter
 My Chemical Romance – I'm Not Okay (I Promise) | last aired Jan 1 | Alternative / Indie
@@ -100,5 +98,7 @@ Zaz – Champs-Elysées | last aired Jan 1 | Jazz
 Khruangbin – Time (You and I) | last aired Jan 1 | Soul / R&B
 Clannad – Theme From Harry's Game | last aired Jan 1 | Pop
 Cesária Evora – Petit pays | last aired Jan 1 | World / Global
+Al Green – The Lord Will Make a Way | last aired Jan 1 | Soul / R&B
+The Magnetic Fields – Born on a Train | last aired Jan 1 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

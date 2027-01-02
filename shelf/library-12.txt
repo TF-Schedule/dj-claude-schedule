@@ -1,8 +1,7 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 2:36am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 2:45am PT.
 
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 28, 2026 | Christmas / Holiday
 New Order – Blue Monday (2016 Remaster) | last aired Dec 28, 2026 | Pop
-Daft Punk – One More Time | last aired Dec 28, 2026 | Electronic
 Moby – In My Heart | last aired Dec 28, 2026 | Soul / R&B
 Phoenix – Lisztomania | last aired Dec 28, 2026 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 28, 2026 | Electronic
@@ -38,7 +37,6 @@ Aaliyah – Rock The Boat | last aired Dec 28, 2026 | Soul / R&B
 The Beatles – Yesterday (Remastered) | last aired Dec 28, 2026 | Folk / Singer-Songwriter
 Electric Light Orchestra – Yours Truly, 2095 | last aired Dec 28, 2026 | Rock
 Steely Dan – Time Out Of Mind | last aired Dec 28, 2026 | Jazz
-Wilson Pickett – In the Midnight Hour | last aired Dec 28, 2026 | Soul / R&B
 Djivan Gasparyan – Together Forever | last aired Dec 28, 2026 | World / Global
 Sophie Hunger – Le vent nous portera | last aired Dec 28, 2026 | World / Global
 Cartola – As Rosas Não Falam | last aired Dec 28, 2026 | Latin / Brasil
@@ -100,5 +98,7 @@ Phoebe Bridgers – Kyoto | last aired Dec 29, 2026 | Alternative / Indie
 Eluvium – Indoor Swimming At The Space Station | last aired Dec 29, 2026 | Electronic
 Hammock – Maybe They Will Sing for Us Tomorrow | last aired Dec 29, 2026 | Electronic
 Explosions In The Sky – Your Hand in Mine | last aired Dec 29, 2026 | Rock
+Cowboy Junkies – Sweet Jane | last aired Dec 29, 2026 | Country / Americana
+Alabama 3 – Woke Up This Morning | last aired Dec 29, 2026 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt
