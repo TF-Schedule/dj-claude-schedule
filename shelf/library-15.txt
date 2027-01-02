@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 10:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 10:30pm PT.
 
-Fito Páez – El amor después del amor | last aired Dec 30, 2026 | Latin / Brasil
-Joe Cocker – With A Little Help From My Friends | last aired Dec 30, 2026 | Blues
-The Chordettes – Mr. Sandman | last aired Dec 30, 2026 | Pop
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30, 2026 | Country / Americana
 Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
 David Bowie – Space Oddity | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30, 2026
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
 Kat Edmonson – All The Way | last aired Dec 30, 2026 | Pop
 Grover Washington Jr. – Mister Magic | last aired Dec 30, 2026 | Jazz
+GoGo Penguin – Raven | last aired Dec 30, 2026 | Jazz
+Ben Allison – D.A.V.E. | last aired Dec 30, 2026 | Jazz
+Snarky Puppy – Lingus (Alternate Take) | last aired Dec 30, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

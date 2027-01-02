@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 10:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 10:30pm PT.
 
-Herbie Hancock – Court And Spark | last aired Dec 29, 2026 | Jazz
-Portishead – Wandering Star | last aired Dec 29, 2026 | Trip-Hop
 Cyndi Lauper – All Through the Night | last aired Dec 29, 2026 | Alternative / Indie
 Sophie Hunger – Supermoon | last aired Dec 29, 2026 | Alternative / Indie
 Shakatak – Night Birds | last aired Dec 29, 2026 | Jazz
@@ -85,7 +83,6 @@ Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 30, 20
 Anne Clark – Hope Road (A-Z Route) | last aired Dec 30, 2026 | Electronic
 Sufjan Stevens – Mystery of Love | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Yann Tiersen – La valse d'Amélie | last aired Dec 30, 2026 | Soundtrack / Score
-Charles Lloyd & The Marvels – You Are So Beautiful | last aired Dec 30, 2026 | Jazz
 Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30, 2026 | Alternative / Indie
 Little River Band – Cool Change | last aired Dec 30, 2026 | Rock
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 30, 2026 | Soul / R&B
@@ -100,5 +97,8 @@ Masego – Tadow | last aired Dec 30, 2026 | Jazz
 Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 30, 2026 | Soul / R&B
 Breakestra – Back At The Boathouse | last aired Dec 30, 2026 | Soul / R&B
 Tina Turner – The Best | last aired Dec 30, 2026 | Rock
+Fito Páez – El amor después del amor | last aired Dec 30, 2026 | Latin / Brasil
+Joe Cocker – With A Little Help From My Friends | last aired Dec 30, 2026 | Blues
+The Chordettes – Mr. Sandman | last aired Dec 30, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
