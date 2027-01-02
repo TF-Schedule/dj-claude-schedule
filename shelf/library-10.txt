@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 10:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 1, 10:15pm PT.
 
-A Winged Victory For The Sullen – Steep Hills of Vicodin Tears | last aired Dec 24, 2026 | Electronic
-Tim Hecker – Black Refraction | last aired Dec 24, 2026 | Electronic
 Mahalia Jackson – Silent Night, Holy Night (Album Version) | last aired Dec 24, 2026 | Christmas / Holiday
 Mariah Carey – All I Want for Christmas Is You | last aired Dec 25, 2026 | Christmas / Holiday
 Amy Winehouse – I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired Dec 25, 2026 | Christmas / Holiday
@@ -100,5 +98,7 @@ Tom Petty – I Won't Back Down | last aired Dec 26, 2026 | Country / Americana
 Alabama 3 – Thank you | last aired Dec 26, 2026 | Alternative / Indie
 John Coltrane – My Favorite Things | last aired Dec 26, 2026 | Jazz
 Club Nouveau – Lean On Me | last aired Dec 26, 2026 | Soul / R&B
+Kenny Rogers – The Gambler | last aired Dec 26, 2026 | Country / Americana
+Murray Head – One Night In Bangkok (From “Chess” / Remastered 2016) | last aired Dec 26, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt

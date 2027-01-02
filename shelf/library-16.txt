@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 10:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 10:15pm PT.
 
-Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
-Kat Edmonson – All The Way | last aired Dec 30, 2026 | Pop
-Grover Washington Jr. – Mister Magic | last aired Dec 30, 2026 | Jazz
 GoGo Penguin – Raven | last aired Dec 30, 2026 | Jazz
 Ben Allison – D.A.V.E. | last aired Dec 30, 2026 | Jazz
 Snarky Puppy – Lingus (Alternate Take) | last aired Dec 30, 2026 | Jazz
@@ -100,5 +97,8 @@ Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 31, 2
 Hiatus Kaiyote – By Fire | last aired Dec 31, 2026 | Jazz
 Eiffel 65 – Blue (Flume Remix) | last aired Dec 31, 2026 | Electronic
 AC/DC – Thunderstruck | last aired Dec 31, 2026 | Rock
+King Gizzard & The Lizard Wizard – Crumbling Castle | last aired Dec 31, 2026 | Rock
+George Telek – Midal | last aired Dec 31, 2026 | World / Global
+Bee Gees – Night Fever (From "Saturday Night Fever" Soundtrack) | last aired Dec 31, 2026 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

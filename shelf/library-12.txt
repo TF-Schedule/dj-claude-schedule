@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 10:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 10:15pm PT.
 
-Lisa Gerrard – Until We Meet Again | last aired Dec 27, 2026 | Classical / Neo-Classical
-Angélique Kidjo – Malaika | last aired Dec 27, 2026 | World / Global
 Susumu Yokota – Saku | last aired Dec 27, 2026 | Classical / Neo-Classical
 A-Ha – Summer Moved On (2019 Remaster) | last aired Dec 27, 2026 | Folk / Singer-Songwriter
 Dot Allison – Bleached By The Sun | last aired Dec 27, 2026 | Alternative / Indie
@@ -100,5 +98,7 @@ Post Malone – Chemical | last aired Dec 28, 2026 | Pop
 Sampagne – 365 | last aired Dec 28, 2026 | Electronic
 Post Malone – Circles | last aired Dec 28, 2026 | Rock
 Michael Jackson – Stranger in Moscow | last aired Dec 28, 2026 | Soul / R&B
+Jim Croce – Operator (That's Not the Way It Feels) | last aired Dec 28, 2026 | Rock
+The Replacements – Answering Machine | last aired Dec 28, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

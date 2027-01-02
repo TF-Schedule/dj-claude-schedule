@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 10:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 10:15pm PT.
 
-The Beatles – Lucy In The Sky With Diamonds (Remastered 2009) | last aired Dec 29, 2026 | Rock
-Sting – Fragile | last aired Dec 29, 2026 | Alternative / Indie
-Eva Cassidy – Ain't No Sunshine (Album Version) | last aired Dec 29, 2026 | Soul / R&B
 Herbie Hancock – Court And Spark | last aired Dec 29, 2026 | Jazz
 Portishead – Wandering Star | last aired Dec 29, 2026 | Trip-Hop
 Cyndi Lauper – All Through the Night | last aired Dec 29, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ John Lee Hooker – I Cover the Waterfront | last aired Dec 30, 2026 | Blues
 Stevie Wonder – I Wish | last aired Dec 30, 2026 | Soul / R&B
 Dennis Edwards – Don't Look Any Further (Single Version) | last aired Dec 30, 2026 | Soul / R&B
 Masego – Tadow | last aired Dec 30, 2026 | Jazz
+Marvin Gaye – I Heard It Through The Grapevine (SACD Stereo) | last aired Dec 30, 2026 | Soul / R&B
+Breakestra – Back At The Boathouse | last aired Dec 30, 2026 | Soul / R&B
+Tina Turner – The Best | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
