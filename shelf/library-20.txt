@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 3:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 4:00am PT.
 
-Mahalia Jackson – How I Got Over (Live) | last aired Jan 1 | Soul / R&B
-The Soul Stirrers – Touch The Hem Of His Garment | last aired Jan 1 | Soul / R&B
-Sam Cooke – A Change Is Gonna Come | last aired Jan 1 | Soul / R&B
 Booker T. Jones – Everything Is Everything | last aired Jan 1 | Soul / R&B
 Al Green – Love and Happiness | last aired Jan 1 | Soul / R&B
 Marvin Gaye – Save The Children | last aired Jan 1 | Soul / R&B
@@ -100,5 +97,8 @@ Canned Heat – On The Road Again | last aired Jan 1 | Blues
 Alice Coltrane – Journey In Satchidananda | last aired Jan 1 | Jazz
 Little Axe – Ride On (Fight On) | last aired Jan 1 | Reggae / Dub
 Rival Consoles – Untravel | last aired Jan 1 | Electronic
+Leonard Cohen – Famous Blue Raincoat | last aired Jan 1 | Folk / Singer-Songwriter
+The Brothers Johnson – Strawberry Letter 23 (Album Version) | last aired Jan 1 | Soul / R&B
+Robert Plant – Please Read The Letter | last aired Jan 1 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 3:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 4:00am PT.
 
-Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 31, 2026 | Jazz
-Ashra – Sunrain | last aired Dec 31, 2026 | Electronic
-Leonard Cohen – Dance Me to the End of Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 31, 2026 | Rock
 Crowded House – Don't Dream It's Over | last aired Dec 31, 2026 | Rock
 Split Enz – I Got You | last aired Dec 31, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) |
 The Doors – Riders on the Storm | last aired Dec 31, 2026 | Rock
 Q Lazzarus – Goodbye Horses - Single | last aired Dec 31, 2026 | Pop
 The Police – Roxanne (Remastered 2003) | last aired Dec 31, 2026 | Alternative / Indie
+Stevie Wonder – Happy Birthday | last aired Dec 31, 2026 | Soul / R&B
+Patti Smith Group – Dancing Barefoot | last aired Dec 31, 2026 | Alternative / Indie
+Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 31, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

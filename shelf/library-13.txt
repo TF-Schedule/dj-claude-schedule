@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1201-1300). Updated Jan 2, 3:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1201-1300). Updated Jan 2, 4:00am PT.
 
-Harry Styles – Watermelon Sugar | last aired Dec 29, 2026 | Pop
-Sugadaisy – Apple of My Eye | last aired Dec 29, 2026 | Rock
 Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29, 2026 | Pop
 Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29, 2026 | Country / Americana
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29, 2026 | Soul / R&B
@@ -100,5 +98,7 @@ Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026 | Rock
 Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
 Nils Frahm – All Melody | last aired Dec 29, 2026 | Classical / Neo-Classical
+Michael Brook – Ultramarine | last aired Dec 29, 2026 | Electronic
+Patti Smith – People Have the Power | last aired Dec 29, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
