@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 8:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 8:15pm PT.
 
-Eurythmics, Annie Lennox, Dave Stewart – Sweet Dreams (Are Made of This) [2018 Remastered] | last aired Jan 1 | Pop
-Mazzy Star – Halah | last aired Jan 1 | Alternative / Indie
-Bill Withers – Lovely Day | last aired Jan 1 | Soul / R&B
 Billie Eilish – when the party's over | last aired Jan 1 | Folk / Singer-Songwriter
 Dire Straits – Sultans of Swing | last aired Jan 1 | Rock
 Khruangbin – Friday Morning | last aired Jan 1 | Soul / R&B
@@ -100,5 +97,8 @@ Gloria Gaynor – I Will Survive | last aired Jan 1 | Disco / Dance
 Gerry Rafferty – Baker Street | last aired Jan 1 | Rock
 Johnny Cash – Ring of Fire | last aired Jan 1 | Country / Americana
 Geowulf – Saltwater | last aired Jan 1 | Alternative / Indie
+David Soul – Silver Lady | last aired Jan 1 | Rock
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Jan 1 | Jazz
+Amy Macdonald – This Is The Life | last aired Jan 1 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
