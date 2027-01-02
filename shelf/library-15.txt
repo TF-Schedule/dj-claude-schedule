@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 2, 4:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 2, 4:45am PT.
 
-Dolly Parton – 9 to 5 | last aired Dec 30, 2026 | Soundtrack / Score
-Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
 Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
 Wax Tailor – Seize The Day | last aired Dec 30, 2026 | Trip-Hop
@@ -100,5 +98,7 @@ Leonard Cohen – Dance Me to the End of Love | last aired Dec 31, 2026 | Folk /
 David Bowie – Let's Dance (2018 Remaster) | last aired Dec 31, 2026 | Rock
 Crowded House – Don't Dream It's Over | last aired Dec 31, 2026 | Rock
 Split Enz – I Got You | last aired Dec 31, 2026 | Alternative / Indie
+Olivia Foa'i – Aulelei | last aired Dec 31, 2026 | World / Global
+Howard Shore – Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired Dec 31, 2026 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

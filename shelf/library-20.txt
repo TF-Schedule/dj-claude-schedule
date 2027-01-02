@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 4:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 4:45am PT.
 
-Aretha Franklin – Rock Steady (Album Version) | last aired Jan 1 | Soul / R&B
-Ike & Tina Turner – Proud Mary | last aired Jan 1 | Soul / R&B
-Gloria Gaynor – I Will Survive | last aired Jan 1 | Disco / Dance
 Gerry Rafferty – Baker Street | last aired Jan 1 | Rock
 Johnny Cash – Ring of Fire | last aired Jan 1 | Country / Americana
 Geowulf – Saltwater | last aired Jan 1 | Alternative / Indie
@@ -100,5 +97,8 @@ Herbie Hancock – River | last aired Jan 1 | Christmas / Holiday
 Pink Floyd – Wish You Were Here | last aired Jan 1 | Rock
 Todd Rundgren – Hello It's Me | last aired Jan 1 | Rock
 Kali Uchis – For: You | last aired Jan 1 | Soul / R&B
+Leonard Cohen – So Long, Marianne | last aired Jan 1 | Folk / Singer-Songwriter
+Miracles of Modern Science – Dear Pressure | last aired Jan 1 | Alternative / Indie
+Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Jan 1 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
