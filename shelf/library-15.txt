@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 6:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 6:55pm PT.
 
-Mark Knopfler – The Long Road | last aired Dec 30, 2026 | Country / Americana
-Led Zeppelin – Going to California (Remaster) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 The Police – Walking On The Moon (Remastered 2003) | last aired Dec 30, 2026 | Reggae / Dub
 Ride – Vapour Trail | last aired Dec 30, 2026 | Alternative / Indie
 Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 30, 2026 | Rock
@@ -100,5 +98,7 @@ Tricky – Hell Is Round The Corner | last aired Dec 30, 2026 | Trip-Hop
 Lamb – Gorecki | last aired Dec 30, 2026 | Trip-Hop
 Unkle – Rabbit in Your Headlights | last aired Dec 30, 2026 | Trip-Hop
 Nightmares On Wax – Les Nuits | last aired Dec 30, 2026 | Trip-Hop
+Morcheeba – Trigger Hippie | last aired Dec 30, 2026 | Trip-Hop
+Simon & Garfunkel – Homeward Bound | last aired Dec 30, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

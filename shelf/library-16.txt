@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 6:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 6:55pm PT.
 
-Morcheeba – Trigger Hippie | last aired Dec 30, 2026 | Trip-Hop
-Simon & Garfunkel – Homeward Bound | last aired Dec 30, 2026 | Pop
 The Impressions – People Get Ready (Single Version) | last aired Dec 30, 2026 | Soul / R&B
 Joe Hisaishi – Departures (from 'Departures') | last aired Dec 30, 2026 | Soundtrack / Score
 Canned Heat – On The Road Again | last aired Dec 30, 2026 | Blues
@@ -52,7 +50,6 @@ Ebo Taylor – Krumandey (Ron Trent Remix) | last aired Dec 30, 2026 | World / G
 Robbie Robertson – Coyote Dance | last aired Dec 30, 2026 | Electronic
 Jesse Cook – Breathing Below Surface (Rerecorded) | last aired Dec 30, 2026 | Latin / Brasil
 Tyla – Water | last aired Dec 30, 2026 | World / Global
-Cesária Evora – Petit pays | last aired Dec 30, 2026 | World / Global
 Djivan Gasparyan – Fallen Star | last aired Dec 30, 2026 | World / Global
 Herbert Grönemeyer – Mensch | last aired Dec 30, 2026 | Rock
 Tamara Živković – Nova Zora (Eurovision 2026) | last aired Dec 30, 2026 | Pop
@@ -100,5 +97,8 @@ Angélique Kidjo – Agolo | last aired Dec 31, 2026 | World / Global
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 31, 2026 | Jazz
 Ashra – Sunrain | last aired Dec 31, 2026 | Electronic
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+David Bowie – Let's Dance (2018 Remaster) | last aired Dec 31, 2026 | Rock
+Crowded House – Don't Dream It's Over | last aired Dec 31, 2026 | Rock
+Split Enz – I Got You | last aired Dec 31, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
