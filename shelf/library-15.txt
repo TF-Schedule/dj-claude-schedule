@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 10:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 10:45pm PT.
 
-Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30, 2026 | Country / Americana
-Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
 David Bowie – Space Oddity | last aired Dec 30, 2026 | Rock
 Dolly Parton – Jolene | last aired Dec 30, 2026 | Country / Americana
 Blondie – Call Me | last aired Dec 30, 2026 | Disco / Dance
@@ -100,5 +98,7 @@ Grover Washington Jr. – Mister Magic | last aired Dec 30, 2026 | Jazz
 GoGo Penguin – Raven | last aired Dec 30, 2026 | Jazz
 Ben Allison – D.A.V.E. | last aired Dec 30, 2026 | Jazz
 Snarky Puppy – Lingus (Alternate Take) | last aired Dec 30, 2026 | Jazz
+Geoffrey Oryema – Solitude | last aired Dec 30, 2026 | World / Global
+Ana Sofia Varela – Fado Vadio (Má Fama) | last aired Dec 30, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
