@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 5:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 6:00pm PT.
 
-Donna Summer – I Feel Love | last aired Dec 31, 2026 | Disco / Dance
-Aerosmith – Dream On | last aired Dec 31, 2026 | Rock
-Def Leppard – Photograph | last aired Dec 31, 2026 | Rock
-Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 31, 2026 | Rock
 John Denver – Take Me Home, Country Roads | last aired Dec 31, 2026 | Country / Americana
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 31, 2026 | Soundtrack / Score
 Gorillaz – Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired Dec 31, 2026 | World / Global
@@ -100,5 +96,9 @@ A-Ha – Take On Me (MTV Unplugged) | last aired Dec 31, 2026 | World / Global
 Röyksopp – Eple | last aired Dec 31, 2026 | Trip-Hop
 Khruangbin – A Calf Born In Winter | last aired Dec 31, 2026 | Soul / R&B
 Bon Iver – Skinny Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Fleet Foxes – Helplessness Blues | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Fleet Foxes – Mykonos | last aired Dec 31, 2026 | Classical / Neo-Classical
+Tycho – Dive | last aired Dec 31, 2026 | Electronic
+Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 31, 2026 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

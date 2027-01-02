@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 5:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 6:00pm PT.
 
-Fleet Foxes – Helplessness Blues | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Fleet Foxes – Mykonos | last aired Dec 31, 2026 | Classical / Neo-Classical
-Tycho – Dive | last aired Dec 31, 2026 | Electronic
-Mercedes Sosa – Gracias a la Vida (En Vivo NY) | last aired Dec 31, 2026 | Latin / Brasil
 Jorge Ben Jor – Mas, Que Nada! | last aired Dec 31, 2026 | Latin / Brasil
 Elis Regina – Águas De Marco | last aired Dec 31, 2026 | Latin / Brasil
 Soda Stereo – De Música Ligera (Remasterizado 2007) | last aired Dec 31, 2026 | Rock
@@ -100,5 +96,9 @@ Christopher Cross – Sailing | last aired Jan 1 | Rock
 The Kinks – Waterloo Sunset | last aired Jan 1 | Rock
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Jan 1 | Electronic
 Betty Carter – Moonlight in Vermont | last aired Jan 1 | Jazz
+Arvo Pärt – Spiegel im spiegel | last aired Jan 1 | Classical / Neo-Classical
+Nick Drake – Pink Moon | last aired Jan 1 | Folk / Singer-Songwriter
+Marconi Union – Weightless | last aired Jan 1 | Electronic
+Max Richter – Dream 3 (in the midst of my life) | last aired Jan 1 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

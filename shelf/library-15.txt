@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 5:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 6:00pm PT.
 
-Portishead – It Could Be Sweet | last aired Dec 30, 2026 | Trip-Hop
-Neil Diamond – Sweet Caroline | last aired Dec 30, 2026 | Rock
-Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30, 2026 | Jazz
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Tycho – A Walk | last aired Dec 30, 2026 | Electronic
@@ -50,7 +47,6 @@ Antonio Carlos Jobim – The Girl From Ipanema | last aired Dec 30, 2026 | Latin
 Gary Moore – Parisienne Walkways | last aired Dec 30, 2026 | Blues
 Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 2026 | Rock
 Eagles – Hotel California (2013 Remaster) | last aired Dec 30, 2026 | Country / Americana
-Buena Vista Social Club – Chan Chan | last aired Dec 30, 2026 | World / Global
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 30, 2026 | Jazz
 Robert Johnson – Cross Road Blues | last aired Dec 30, 2026 | Blues
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 30, 2026 | Rock
@@ -100,5 +96,9 @@ Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 30, 2026 | Rock
 Duran Duran – Ordinary World | last aired Dec 30, 2026 | Alternative / Indie
 Tim Curry – Sweet Transvestite | last aired Dec 30, 2026 | Rock
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Dolly Parton – 9 to 5 | last aired Dec 30, 2026 | Soundtrack / Score
+Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
+Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
+Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 5:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 1, 6:00pm PT.
 
-Stevie Wonder – Go Home | last aired Dec 27, 2026 | Soul / R&B
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 27, 2026 | Alternative / Indie
 Depeche Mode – Just Can't Get Enough | last aired Dec 27, 2026 | Pop
 Bruce Springsteen – Born to Run | last aired Dec 27, 2026 | Country / Americana
@@ -21,7 +20,6 @@ Piotr Musial – Some Place We Called Home | last aired Dec 28, 2026 | Soundtrac
 Boards of Canada – Olson | last aired Dec 28, 2026 | Electronic
 Pixies – Ana | last aired Dec 28, 2026 | Alternative / Indie
 Bon Jovi – You Give Love A Bad Name | last aired Dec 28, 2026 | Rock
-Patti LaBelle – If Only You Knew | last aired Dec 28, 2026 | Soul / R&B
 Marvin Gaye – What's Going On | last aired Dec 28, 2026 | Soul / R&B
 R.E.M. – Orange Crush (Remastered) | last aired Dec 28, 2026 | Alternative / Indie
 Jeff Buckley – Lover, You Should've Come Over | last aired Dec 28, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Josh Rouse – Street Lights | last aired Dec 28, 2026 | Folk / Singer-Songwrite
 Ben Harper – Yard Sale | last aired Dec 28, 2026 | Blues
 P!nk – Raise Your Glass | last aired Dec 28, 2026 | Rock
 Melody Gardot – This Foolish Heart Could Love You | last aired Dec 28, 2026 | Jazz
+Dean Martin – Everybody Loves Somebody | last aired Dec 28, 2026 | Pop
+Blossom Dearie – It Amazes Me | last aired Dec 28, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

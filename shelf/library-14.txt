@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 5:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 6:00pm PT.
 
-Sampha – (No One Knows Me) Like the Piano | last aired Dec 29, 2026 | Electronic
-Styx – Mr. Roboto | last aired Dec 29, 2026 | Rock
-Phil Collins – In the Air Tonight (2015 Remaster) | last aired Dec 29, 2026 | Rock
 Nirvana – Smells Like Teen Spirit | last aired Dec 29, 2026 | Alternative / Indie
 Black Sabbath – Paranoid | last aired Dec 29, 2026 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29, 2026 | Rock
@@ -100,5 +97,8 @@ Gigi Perez – Sailor Song | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Home – We're Finally Landing | last aired Dec 30, 2026 | Electronic
 Kate Bush – Coffee Homeground | last aired Dec 30, 2026 | Alternative / Indie
 Maria McKee – Life Is Sweet | last aired Dec 30, 2026 | Alternative / Indie
+Portishead – It Could Be Sweet | last aired Dec 30, 2026 | Trip-Hop
+Neil Diamond – Sweet Caroline | last aired Dec 30, 2026 | Rock
+Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
