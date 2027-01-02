@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 6:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 6:15pm PT.
 
-Nils Frahm – Says | last aired Jan 1 | Classical / Neo-Classical
-Georgijs Osokins – Pärt: Fratres (Transc. Osokins for Piano) | last aired Jan 1 | Classical / Neo-Classical
-Tim Hecker – In the Fog II | last aired Jan 1 | Electronic
 Hania Rani – Glass | last aired Jan 1 | Classical / Neo-Classical
 Shida Shahabi – Futō | last aired Jan 1 | Classical / Neo-Classical
 Penguin Cafe Orchestra – Perpetuum Mobile | last aired Jan 1 | Alternative / Indie
@@ -100,5 +97,8 @@ Eric B. & Rakim – Paid In Full | last aired Jan 1 | Hip-Hop / Rap
 Ben E. King – Stand By Me | last aired Jan 1 | Soul / R&B
 Arcadia – The Promise (2010 Remaster) | last aired Jan 1 | Pop
 Extreme – More Than Words | last aired Jan 1 | Folk / Singer-Songwriter
+My Chemical Romance – I'm Not Okay (I Promise) | last aired Jan 1 | Alternative / Indie
+Voyager – Promise | last aired Jan 1 | Metal
+Love and Rockets – So Alive | last aired Jan 1 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

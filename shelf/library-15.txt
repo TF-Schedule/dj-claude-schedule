@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 6:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 6:15pm PT.
 
-Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30, 2026 | Jazz
-Guns N' Roses – Sweet Child O' Mine | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Tycho – A Walk | last aired Dec 30, 2026 | Electronic
 Mark Knopfler – The Long Road | last aired Dec 30, 2026 | Country / Americana
 Led Zeppelin – Going to California (Remaster) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Dolly Parton – 9 to 5 | last aired Dec 30, 2026 | Soundtrack / Score
 Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
 Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
+Wax Tailor – Seize The Day | last aired Dec 30, 2026 | Trip-Hop
+Sneaker Pimps – How Do | last aired Dec 30, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

@@ -1303,8 +1303,6 @@ Nirvana,Smells Like Teen Spirit,2026-12-29 13:34,0,Alternative / Indie
 Black Sabbath,Paranoid,2026-12-29 13:43,0,Metal
 Peter Gabriel,Sledgehammer,2026-12-29 13:46,0,Rock
 Depeche Mode,Enjoy the Silence,2026-12-29 13:53,0,Pop
-Mulatu Astatke,Yègellé Tezeta,2026-12-29 14:05,2,Jazz
-Amália Rodrigues,Barco negro,2026-12-29 14:15,0,World / Global
 Parliament,Give Up The Funk (Tear The Roof Off The Sucker),2026-12-29 14:56,0,Soul / R&B
 James Brown,I Got You (I Feel Good),2026-12-29 15:02,0,Soul / R&B
 "Earth, Wind & Fire",Let's Groove (Album Version),2026-12-29 15:13,3,Disco / Dance
@@ -1515,7 +1513,6 @@ Tom Petty,Runnin' Down A Dream,2026-12-30 17:24,4,Country / Americana
 Little Axe,Ride On (Fight On),2026-12-30 17:29,0,Reggae / Dub
 Arthur Russell,This Is How We Walk On The Moon,2026-12-30 17:41,0,Alternative / Indie
 Orchestral Manoeuvres in the dark (OMD),"If You Leave (From ""Pretty In Pink"" Soundtrack)",2026-12-30 17:54,0,Pop
-Paolo Conte,Via Con Me,2026-12-30 17:59,2,Jazz
 Dalida,Paroles paroles (Album Version),2026-12-30 18:02,0,Folk / Singer-Songwriter
 Adriano Celentano,Prisencolinensinainciusol,2026-12-30 18:07,0,Hip-Hop / Rap
 Bebel Gilberto,Samba Da Benção,2026-12-30 18:11,10,Latin / Brasil
@@ -2033,55 +2030,58 @@ Billy Joel,Vienna (Album Version),2027-01-01 13:50,2,Pop
 Gerry Rafferty,Right Down the Line,2027-01-01 13:54,0,Rock
 Percy Faith & His Orchestra,"Theme from ""A Summer Place""",2027-01-01 13:59,0,Pop
 The Sundays,Folk Song,2027-01-01 14:02,0,Pop
-Bill Callahan,Riding For The Feeling,2027-01-01 14:05,2,Folk / Singer-Songwriter
-Carole King,So Far Away,2027-01-01 14:12,15,Folk / Singer-Songwriter
-Eagles,Take It Easy,2027-01-01 14:16,8,Country / Americana
-Bear McCreary,Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough],2027-01-01 14:21,0,Soundtrack / Score
+Bill Callahan,Riding For The Feeling,2027-01-01 14:06,2,Folk / Singer-Songwriter
+Carole King,So Far Away,2027-01-01 14:13,15,Folk / Singer-Songwriter
+Eagles,Take It Easy,2027-01-01 14:17,8,Country / Americana
+Bear McCreary,Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough],2027-01-01 14:22,0,Soundtrack / Score
 Rhye,Open,2027-01-01 14:24,0,Electronic
 Al Green,Simply Beautiful,2027-01-01 14:28,13,Soul / R&B
 Bonobo,Terrapin,2027-01-01 14:33,5,Trip-Hop
 Paul Mauriat,Love Is Blue (Album Version),2027-01-01 14:38,0,Pop
 Norah Jones,Summertime Blue,2027-01-01 14:41,32,Jazz
 Slowdive,Alison,2027-01-01 14:45,0,Alternative / Indie
-Glen Hansard and Marketa Irglova,Falling Slowly (Album Version),2027-01-01 14:49,1,Folk / Singer-Songwriter
+Glen Hansard and Marketa Irglova,Falling Slowly (Album Version),2027-01-01 14:50,1,Folk / Singer-Songwriter
 The Ray Conniff Singers,"Somewhere, My Love (Lara's Theme from ""Doctor Zhivago"") (Album Version)",2027-01-01 14:54,0,Pop
-Kent DuChaine,Trouble in Mind (Live),2027-01-01 14:57,0,Blues
-Wynton Marsalis,Heebie Jeebies,2027-01-01 15:01,0,Jazz
+Kent DuChaine,Trouble in Mind (Live),2027-01-01 14:58,0,Blues
+Wynton Marsalis,Heebie Jeebies,2027-01-01 15:02,0,Jazz
 Procol Harum,A Whiter Shade of Pale (Original Single Version (2007 Remaster)),2027-01-01 15:07,0,Rock
-Simon & Garfunkel,"Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981)",2027-01-01 15:11,4,Folk / Singer-Songwriter
+Simon & Garfunkel,"Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981)",2027-01-01 15:12,4,Folk / Singer-Songwriter
 The Blind Boys Of Alabama,Amazing Grace,2027-01-01 15:16,0,Soul / R&B
 Jim James,St. James Infirmary,2027-01-01 15:21,0,Blues
 Nat King Cole,Nature Boy,2027-01-01 15:27,6,Jazz
 Hector Villalobos,Bachianas Brasileiras No. 5: I Aria (Cantilena),2027-01-01 15:30,1,Latin / Brasil
 Howlin' Wolf,Smokestack Lightnin',2027-01-01 15:37,0,Blues
-Led Zeppelin,Whole Lotta Love (Remaster),2027-01-01 15:40,0,Rock
+Led Zeppelin,Whole Lotta Love (Remaster),2027-01-01 15:41,0,Rock
 Queen,Under Pressure (Remastered 2011),2027-01-01 15:47,0,Rock
-Claire Chevallier,Je te veux,2027-01-01 15:51,2,Classical / Neo-Classical
-Sun's Signature,Golden Air,2027-01-01 15:54,1,Alternative / Indie
-Booker T. & The M.G.'s,Time Is Tight (Live),2027-01-01 16:00,0,Soul / R&B
-David Bowie,Golden Years (2016 Remaster),2027-01-01 16:07,0,Soul / R&B
+Claire Chevallier,Je te veux,2027-01-01 15:52,2,Classical / Neo-Classical
+Sun's Signature,Golden Air,2027-01-01 15:55,1,Alternative / Indie
+Booker T. & The M.G.'s,Time Is Tight (Live),2027-01-01 16:01,0,Soul / R&B
+David Bowie,Golden Years (2016 Remaster),2027-01-01 16:08,0,Soul / R&B
 The Beatles,Golden Slumbers (Remastered),2027-01-01 16:12,0,Classical / Neo-Classical
 Petit Biscuit,Sunset Lover,2027-01-01 16:14,0,Electronic
-The Mamas & The Papas,California Dreamin' (Single Version),2027-01-01 16:18,1,Folk / Singer-Songwriter
-Khruangbin,August 10,2027-01-01 16:21,4,Soul / R&B
+The Mamas & The Papas,California Dreamin' (Single Version),2027-01-01 16:19,1,Folk / Singer-Songwriter
+Khruangbin,August 10,2027-01-01 16:22,4,Soul / R&B
 Zucchero,Senza Una Donna (Remastered 2007),2027-01-01 16:26,0,Rock
-Ennio Morricone,"Once Upon a Time in the West (From ""Once Upon a Time in the West"")",2027-01-01 16:31,0,Soundtrack / Score
+Ennio Morricone,"Once Upon a Time in the West (From ""Once Upon a Time in the West"")",2027-01-01 16:32,0,Soundtrack / Score
 The Doors,Spanish Caravan,2027-01-01 16:35,0,Latin / Brasil
 Joni Mitchell,A Case of You,2027-01-01 16:38,26,Folk / Singer-Songwriter
 Chet Baker,Almost Blue,2027-01-01 16:43,18,Jazz
 Fleetwood Mac,Sara,2027-01-01 16:47,0,Rock
-Beach House,Bluebird,2027-01-01 16:53,7,Alternative / Indie
+Beach House,Bluebird,2027-01-01 16:54,7,Alternative / Indie
 The Staple Singers,I'll Take You There,2027-01-01 16:58,0,Soul / R&B
 Randy Crawford,One Day I'll Fly Away,2027-01-01 17:03,0,Soul / R&B
-Donny Hathaway,A Song for You,2027-01-01 17:08,6,Soul / R&B
-Aretha Franklin,Precious Lord (Take My Hand) (Part One),2027-01-01 17:14,0,Soul / R&B
-Roberta Flack,The First Time Ever I Saw Your Face (2020 Remaster),2027-01-01 17:18,1,Soul / R&B
-Marvin Gaye,Wholy Holy,2027-01-01 17:24,0,Soul / R&B
+Donny Hathaway,A Song for You,2027-01-01 17:09,6,Soul / R&B
+Aretha Franklin,Precious Lord (Take My Hand) (Part One),2027-01-01 17:15,0,Soul / R&B
+Roberta Flack,The First Time Ever I Saw Your Face (2020 Remaster),2027-01-01 17:19,1,Soul / R&B
+Marvin Gaye,Wholy Holy,2027-01-01 17:25,0,Soul / R&B
 Thee Sacred Souls,Live For You,2027-01-01 17:28,0,Soul / R&B
 Bobby Caldwell,What You Won't Do for Love,2027-01-01 17:32,0,Soul / R&B
 Minnie Riperton,Lovin' You,2027-01-01 17:37,0,Soul / R&B
-Leon Bridges,Coming Home,2027-01-01 17:41,9,Soul / R&B
-Anita Baker,Sweet Love,2027-01-01 17:45,0,Jazz
-The O'Jays,Back Stabbers,2027-01-01 17:50,0,Soul / R&B
+Leon Bridges,Coming Home,2027-01-01 17:42,9,Soul / R&B
+Anita Baker,Sweet Love,2027-01-01 17:46,0,Jazz
+The O'Jays,Back Stabbers,2027-01-01 17:51,0,Soul / R&B
 Patti LaBelle,If Only You Knew,2027-01-01 17:54,0,Soul / R&B
-Buena Vista Social Club,Chan Chan,2027-01-01 17:59,11,World / Global
+Buena Vista Social Club,Chan Chan,2027-01-01 18:00,11,World / Global
+Paolo Conte,Via Con Me,2027-01-01 18:04,2,Jazz
+Mulatu Astatke,Yègellé Tezeta,2027-01-01 18:08,2,Jazz
+Amália Rodrigues,Barco negro,2027-01-01 18:11,0,World / Global
