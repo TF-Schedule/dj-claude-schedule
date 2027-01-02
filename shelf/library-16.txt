@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 5:51am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 6:00am PT.
 
-Miriam Makeba – Pata Pata | last aired Dec 31, 2026 | World / Global
-Santana – Oye Como Va | last aired Dec 31, 2026 | Latin / Brasil
 Peter Gabriel – The Feeling Begins (Remastered 2002) | last aired Dec 31, 2026 | World / Global
 Mirai – I PŘES TO VŠECHNO | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 31, 2026 | World / Global
@@ -100,5 +98,7 @@ Ryuichi Sakamoto – andata | last aired Dec 31, 2026 | Classical / Neo-Classica
 Gotan Project – Queremos paz | last aired Dec 31, 2026 | Latin / Brasil
 John Lennon – Give Peace A Chance (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 ROSALÍA – MALAMENTE (Cap.1: Augurio) | last aired Dec 31, 2026 | Pop
+Russian State Symphony Orchestra – Jazz Suite No. 2 - VI. Waltz 2 | last aired Dec 31, 2026 | Classical / Neo-Classical
+Antonio Carlos Jobim – Wave | last aired Dec 31, 2026 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
