@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 10:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 11:00pm PT.
 
-Patti Smith – Gloria : In Excelsis Deo - Gloria | last aired Dec 31, 2026 | Rock
-Czech Philharmonic – The Moldau Má Vlast: II. Vltava Moldau | last aired Dec 31, 2026 | Classical / Neo-Classical
 Edith Piaf – La Vie en rose | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Kraftwerk – Autobahn (2024 Single Edit) | last aired Dec 31, 2026 | Electronic
 -M- – La bonne étoile (Live 2020) | last aired Dec 31, 2026 | Jazz
@@ -100,5 +98,7 @@ Ludovico Einaudi – Nuvole Bianche | last aired Dec 31, 2026 | Classical / Neo-
 Tilda Swinton – Richter: Shadow Journal | last aired Dec 31, 2026 | Classical / Neo-Classical
 Stars of the Lid – Requiem for Dying Mothers, Pt. 1 | last aired Dec 31, 2026 | Electronic
 Ludovico Einaudi – Primavera | last aired Dec 31, 2026 | Classical / Neo-Classical
+Nils Frahm – Familiar | last aired Dec 31, 2026 | Classical / Neo-Classical
+Harold Budd – Lost In The Humming Air (2005 Digital Remaster) | last aired Dec 31, 2026 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
