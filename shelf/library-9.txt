@@ -1,4 +1,4 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 801-900). Updated Jan 1, 9:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 801-900). Updated Jan 1, 9:30pm PT.
 
 The La's – There She Goes | last aired Dec 22, 2026 | Pop
 The Stone Roses – I Wanna Be Adored | last aired Dec 22, 2026 | Alternative / Indie
@@ -31,7 +31,6 @@ The Temptations – At Last (Album Version) | last aired Dec 23, 2026 | Soul / R
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23, 2026 | Folk / Singer-Songwriter
 The War On Drugs – Under The Pressure | last aired Dec 23, 2026 | Country / Americana
 Fleetwood Mac – I Know I'm Not Wrong | last aired Dec 23, 2026 | Rock
-Nancy Wilson – Guess Who I Saw Today | last aired Dec 23, 2026 | Jazz
 Haddaway – What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired Dec 23, 2026 | Disco / Dance
 Genesis – I Know What I Like (In Your Wardrobe) (2007 Stereo Mix) | last aired Dec 23, 2026 | Rock
 Chuck Mangione – Feels So Good | last aired Dec 23, 2026 | Jazz
@@ -100,5 +99,6 @@ Al Stewart – Year of the Cat | last aired Dec 24, 2026 | Rock
 The Doobie Brothers – You Belong to Me (2016 Remaster) | last aired Dec 24, 2026 | Rock
 Bruce Springsteen – No Surrender | last aired Dec 24, 2026 | Country / Americana
 Soda Stereo – En La Ciudad De La Furia (MTV Unplugged) | last aired Dec 24, 2026 | Rock
+Vinicius Cantuaria – Lua e Estrela | last aired Dec 24, 2026 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt

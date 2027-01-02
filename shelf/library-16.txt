@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 9:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 9:30pm PT.
 
-Depeche Mode – Precious | last aired Dec 30, 2026 | Electronic
-Sophie Hunger – Shape | last aired Dec 30, 2026 | Folk / Singer-Songwriter
-Alice In Chains – Man in the Box | last aired Dec 30, 2026 | Metal
 Cage The Elephant – What I'm Becoming | last aired Dec 30, 2026 | Alternative / Indie
 Blue Öyster Cult – (Don't Fear) The Reaper | last aired Dec 30, 2026 | Rock
 Enjambre – Vida En El Espejo | last aired Dec 30, 2026 | Rock
@@ -100,5 +97,8 @@ Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 31, 2026 | Other
 Federico Aubele – Postales | last aired Dec 31, 2026 | Trip-Hop
 Angus & Julia Stone – You're The One That I Want | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Parcels – Overnight - from Hansa Studios, Berlin | last aired Dec 31, 2026 | Disco / Dance
+Tame Impala – Is It True | last aired Dec 31, 2026 | Soul / R&B
+Nick Cave & The Bad Seeds – (I'll Love You) Till The End Of The World | last aired Dec 31, 2026 | Alternative / Indie
+INXS – Never Tear Us Apart | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

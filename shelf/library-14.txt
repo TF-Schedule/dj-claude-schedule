@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 9:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 9:30pm PT.
 
-Prince – Uptown (LP Version) | last aired Dec 29, 2026 | Soul / R&B
-The Isley Brothers – Between the Sheets | last aired Dec 29, 2026 | Soul / R&B
 Fleetwood Mac – That's All for Everyone | last aired Dec 29, 2026 | Rock
 Khruangbin – People Everywhere ii | last aired Dec 29, 2026 | Soul / R&B
 Melody Gardot – If You Love Me | last aired Dec 29, 2026 | Jazz
@@ -43,7 +41,6 @@ John Coltrane – Lush Life | last aired Dec 29, 2026 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 29, 2026 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 29, 2026 | Jazz
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 29, 2026 | Jazz
-Coleman Hawkins & His Orchestra – Body and Soul | last aired Dec 29, 2026 | Jazz
 Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026 | Rock
 Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ Little River Band – Cool Change | last aired Dec 30, 2026 | Rock
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 30, 2026 | Soul / R&B
 Petra Haden – Moon River | last aired Dec 30, 2026 | Pop
 Okkervil River – Lost Coastlines | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Alison Krauss – Down To The River To Pray (Live) | last aired Dec 30, 2026 | Soul / R&B
+Smoke City – Underwater Love | last aired Dec 30, 2026 | Trip-Hop
+John Lee Hooker – I Cover the Waterfront | last aired Dec 30, 2026 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

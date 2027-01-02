@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 9:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 9:30pm PT.
 
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 31, 2026 | Latin / Brasil
-Gipsy Kings – Bamboleo | last aired Dec 31, 2026 | Latin / Brasil
-Carole King – It's Too Late | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 João Gilberto – Chega de Saudade | last aired Dec 31, 2026 | Latin / Brasil
 Fiona Apple – Slow Like Honey | last aired Dec 31, 2026 | Jazz
 Mitski – My Love Mine All Mine | last aired Dec 31, 2026 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 31, 2026
 Frank Sinatra – Have Yourself A Merry Little Christmas (Remastered 1999) | last aired Dec 31, 2026 | Christmas / Holiday
 Norah Jones – The Christmas Waltz | last aired Dec 31, 2026 | Christmas / Holiday
 Lou Reed – Goodnight Ladies | last aired Dec 31, 2026 | Rock
+Chavela Vargas – La llorona | last aired Dec 31, 2026 | Latin / Brasil
+Zoé – Vía Láctea | last aired Dec 31, 2026 | Pop
+Luis Miguel – La Mentira | last aired Dec 31, 2026 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
