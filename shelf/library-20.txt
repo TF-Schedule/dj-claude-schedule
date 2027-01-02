@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 6:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 6:30pm PT.
 
-Hania Rani – Glass | last aired Jan 1 | Classical / Neo-Classical
-Shida Shahabi – Futō | last aired Jan 1 | Classical / Neo-Classical
 Penguin Cafe Orchestra – Perpetuum Mobile | last aired Jan 1 | Alternative / Indie
 Adrianne Lenker – anything | last aired Jan 1 | Folk / Singer-Songwriter
 José González – Heartbeats | last aired Jan 1 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Extreme – More Than Words | last aired Jan 1 | Folk / Singer-Songwriter
 My Chemical Romance – I'm Not Okay (I Promise) | last aired Jan 1 | Alternative / Indie
 Voyager – Promise | last aired Jan 1 | Metal
 Love and Rockets – So Alive | last aired Jan 1 | Alternative / Indie
+The Magnetic Fields – All My Little Words | last aired Jan 1 | Alternative / Indie
+U2 – When Love Comes To Town (Album Version) | last aired Jan 1 | Blues
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
