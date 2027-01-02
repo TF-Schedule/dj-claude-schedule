@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 7:04am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 7:15am PT.
 
-Peter Gabriel – Sky Blue | last aired Dec 31, 2026 | Rock
-Alexi Murdoch – Orange Sky | last aired Dec 31, 2026 | Soul / R&B
-Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 31, 2026 | Electronic
 Harold Budd – A Stream With Bright Fish (2005 Digital Remaster) | last aired Dec 31, 2026 | Electronic
 Ludovico Einaudi – Nuvole Bianche | last aired Dec 31, 2026 | Classical / Neo-Classical
 Tilda Swinton – Richter: Shadow Journal | last aired Dec 31, 2026 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Johnny Cash – Folsom Prison Blues | last aired Jan 1 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Jan 1 | Country / Americana
 Tyler Childers – Feathered Indians | last aired Jan 1 | Country / Americana
 Bob Dylan – Girl from the North Country | last aired Jan 1 | Country / Americana
+Johnny Cash – Hurt (Album Version) | last aired Jan 1 | Blues
+Bruce Springsteen – The River | last aired Jan 1 | Country / Americana
+Dolly Parton – Coat of Many Colors | last aired Jan 1 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

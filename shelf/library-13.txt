@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1201-1300). Updated Jan 2, 7:04am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1201-1300). Updated Jan 2, 7:15am PT.
 
-Aretha Franklin – Day Dreaming (Album Version) | last aired Dec 29, 2026 | Soul / R&B
-Donny Hathaway – Jealous Guy (Live) | last aired Dec 29, 2026 | Soul / R&B
-Etta James – I'd Rather Go Blind | last aired Dec 29, 2026 | Blues
 Erykah Badu – On & On | last aired Dec 29, 2026 | Jazz
 Marvin Gaye – Mercy Mercy Me (The Ecology) | last aired Dec 29, 2026 | Soul / R&B
 Aretha Franklin – I Say a Little Prayer | last aired Dec 29, 2026 | Soul / R&B
@@ -100,5 +97,8 @@ The Clash – London Calling | last aired Dec 30, 2026 | Alternative / Indie
 Talk Talk – Such a Shame (1997 Remaster) | last aired Dec 30, 2026 | Pop
 Visage – Fade To Grey | last aired Dec 30, 2026 | Alternative / Indie
 Spandau Ballet – Gold (2003 Remaster) | last aired Dec 30, 2026 | Alternative / Indie
+The Orb – Blue Room (Live) | last aired Dec 30, 2026 | Electronic
+Bryan Ferry – Reason or Rhyme | last aired Dec 30, 2026 | Electronic
+Bobby Darin – Beyond the Sea | last aired Dec 30, 2026 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt

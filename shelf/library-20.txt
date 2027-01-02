@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 7:04am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 7:15am PT.
 
-Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Jan 1 | Rock
-Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Jan 1 | Folk / Singer-Songwriter
-The Blind Boys Of Alabama – Amazing Grace | last aired Jan 1 | Soul / R&B
 Jim James – St. James Infirmary | last aired Jan 1 | Blues
 Nat King Cole – Nature Boy | last aired Jan 1 | Jazz
 Hector Villalobos – Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired Jan 1 | Latin / Brasil
@@ -100,5 +97,8 @@ Aphex Twin – Xtal | last aired Jan 1 | Electronic
 GoGo Penguin – Raven | last aired Jan 1 | Jazz
 Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Jan 1 | Classical / Neo-Classical
 Grouper – Alien Observer | last aired Jan 1 | Folk / Singer-Songwriter
+Fennesz – Endless Summer | last aired Jan 1 | Electronic
+Lisa Gerrard – Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired Jan 1 | Classical / Neo-Classical
+Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Jan 2 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

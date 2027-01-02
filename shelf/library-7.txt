@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 601-700). Updated Jan 2, 7:04am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 601-700). Updated Jan 2, 7:15am PT.
 
-Sabrina Carpenter – Taste | last aired Dec 8, 2026 | Pop
 John Carpenter – Halloween Theme | last aired Dec 8, 2026 | Soundtrack / Score
 The Brian Setzer Orchestra – Jump Jive An' Wail (Album Version) | last aired Dec 8, 2026 | Blues
 Filippo Beck Peccoz – Until Death Do Us Part | last aired Dec 8, 2026 | Soundtrack / Score
@@ -9,7 +8,6 @@ Maxwell – Whenever Wherever Whatever (Remastered 2021) (Album Version) | last 
 Alvin Lucier – I Am Sitting in a Room | last aired Dec 8, 2026 | Electronic
 Tangerine Dream – Stratosfear (Digital Remastered) | last aired Dec 8, 2026 | Electronic
 Glenn Miller & His Orchestra – In the Mood | last aired Dec 9, 2026 | Jazz
-Yes – Mood for a Day (2008 Remaster) | last aired Dec 9, 2026 | Classical / Neo-Classical
 Rush – Tom Sawyer | last aired Dec 9, 2026 | Rock
 Blind Guardian – Mirror Mirror (Remastered 2007) | last aired Dec 9, 2026 | Metal
 Rhapsody Of Fire – Emerald Sword (Re-Recorded) | last aired Dec 9, 2026 | Metal
@@ -100,5 +98,7 @@ Tate McRae – greedy | last aired Dec 17, 2026 | Pop
 Roxette – The Look | last aired Dec 17, 2026 | Rock
 Tate McRae – TIT FOR TAT | last aired Dec 17, 2026 | Disco / Dance
 Roxette – See Me | last aired Dec 17, 2026 | Pop
+Beck – Devils Haircut | last aired Dec 17, 2026 | Alternative / Indie
+Johnny Mathis – Wonderful! Wonderful! | last aired Dec 17, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-8.txt

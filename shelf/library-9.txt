@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 801-900). Updated Jan 2, 7:04am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 801-900). Updated Jan 2, 7:15am PT.
 
-The Weepies – Gotta Have You | last aired Dec 23, 2026 | Folk / Singer-Songwriter
-Coldplay – Adventure of a Lifetime | last aired Dec 23, 2026 | Alternative / Indie
 The Temptations – At Last (Album Version) | last aired Dec 23, 2026 | Soul / R&B
 Tracy Chapman – Fast Car (2015 Remaster) | last aired Dec 23, 2026 | Folk / Singer-Songwriter
 The War On Drugs – Under The Pressure | last aired Dec 23, 2026 | Country / Americana
@@ -100,5 +98,7 @@ Otis Redding – Merry Christmas Baby (LP Version) | last aired Dec 25, 2026 | C
 Alexander Rybak – Fairytale | last aired Dec 25, 2026 | Pop
 Queen – Thank God It's Christmas | last aired Dec 25, 2026 | Christmas / Holiday
 INXS – Don't Change | last aired Dec 25, 2026 | Alternative / Indie
+Chris Isaak – Wicked Game (Remastered Album Version) | last aired Dec 25, 2026 | Alternative / Indie
+Coldplay – Christmas Lights | last aired Dec 25, 2026 | Christmas / Holiday
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-10.txt
