@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 5:15am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 5:30am PT.
 
-Billie Eilish – when the party's over | last aired Jan 1 | Folk / Singer-Songwriter
-Dire Straits – Sultans of Swing | last aired Jan 1 | Rock
-Khruangbin – Friday Morning | last aired Jan 1 | Soul / R&B
 Iron & Wine – Naked as We Came | last aired Jan 1 | Folk / Singer-Songwriter
 Nick Drake – Northern Sky | last aired Jan 1 | Folk / Singer-Songwriter
 Kings Of Convenience – Rocky Trail | last aired Jan 1 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Geowulf – Saltwater | last aired Jan 1 | Alternative / Indie
 David Soul – Silver Lady | last aired Jan 1 | Rock
 Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Jan 1 | Jazz
 Amy Macdonald – This Is The Life | last aired Jan 1 | Folk / Singer-Songwriter
+Hozier – Cherry Wine (Live) | last aired Jan 1 | Folk / Singer-Songwriter
+Cocteau Twins – Whales Tails | last aired Jan 1 | Electronic
+Simple Minds – Don't You (Forget About Me) | last aired Jan 1 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
