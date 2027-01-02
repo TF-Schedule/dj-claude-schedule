@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:45pm PT.
 
-The Strokes – Last Nite | last aired Dec 31, 2026 | Rock
-The Velvet Underground – Sweet Jane (Full Length Version; 2015 Remaster) | last aired Dec 31, 2026 | Rock
-Billy Joel – Scenes from an Italian Restaurant (Album Version) | last aired Dec 31, 2026 | Rock
 Nina Simone – Wild Is The Wind | last aired Dec 31, 2026 | Jazz
 U2 – Angel Of Harlem | last aired Dec 31, 2026 | Soul / R&B
 Ella Fitzgerald – Bewitched, Bothered And Bewildered | last aired Dec 31, 2026 | Jazz
@@ -100,5 +97,8 @@ Mazzy Star – Halah | last aired Jan 1 | Alternative / Indie
 Bill Withers – Lovely Day | last aired Jan 1 | Soul / R&B
 Billie Eilish – when the party's over | last aired Jan 1 | Folk / Singer-Songwriter
 Dire Straits – Sultans of Swing | last aired Jan 1 | Rock
+Khruangbin – Friday Morning | last aired Jan 1 | Soul / R&B
+Iron & Wine – Naked as We Came | last aired Jan 1 | Folk / Singer-Songwriter
+Nick Drake – Northern Sky | last aired Jan 1 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
