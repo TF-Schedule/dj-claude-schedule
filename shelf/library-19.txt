@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 12:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 12:45am PT.
 
-Bleachers – I Wanna Get Better | last aired Jan 1 | Alternative / Indie
-Pink Floyd – Money | last aired Jan 1 | Rock
-Rick Astley – Never Gonna Give You Up | last aired Jan 1 | Pop
 Peggy Lee – Black Coffee (Single Version) | last aired Jan 1 | Blues
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Jan 1 | World / Global
 Leonard Cohen – Bird on the Wire | last aired Jan 1 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ James Taylor – Fire and Rain (2019 Remaster) | last aired Jan 1 | Folk / Singe
 Mark Hollis – The Colour Of Spring | last aired Jan 1 | Rock
 Amy Winehouse – Rehab | last aired Jan 1 | Soul / R&B
 The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Jan 1 | Country / Americana
+Milt Jackson – Bag's New Groove | last aired Jan 1 | Jazz
+Noah Kahan – Stick Season | last aired Jan 1 | Folk / Singer-Songwriter
+Grandmaster Flash & The Furious Five – The Message | last aired Jan 1 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt
