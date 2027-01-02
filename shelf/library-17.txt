@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 7:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 1, 7:15pm PT.
 
-Howard Shore – Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired Dec 31, 2026 | Soundtrack / Score
-Cocteau Twins – Cherry-coloured Funk | last aired Dec 31, 2026 | Alternative / Indie
-The Magnetic Fields – The Book of Love | last aired Dec 31, 2026 | Classical / Neo-Classical
 Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 31, 2026 | Electronic
 Ashra – Midnight On Mars | last aired Dec 31, 2026 | Electronic
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 31, 2026 | Jazz
@@ -100,5 +97,8 @@ Nusrat Fateh Ali Khan – Mera Piya Ghar Aaya | last aired Dec 31, 2026 | World 
 Nusrat Fateh Ali Khan – Longing | last aired Dec 31, 2026 | Jazz
 Azam Ali – La Serena | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Ali Farka Touré – Soukora | last aired Dec 31, 2026 | Blues
+Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 31, 2026 | Classical / Neo-Classical
+Gorillaz – Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired Dec 31, 2026 | Hip-Hop / Rap
+Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired Dec 31, 2026 | Hip-Hop / Rap
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

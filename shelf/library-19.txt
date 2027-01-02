@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 7:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 7:15pm PT.
 
-José Feliciano – Feliz Navidad | last aired Dec 31, 2026 | Christmas / Holiday
-Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 31, 2026 | Latin / Brasil
-Barrington Levy – Black Roses | last aired Dec 31, 2026 | Reggae / Dub
 Tribal Seeds – In Your Eyes | last aired Dec 31, 2026 | Reggae / Dub
 Iration – Fly with Me | last aired Dec 31, 2026 | Reggae / Dub
 Grace Jones – I've Seen That Face Before (Libertango) | last aired Dec 31, 2026 | Latin / Brasil
@@ -100,5 +97,8 @@ Bill Evans – Peace Piece (Album Version) | last aired Jan 1 | Jazz
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Jan 1 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Jan 1 | Rock
 Tycho – Awake | last aired Jan 1 | Electronic
+Goldmund – Threnody | last aired Jan 1 | Classical / Neo-Classical
+Bonobo – Kiara | last aired Jan 1 | Trip-Hop
+The Killers – Mr. Brightside | last aired Jan 1 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

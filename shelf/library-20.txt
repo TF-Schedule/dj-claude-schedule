@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 7:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 7:15pm PT.
 
-Goldmund – Threnody | last aired Jan 1 | Classical / Neo-Classical
-Bonobo – Kiara | last aired Jan 1 | Trip-Hop
-The Killers – Mr. Brightside | last aired Jan 1 | Alternative / Indie
 Queen – Killer Queen (Remastered 2011) | last aired Jan 1 | Rock
 Elvis Costello – Watching The Detectives (Single Version) | last aired Jan 1 | Alternative / Indie
 Tracy Chapman – Fast Car (LP Version) | last aired Jan 1 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Mahalia Jackson – How I Got Over (Live) | last aired Jan 1 | Soul / R&B
 The Soul Stirrers – Touch The Hem Of His Garment | last aired Jan 1 | Soul / R&B
 Sam Cooke – A Change Is Gonna Come | last aired Jan 1 | Soul / R&B
 Booker T. Jones – Everything Is Everything | last aired Jan 1 | Soul / R&B
+Al Green – Love and Happiness | last aired Jan 1 | Soul / R&B
+Marvin Gaye – Save The Children | last aired Jan 1 | Soul / R&B
+Mavis Staples – We're Gonna Make It | last aired Jan 1 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
