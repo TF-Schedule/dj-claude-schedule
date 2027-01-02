@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 7:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 7:04am PT.
 
-Chris Whitley – Big Sky Country (Album Version) | last aired Dec 31, 2026 | Blues
 Peter Gabriel – Sky Blue | last aired Dec 31, 2026 | Rock
 Alexi Murdoch – Orange Sky | last aired Dec 31, 2026 | Soul / R&B
 Brian Eno – An Ending (Ascent) (Remastered 2019) | last aired Dec 31, 2026 | Electronic
@@ -100,5 +99,6 @@ Townes Van Zandt – Pancho and Lefty (2015 Remaster) | last aired Jan 1 | Count
 Johnny Cash – Folsom Prison Blues | last aired Jan 1 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Jan 1 | Country / Americana
 Tyler Childers – Feathered Indians | last aired Jan 1 | Country / Americana
+Bob Dylan – Girl from the North Country | last aired Jan 1 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
