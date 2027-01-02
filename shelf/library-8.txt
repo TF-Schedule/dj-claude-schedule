@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 701-800). Updated Jan 2, 6:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 701-800). Updated Jan 2, 6:04am PT.
 
-Tate McRae – greedy | last aired Dec 17, 2026 | Pop
 Roxette – The Look | last aired Dec 17, 2026 | Rock
 Tate McRae – TIT FOR TAT | last aired Dec 17, 2026 | Disco / Dance
 Roxette – See Me | last aired Dec 17, 2026 | Pop
@@ -100,5 +99,6 @@ Elvis Costello – Almost Blue | last aired Dec 22, 2026 | Jazz
 Paul Rodgers – Muddy Water Blues | last aired Dec 22, 2026 | Blues
 Tenacious D – Tribute | last aired Dec 22, 2026 | Rock
 Etta James – At Last | last aired Dec 22, 2026 | Blues
+Eva Cassidy – At Last (Acoustic) | last aired Dec 22, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-9.txt
