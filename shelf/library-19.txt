@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 4:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 4:15pm PT.
 
-David Bowie – "Heroes" (2017 Remaster) | last aired Dec 31, 2026 | Rock
-The Cure – Lovesong (2010 Remaster) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Cesária Evora – Sodade | last aired Dec 31, 2026 | World / Global
-Youssou N'Dour featuring Neneh Cherry – 7 Seconds (Album Version) | last aired Dec 31, 2026 | World / Global
 Amadou & Mariam – M' Bife | last aired Dec 31, 2026 | World / Global
 Tinariwen – Sastanàqqàm | last aired Dec 31, 2026 | Blues
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 31, 2026 | Electronic
@@ -100,5 +96,9 @@ Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Jan 1 | Count
 Bleachers – I Wanna Get Better | last aired Jan 1 | Alternative / Indie
 Pink Floyd – Money | last aired Jan 1 | Rock
 Rick Astley – Never Gonna Give You Up | last aired Jan 1 | Pop
+Peggy Lee – Black Coffee (Single Version) | last aired Jan 1 | Blues
+The Proclaimers – I'm Gonna Be (500 Miles) | last aired Jan 1 | World / Global
+Leonard Cohen – Bird on the Wire | last aired Jan 1 | Folk / Singer-Songwriter
+Neuro-sama – NEVER | last aired Jan 1 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

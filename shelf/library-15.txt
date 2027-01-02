@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 4:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 1, 4:15pm PT.
 
-Tears For Fears – Everybody Wants To Rule The World | last aired Dec 30, 2026 | Pop
-The Police – Message In A Bottle (Remastered 2003) | last aired Dec 30, 2026 | Reggae / Dub
-Pet Shop Boys – West End Girls (2001 Remaster) | last aired Dec 30, 2026 | Pop
-Madness – Our House | last aired Dec 30, 2026 | Reggae / Dub
 The Clash – London Calling | last aired Dec 30, 2026 | Alternative / Indie
 Talk Talk – Such a Shame (1997 Remaster) | last aired Dec 30, 2026 | Pop
 Visage – Fade To Grey | last aired Dec 30, 2026 | Alternative / Indie
@@ -100,5 +96,9 @@ Ella Fitzgerald – Summertime | last aired Dec 30, 2026 | Jazz
 Thelonious Monk – 'Round Midnight (Remastered 2013) | last aired Dec 30, 2026 | Jazz
 Miles Davis – So What | last aired Dec 30, 2026 | Jazz
 Charles Mingus – Track A - Solo Dancer (Stop! Look! And Listen, Sinner Jim Whitney!) (Album Version) | last aired Dec 30, 2026 | Jazz
+Chet Baker – You Don't Know What Love Is | last aired Dec 30, 2026 | Jazz
+Horace Silver Quintet – Peace | last aired Dec 30, 2026 | Jazz
+Patricia Kaas – La mer | last aired Dec 30, 2026 | Jazz
+Fela Kuti – Water No Get Enemy | last aired Dec 30, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt
