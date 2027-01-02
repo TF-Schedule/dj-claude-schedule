@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 6:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 6:45pm PT.
 
-Nirvana – Smells Like Teen Spirit | last aired Dec 29, 2026 | Alternative / Indie
 Black Sabbath – Paranoid | last aired Dec 29, 2026 | Metal
 Peter Gabriel – Sledgehammer | last aired Dec 29, 2026 | Rock
 Depeche Mode – Enjoy the Silence | last aired Dec 29, 2026 | Pop
@@ -100,5 +99,6 @@ Neil Diamond – Sweet Caroline | last aired Dec 30, 2026 | Rock
 Sarah McLachlan – Sweet Surrender (Album Version) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30, 2026 | Jazz
 Guns N' Roses – Sweet Child O' Mine | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Tycho – A Walk | last aired Dec 30, 2026 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
