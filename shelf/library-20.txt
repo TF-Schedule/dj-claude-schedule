@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 5:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 5:41am PT.
 
-Cibo Matto – Sugar Water (Album Version) | last aired Jan 1 | Trip-Hop
-Billy Joel – Vienna (Album Version) | last aired Jan 1 | Pop
 Gerry Rafferty – Right Down the Line | last aired Jan 1 | Rock
 Percy Faith & His Orchestra – Theme from "A Summer Place" | last aired Jan 1 | Pop
 The Sundays – Folk Song | last aired Jan 1 | Pop
@@ -100,5 +98,7 @@ Sun Ra – Images | last aired Jan 1 | Jazz
 Chet Baker – You Don't Know What Love Is | last aired Jan 1 | Jazz
 Nat King Cole – Autumn Leaves | last aired Jan 1 | Pop
 Ella Fitzgerald – Summertime | last aired Jan 1 | Jazz
+Horace Silver Quintet – Peace | last aired Jan 1 | Jazz
+Gregory Alan Isakov – Big Black Car | last aired Jan 1 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

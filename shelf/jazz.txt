@@ -1,4 +1,4 @@
-Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Jan 2, 5:30am PT.
+Jazz – 146 titles in your library. Longest unplayed first (titles 1-100). Updated Jan 2, 5:41am PT.
 
 Kenny G – At Last | last aired Aug 27, 2026 | 1x
 Kenny G – Songbird | last aired Oct 11, 2026 | 147x
@@ -77,7 +77,6 @@ Chet Baker – My Funny Valentine | last aired Dec 29, 2026 | 139x
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 29, 2026 | 124x
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | 95x
 Bobby Darin – Beyond the Sea | last aired Dec 30, 2026 | 40x
-Charles Mingus – Goodbye Pork Pie Hat (Album Version) | last aired Dec 30, 2026 | 43x
 Masego – Tadow | last aired Dec 30, 2026 | 80x
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 30, 2026 | 29x
 David Bowie – Lazarus | last aired Dec 30, 2026 | 1x
@@ -100,5 +99,6 @@ Ngo Hong Quang – Núi Xưa | last aired Dec 31, 2026 | 18x
 Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 31, 2026 | 53x
 Laufey – Madwoman | last aired Dec 31, 2026 | 58x
 Zaz – Sous le ciel de Paris | last aired Dec 31, 2026 | 13x
+Melody Gardot – If I Tell You I Love You | last aired Dec 31, 2026 | 15x
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/jazz-2.txt
