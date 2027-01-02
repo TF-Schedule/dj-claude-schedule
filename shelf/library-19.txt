@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 4:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 4:23pm PT.
 
-Amadou & Mariam – M' Bife | last aired Dec 31, 2026 | World / Global
-Tinariwen – Sastanàqqàm | last aired Dec 31, 2026 | Blues
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 31, 2026 | Electronic
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 31, 2026 | Jazz
 Paul Simon – You Can Call Me Al | last aired Dec 31, 2026 | Country / Americana
@@ -100,5 +98,7 @@ Peggy Lee – Black Coffee (Single Version) | last aired Jan 1 | Blues
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Jan 1 | World / Global
 Leonard Cohen – Bird on the Wire | last aired Jan 1 | Folk / Singer-Songwriter
 Neuro-sama – NEVER | last aired Jan 1 | Electronic
+Gorillaz – Pac-Man (feat. ScHoolboy Q) | last aired Jan 1 | Hip-Hop / Rap
+The Rolling Stones – You Can't Always Get What You Want | last aired Jan 1 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

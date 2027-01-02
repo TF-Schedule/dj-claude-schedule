@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 4:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 4:23pm PT.
 
-Gene Kelly – Singin' in the Rain | last aired Dec 30, 2026 | Soundtrack / Score
-Garbage – Only Happy When It Rains | last aired Dec 30, 2026 | Alternative / Indie
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Siouxsie & The Banshees – Cities In Dust (Single Version) | last aired Dec 30, 2026 | Alternative / Indie
 Caifanes – La Negra Tomasa (Bilongo - Version Tropical) | last aired Dec 30, 2026 | Latin / Brasil
@@ -100,5 +98,7 @@ Paco de Lucía – Entre Dos Aguas | last aired Dec 30, 2026 | Latin / Brasil
 Steve Roach – Living the Dream | last aired Dec 30, 2026 | Electronic
 Hammock – Tape Recorder | last aired Dec 30, 2026 | Electronic
 Hiroshi Yoshimura – Feel | last aired Dec 30, 2026 | Electronic
+Fairport Convention – Who Knows Where The Time Goes? | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Neil Young – Harvest Moon (Album Version) | last aired Dec 31, 2026 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
