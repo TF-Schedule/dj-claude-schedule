@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 7:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 1, 8:00pm PT.
 
-Men I Trust – Show Me How | last aired Dec 31, 2026 | Alternative / Indie
-Steely Dan – Home At Last | last aired Dec 31, 2026 | Jazz
-Mac DeMarco – My Kind of Woman | last aired Dec 31, 2026 | Alternative / Indie
 Gorillaz – Hong Kong | last aired Dec 31, 2026 | Alternative / Indie
 John Lennon – Happy Xmas (War Is Over) (Ultimate Mix) | last aired Dec 31, 2026 | Christmas / Holiday
 Simon & Garfunkel – The Boxer | last aired Dec 31, 2026 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Elvis Costello – Watching The Detectives (Single Version) | last aired Jan 1 |
 Tracy Chapman – Fast Car (LP Version) | last aired Jan 1 | Folk / Singer-Songwriter
 Arctic Monkeys – Fake Tales Of San Francisco | last aired Jan 1 | Alternative / Indie
 Whitney Houston – Saving All My Love for You | last aired Jan 1 | Soul / R&B
+Jeff Buckley – Last Goodbye | last aired Jan 1 | Alternative / Indie
+Kate Bush – L'Amour Looks Something Like You (2018 Remaster) | last aired Jan 1 | Alternative / Indie
+Elvis Presley – Can't Help Falling in Love | last aired Jan 1 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

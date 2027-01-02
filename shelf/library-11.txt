@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 7:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 1, 8:00pm PT.
 
-B.B. King – The Thrill Is Gone | last aired Dec 26, 2026 | Blues
 Nirvana – Heart-Shaped Box (Album Version) | last aired Dec 26, 2026 | Alternative / Indie
 Tom Petty – I Won't Back Down | last aired Dec 26, 2026 | Country / Americana
 Alabama 3 – Thank you | last aired Dec 26, 2026 | Alternative / Indie
@@ -100,5 +99,6 @@ Luther Vandross – A House Is Not A Home | last aired Dec 27, 2026 | Soul / R&B
 Stevie Wonder – Go Home | last aired Dec 27, 2026 | Soul / R&B
 A-Ha – Take on Me (2015 Remaster) | last aired Dec 27, 2026 | Alternative / Indie
 Depeche Mode – Just Can't Get Enough | last aired Dec 27, 2026 | Pop
+Bruce Springsteen – Born to Run | last aired Dec 27, 2026 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt
