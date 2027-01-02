@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 1:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 2:00am PT.
 
-Khruangbin – White Gloves | last aired Dec 31, 2026 | Soul / R&B
-Santana – Put Your Lights On | last aired Dec 31, 2026 | Blues
-Enya – Journey of the Angels | last aired Dec 31, 2026 | Christmas / Holiday
-Melody Gardot – Worrisome Heart (Album Version) | last aired Dec 31, 2026 | Jazz
 Christian Nodal – Bandolebrios | last aired Dec 31, 2026 | Latin / Brasil
 Laufey – Madwoman | last aired Dec 31, 2026 | Jazz
 Zaz – Sous le ciel de Paris | last aired Dec 31, 2026 | Jazz
@@ -100,5 +96,9 @@ Paul Simon – You Can Call Me Al | last aired Dec 31, 2026 | Country / American
 Fleetwood Mac – Albatross | last aired Dec 31, 2026 | Blues
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 31, 2026 | Reggae / Dub
 Miles Davis – Blue in Green | last aired Dec 31, 2026 | Jazz
+Ólafur Arnalds – Near Light | last aired Dec 31, 2026 | Classical / Neo-Classical
+Talk Talk – After The Flood | last aired Dec 31, 2026 | Rock
+Sigur Rós – Starálfur | last aired Dec 31, 2026 | Alternative / Indie
+Björk – Unravel | last aired Dec 31, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 1:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1101-1200). Updated Jan 2, 2:00am PT.
 
-Erykah Badu – Window Seat | last aired Dec 28, 2026 | Soul / R&B
-The Tallest Man On Earth – The Gardener | last aired Dec 28, 2026 | Folk / Singer-Songwriter
-The Beatles – Octopus's Garden (Remastered) | last aired Dec 28, 2026 | Rock
 Chicane – Saltwater | last aired Dec 28, 2026 | Electronic
 Juli – Perfekte Welle | last aired Dec 28, 2026 | Rock
 The Beach Boys – Little Saint Nick (1991 Remix) | last aired Dec 28, 2026 | Christmas / Holiday
@@ -100,5 +97,8 @@ John Lennon – Watching The Wheels (Remastered 2010) | last aired Dec 29, 2026 
 Hans Tanz – Neues Land | last aired Dec 29, 2026 | Latin / Brasil
 Bert Kaempfert – A Swingin' Safari | last aired Dec 29, 2026 | Jazz
 Rodrigo Leão – Pasión (Album Version) | last aired Dec 29, 2026 | Classical / Neo-Classical
+Los Rodriguez – Milonga del marinero y el capitán | last aired Dec 29, 2026 | Folk / Singer-Songwriter
+Hindi Zahra – Beautiful Tango (Remastered Version) | last aired Dec 29, 2026 | Blues
+Lena – Satellite | last aired Dec 29, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-13.txt

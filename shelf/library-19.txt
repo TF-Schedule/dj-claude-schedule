@@ -1,9 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 1:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 2:00am PT.
 
-Gabby Pahinui – Hi'ilawe | last aired Jan 1 | World / Global
-Acker Bilk – Stranger On The Shore | last aired Jan 1 | Jazz
-Suzanne Ciani – Oceanium | last aired Jan 1 | Electronic
-Diana Krall – How Deep Is The Ocean | last aired Jan 1 | Jazz
 Helios – First Dream Called Ocean | last aired Jan 1 | Electronic
 Peter Broderick – A Little Lost | last aired Jan 1 | Reggae / Dub
 Frank Ocean – Pink + White | last aired Jan 1 | Soul / R&B
@@ -100,5 +96,9 @@ Smash Mouth – All Star (Album Version) | last aired Jan 1 | Rock
 The Beatles – Get Back (2021 Mix) | last aired Jan 1 | Country / Americana
 Leonard Cohen – Hallelujah | last aired Jan 1 | Folk / Singer-Songwriter
 Queen – Bohemian Rhapsody (Remastered 2011) | last aired Jan 1 | Rock
+Don McLean – Vincent | last aired Jan 1 | Folk / Singer-Songwriter
+Beck – Loser | last aired Jan 1 | Hip-Hop / Rap
+Kate Bush – Under The Ivy | last aired Jan 1 | Pop
+Radiohead – Paranoid Android | last aired Jan 1 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

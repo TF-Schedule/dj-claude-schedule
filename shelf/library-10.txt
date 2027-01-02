@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 2, 1:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 2, 2:00am PT.
 
-David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25, 2026 | Pop
-Hozier – Wasteland, Baby! | last aired Dec 25, 2026 | Soul / R&B
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25, 2026 | Christmas / Holiday
 La Zarra – Santa Baby | last aired Dec 25, 2026 | Christmas / Holiday
 Grace George – Driving Home for Christmas (Acoustic) | last aired Dec 25, 2026 | Christmas / Holiday
@@ -100,5 +98,7 @@ Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26, 2026 | Disco / Dan
 Aretha Franklin – Wholy Holy | last aired Dec 26, 2026 | Soul / R&B
 Stealers Wheel – Stuck In The Middle With You | last aired Dec 26, 2026 | Folk / Singer-Songwriter
 Hans Zimmer – Cornfield Chase | last aired Dec 26, 2026 | Soundtrack / Score
+Irene Cara – Flashdance...What a Feeling (Radio Edit) | last aired Dec 26, 2026 | Soundtrack / Score
+Kenny Loggins – Footloose (From "Footloose" Soundtrack) | last aired Dec 26, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
