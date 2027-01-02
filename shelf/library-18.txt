@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 2:19am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 2:30am PT.
 
-Röyksopp – Eple | last aired Dec 31, 2026 | Trip-Hop
-Khruangbin – A Calf Born In Winter | last aired Dec 31, 2026 | Soul / R&B
 Bon Iver – Skinny Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 31, 2026 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Helios – First Dream Called Ocean | last aired Jan 1 | Electronic
 Peter Broderick – A Little Lost | last aired Jan 1 | Reggae / Dub
 Frank Ocean – Pink + White | last aired Jan 1 | Soul / R&B
 Christopher Cross – Sailing | last aired Jan 1 | Rock
+The Kinks – Waterloo Sunset | last aired Jan 1 | Rock
+Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Jan 1 | Electronic
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

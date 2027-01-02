@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 2:19am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 2:30am PT.
 
-Chet Baker – My Funny Valentine | last aired Dec 29, 2026 | Jazz
-Erykah Badu – Bag Lady (Album Version) | last aired Dec 29, 2026 | Jazz
 Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026 | Rock
 Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
@@ -100,5 +98,7 @@ Garbage – Only Happy When It Rains | last aired Dec 30, 2026 | Alternative / I
 Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Siouxsie & The Banshees – Cities In Dust (Single Version) | last aired Dec 30, 2026 | Alternative / Indie
 Caifanes – La Negra Tomasa (Bilongo - Version Tropical) | last aired Dec 30, 2026 | Latin / Brasil
+King Crimson – 21st Century Schizoid Man (Including 'Mirrors') | last aired Dec 30, 2026 | Metal
+Iggy Pop – Mass Production | last aired Dec 30, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
