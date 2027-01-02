@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:45pm PT.
 
-Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Jan 1 | Rock
-Neil Young – Heart of Gold | last aired Jan 1 | Country / Americana
-Hank Williams – I'm So Lonesome I Could Cry (Single Version) | last aired Jan 1 | Country / Americana
 Townes Van Zandt – Pancho and Lefty (2015 Remaster) | last aired Jan 1 | Country / Americana
 Johnny Cash – Folsom Prison Blues | last aired Jan 1 | Blues
 Patsy Cline – Crazy (Single Version) | last aired Jan 1 | Country / Americana
@@ -100,5 +97,8 @@ Eagles – Take It Easy | last aired Jan 1 | Country / Americana
 Bear McCreary – Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired Jan 1 | Soundtrack / Score
 Rhye – Open | last aired Jan 1 | Electronic
 Al Green – Simply Beautiful | last aired Jan 1 | Soul / R&B
+Bonobo – Terrapin | last aired Jan 1 | Trip-Hop
+Paul Mauriat – Love Is Blue (Album Version) | last aired Jan 1 | Pop
+Norah Jones – Summertime Blue | last aired Jan 1 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
