@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 12:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 1:00am PT.
 
-Rick Springfield – Jessie's Girl | last aired Jan 1 | Pop
-Madonna – Holiday | last aired Jan 1 | Disco / Dance
-The Rolling Stones – Paint It, Black | last aired Jan 1 | Rock
 Cyndi Lauper – Time After Time | last aired Jan 1 | Folk / Singer-Songwriter
 Sting – Fields Of Gold (My Songs Version) | last aired Jan 1 | Folk / Singer-Songwriter
 Duke Ellington – In A Sentimental Mood | last aired Jan 1 | Jazz
@@ -100,5 +97,8 @@ Chet Baker – Almost Blue | last aired Jan 1 | Jazz
 Fleetwood Mac – Sara | last aired Jan 1 | Rock
 Beach House – Bluebird | last aired Jan 1 | Alternative / Indie
 The Staple Singers – I'll Take You There | last aired Jan 1 | Soul / R&B
+Randy Crawford – One Day I'll Fly Away | last aired Jan 1 | Soul / R&B
+Donny Hathaway – A Song for You | last aired Jan 1 | Soul / R&B
+Aretha Franklin – Precious Lord (Take My Hand) (Part One) | last aired Jan 1 | Soul / R&B
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

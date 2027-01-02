@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 12:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 1:00am PT.
 
-Apo Hiking Society – When I Met You | last aired Dec 31, 2026 | Pop
-Ben&Ben – Maybe The Night | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Tame Impala – The Less I Know The Better | last aired Dec 31, 2026 | Disco / Dance
 Daft Punk – Around the World | last aired Dec 31, 2026 | Electronic
 Wings – Goodnight Tonight (Single Version) | last aired Dec 31, 2026 | Disco / Dance
 Jhayco – Habibi | last aired Dec 31, 2026 | Reggae / Dub
@@ -100,5 +97,8 @@ Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 31, 2026 | 
 Blur – Song 2 | last aired Dec 31, 2026 | Alternative / Indie
 Salvador Sobral – Amar pelos Dois | last aired Dec 31, 2026 | World / Global
 The Cure – Plainsong (Remastered) | last aired Dec 31, 2026 | Alternative / Indie
+David Bowie – "Heroes" (2017 Remaster) | last aired Dec 31, 2026 | Rock
+The Cure – Lovesong (2010 Remaster) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+Cesária Evora – Sodade | last aired Dec 31, 2026 | World / Global
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 12:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 1:00am PT.
 
-Johnny Flynn – Detectorists (Original Soundtrack from the TV Series) | last aired Dec 29, 2026 | Folk / Singer-Songwriter
-Angèle Dubeau – The Mission – Buona Fortuna Jack (Live) | last aired Dec 29, 2026 | Classical / Neo-Classical
 John T. Williams – Anything Goes | last aired Dec 29, 2026 | Jazz
 Kenny Loggins – Danger Zone (From "Top Gun" Original Soundtrack) | last aired Dec 29, 2026 | Rock
 Sea Power – Polyhedrons | last aired Dec 29, 2026 | Soundtrack / Score
@@ -69,7 +67,6 @@ Yann Tiersen – La valse d'Amélie | last aired Dec 30, 2026 | Soundtrack / Sco
 Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30, 2026 | Alternative / Indie
 Little River Band – Cool Change | last aired Dec 30, 2026 | Rock
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 30, 2026 | Soul / R&B
-Petra Haden – Moon River | last aired Dec 30, 2026 | Pop
 Okkervil River – Lost Coastlines | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Alison Krauss – Down To The River To Pray (Live) | last aired Dec 30, 2026 | Soul / R&B
 John Lee Hooker – I Cover the Waterfront | last aired Dec 30, 2026 | Blues
@@ -100,5 +97,8 @@ Kraftwerk – Das Model | last aired Dec 30, 2026 | Pop
 Laurie Anderson – Sharkey's Day (Album Version) | last aired Dec 30, 2026 | Alternative / Indie
 Björk – Pagan Poetry | last aired Dec 30, 2026 | Alternative / Indie
 Yellow Magic Orchestra – RYDEEN (2018 Bob Ludwig Remastering) | last aired Dec 30, 2026 | Electronic
+Daft Punk – Harder, Better, Faster, Stronger | last aired Dec 30, 2026 | Electronic
+Dire Straits – Money for Nothing | last aired Dec 30, 2026 | Rock
+Portishead – Sour Times | last aired Dec 30, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
