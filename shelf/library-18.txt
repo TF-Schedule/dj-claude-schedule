@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 5:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 5:45pm PT.
 
-Melody Gardot – If I Tell You I Love You | last aired Dec 31, 2026 | Jazz
-Santana – Maria Maria | last aired Dec 31, 2026 | Latin / Brasil
-Alestorm – Keelhauled | last aired Dec 31, 2026 | Metal
 Donna Summer – I Feel Love | last aired Dec 31, 2026 | Disco / Dance
 Aerosmith – Dream On | last aired Dec 31, 2026 | Rock
 Def Leppard – Photograph | last aired Dec 31, 2026 | Rock
@@ -100,5 +97,8 @@ Fleet Foxes – White Winter Hymnal | last aired Dec 31, 2026 | Country / Americ
 Tori Amos – Winter | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Prince – Sometimes It Snows in April (LP Version) | last aired Dec 31, 2026 | Soul / R&B
 A-Ha – Take On Me (MTV Unplugged) | last aired Dec 31, 2026 | World / Global
+Röyksopp – Eple | last aired Dec 31, 2026 | Trip-Hop
+Khruangbin – A Calf Born In Winter | last aired Dec 31, 2026 | Soul / R&B
+Bon Iver – Skinny Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
