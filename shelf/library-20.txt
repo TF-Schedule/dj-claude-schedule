@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 6:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 7:00am PT.
 
-Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Jan 1 | Folk / Singer-Songwriter
-The Ray Conniff Singers – Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) | last aired Jan 1 | Pop
-Kent DuChaine – Trouble in Mind (Live) | last aired Jan 1 | Blues
 Wynton Marsalis – Heebie Jeebies | last aired Jan 1 | Jazz
 Procol Harum – A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired Jan 1 | Rock
 Simon & Garfunkel – Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired Jan 1 | Folk / Singer-Songwriter
@@ -100,5 +97,8 @@ Brian Eno – Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pa
 Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Jan 1 | Electronic
 Aphex Twin – Avril 14th | last aired Jan 1 | Electronic
 Grouper – Holding | last aired Jan 1 | Electronic
+Aphex Twin – Xtal | last aired Jan 1 | Electronic
+GoGo Penguin – Raven | last aired Jan 1 | Jazz
+Ludovico Einaudi – Einaudi: Canzone Africana IV | last aired Jan 1 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

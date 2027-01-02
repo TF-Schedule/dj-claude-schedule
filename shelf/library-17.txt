@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 6:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 7:00am PT.
 
-Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 31, 2026 | Latin / Brasil
-Gipsy Kings – Bamboleo | last aired Dec 31, 2026 | Latin / Brasil
 Carole King – It's Too Late | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 João Gilberto – Chega de Saudade | last aired Dec 31, 2026 | Latin / Brasil
 Fiona Apple – Slow Like Honey | last aired Dec 31, 2026 | Jazz
@@ -43,7 +41,6 @@ Tinariwen – Sastanàqqàm | last aired Dec 31, 2026 | Blues
 Mory Kante – Yeke Yeke (Album Version) | last aired Dec 31, 2026 | Electronic
 Mulatu Astatqe – Yèkèrmo Sèw (A Man of Experience and Wisdom) | last aired Dec 31, 2026 | Jazz
 Paul Simon – You Can Call Me Al | last aired Dec 31, 2026 | Country / Americana
-Fleetwood Mac – Albatross | last aired Dec 31, 2026 | Blues
 Bob Marley & The Wailers – Get Up, Stand Up | last aired Dec 31, 2026 | Reggae / Dub
 Miles Davis – Blue in Green | last aired Dec 31, 2026 | Jazz
 Ólafur Arnalds – Near Light | last aired Dec 31, 2026 | Classical / Neo-Classical
@@ -100,5 +97,8 @@ Zoé – Vía Láctea | last aired Dec 31, 2026 | Pop
 Luis Miguel – La Mentira | last aired Dec 31, 2026 | Latin / Brasil
 Café Tacvba – Eres (Album Version) | last aired Dec 31, 2026 | Rock
 Caifanes – Afuera | last aired Dec 31, 2026 | Rock
+Rodrigo y Gabriela – Libertango | last aired Dec 31, 2026 | Latin / Brasil
+Bobby Hutcherson – Stardust | last aired Dec 31, 2026 | Jazz
+David Bowie – Starman (2012 Remaster) | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
