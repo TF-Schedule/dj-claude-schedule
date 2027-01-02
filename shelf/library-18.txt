@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 2:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 2:35am PT.
 
-Bon Iver – Skinny Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Fleet Foxes – Helplessness Blues | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Fleet Foxes – Mykonos | last aired Dec 31, 2026 | Classical / Neo-Classical
 Tycho – Dive | last aired Dec 31, 2026 | Electronic
@@ -100,5 +99,6 @@ Frank Ocean – Pink + White | last aired Jan 1 | Soul / R&B
 Christopher Cross – Sailing | last aired Jan 1 | Rock
 The Kinks – Waterloo Sunset | last aired Jan 1 | Rock
 Hundreds – Black Sea (Live at Elbphilharmonie) | last aired Jan 1 | Electronic
+Betty Carter – Moonlight in Vermont | last aired Jan 1 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
