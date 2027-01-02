@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 4:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 5:00am PT.
 
-Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 31, 2026 | Classical / Neo-Classical
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 31, 2026 | Rock
-Carlos Gardel – Por una Cabeza | last aired Dec 31, 2026 | Latin / Brasil
 John Lennon – Imagine (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 31, 2026 | Soundtrack / Score
 The Hu – Yuve Yuve Yu | last aired Dec 31, 2026 | Metal
@@ -100,5 +97,8 @@ Iration – Fly with Me | last aired Dec 31, 2026 | Reggae / Dub
 Grace Jones – I've Seen That Face Before (Libertango) | last aired Dec 31, 2026 | Latin / Brasil
 Jack Johnson – Upside Down | last aired Dec 31, 2026 | Pop
 The Beach Boys – God Only Knows (Stereo) | last aired Dec 31, 2026 | Pop
+Men I Trust – Show Me How | last aired Dec 31, 2026 | Alternative / Indie
+Steely Dan – Home At Last | last aired Dec 31, 2026 | Jazz
+Mac DeMarco – My Kind of Woman | last aired Dec 31, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt

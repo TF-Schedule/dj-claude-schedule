@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 4:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 5:00am PT.
 
-Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
 David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
 Survivor – Eye of the Tiger | last aired Dec 30, 2026 | Rock
 King Crimson – The Sheltering Sky | last aired Dec 30, 2026 | Rock
@@ -36,7 +35,6 @@ Christopher Cross – Ride Like the Wind (Album Version) | last aired Dec 30, 20
 Anne Clark – Hope Road (A-Z Route) | last aired Dec 30, 2026 | Electronic
 Sufjan Stevens – Mystery of Love | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Yann Tiersen – La valse d'Amélie | last aired Dec 30, 2026 | Soundtrack / Score
-Penguin Cafe Orchestra – Music For A Found Harmonium | last aired Dec 30, 2026 | Alternative / Indie
 Little River Band – Cool Change | last aired Dec 30, 2026 | Rock
 Billy Joel – The River of Dreams (Album Version) | last aired Dec 30, 2026 | Soul / R&B
 Okkervil River – Lost Coastlines | last aired Dec 30, 2026 | Folk / Singer-Songwriter
@@ -100,5 +98,7 @@ Tim Curry – Sweet Transvestite | last aired Dec 30, 2026 | Rock
 Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Dolly Parton – 9 to 5 | last aired Dec 30, 2026 | Soundtrack / Score
 Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
+Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
+Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

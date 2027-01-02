@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 4:45am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 5:00am PT.
 
-Cocteau Twins – Cherry-coloured Funk | last aired Dec 31, 2026 | Alternative / Indie
-The Magnetic Fields – The Book of Love | last aired Dec 31, 2026 | Classical / Neo-Classical
 Heathered Pearls – Pacific Summits (Pulse Version) | last aired Dec 31, 2026 | Electronic
 Tony Bennett & Faith Hill – The Way You Look Tonight | last aired Dec 31, 2026 | Jazz
 Brian Eno – Deep Blue Day (Remastered 2019) | last aired Dec 31, 2026 | Electronic
@@ -83,7 +81,6 @@ Santana – Maria Maria | last aired Dec 31, 2026 | Latin / Brasil
 Alestorm – Keelhauled | last aired Dec 31, 2026 | Metal
 Donna Summer – I Feel Love | last aired Dec 31, 2026 | Disco / Dance
 Aerosmith – Dream On | last aired Dec 31, 2026 | Rock
-Def Leppard – Photograph | last aired Dec 31, 2026 | Rock
 Paul McCartney – Maybe I’m Amazed (2011 Remaster) | last aired Dec 31, 2026 | Rock
 John Denver – Take Me Home, Country Roads | last aired Dec 31, 2026 | Country / Americana
 Sukhwinder Singh – Chaiyya Chaiyya | last aired Dec 31, 2026 | Soundtrack / Score
@@ -100,5 +97,8 @@ Ali Farka Touré – Soukora | last aired Dec 31, 2026 | Blues
 Dead Can Dance – The Host of Seraphim (Remastered) | last aired Dec 31, 2026 | Classical / Neo-Classical
 Gorillaz – Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired Dec 31, 2026 | Hip-Hop / Rap
 Gorillaz – The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired Dec 31, 2026 | Hip-Hop / Rap
+Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 31, 2026 | Classical / Neo-Classical
+Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 31, 2026 | Rock
+Carlos Gardel – Por una Cabeza | last aired Dec 31, 2026 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
