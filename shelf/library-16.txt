@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 6:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 2, 6:45am PT.
 
-Santana – Samba Pa Ti | last aired Dec 31, 2026 | Latin / Brasil
-Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 31, 2026 | Soul / R&B
 Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 31, 2026 | World / Global
 Bonobo – Cirrus | last aired Dec 31, 2026 | Trip-Hop
 Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 31, 2026 | Other
@@ -100,5 +98,7 @@ Europe – The Final Countdown (Album Version) | last aired Dec 31, 2026 | Metal
 Tarkan – Şımarık | last aired Dec 31, 2026 | World / Global
 Buena Vista Social Club – Veinte Años (Remastered 2021) | last aired Dec 31, 2026 | World / Global
 Yann Tiersen – Comptine d'un autre été, l'après-midi | last aired Dec 31, 2026 | Soundtrack / Score
+Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 31, 2026 | Latin / Brasil
+Rufus Wainwright – Dinner At Eight | last aired Dec 31, 2026 | Classical / Neo-Classical
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

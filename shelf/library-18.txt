@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 6:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 6:45am PT.
 
-Luis Miguel – La Mentira | last aired Dec 31, 2026 | Latin / Brasil
-Café Tacvba – Eres (Album Version) | last aired Dec 31, 2026 | Rock
-Caifanes – Afuera | last aired Dec 31, 2026 | Rock
 Rodrigo y Gabriela – Libertango | last aired Dec 31, 2026 | Latin / Brasil
 Bobby Hutcherson – Stardust | last aired Dec 31, 2026 | Jazz
 David Bowie – Starman (2012 Remaster) | last aired Dec 31, 2026 | Rock
@@ -100,5 +97,8 @@ The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Jan 1
 Modest Mouse – Float On | last aired Jan 1 | Alternative / Indie
 Pink Floyd – Breathe (In the Air) | last aired Jan 1 | Rock
 Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Jan 1 | Rock
+Neil Young – Heart of Gold | last aired Jan 1 | Country / Americana
+Hank Williams – I'm So Lonesome I Could Cry (Single Version) | last aired Jan 1 | Country / Americana
+Townes Van Zandt – Pancho and Lefty (2015 Remaster) | last aired Jan 1 | Country / Americana
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 6:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1601-1700). Updated Jan 2, 6:45am PT.
 
-Caetano Veloso – O Leãozinho (Ao Vivo) | last aired Dec 31, 2026 | Latin / Brasil
-Rufus Wainwright – Dinner At Eight | last aired Dec 31, 2026 | Classical / Neo-Classical
 Stan Getz – Corcovado (Quiet Nights Of Quiet Stars) | last aired Dec 31, 2026 | Latin / Brasil
 Gipsy Kings – Bamboleo | last aired Dec 31, 2026 | Latin / Brasil
 Carole King – It's Too Late | last aired Dec 31, 2026 | Folk / Singer-Songwriter
@@ -33,7 +31,6 @@ Simple Minds – Alive And Kicking (Remastered 2002) | last aired Dec 31, 2026 |
 Thin Lizzy – Emerald | last aired Dec 31, 2026 | Rock
 Mariza – Ó gente da minha terra | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Björk – Hyperballad | last aired Dec 31, 2026 | Electronic
-Belle and Sebastian – The Boy with the Arab Strap | last aired Dec 31, 2026 | Alternative / Indie
 Blur – Song 2 | last aired Dec 31, 2026 | Alternative / Indie
 Salvador Sobral – Amar pelos Dois | last aired Dec 31, 2026 | World / Global
 The Cure – Plainsong (Remastered) | last aired Dec 31, 2026 | Alternative / Indie
@@ -100,5 +97,8 @@ Norah Jones – The Christmas Waltz | last aired Dec 31, 2026 | Christmas / Holi
 Lou Reed – Goodnight Ladies | last aired Dec 31, 2026 | Rock
 Chavela Vargas – La llorona | last aired Dec 31, 2026 | Latin / Brasil
 Zoé – Vía Láctea | last aired Dec 31, 2026 | Pop
+Luis Miguel – La Mentira | last aired Dec 31, 2026 | Latin / Brasil
+Café Tacvba – Eres (Album Version) | last aired Dec 31, 2026 | Rock
+Caifanes – Afuera | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-18.txt
