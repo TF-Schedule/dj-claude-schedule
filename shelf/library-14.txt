@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 11:00pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 1, 11:15pm PT.
 
-Sophie Hunger – Supermoon | last aired Dec 29, 2026 | Alternative / Indie
-Shakatak – Night Birds | last aired Dec 29, 2026 | Jazz
 Stardust – Music Sounds Better With You | last aired Dec 29, 2026 | Electronic
 Arctic Monkeys – 505 | last aired Dec 29, 2026 | Alternative / Indie
 Eva Cassidy – Route 66 (Nightbird) | last aired Dec 29, 2026 | Blues
@@ -36,7 +34,6 @@ Laibach – The Whistleblowers | last aired Dec 29, 2026 | Rock
 Herbert Grönemeyer – Was soll das (Remastered 2016) | last aired Dec 29, 2026 | Rock
 Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
 Nils Frahm – All Melody | last aired Dec 29, 2026 | Classical / Neo-Classical
-Stars of the Lid – Requiem for Dying Mothers, Pt. 2 | last aired Dec 29, 2026 | Electronic
 Simon Trpčeski – Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired Dec 29, 2026 | Classical / Neo-Classical
 Grouper – Alien Observer | last aired Dec 29, 2026 | Folk / Singer-Songwriter
 Michael Brook – Ultramarine | last aired Dec 29, 2026 | Electronic
@@ -100,5 +97,8 @@ Joe Cocker – With A Little Help From My Friends | last aired Dec 30, 2026 | Bl
 The Chordettes – Mr. Sandman | last aired Dec 30, 2026 | Pop
 Glen Campbell – Wichita Lineman (Remastered 2001) | last aired Dec 30, 2026 | Country / Americana
 Electric Light Orchestra – Telephone Line | last aired Dec 30, 2026 | Rock
+David Bowie – Space Oddity | last aired Dec 30, 2026 | Rock
+Dolly Parton – Jolene | last aired Dec 30, 2026 | Country / Americana
+Blondie – Call Me | last aired Dec 30, 2026 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
