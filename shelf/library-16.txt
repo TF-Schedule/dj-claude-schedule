@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 9:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 10:00pm PT.
 
-Pink Floyd – Welcome to the Machine | last aired Dec 30, 2026 | Electronic
-Alfa Mist – Organic Rust | last aired Dec 30, 2026 | Trip-Hop
-John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30, 2026 | Jazz
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
 Kat Edmonson – All The Way | last aired Dec 30, 2026 | Pop
 Grover Washington Jr. – Mister Magic | last aired Dec 30, 2026 | Jazz
@@ -100,5 +97,8 @@ INXS – Never Tear Us Apart | last aired Dec 31, 2026 | Folk / Singer-Songwrite
 Men At Work – Overkill | last aired Dec 31, 2026 | Alternative / Indie
 Kylie Minogue – Spinning Around | last aired Dec 31, 2026 | Disco / Dance
 Little River Band – Reminiscing (2002 Digital Remaster) | last aired Dec 31, 2026 | Rock
+Hiatus Kaiyote – By Fire | last aired Dec 31, 2026 | Jazz
+Eiffel 65 – Blue (Flume Remix) | last aired Dec 31, 2026 | Electronic
+AC/DC – Thunderstruck | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt

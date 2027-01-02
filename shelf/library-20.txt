@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 9:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 1, 10:00pm PT.
 
-Townes Van Zandt – Pancho and Lefty (2015 Remaster) | last aired Jan 1 | Country / Americana
-Johnny Cash – Folsom Prison Blues | last aired Jan 1 | Blues
-Patsy Cline – Crazy (Single Version) | last aired Jan 1 | Country / Americana
 Tyler Childers – Feathered Indians | last aired Jan 1 | Country / Americana
 Bob Dylan – Girl from the North Country | last aired Jan 1 | Country / Americana
 Johnny Cash – Hurt (Album Version) | last aired Jan 1 | Blues
@@ -100,5 +97,8 @@ Al Green – Simply Beautiful | last aired Jan 1 | Soul / R&B
 Bonobo – Terrapin | last aired Jan 1 | Trip-Hop
 Paul Mauriat – Love Is Blue (Album Version) | last aired Jan 1 | Pop
 Norah Jones – Summertime Blue | last aired Jan 1 | Jazz
+Slowdive – Alison | last aired Jan 1 | Alternative / Indie
+Glen Hansard and Marketa Irglova – Falling Slowly (Album Version) | last aired Jan 1 | Folk / Singer-Songwriter
+The Ray Conniff Singers – Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) | last aired Jan 1 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt
