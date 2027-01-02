@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 5:06am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1801-1900). Updated Jan 2, 5:15am PT.
 
-Mazzy Star – Halah | last aired Jan 1 | Alternative / Indie
-Bill Withers – Lovely Day | last aired Jan 1 | Soul / R&B
 Billie Eilish – when the party's over | last aired Jan 1 | Folk / Singer-Songwriter
 Dire Straits – Sultans of Swing | last aired Jan 1 | Rock
 Khruangbin – Friday Morning | last aired Jan 1 | Soul / R&B
@@ -100,5 +98,7 @@ Gerry Rafferty – Baker Street | last aired Jan 1 | Rock
 Johnny Cash – Ring of Fire | last aired Jan 1 | Country / Americana
 Geowulf – Saltwater | last aired Jan 1 | Alternative / Indie
 David Soul – Silver Lady | last aired Jan 1 | Rock
+Herb Alpert's Tijuana Brass – A Taste of Honey | last aired Jan 1 | Jazz
+Amy Macdonald – This Is The Life | last aired Jan 1 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-20.txt

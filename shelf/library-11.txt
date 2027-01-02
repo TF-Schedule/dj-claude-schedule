@@ -1,6 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 2, 5:06am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1001-1100). Updated Jan 2, 5:15am PT.
 
-Diana Ross – I'm Coming Out | last aired Dec 26, 2026 | Soul / R&B
 Justice – D.A.N.C.E. | last aired Dec 26, 2026 | Electronic
 Michael Jackson – Thriller | last aired Dec 26, 2026 | Disco / Dance
 The Beatles – A Day In The Life (2017 Mix) | last aired Dec 26, 2026 | Rock
@@ -100,5 +99,6 @@ Phoenix – Lisztomania | last aired Dec 28, 2026 | Alternative / Indie
 MGMT – Electric Feel (Album Version) | last aired Dec 28, 2026 | Electronic
 Michael Jackson – Rock with You (Single Version) | last aired Dec 28, 2026 | Disco / Dance
 Daft Punk – Face to Face | last aired Dec 28, 2026 | Disco / Dance
+New Order – True Faith | last aired Dec 28, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-12.txt

@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 5:06am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 5:15am PT.
 
-David Bowie – Rebel Rebel | last aired Dec 30, 2026 | Rock
-Survivor – Eye of the Tiger | last aired Dec 30, 2026 | Rock
 King Crimson – The Sheltering Sky | last aired Dec 30, 2026 | Rock
 Patti Smith – Wing | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Daniel Barenboim – Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired Dec 30, 2026 | Classical / Neo-Classical
@@ -100,5 +98,7 @@ Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
 Zero 7 – In The Waiting Line | last aired Dec 30, 2026 | Trip-Hop
 Wax Tailor – Seize The Day | last aired Dec 30, 2026 | Trip-Hop
+Sneaker Pimps – How Do | last aired Dec 30, 2026 | Trip-Hop
+Tricky – Hell Is Round The Corner | last aired Dec 30, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
