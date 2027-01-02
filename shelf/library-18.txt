@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 6:15am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 6:30am PT.
 
-Lou Reed – Goodnight Ladies | last aired Dec 31, 2026 | Rock
-Chavela Vargas – La llorona | last aired Dec 31, 2026 | Latin / Brasil
-Zoé – Vía Láctea | last aired Dec 31, 2026 | Pop
 Luis Miguel – La Mentira | last aired Dec 31, 2026 | Latin / Brasil
 Café Tacvba – Eres (Album Version) | last aired Dec 31, 2026 | Rock
 Caifanes – Afuera | last aired Dec 31, 2026 | Rock
@@ -36,7 +33,6 @@ Chris Isaak – Blue Hotel (Remastered Album Version) | last aired Jan 1 | Count
 Bleachers – I Wanna Get Better | last aired Jan 1 | Alternative / Indie
 Pink Floyd – Money | last aired Jan 1 | Rock
 Rick Astley – Never Gonna Give You Up | last aired Jan 1 | Pop
-Peggy Lee – Black Coffee (Single Version) | last aired Jan 1 | Blues
 The Proclaimers – I'm Gonna Be (500 Miles) | last aired Jan 1 | World / Global
 Leonard Cohen – Bird on the Wire | last aired Jan 1 | Folk / Singer-Songwriter
 Neuro-sama – NEVER | last aired Jan 1 | Electronic
@@ -100,5 +96,9 @@ Fleetwood Mac – Dreams (2004 Remaster) | last aired Jan 1 | Rock
 The Sundays – Wild Horses | last aired Jan 1 | Alternative / Indie
 Jill Scott – Golden | last aired Jan 1 | Soul / R&B
 The Postal Service – Such Great Heights (Remastered) | last aired Jan 1 | Electronic
+The Beatles – With A Little Help From My Friends (2017 Mix) | last aired Jan 1 | Pop
+Modest Mouse – Float On | last aired Jan 1 | Alternative / Indie
+Pink Floyd – Breathe (In the Air) | last aired Jan 1 | Rock
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired Jan 1 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
