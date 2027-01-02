@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 12:15am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1901-2000). Updated Jan 2, 12:30am PT.
 
-Mark Hollis – The Colour Of Spring | last aired Jan 1 | Rock
-Amy Winehouse – Rehab | last aired Jan 1 | Soul / R&B
-The Waterboys – Fisherman's Blues (2006 Remaster) | last aired Jan 1 | Country / Americana
 Milt Jackson – Bag's New Groove | last aired Jan 1 | Jazz
 Noah Kahan – Stick Season | last aired Jan 1 | Folk / Singer-Songwriter
 Grandmaster Flash & The Furious Five – The Message | last aired Jan 1 | Hip-Hop / Rap
@@ -100,5 +97,8 @@ The Mamas & The Papas – California Dreamin' (Single Version) | last aired Jan 
 Khruangbin – August 10 | last aired Jan 1 | Soul / R&B
 Zucchero – Senza Una Donna (Remastered 2007) | last aired Jan 1 | Rock
 Ennio Morricone – Once Upon a Time in the West (From "Once Upon a Time in the West") | last aired Jan 1 | Soundtrack / Score
+The Doors – Spanish Caravan | last aired Jan 1 | Latin / Brasil
+Joni Mitchell – A Case of You | last aired Jan 1 | Folk / Singer-Songwriter
+Chet Baker – Almost Blue | last aired Jan 1 | Jazz
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-21.txt

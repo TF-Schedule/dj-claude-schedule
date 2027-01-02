@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 12:15am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 12:30am PT.
 
-The Civil Wars – Poison & Wine | last aired Dec 29, 2026 | Folk / Singer-Songwriter
-The Cinematic Orchestra – To Build A Home | last aired Dec 29, 2026 | Trip-Hop
-Ennio Morricone – The Ecstasy of Gold | last aired Dec 29, 2026 | Soundtrack / Score
 John Williams – Theme From Superman (Concert Version) | last aired Dec 29, 2026 | Soundtrack / Score
 Berlin – Take My Breath Away | last aired Dec 29, 2026 | Soundtrack / Score
 Billy Crystal – If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired Dec 29, 2026 | Soundtrack / Score
@@ -100,5 +97,8 @@ Pink Floyd – The Great Gig in the Sky (2023 Remaster) | last aired Dec 30, 202
 Eagles – Hotel California (2013 Remaster) | last aired Dec 30, 2026 | Country / Americana
 Paco de Lucía – Mediterranean sundance - Di Meola: Mediterranean sundance | last aired Dec 30, 2026 | Jazz
 The Beach Boys – Good Vibrations (Stereo/Remastered 2012) | last aired Dec 30, 2026 | Rock
+Delia Derbyshire – Doctor Who Opening Titles (“In Colour” Mix, Daleks Version) | last aired Dec 30, 2026 | Soundtrack / Score
+Bobby McFerrin – Don't Worry Be Happy | last aired Dec 30, 2026 | Jazz
+Kraftwerk – Das Model | last aired Dec 30, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
