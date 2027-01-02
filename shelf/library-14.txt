@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 2:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 2:15am PT.
 
-Cocteau Twins – Ivo | last aired Dec 29, 2026 | Alternative / Indie
-Julie London – Cry Me A River | last aired Dec 29, 2026 | Jazz
-John Coltrane – Lush Life | last aired Dec 29, 2026 | Jazz
 Roberta Flack – Killing Me Softly With His Song | last aired Dec 29, 2026 | Soul / R&B
 Chet Baker – My Funny Valentine | last aired Dec 29, 2026 | Jazz
 Erykah Badu – Bag Lady (Album Version) | last aired Dec 29, 2026 | Jazz
@@ -100,5 +97,8 @@ Miles Davis – So What | last aired Dec 30, 2026 | Jazz
 Charles Mingus – Track A - Solo Dancer (Stop! Look! And Listen, Sinner Jim Whitney!) (Album Version) | last aired Dec 30, 2026 | Jazz
 Patricia Kaas – La mer | last aired Dec 30, 2026 | Jazz
 Gene Kelly – Singin' in the Rain | last aired Dec 30, 2026 | Soundtrack / Score
+Garbage – Only Happy When It Rains | last aired Dec 30, 2026 | Alternative / Indie
+Prince – Purple Rain (2015 Paisley Park Remaster) | last aired Dec 30, 2026 | Soul / R&B
+Siouxsie & The Banshees – Cities In Dust (Single Version) | last aired Dec 30, 2026 | Alternative / Indie
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
