@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 8:45pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1501-1600). Updated Jan 1, 9:00pm PT.
 
-Cardiacs – Big Ship | last aired Dec 30, 2026 | Alternative / Indie
-DIIV – Doused | last aired Dec 30, 2026 | Alternative / Indie
-Fugazi – Waiting Room | last aired Dec 30, 2026 | Alternative / Indie
 Virus – Imágenes Paganas | last aired Dec 30, 2026 | Alternative / Indie
 Eskimo Joe – Black Fingernails, Red Wine | last aired Dec 30, 2026 | Alternative / Indie
 Depeche Mode – Precious | last aired Dec 30, 2026 | Electronic
@@ -15,7 +12,6 @@ Pink Floyd – Welcome to the Machine | last aired Dec 30, 2026 | Electronic
 Alfa Mist – Organic Rust | last aired Dec 30, 2026 | Trip-Hop
 John McLaughlin – You Know, You Know (Album Version) | last aired Dec 30, 2026 | Jazz
 Jean-Luc Ponty – Computer Incantations for World Peace | last aired Dec 30, 2026 | Jazz
-Horace Silver – Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired Dec 30, 2026 | Jazz
 Kat Edmonson – All The Way | last aired Dec 30, 2026 | Pop
 Grover Washington Jr. – Mister Magic | last aired Dec 30, 2026 | Jazz
 GoGo Penguin – Raven | last aired Dec 30, 2026 | Jazz
@@ -100,5 +96,9 @@ Mirai – I PŘES TO VŠECHNO | last aired Dec 31, 2026 | Folk / Singer-Songwrit
 Omara Portuondo – Guantanamera (feat. Angelique Kidjo) | last aired Dec 31, 2026 | World / Global
 Santana – Samba Pa Ti | last aired Dec 31, 2026 | Latin / Brasil
 Alèmayèhu Eshèté – Tashamanaletch | last aired Dec 31, 2026 | Soul / R&B
+Ballaké Sissoko – Regret - À Kader Barry | last aired Dec 31, 2026 | World / Global
+Bonobo – Cirrus | last aired Dec 31, 2026 | Trip-Hop
+Olatunji – Akiwowo (Chant to the Trainman) | last aired Dec 31, 2026 | Other
+Federico Aubele – Postales | last aired Dec 31, 2026 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-17.txt
