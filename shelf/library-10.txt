@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 2, 1:30am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 901-1000). Updated Jan 2, 1:45am PT.
 
-Diana Krall – Christmas Time Is Here | last aired Dec 25, 2026 | Christmas / Holiday
-Ben Howard – Only Love | last aired Dec 25, 2026 | Folk / Singer-Songwriter
 David Bowie – Sound and Vision (2017 Remaster) | last aired Dec 25, 2026 | Pop
 Hozier – Wasteland, Baby! | last aired Dec 25, 2026 | Soul / R&B
 Nat King Cole – The Christmas Song (Merry Christmas To You) | last aired Dec 25, 2026 | Christmas / Holiday
@@ -100,5 +98,7 @@ Marvin Gaye – Sexual Healing (Album Version) | last aired Dec 26, 2026 | Soul 
 David Bowie – Slow Burn | last aired Dec 26, 2026 | Rock
 Chaka Khan – What Cha' Gonna Do for Me | last aired Dec 26, 2026 | Disco / Dance
 Aretha Franklin – Wholy Holy | last aired Dec 26, 2026 | Soul / R&B
+Stealers Wheel – Stuck In The Middle With You | last aired Dec 26, 2026 | Folk / Singer-Songwriter
+Hans Zimmer – Cornfield Chase | last aired Dec 26, 2026 | Soundtrack / Score
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-11.txt
