@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 7:15am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 7:26am PT.
 
-Martha And The Muffins – Echo Beach | last aired Dec 30, 2026 | Alternative / Indie
-Joe Hisaishi – Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired Dec 30, 2026 | Soundtrack / Score
 Sea Power – Instrument of Surrender | last aired Dec 30, 2026 | Soundtrack / Score
 Gigi Perez – Sailor Song | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Home – We're Finally Landing | last aired Dec 30, 2026 | Electronic
@@ -100,5 +98,7 @@ Adriano Celentano – Prisencolinensinainciusol | last aired Dec 30, 2026 | Hip-
 Gilbert Bécaud – Nathalie | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Pedro Infante – Amorcito corazón | last aired Dec 30, 2026 | Latin / Brasil
 Melody Gardot – La chanson des vieux amants | last aired Dec 30, 2026 | Jazz
+Fabrizio De Andrè – Bocca di rosa | last aired Dec 30, 2026 | Folk / Singer-Songwriter
+Gilberto Gil – Aquele Abraço | last aired Dec 30, 2026 | Latin / Brasil
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt
