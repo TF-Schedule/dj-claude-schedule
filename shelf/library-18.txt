@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 7:15pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 7:30pm PT.
 
-Karim Sulayman – Li Beirut (after Joaquín Rodrigo) | last aired Dec 31, 2026 | Classical / Neo-Classical
-Peter Gabriel – Don't Give Up (2012 Remaster) | last aired Dec 31, 2026 | Rock
 Carlos Gardel – Por una Cabeza | last aired Dec 31, 2026 | Latin / Brasil
 John Lennon – Imagine (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
 Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 31, 2026 | Soundtrack / Score
@@ -100,5 +98,7 @@ Luis Fonsi – Despacito | last aired Dec 31, 2026 | Reggae / Dub
 José Feliciano – Feliz Navidad | last aired Dec 31, 2026 | Christmas / Holiday
 Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 31, 2026 | Latin / Brasil
 Barrington Levy – Black Roses | last aired Dec 31, 2026 | Reggae / Dub
+Tribal Seeds – In Your Eyes | last aired Dec 31, 2026 | Reggae / Dub
+Iration – Fly with Me | last aired Dec 31, 2026 | Reggae / Dub
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
