@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 2, 4:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1401-1500). Updated Jan 2, 4:15am PT.
 
-Tim Curry – Sweet Transvestite | last aired Dec 30, 2026 | Rock
-Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 Dolly Parton – 9 to 5 | last aired Dec 30, 2026 | Soundtrack / Score
 Duran Duran – Notorious (2010 Remaster) | last aired Dec 30, 2026 | Soul / R&B
 Smith & Mighty – Same | last aired Dec 30, 2026 | Trip-Hop
@@ -100,5 +98,7 @@ Angélique Kidjo – Agolo | last aired Dec 31, 2026 | World / Global
 Roy Ayers Ubiquity – Everybody Loves The Sunshine | last aired Dec 31, 2026 | Jazz
 Ashra – Sunrain | last aired Dec 31, 2026 | Electronic
 Leonard Cohen – Dance Me to the End of Love | last aired Dec 31, 2026 | Folk / Singer-Songwriter
+David Bowie – Let's Dance (2018 Remaster) | last aired Dec 31, 2026 | Rock
+Crowded House – Don't Dream It's Over | last aired Dec 31, 2026 | Rock
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-16.txt

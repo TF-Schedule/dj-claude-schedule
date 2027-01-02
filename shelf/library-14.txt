@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 4:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1301-1400). Updated Jan 2, 4:15am PT.
 
-Electric Light Orchestra – Evil Woman | last aired Dec 30, 2026 | Rock
-Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 30, 2026 | Disco / Dance
 Hariprasad Chaurasia – Bhupali | last aired Dec 30, 2026 | World / Global
 Golden Earring – Radar Love | last aired Dec 30, 2026 | Rock
 Frank Sinatra – Fly Me To The Moon (Remastered 2008) | last aired Dec 30, 2026 | Jazz
@@ -100,5 +98,7 @@ The Cure – The Last Day Of Summer | last aired Dec 30, 2026 | Folk / Singer-So
 Almendra – Plegaria para un Niño Dormido | last aired Dec 30, 2026 | Rock
 Bonnie Tyler – Total Eclipse of the Heart | last aired Dec 30, 2026 | Rock
 Duran Duran – Ordinary World | last aired Dec 30, 2026 | Alternative / Indie
+Tim Curry – Sweet Transvestite | last aired Dec 30, 2026 | Rock
+Bonnie Tyler – Holding Out for a Hero (From "Footloose" Soundtrack) | last aired Dec 30, 2026 | Folk / Singer-Songwriter
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-15.txt

@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 4:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 2, 4:15am PT.
 
-Luis Fonsi – Despacito | last aired Dec 31, 2026 | Reggae / Dub
-José Feliciano – Feliz Navidad | last aired Dec 31, 2026 | Christmas / Holiday
-Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 31, 2026 | Latin / Brasil
 Barrington Levy – Black Roses | last aired Dec 31, 2026 | Reggae / Dub
 Tribal Seeds – In Your Eyes | last aired Dec 31, 2026 | Reggae / Dub
 Iration – Fly with Me | last aired Dec 31, 2026 | Reggae / Dub
@@ -100,5 +97,8 @@ José González – Heartbeats | last aired Jan 1 | Folk / Singer-Songwriter
 Bill Evans – Peace Piece (Album Version) | last aired Jan 1 | Jazz
 Johann Johannsson – Flight From The City - Jóhannsson: Flight from the City | last aired Jan 1 | Classical / Neo-Classical
 Sigur Rós – Sé Lest | last aired Jan 1 | Rock
+Tycho – Awake | last aired Jan 1 | Electronic
+Goldmund – Threnody | last aired Jan 1 | Classical / Neo-Classical
+Bonobo – Kiara | last aired Jan 1 | Trip-Hop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt

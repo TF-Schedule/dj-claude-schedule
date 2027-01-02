@@ -1,7 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1201-1300). Updated Jan 2, 4:00am PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1201-1300). Updated Jan 2, 4:15am PT.
 
-Vince Guaraldi Trio – Skating (Remastered 2012) | last aired Dec 29, 2026 | Pop
-Creedence Clearwater Revival – Bad Moon Rising (Remastered 1985) | last aired Dec 29, 2026 | Country / Americana
 Boz Scaggs – Lowdown (2023 Remaster) | last aired Dec 29, 2026 | Soul / R&B
 Steve Miller Band – The Joker | last aired Dec 29, 2026 | Blues
 The Doobie Brothers – What a Fool Believes | last aired Dec 29, 2026 | Rock
@@ -100,5 +98,7 @@ Käärijä – Cha Cha Cha | last aired Dec 29, 2026 | Hip-Hop / Rap
 Nils Frahm – All Melody | last aired Dec 29, 2026 | Classical / Neo-Classical
 Michael Brook – Ultramarine | last aired Dec 29, 2026 | Electronic
 Patti Smith – People Have the Power | last aired Dec 29, 2026 | Rock
+Electric Light Orchestra – Evil Woman | last aired Dec 30, 2026 | Rock
+Jamiroquai – Cosmic Girl (Remastered 2013) | last aired Dec 30, 2026 | Disco / Dance
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-14.txt
