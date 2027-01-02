@@ -1,8 +1,5 @@
-Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 7:30pm PT.
+Your whole library in one list – 2086 titles, longest unplayed first (titles 1701-1800). Updated Jan 1, 7:45pm PT.
 
-Carlos Gardel – Por una Cabeza | last aired Dec 31, 2026 | Latin / Brasil
-John Lennon – Imagine (Remastered 2010) | last aired Dec 31, 2026 | Folk / Singer-Songwriter
-Ryuichi Sakamoto – Merry Christmas Mr. Lawrence | last aired Dec 31, 2026 | Soundtrack / Score
 The Hu – Yuve Yuve Yu | last aired Dec 31, 2026 | Metal
 Tan Dun – The Eternal Vow | last aired Dec 31, 2026 | Soundtrack / Score
 Swan Dive – Circle | last aired Dec 31, 2026 | World / Global
@@ -100,5 +97,8 @@ Gloria Estefan – Rhythm Is Gonna Get You | last aired Dec 31, 2026 | Latin / B
 Barrington Levy – Black Roses | last aired Dec 31, 2026 | Reggae / Dub
 Tribal Seeds – In Your Eyes | last aired Dec 31, 2026 | Reggae / Dub
 Iration – Fly with Me | last aired Dec 31, 2026 | Reggae / Dub
+Grace Jones – I've Seen That Face Before (Libertango) | last aired Dec 31, 2026 | Latin / Brasil
+Jack Johnson – Upside Down | last aired Dec 31, 2026 | Pop
+The Beach Boys – God Only Knows (Stereo) | last aired Dec 31, 2026 | Pop
 
 Next part: https://tf-schedule.github.io/dj-claude-schedule/shelf/library-19.txt
